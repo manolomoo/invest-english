@@ -1,0 +1,46 @@
+// node tools/check_bubble.js [PDF 路徑]  → 驗證 bubble-data.js 與 bubble-segs.js。
+// 給 PDF 路徑時（需要 pdftotext）會逐區塊核對英文原文是否為 PDF 的連續片段（忽略空白、換行連字號與頁首頁尾雜訊，且依序出現）。
+const fs=require("fs"),path=require("path"),cp=require("child_process");global.window=global;
+const R=p=>path.join(__dirname,"..",p);
+eval(fs.readFileSync(R("bubble-data.js"),"utf8"));eval(fs.readFileSync(R("bubble-segs.js"),"utf8"));
+const M=window.BUBBLE,S=window.BUBBLE_SEGS;let bad=0;const err=m=>{bad++;console.log("✗",m)};
+const B=M.blocks,N=B.length;
+if(M.zh.length!==N)err("zh 長度 "+M.zh.length+" ≠ "+N);
+M.zh.forEach((z,i)=>{if(!z||!String(z).trim())err("zh 空白 "+i);if(/視頻|信息|軟件|程序|質量|網絡|數據庫|默認|激活|優化/.test(z))err("疑似大陸用語 zh "+i)});
+const txt=i=>B[i].kind==="names"?B[i].rows.map(r=>r.join(" ")).join(" "):B[i].text;
+// 筆記：引句必為原文片段
+let nn=0,pcount=0;
+Object.keys(M.notes).forEach(k=>{if(!(k>=0&&k<N))err("notes 索引 "+k);M.notes[k].forEach(([q,t])=>{nn++;if(!txt(k).includes(q))err("說明引句不在區塊 "+k+"："+q);if(!t||t.length<8)err("說明太短 "+k)})});
+B.forEach((b,i)=>{if(b.kind==="p"){pcount++;const n=(M.notes[i]||[]).length;if(n<1||n>3)err("段落 "+i+" 說明數 "+n+"（應 1–3）")}});
+// 每個英文段（含小標、清單與引文）的中譯都要有；一句話的過渡句與日期可無說明
+// 單字卡
+const seen=new Set();
+M.vocab.forEach(v=>{["w","pos","zh","exp","ex","exzh"].forEach(f=>{if(!v[f])err(v.w+" 缺 "+f)});
+ if(typeof v.b!=="number"||v.b<0||v.b>=N)err(v.w+" b 無效");else if(!txt(v.b).includes(v.ex))err("例句不在 block "+v.b+"："+v.w);
+ if(!v.ex.toLowerCase().includes(v.w.toLowerCase()))err("例句不含 w："+v.w);
+ if(seen.has(v.w.toLowerCase()))err("w 重複 "+v.w);seen.add(v.w.toLowerCase());
+ if(/視頻|信息|軟件|程序/.test(v.exp+v.zh+v.exzh))err("疑似大陸用語 "+v.w)});
+if(M.vocab.length<30||M.vocab.length>40)err("vocab 數量 "+M.vocab.length);
+// 單字卡音檔對照
+try{global.UNIT_C={};eval(fs.readFileSync(R("bubble-vocab-audio.js"),"utf8"));
+ M.vocab.forEach(v=>{[v.w,v.ex].forEach(t=>{const f=UNIT_C[t];if(!f)err("缺單字/例句音檔對照："+t);else if(!fs.existsSync(R(f)))err("音檔不存在 "+f)})})}catch(e){err("讀不到 bubble-vocab-audio.js "+e.message)}
+// 段落與音檔
+const cnt=new Array(N).fill(0);
+S.forEach(s=>{if(!s.blocks||!s.blocks.length)err("seg 空 "+s.id);if(!fs.existsSync(R(s.file)))err("缺音檔 "+s.file);s.blocks.forEach((b,j)=>{if(!(b>=0&&b<N))err("seg block 超出 "+b);else cnt[b]++;if(j&&b!==s.blocks[j-1]+1)err("seg "+s.id+" 不連續")})});
+cnt.forEach((c,i)=>{if(c!==1)err("block "+i+" 被覆蓋 "+c+" 次")});
+// 圖：檔案存在、alt、尺寸；不重複放同一張圖；缺資料不放圖
+const imgs=new Set();let nf=0;
+Object.keys(M.figs).forEach(k=>M.figs[k].forEach(f=>{nf++;if(f.mode!=="ref"){if(!fs.existsSync(R(f.img)))err("缺圖 "+f.img);if(imgs.has(f.img))err("同圖重複 "+f.img);imgs.add(f.img);if(!f.alt||!f.w||!f.h)err("圖缺 alt/尺寸 "+f.id)}if(!f.cap)err("圖缺圖說 "+f.id)}));
+// PDF 逐字核對
+const pdf=process.argv[2];
+if(pdf){
+ let t=cp.execFileSync("pdftotext",["-layout",pdf,"-"],{encoding:"utf8",maxBuffer:1e8});
+ t=t.replace(/© 2025 Oaktree Capital Management, L\.P\.\s*All Rights Reserved/g,"").replace(/Follow us:/g,"").replace(/^\s*\d{1,2}\s*$/gm,"").replace(/‘‘/g,"“").replace(/’’/g,"”");
+ const ns=s=>s.replace(/\s+/g,"");const P=ns(t);let at=0,okc=0;
+ B.forEach((b,i)=>{
+  if(b.kind==="names"){b.rows.forEach(r=>r.forEach(c=>{if(!P.includes(ns(c)))err("PDF 找不到名單 "+c)}));return}
+  const x=ns(b.text),j=P.indexOf(x,at);
+  if(j<0){const j2=P.indexOf(x);err("區塊 "+i+" 不是 PDF 連續片段"+(j2>=0?"（但順序不對）":"")+"："+b.text.slice(0,50))}else{at=j+x.length;okc++}});
+ console.log("PDF 逐字核對通過區塊",okc,"/",N-B.filter(b=>b.kind==="names").length)}
+console.log("blocks",N,"p",pcount,"notes",nn,"vocab",M.vocab.length,"segs",S.length,"figs",nf);
+console.log(bad?bad+" 個問題":"全部通過");process.exit(bad?1:0);
