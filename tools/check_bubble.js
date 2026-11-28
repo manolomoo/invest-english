@@ -42,5 +42,12 @@ if(pdf){
   const x=ns(b.text),j=P.indexOf(x,at);
   if(j<0){const j2=P.indexOf(x);err("區塊 "+i+" 不是 PDF 連續片段"+(j2>=0?"（但順序不對）":"")+"："+b.text.slice(0,50))}else{at=j+x.length;okc++}});
  console.log("PDF 逐字核對通過區塊",okc,"/",N-B.filter(b=>b.kind==="names").length)}
+// 單字配圖（bubble-vocab-img.js）：鍵必為單字、檔案存在且 ≤40KB、有出處 title；歷史照片圖說須含西元年份
+eval(fs.readFileSync(R("bubble-vocab-img.js"),"utf8"));
+Object.keys(window.BUBBLE_VIMG).forEach(w=>{const m=window.BUBBLE_VIMG[w];
+ if(!M.vocab.some(v=>v.w===w))err("配圖對不到單字 "+w);
+ const f=R(m.f);if(!fs.existsSync(f))err("圖檔不存在 "+m.f);else if(fs.statSync(f).size>40000)err("圖檔超過 40KB "+m.f);
+ if(!m.t||!m.alt)err("配圖缺 title/alt "+w);
+ if(m.c&&!/\d{4}/.test(m.c))err("圖說沒有年份 "+w)});
 console.log("blocks",N,"p",pcount,"notes",nn,"vocab",M.vocab.length,"segs",S.length,"figs",nf);
 console.log(bad?bad+" 個問題":"全部通過");process.exit(bad?1:0);

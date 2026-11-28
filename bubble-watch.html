@@ -49,6 +49,7 @@
 .mm-fc .w{font-size:36px;font-weight:800;overflow-wrap:anywhere;line-height:1.2}.mm-fc .p{font-size:16px;color:var(--mu)}
 .mm-fc .ex{font-size:19px;line-height:1.7;text-align:left;overflow-wrap:anywhere;width:100%}.mm-fc .ex b{color:var(--ac)}
 .mm-fc .p,.mm-fc .mm-zh1{text-align:center}.mm-fc .hint{font-size:15px;color:var(--mu)}
+.vimg{position:relative;margin:0 0 6px;width:100%;border-radius:10px;overflow:hidden;background:#222;line-height:0}.vimg img{display:block;width:100%;height:auto;max-height:140px;object-fit:cover;border-radius:10px}.mm-fc .vimg img{max-height:120px}.vimg figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 8px 4px;font-size:13px;line-height:1.3;color:#fff;text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.72));text-shadow:0 1px 2px #000}
 .mm-fc.known{border-color:var(--ok)}
 .mm-fc .bk{display:flex;flex-direction:column;gap:8px;width:100%;text-align:left}
 .mm-prog{font-size:15px;text-align:center;color:var(--mu)}
@@ -138,6 +139,7 @@
 <script src="speech.js?v=11"></script>
 <script src="bubble-vocab-audio.js?v=11"></script>
 <script src="bubble-data.js?v=11"></script>
+<script src="bubble-vocab-img.js?v=11"></script>
 <script src="bubble-segs.js?v=11"></script>
 <script>
 (function(){
@@ -256,11 +258,12 @@ function renderSummary(){var S=M.summary;
 $("sec-s").addEventListener("click",function(e){var g=e.target.closest("[data-go]");if(!g)return;show("t",false);var el=$("b-"+g.dataset.go);if(el)setTimeout(function(){el.scrollIntoView({block:"start"});window.scrollBy(0,-56)},30)});
 
 /* ---------- 單字表 ---------- */
+function vimg(v){var m=window.BUBBLE_VIMG&&window.BUBBLE_VIMG[v.w];if(!m)return"";return'<figure class="vimg"><img src="'+esc(m.f)+'" width="400" height="200" loading="lazy" alt="'+esc(m.alt)+'" title="'+esc(m.t)+'">'+(m.c?"<figcaption>"+esc(m.c)+"</figcaption>":"")+"</figure>"}
 function renderVocab(){var q=$("mmsr").value.trim().toLowerCase();
  var arr=V.map(function(v,i){return i}).filter(function(i){var v=V[i];return!q||(v.w+" "+v.zh+" "+v.exp).toLowerCase().indexOf(q)>=0});
  $("mmvc").textContent="共 "+V.length+" 個"+(q?"，符合 "+arr.length+" 個":"");
  $("mmvl").innerHTML=arr.length?arr.map(function(i){var v=V[i];
-  return'<div class="mm-vi"><div class="h1"><span class="w">'+esc(v.w)+'</span><span class="p">'+esc(v.pos)+(v.ipa?"　"+esc(v.ipa):"")+'</span></div><div class="mm-zh1">'+esc(v.zh)+'</div><div class="mm-exp">'+esc(v.exp)+'</div><div class="mm-ex">'+boldW(v.ex,v.w)+'<div class="z">'+esc(v.exzh)+'</div></div><div class="row"><button type="button" class="b" data-say="w" data-i="'+i+'">🔊 念單字</button><button type="button" class="b" data-say="l" data-i="'+i+'">🔊 聽原句</button><button type="button" class="b" data-mw="'+i+'">'+(mwHas(v.w)?"⭐ 已加入":"⭐ 加入我的單字")+'</button></div></div>'}).join(""):'<div class="mu">找不到符合的單字。</div>';
+  return'<div class="mm-vi">'+vimg(v)+'<div class="h1"><span class="w">'+esc(v.w)+'</span><span class="p">'+esc(v.pos)+(v.ipa?"　"+esc(v.ipa):"")+'</span></div><div class="mm-zh1">'+esc(v.zh)+'</div><div class="mm-exp">'+esc(v.exp)+'</div><div class="mm-ex">'+boldW(v.ex,v.w)+'<div class="z">'+esc(v.exzh)+'</div></div><div class="row"><button type="button" class="b" data-say="w" data-i="'+i+'">🔊 念單字</button><button type="button" class="b" data-say="l" data-i="'+i+'">🔊 聽原句</button><button type="button" class="b" data-mw="'+i+'">'+(mwHas(v.w)?"⭐ 已加入":"⭐ 加入我的單字")+'</button></div></div>'}).join(""):'<div class="mu">找不到符合的單字。</div>';
  sync()}
 $("mmsr").oninput=renderVocab;
 $("mmvl").addEventListener("click",function(e){var l=e.target.closest("[data-say]");if(l){var q=V[+l.dataset.i];say(l.dataset.say==="w"?q.w:q.ex);return}
@@ -282,9 +285,9 @@ function renderCard(){var d=deck(),nk=V.filter(function(v){return st.known[v.w]}
  if(!d.length){fc.className="mm-card mm-fc";fc.innerHTML='<div class="w" style="font-size:26px">🎉 全部都會了</div><div class="hint">取消「只看還不會的」就能複習全部單字。</div>';return}
  if(pos>=d.length)pos=d.length-1;if(pos<0)pos=0;
  var v=V[d[pos]],known=!!st.known[v.w];fc.className="mm-card mm-fc"+(known?" known":"");
- fc.innerHTML=flip?
+ fc.innerHTML=vimg(v)+(flip?
   '<div class="w">'+esc(v.w)+'</div><div class="p">'+esc(v.pos)+(v.ipa?"　"+esc(v.ipa):"")+(known?"　✔ 已會":"")+'</div><div class="bk"><div class="mm-zh1" style="text-align:center">'+esc(v.zh)+'</div><div class="mm-exp">'+esc(v.exp)+'</div><div class="ex">'+boldW(v.ex,v.w)+'<div class="mu" style="font-size:15px">'+esc(v.exzh)+'</div></div><div class="row"><button type="button" class="b" data-a="w">🔊 念單字</button><button type="button" class="b" data-a="l">🔊 聽原句</button><button type="button" class="b" data-a="m">'+(mwHas(v.w)?"⭐ 已加入":"⭐ 加入我的單字")+'</button></div></div>'
-  :'<div class="w">'+esc(v.w)+'</div><div class="p">'+esc(v.pos)+(known?"　✔ 已會":"")+'</div><div class="ex">'+boldW(v.ex,v.w)+'</div><div class="row"><button type="button" class="b" data-a="w">🔊 念單字</button><button type="button" class="b" data-a="l">🔊 聽原句</button></div><div class="hint">點一下翻面，看中文與解說</div>'}
+  :'<div class="w">'+esc(v.w)+'</div><div class="p">'+esc(v.pos)+(known?"　✔ 已會":"")+'</div><div class="ex">'+boldW(v.ex,v.w)+'</div><div class="row"><button type="button" class="b" data-a="w">🔊 念單字</button><button type="button" class="b" data-a="l">🔊 聽原句</button></div><div class="hint">點一下翻面，看中文與解說</div>')}
 function go(n){var d=deck();if(!d.length)return;pos=(pos+n+d.length)%d.length;flip=false;renderCard()}
 $("mmfc").addEventListener("click",function(e){var b=e.target.closest("button[data-a]");
  if(b){var d=deck(),v=V[d[pos]];if(b.dataset.a==="w")say(v.w);else if(b.dataset.a==="l")say(v.ex);else if(!mwHas(v.w)){mwAdd(v,b)}return}
