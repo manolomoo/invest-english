@@ -27,5 +27,12 @@ const nn=Object.keys(M.notes||{}).length;if(nn<15||nn>45)err("notes 數量 "+nn)
 const cnt=new Array(125).fill(0);
 S.forEach(s=>{if(!s.blocks||!s.blocks.length)err("seg 空 "+s.id);s.blocks.forEach((b,j)=>{if(!(b>=0&&b<125))err("seg block 超出 "+b);else cnt[b]++;if(j&&b!==s.blocks[j-1]+1)err("seg "+s.id+" 不連續")})});
 cnt.forEach((c,i)=>{if(c!==1)err("block "+i+" 被覆蓋 "+c+" 次")});
-console.log("vocab",M.vocab.length,"notes",nn,"segs",S.length);
+// 文法解釋：片段須為該區塊的連續原文；每區塊 0–3 條；重要單字索引有效且涵蓋 vocab.b
+let ng=0,gb=0;const G=M.gram||{};
+Object.keys(G).forEach(k=>{if(!(k>=0&&k<125)||B[k].kind==="table")return err("gram 索引無效 "+k);if(!G[k].length||G[k].length>3)err("gram 條數 "+k+"："+G[k].length);gb++;
+ G[k].forEach(([q,t])=>{ng++;if(!plain(k).includes(q))err("文法引句不在區塊 "+k+"："+q);if(!t||t.length<10)err("文法說明太短 "+k)})});
+const VW=M.vw||{};let nvb=0;
+Object.keys(VW).forEach(k=>{nvb++;if(!(k>=0&&k<125))err("vw 索引 "+k);if(new Set(VW[k]).size!==VW[k].length)err("vw 同段重複 "+k);VW[k].forEach(i=>{if(!(i>=0&&i<M.vocab.length))err("vw 單字索引無效 "+k+":"+i)})});
+M.vocab.forEach((v,i)=>{if(!(VW[v.b]||[]).includes(i))err("vw 缺 vocab.b 對應："+v.w)});
+console.log("vocab",M.vocab.length,"notes",nn,"segs",S.length,"gram",ng+"條/"+gb+"區塊","重要單字區塊",nvb);
 console.log(bad?bad+" 個問題":"全部通過");process.exit(bad?1:0);

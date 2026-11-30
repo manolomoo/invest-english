@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 最新備忘錄｜門外漢談 AI｜學英文</title><link rel="stylesheet" href="style.css?v=12">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 最新備忘錄｜門外漢談 AI｜學英文</title><link rel="stylesheet" href="style.css?v=13">
 <style>
 .mm-card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .mm-card h2{margin:0;font-size:19px;line-height:1.4}
@@ -22,13 +22,17 @@
 .mm-sh .b{flex:1 1 200px;padding:11px 8px;font-size:16px}
 .mm-sh .t{font-size:13px;color:var(--mu);white-space:nowrap}
 .mm-b{display:flex;flex-direction:column;gap:2px;min-width:0}
-.mm-en{font-size:20px;line-height:1.7;overflow-wrap:anywhere;margin:0}.mm-en b{font-weight:800}
+.mm-en{font-size:20px;line-height:1.7;overflow-wrap:break-word;margin:0}.mm-en b{font-weight:800}
 .mm-b.h .mm-en{font-size:21px;font-weight:800;color:var(--ac);border-left:5px solid var(--ac);padding:4px 0 4px 10px;line-height:1.45;margin-top:4px}
-.mm-zh{display:none;font-size:18px;line-height:1.7;color:var(--mu);margin:0 0 4px;overflow-wrap:anywhere}.mm-zh b{font-weight:700;color:var(--fg)}.showzh .mm-zh{display:block}
+.mm-zh{display:none;font-size:18px;line-height:1.7;color:var(--mu);margin:0 0 4px;overflow-wrap:break-word}.mm-zh b{font-weight:700;color:var(--fg)}.showzh .mm-zh{display:block}
 .mm-b.h .mm-zh{padding-left:15px}
-.mm-note{font-size:15px;line-height:1.65;background:var(--tint);border-radius:10px;padding:8px 10px;margin:2px 0 6px;overflow-wrap:anywhere}
+.mm-note{font-size:17px;line-height:1.7;background:var(--tint);border-radius:10px;padding:8px 10px;margin:2px 0 6px;overflow-wrap:break-word}
 .mm-en,.mm-tb td{-webkit-touch-callout:none;touch-action:manipulation}
 .mm-v{background:rgba(245,179,1,.22);border-bottom:2px solid #f5b301;border-radius:3px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mm-note.vw,.mm-note.gr{padding:8px 10px}.mm-lab{font-size:15px;font-weight:800;color:var(--mu);margin-bottom:4px}
+.mm-chips{display:flex;flex-wrap:wrap;gap:6px}.mm-chip{font:inherit;font-size:17px;line-height:1.5;text-align:left;border:1px solid var(--ln);background:var(--cd);color:var(--fg);border-radius:10px;padding:4px 9px;max-width:100%;overflow-wrap:anywhere;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mm-note .mm-chip b{font-weight:800;color:var(--fg)}.mm-chip small{font-size:14px;color:var(--mu);margin:0 4px}.mm-chip span{color:var(--ac)}
+.mm-note.vw ul,.mm-note.gr ul{margin:6px 0 0;padding-left:18px}.mm-note.vw ul:first-of-type{margin-top:8px}.mm-note.gr li{margin:4px 0}.mm-note b.q{color:var(--ac)}
 .mm-tb{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.45;margin:4px 0}
 .mm-tb th,.mm-tb td{border:1px solid var(--ln);padding:6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}.mm-tb th{background:var(--tint)}.mm-tb th small{display:block;color:var(--mu);font-weight:400}
 .mm-tb col.c1{width:46%}.mm-tb col.c2{width:20%}.mm-tb col.c3{width:34%}
@@ -99,12 +103,12 @@
 <p class="mu mm-foot">英文原文與朗讀音檔出自 Oaktree Capital, Howard Marks memo “A Layman Thinks About AI” (Nov 11, 2026)，僅供個人學習；中文為學習用途自行撰寫。</p>
 </div>
 <div class="mm-mini" id="mmmini" hidden><span id="mmmt"></span><button type="button" id="mmmp">⏸ 暫停</button><button type="button" id="mmms">■ 停止</button></div>
-<script>window.PAGEVER="12"</script><script src="version.js?v=12"></script>
-<script src="mywords.js?v=12"></script>
-<script src="speech.js?v=12"></script>
-<script src="memo-vocab-audio.js?v=12"></script>
-<script src="memo-ai-data.js?v=12"></script>
-<script src="memo-ai-segs.js?v=12"></script>
+<script>window.PAGEVER="13"</script><script src="version.js?v=13"></script>
+<script src="mywords.js?v=13"></script>
+<script src="speech.js?v=13"></script>
+<script src="memo-vocab-audio.js?v=13"></script>
+<script src="memo-ai-data.js?v=13"></script>
+<script src="memo-ai-segs.js?v=13"></script>
 <script>
 (function(){
 "use strict";
@@ -158,14 +162,18 @@ $("mmauto").onchange=function(){auto=this.checked};
 $("mmzt").onclick=function(){var t=$("mmtexts"),on=t.classList.toggle("showzh");this.textContent=on?"隱藏中譯":"顯示中譯"};
 
 /* ---------- 課文 ---------- */
+function vwHTML(i){var l=(M.vw&&M.vw[i])||[],x=(M.lex&&M.lex[i])||[];if(!l.length&&!x.length)return"";
+ return'<div class="mm-note vw"><div class="mm-lab">📌 重要單字</div>'+(l.length?'<div class="mm-chips">'+l.map(function(k){var v=V[k];return'<button type="button" class="mm-chip" data-vi="'+k+'"><b>'+esc(v.w)+'</b><small>'+esc(v.pos)+'</small><span>'+esc(v.zh)+'</span></button>'}).join("")+"</div>":"")
+  +(x.length?"<ul>"+x.map(function(y){return"<li><b>"+esc(y[0])+"</b>：<span>"+esc(y[1])+"</span></li>"}).join("")+"</ul>":"")+"</div>"}
+function grHTML(i){var g=M.gram&&M.gram[i];return g&&g.length?'<div class="mm-note gr"><div class="mm-lab">🧩 文法解釋</div><ul>'+g.map(function(y){return'<li><b class="q">'+esc(y[0])+"</b>：<span>"+esc(y[1])+"</span></li>"}).join("")+"</ul></div>":""}
 function blockHTML(i){var b=B[i],z=M.zh[i],n=M.notes&&M.notes[i],h="";
  if(b.kind==="table"){h='<table class="mm-tb"><colgroup><col class="c1"><col class="c2"><col class="c3"></colgroup><thead><tr>'+b.head.map(function(c,k){return"<th>"+esc(c)+"<small>"+esc(b.headEn[k])+"</small></th>"}).join("")+"</tr></thead><tbody>"+b.rows.map(function(r){return"<tr>"+r.map(function(c){return"<td>"+hl(c)+"</td>"}).join("")+"</tr>"}).join("")+"</tbody></table>"}
  else h='<p class="mm-en">'+rich(b.text,true)+"</p>";
- return'<div class="mm-b '+b.kind+'" id="b-'+i+'">'+h+'<p class="mm-zh">'+rich(z)+"</p>"+(n?'<div class="mm-note">💡 解說：'+esc(n)+"</div>":"")+"</div>"}
+ return'<div class="mm-b '+b.kind+'" id="b-'+i+'">'+h+'<p class="mm-zh">'+rich(z)+"</p>"+vwHTML(i)+grHTML(i)+(n?'<div class="mm-note">💡 解說：'+esc(n)+"</div>":"")+"</div>"}
 function renderTexts(){
  $("mmtexts").innerHTML=SEGS.map(function(s,k){
   return'<div class="mm-seg" id="seg-'+s.id+'" data-k="'+k+'"><div class="mm-sh"><button type="button" class="b p pl">▶ 播放本段（Howard Marks 原音）</button><span class="t">第 '+(k+1)+" / "+SEGS.length+" 段"+(fmt(s.dur)?"・"+fmt(s.dur):"")+"</span></div>"+s.blocks.map(blockHTML).join("")+"</div>"}).join("")}
-$("mmtexts").addEventListener("click",function(e){
+$("mmtexts").addEventListener("click",function(e){var c=e.target.closest(".mm-chip");if(c){openPop(+c.dataset.vi);return}
  var p=e.target.closest(".pl");if(p){playSeg(+p.closest(".mm-seg").dataset.k)}});
 
 /* ---------- 我的單字：長按／雙擊／拖選（mywords.js bindRich）---------- */
@@ -182,7 +190,7 @@ function openPop(i){closePop();try{if(window.MW)MW.closeDrawer()}catch(e){}var v
  pop.innerHTML='<div class="w">'+esc(v.w)+'</div><div class="m">'+esc(v.pos)+(v.ipa?"　"+esc(v.ipa):"")+'</div><div class="mm-zh1">'+esc(v.zh)+'</div><div class="mm-exp">'+esc(v.exp)+'</div><div class="mm-ex">'+boldW(v.ex,v.w)+'<div class="z">'+esc(v.exzh)+'</div></div><div class="row"><button type="button" class="b" data-a="w">🔊 念單字</button><button type="button" class="b" data-a="l">🔊 聽原句</button><button type="button" class="b" data-a="m">'+(mwHas(v.w)?"⭐ 已加入":"⭐ 加入我的單字")+'</button><button type="button" class="b" data-a="x">關閉</button></div>';
  pop.onclick=function(e){var b=e.target.closest("button[data-a]");if(!b)return;var a=b.dataset.a;if(a==="x")closePop();else if(a==="w")say(v.w);else if(a==="l")say(v.ex);else if(a==="m"){if(!mwHas(v.w))mwAdd(v,b)}};
  document.body.appendChild(pop)}
-document.addEventListener("click",function(e){if(pop&&!pop.contains(e.target)&&!e.target.closest(".mm-v"))closePop()});
+document.addEventListener("click",function(e){if(pop&&!pop.contains(e.target)&&!e.target.closest(".mm-v,.mm-chip"))closePop()});
 function say(t){if(!t||!window.TTS)return;stopAll();TTS.play(t)}
 
 /* ---------- 重點 ---------- */

@@ -11,7 +11,20 @@ const txt=i=>B[i].kind==="names"?B[i].rows.map(r=>r.join(" ")).join(" "):B[i].te
 // 筆記：引句必為原文片段
 let nn=0,pcount=0;
 Object.keys(M.notes).forEach(k=>{if(!(k>=0&&k<N))err("notes 索引 "+k);M.notes[k].forEach(([q,t])=>{nn++;if(!txt(k).includes(q))err("說明引句不在區塊 "+k+"："+q);if(!t||t.length<8)err("說明太短 "+k)})});
-B.forEach((b,i)=>{if(b.kind==="p"){pcount++;const n=(M.notes[i]||[]).length;if(n<1||n>3)err("段落 "+i+" 說明數 "+n+"（應 1–3）")}});
+// 三類（單字片語 lex／文法 gram／概念 notes）：片段皆為原文連續片段；gram 每區塊 ≤3；舊 174 條全數仍在（去標點空白後比對，且只出現在一類）
+const LEX=M.lex||{},GR=M.gram||{};let nl=0,ng=0;
+[["lex",LEX],["gram",GR]].forEach(([nm,o])=>Object.keys(o).forEach(k=>{if(!(k>=0&&k<N)||B[k].kind==="names")return err(nm+" 索引無效 "+k);if(nm==="gram"&&(o[k].length<1||o[k].length>3))err("gram 條數 "+k);
+ o[k].forEach(([q,t])=>{nm==="lex"?nl++:ng++;if(!txt(k).includes(q))err(nm+" 引句不在區塊 "+k+"："+q);if(!t||t.length<8)err(nm+" 說明太短 "+k)})}));
+const nz=s=>s.replace(/[\s\p{P}\p{S}]/gu,"");
+const L=require("./bubble_legacy_notes.js").notes;let legacy=0,lc={lex:0,gram:0,notes:0};
+Object.keys(L).forEach(k=>L[k].forEach(([q,t])=>{legacy++;const hit=[];[["lex",LEX],["gram",GR],["notes",M.notes]].forEach(([nm,o])=>(o[k]||[]).forEach(([a,b])=>{if(nz(a)===nz(q)&&nz(b)===nz(t))hit.push(nm)}));
+ if(hit.length!==1)err("舊說明 "+k+"「"+q.slice(0,30)+"」出現在 "+hit.length+" 類");else lc[hit[0]]++}));
+if(legacy!==174)err("legacy 條數 "+legacy);
+// 重要單字索引
+const VW=M.vw||{};let nvb=0;Object.keys(VW).forEach(k=>{nvb++;if(new Set(VW[k]).size!==VW[k].length)err("vw 同段重複 "+k);VW[k].forEach(i=>{if(!(i>=0&&i<M.vocab.length))err("vw 索引無效 "+k+":"+i)})});
+M.vocab.forEach((v,i)=>{if(!(VW[v.b]||[]).includes(i))err("vw 缺 vocab.b 對應："+v.w)});
+console.log("legacy",legacy,"→",JSON.stringify(lc),"| lex",nl,"gram",ng,"| 有重要單字的區塊",nvb,"有 lex 的區塊",Object.keys(LEX).length,"有 gram 的區塊",Object.keys(GR).length);
+B.forEach((b,i)=>{if(b.kind==="p")pcount++});
 // 每個英文段（含小標、清單與引文）的中譯都要有；一句話的過渡句與日期可無說明
 // 單字卡
 const seen=new Set();

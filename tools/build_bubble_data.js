@@ -6,6 +6,10 @@ const PACK=process.argv[2]||"/workspace/marks-lessons/on-bubble-watch";
 const root=path.join(__dirname,"..");
 const blocks=JSON.parse(fs.readFileSync(path.join(__dirname,"bubble_blocks.json"),"utf8")).map(b=>b.kind==="names"?{kind:"names",rows:b.rows}:{kind:b.kind,text:b.text});
 const {zh}=require("./bubble_content_zh.js"),{notes}=require("./bubble_content_notes.js"),vocab=require("./bubble_content_vocab.js").map(r=>({w:r[0],pos:r[1],ipa:r[2],zh:r[3],exp:r[4],ex:r[5],exzh:r[6],b:r[7]}));
+const {lex}=require("./bubble_content_lex.js"),{gram}=require("./bubble_content_gram.js");
+// 每個區塊的重要單字：vocab 的 b 為準，再加上文字中確實出現的其他卡（依出現順序）
+const match=require("./vocab_match.js")(vocab);
+const vw={};blocks.forEach((b,i)=>{if(b.kind==="names")return;const l=match(b.text);vocab.forEach((v,k)=>{if(v.b===i&&!l.includes(k))l.unshift(k)});if(l.length)vw[i]=l});
 const E=JSON.parse(fs.readFileSync(path.join(PACK,"lesson_embed.json"),"utf8"));
 const IC=JSON.parse(fs.readFileSync(path.join(PACK,"inline_charts.json"),"utf8")).charts;
 const byId={};IC.forEach(c=>byId[c.id]=c);
@@ -73,6 +77,6 @@ const summary={
   ["Whole Markets",66,"泡沫可能擴及整個市場。1990 年代標普年均報酬超過 20% 之後是連跌三年；現在的警訊與反證並列，結論是自己判斷。"]
  ]};
 
-const M={title:"留意泡沫",en:"On Bubble Watch",date:"2025-01-02",author:"Howard Marks",summary,market,blocks,zh,notes,vocab,figs,gaps};
+const M={title:"留意泡沫",en:"On Bubble Watch",date:"2025-01-02",author:"Howard Marks",summary,market,blocks,zh,notes,lex,gram,vw,vocab,figs,gaps};
 fs.writeFileSync(path.join(root,"bubble-data.js"),"window.BUBBLE="+JSON.stringify(M)+";\n");
 console.log("ok blocks",blocks.length,"vocab",vocab.length,"figs",Object.values(figs).flat().length,"gaps",Object.values(gaps).flat().length);

@@ -1,0 +1,34 @@
+{
+ "lex": 107,
+ "gram_legacy": 52,
+ "gram_new": 95,
+ "notes": 15,
+ "total_legacy": 174,
+ "uncertain": [
+  {
+   "block": 25,
+   "frag": "it’s psychological extremeness that marks a bubble",
+   "note": "強調句判斷，應無誤"
+  },
+  {
+   "block": 86,
+   "frag": "if stocks were to sit still for the next ten years",
+   "note": "主句省略說明較推測"
+  },
+  {
+   "block": 57,
+   "frag": "While double the average post-war p/e on the S&P 500",
+   "note": "省略 it is 的解讀"
+  },
+  {
+   "block": 54,
+   "frag": "This is typically described as meaning",
+   "note": "說明偏詮釋"
+  },
+  {
+   "block": 84,
+   "frag": "when people bought the S&P ...",
+   "note": "過去式表歷史規律，非假設"
+  }
+ ]
+}
