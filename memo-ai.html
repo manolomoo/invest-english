@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 最新備忘錄｜門外漢談 AI｜學英文</title><link rel="stylesheet" href="style.css?v=13">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 最新備忘錄｜門外漢談 AI｜學英文</title><link rel="stylesheet" href="style.css?v=14">
 <style>
 .mm-card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .mm-card h2{margin:0;font-size:19px;line-height:1.4}
@@ -79,7 +79,7 @@
 <section id="sec-t" class="panel" hidden>
 <div class="mm-card mm-bar">
 <div class="r"><span class="mu" style="font-size:14px">速度</span><div class="seg" id="mmrate"><button type="button" data-r="0.75">0.75</button><button type="button" data-r="1" class="on">1</button><button type="button" data-r="1.25">1.25</button></div></div>
-<div class="r"><label><input type="checkbox" id="mmauto">自動接下一段</label><button type="button" class="b" id="mmzt">隱藏中譯</button></div>
+<div class="r"><label><input type="checkbox" id="mmauto">自動接下一段</label><label><input type="checkbox" id="mmloop">🔁 單段循環</label><button type="button" class="b" id="mmzt">隱藏中譯</button></div>
 <div class="mu" style="font-size:13px;line-height:1.5">長按或點兩下單字，或反白片語，可加入我的單字。黃色底線的字單擊仍可看本課小卡。</div>
 </div>
 <div id="mmtexts" class="showzh" style="display:flex;flex-direction:column;gap:12px"></div>
@@ -103,12 +103,12 @@
 <p class="mu mm-foot">英文原文與朗讀音檔出自 Oaktree Capital, Howard Marks memo “A Layman Thinks About AI” (Nov 11, 2026)，僅供個人學習；中文為學習用途自行撰寫。</p>
 </div>
 <div class="mm-mini" id="mmmini" hidden><span id="mmmt"></span><button type="button" id="mmmp">⏸ 暫停</button><button type="button" id="mmms">■ 停止</button></div>
-<script>window.PAGEVER="13"</script><script src="version.js?v=13"></script>
-<script src="mywords.js?v=13"></script>
-<script src="speech.js?v=13"></script>
-<script src="memo-vocab-audio.js?v=13"></script>
-<script src="memo-ai-data.js?v=13"></script>
-<script src="memo-ai-segs.js?v=13"></script>
+<script>window.PAGEVER="14"</script><script src="version.js?v=14"></script>
+<script src="mywords.js?v=14"></script>
+<script src="speech.js?v=14"></script>
+<script src="memo-vocab-audio.js?v=14"></script>
+<script src="memo-ai-data.js?v=14"></script>
+<script src="memo-ai-segs.js?v=14"></script>
 <script>
 (function(){
 "use strict";
@@ -134,7 +134,7 @@ function boldW(ex,w){var i=ex.toLowerCase().indexOf(w.toLowerCase());if(i<0)retu
 
 /* ---------- 音檔 ---------- */
 var au=new Audio();au.preload="none";
-var cur=null,rate=1,auto=false;
+var cur=null,rate=1,auto=false,loop=false,loopT=null,LOOPK="invLoop1ai";function clearLoopT(){if(loopT){clearTimeout(loopT);loopT=null}}function syncToggles(){var a=$("mmauto"),l=$("mmloop");if(a)a.checked=!!auto;if(l)l.checked=!!loop}function setAuto(on){auto=!!on;if(auto){loop=false;clearLoopT()}try{localStorage.setItem(LOOPK,loop?"1":"0")}catch(e){}syncToggles()}function setLoop(on){loop=!!on;if(loop)auto=false;if(!loop)clearLoopT();try{localStorage.setItem(LOOPK,loop?"1":"0")}catch(e){}syncToggles()}try{if(localStorage.getItem(LOOPK)==="1"){loop=true;auto=false}}catch(e){}
 function fmt(d){if(!d||d<=0)return"";d=Math.round(d);return Math.floor(d/60)+":"+String(d%60).padStart(2,"0")}
 function segOf(b){for(var i=0;i<SEGS.length;i++)if(SEGS[i].blocks.indexOf(b)>=0)return i;return -1}
 function toast(m){var t=document.getElementById("mwtoast");if(!t){t=document.createElement("div");t.id="mwtoast";t.className="mw-toast";document.body.appendChild(t)}t.textContent=m;t.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(function(){t.style.display="none"},1800)}
@@ -146,19 +146,19 @@ function sync(){
  if(cur!==null){$("mmmt").textContent="第 "+(cur+1)+" / "+SEGS.length+" 段";$("mmmp").textContent=playing?"⏸ 暫停":"▶ 播放"}}
 function playSeg(k,scroll){
  var s=SEGS[k];if(!s)return;
- if(cur===k){if(au.paused||au.ended){if(au.ended)au.currentTime=0;au.play().catch(function(){})}else au.pause();sync();return}
- if(window.TTS)TTS.cancel();au.pause();cur=k;au.src=s.file;au.playbackRate=rate;au.defaultPlaybackRate=rate;
+ if(cur===k){if(au.paused||au.ended){if(au.ended)au.currentTime=0;au.play().catch(function(){})}else{clearLoopT();au.pause()}sync();return}
+ if(window.TTS)TTS.cancel();clearLoopT();au.pause();cur=k;au.src=s.file;au.playbackRate=rate;au.defaultPlaybackRate=rate;
  var p=au.play();if(p&&p.catch)p.catch(function(){});
  sync();if(scroll){var el=$("seg-"+s.id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}}
-function stopAll(){au.pause();try{au.removeAttribute("src");au.load()}catch(e){}cur=null;sync()}
+function stopAll(){clearLoopT();au.pause();try{au.removeAttribute("src");au.load()}catch(e){}cur=null;sync()}
 au.addEventListener("play",sync);au.addEventListener("pause",sync);
 au.addEventListener("ratechange",function(){});
 au.addEventListener("error",function(){if(cur===null)return;toast("這段音檔還沒準備好");cur=null;sync()});
-au.addEventListener("ended",function(){var k=cur;sync();if(auto&&k!==null&&k+1<SEGS.length){cur=null;playSeg(k+1,true)}else if(k!==null){cur=null;sync()}});
+au.addEventListener("ended",function(){var k=cur;sync();clearLoopT();if(loop&&k!==null){try{au.currentTime=0}catch(e){}loopT=setTimeout(function(){loopT=null;if(!loop||cur!==k)return;au.playbackRate=rate;au.defaultPlaybackRate=rate;var p=au.play();if(p&&p.catch)p.catch(function(){});},500)}else if(auto&&k!==null&&k+1<SEGS.length){cur=null;playSeg(k+1,true)}else if(k!==null){cur=null;sync()}});
 $("mmmp").onclick=function(){if(cur!==null)playSeg(cur)};$("mmms").onclick=stopAll;
 $("mmrate").onclick=function(e){var b=e.target.closest("button[data-r]");if(!b)return;rate=+b.dataset.r;au.playbackRate=rate;au.defaultPlaybackRate=rate;
  this.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)})};
-$("mmauto").onchange=function(){auto=this.checked};
+$("mmauto").onchange=function(){setAuto(this.checked)};$("mmloop").onchange=function(){setLoop(this.checked)};syncToggles();
 $("mmzt").onclick=function(){var t=$("mmtexts"),on=t.classList.toggle("showzh");this.textContent=on?"隱藏中譯":"顯示中譯"};
 
 /* ---------- 課文 ---------- */
