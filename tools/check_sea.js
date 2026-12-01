@@ -1,0 +1,41 @@
+// node tools/check_sea.js  → 驗證 sea-change-data.js、sea-change-segs.js、單字音檔
+const fs=require("fs"),path=require("path");global.window=global;
+const R=p=>path.join(__dirname,"..",p);
+eval(fs.readFileSync(R("sea-change-data.js"),"utf8"));
+eval(fs.readFileSync(R("sea-change-segs.js"),"utf8"));
+const M=window.SEA,S=window.SEA_SEGS;let bad=0;const err=m=>{bad++;console.log("✗",m)};
+const B=M.blocks,N=B.length;
+if(M.zh.length!==N)err("zh 長度 "+M.zh.length+" ≠ "+N);
+M.zh.forEach((z,i)=>{if(!z||!String(z).trim())err("zh 空白 "+i);if(/視頻|信息|軟件|程序|質量|網絡|數據庫|默認|激活|優化/.test(z))err("疑似大陸用語 zh "+i)});
+const txt=i=>{
+  const b=B[i];
+  if(b.kind==="names")return b.rows.map(r=>r.join(" ")).join(" ");
+  if(b.kind==="table")return [b.text,b.caption,(b.cols||[]).join(" "),(b.rows||[]).map(r=>[r.label,r.mid,r.right].join(" ")).join(" ")].join(" ");
+  return b.text||"";
+};
+let nn=0,pcount=0;
+Object.keys(M.notes||{}).forEach(k=>{if(!(k>=0&&k<N))err("notes 索引 "+k);M.notes[k].forEach(([q,t])=>{nn++;if(!txt(k).includes(q))err("說明引句不在區塊 "+k+"："+q);if(!t||t.length<8)err("說明太短 "+k)})});
+const LEX=M.lex||{},GR=M.gram||{};let nl=0,ng=0;
+[["lex",LEX],["gram",GR]].forEach(([nm,o])=>Object.keys(o).forEach(k=>{if(!(k>=0&&k<N)||B[k].kind==="names")return err(nm+" 索引無效 "+k);if(nm==="gram"&&(o[k].length<1||o[k].length>3))err("gram 條數 "+k);
+ o[k].forEach(([q,t])=>{nm==="lex"?nl++:ng++;if(!txt(k).includes(q))err(nm+" 引句不在區塊 "+k+"："+q);if(!t||t.length<8)err(nm+" 說明太短 "+k)})}));
+const VW=M.vw||{};let nvb=0;Object.keys(VW).forEach(k=>{nvb++;if(new Set(VW[k]).size!==VW[k].length)err("vw 同段重複 "+k);VW[k].forEach(i=>{if(!(i>=0&&i<M.vocab.length))err("vw 索引無效 "+k+":"+i)})});
+M.vocab.forEach((v,i)=>{if(!(VW[v.b]||[]).includes(i))err("vw 缺 vocab.b 對應："+v.w)});
+B.forEach((b,i)=>{if(b.kind==="p")pcount++});
+const seen=new Set();
+M.vocab.forEach(v=>{["w","pos","zh","exp","ex","exzh"].forEach(f=>{if(!v[f])err(v.w+" 缺 "+f)});
+ if(typeof v.b!=="number"||v.b<0||v.b>=N)err(v.w+" b 無效");else if(!txt(v.b).includes(v.ex))err("例句不在 block "+v.b+"："+v.w);
+ if(!v.ex.toLowerCase().includes(v.w.toLowerCase()))err("例句不含 w："+v.w);
+ if(seen.has(v.w.toLowerCase()))err("w 重複 "+v.w);seen.add(v.w.toLowerCase());
+ if(/視頻|信息|軟件|程序/.test(v.exp+v.zh+v.exzh))err("疑似大陸用語 "+v.w)});
+if(M.vocab.length<30||M.vocab.length>40)err("vocab 數量 "+M.vocab.length);
+if(!String(txt(57)).includes("On the Couch"))err("第 57 區塊缺 On the Couch 標題");
+try{global.UNIT_C={};eval(fs.readFileSync(R("sea-change-vocab-audio.js"),"utf8"));
+ M.vocab.forEach(v=>{[v.w,v.ex].forEach(t=>{const f=UNIT_C[t];if(!f)err("缺單字/例句音檔對照："+t);else if(!fs.existsSync(R(f)))err("音檔不存在 "+f)})})}catch(e){err("讀不到 sea-change-vocab-audio.js "+e.message)}
+const cnt=new Array(N).fill(0);
+S.forEach(s=>{if(!s.blocks||!s.blocks.length)err("seg 空 "+s.id);if(!fs.existsSync(R(s.file)))err("缺音檔 "+s.file);s.blocks.forEach((b,j)=>{if(!(b>=0&&b<N))err("seg block 超出 "+b);else cnt[b]++;if(j&&b!==s.blocks[j-1]+1)err("seg "+s.id+" 不連續")})});
+cnt.forEach((c,i)=>{if(c!==1)err("block "+i+" 被覆蓋 "+c+" 次")});
+if(!S.length)err("Sea Change 應有官方朗讀分段");
+if(!M.market||!fs.existsSync(R(M.market.img)))err("缺市場圖 "+((M.market||{}).img));
+["closes","after","date_note","sources"].forEach(k=>{if(!M.market[k])err("market 缺 "+k)});
+console.log("blocks",N,"p",pcount,"notes",nn,"lex",nl,"gram",ng,"vocab",M.vocab.length,"segs",S.length);
+console.log(bad?bad+" 個問題":"全部通過");process.exit(bad?1:0);
