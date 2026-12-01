@@ -31,10 +31,14 @@ if(M.vocab.length<30||M.vocab.length>40)err("vocab 數量 "+M.vocab.length);
 if(!String(txt(57)).includes("On the Couch"))err("第 57 區塊缺 On the Couch 標題");
 try{global.UNIT_C={};eval(fs.readFileSync(R("sea-change-vocab-audio.js"),"utf8"));
  M.vocab.forEach(v=>{[v.w,v.ex].forEach(t=>{const f=UNIT_C[t];if(!f)err("缺單字/例句音檔對照："+t);else if(!fs.existsSync(R(f)))err("音檔不存在 "+f)})})}catch(e){err("讀不到 sea-change-vocab-audio.js "+e.message)}
-const cnt=new Array(N).fill(0);
-S.forEach(s=>{if(!s.blocks||!s.blocks.length)err("seg 空 "+s.id);if(!fs.existsSync(R(s.file)))err("缺音檔 "+s.file);s.blocks.forEach((b,j)=>{if(!(b>=0&&b<N))err("seg block 超出 "+b);else cnt[b]++;if(j&&b!==s.blocks[j-1]+1)err("seg "+s.id+" 不連續")})});
-cnt.forEach((c,i)=>{if(c!==1)err("block "+i+" 被覆蓋 "+c+" 次")});
-if(!S.length)err("Sea Change 應有官方朗讀分段");
+const spoken=S.filter(s=>s.file);
+if(!spoken.length)err("Sea Change 應有官方朗讀分段");
+spoken.forEach(s=>{if(!fs.existsSync(R(s.file)))err("缺音檔 "+s.file);if(!(s.block>=0&&s.block<N))err("seg block 超出 "+s.id);if(!s.en)err("seg 缺英文 "+s.id);if(!(s.dur>0))err("seg dur 無效 "+s.id)});
+const long=spoken.filter(s=>s.dur>14);
+if(long.length>40)err("過長分段太多："+long.length);
+const covered=new Set();
+S.forEach(s=>{if(typeof s.block==="number")covered.add(s.block);(s.blocks||[]).forEach(b=>covered.add(b))});
+B.forEach((b,i)=>{if(b.kind==="p"||b.kind==="li"||b.kind==="h"){if(!covered.has(i))err("區塊未被分段 "+i)}});
 if(!M.market||!fs.existsSync(R(M.market.img)))err("缺市場圖 "+((M.market||{}).img));
 ["closes","after","date_note","sources"].forEach(k=>{if(!M.market[k])err("market 缺 "+k)});
 console.log("blocks",N,"p",pcount,"notes",nn,"lex",nl,"gram",ng,"vocab",M.vocab.length,"segs",S.length);

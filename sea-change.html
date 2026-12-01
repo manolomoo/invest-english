@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 備忘錄｜滄海桑田（Sea Change）｜學英文</title><link rel="stylesheet" href="style.css?v=15">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 備忘錄｜滄海桑田（Sea Change）｜學英文</title><link rel="stylesheet" href="style.css?v=16">
 <style>
 .mm-card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .mm-card h2{margin:0;font-size:19px;line-height:1.4}
@@ -18,9 +18,14 @@
 .mm-bar .seg{flex:1 1 auto}.mm-bar .b{flex:0 0 auto;padding:9px 14px;font-size:15px}
 .mm-seg{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;min-width:0;scroll-margin-top:60px}
 .mm-seg.on{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac) inset;background:var(--tint)}
-.mm-sh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.mm-sh .b{flex:1 1 200px;padding:11px 8px;font-size:16px}
-.mm-sh .t{font-size:13px;color:var(--mu);white-space:nowrap}
+.mm-sh{display:flex;align-items:flex-start;gap:8px;flex-wrap:nowrap;min-width:0}
+.mm-sh .mm-acts{display:flex;flex-direction:column;gap:6px;flex:0 0 auto}
+.mm-sh .mm-acts .b{flex:0 0 auto;min-width:64px;padding:10px 12px;font-size:15px;white-space:nowrap}
+.mm-sh .mm-stxt{flex:1 1 0;min-width:0}
+.mm-sh .t{font-size:12px;color:var(--mu);white-space:nowrap;display:block;margin:0 0 2px}
+.mm-sh .mm-en{font-size:20px;line-height:1.55;overflow-wrap:break-word;margin:0}
+.mm-seg .mm-zh{margin:0 0 2px}
+.mm-seg.on .pr{box-shadow:0 0 0 2px var(--ac)}
 .mm-b{display:flex;flex-direction:column;gap:2px;min-width:0}
 .mm-en{font-size:23px;line-height:1.75;overflow-wrap:break-word;margin:0}.mm-en b{font-weight:800}
 .mm-b.h .mm-en{font-size:24px;font-weight:800;color:var(--ac);border-left:5px solid var(--ac);padding:4px 0 4px 10px;line-height:1.45;margin-top:4px}
@@ -119,10 +124,10 @@
 <section id="sec-t" class="panel" hidden>
 <div class="mm-card mm-bar">
 <div class="r"><span class="mu" style="font-size:14px">速度</span><div class="seg" id="mmrate"><button type="button" data-r="0.75">0.75</button><button type="button" data-r="1" class="on">1</button><button type="button" data-r="1.25">1.25</button></div></div>
-<div class="r"><label><input type="checkbox" id="mmauto">自動接下一段</label><label><input type="checkbox" id="mmloop">🔁 單段循環</label><button type="button" class="b" id="mmzt">隱藏中譯</button></div>
-<div class="mu" style="font-size:13px;line-height:1.5">長按或點兩下單字，或反白片語，可加入我的單字。黃色底線的字單擊仍可看本課小卡。圖表點一下可放大。</div>
+<div class="r"><label><input type="checkbox" id="mmauto">自動接下一段</label><label><input type="checkbox" id="mmloop">🔁 單段循環（反覆聽這句）</label><button type="button" class="b" id="mmzt">隱藏中譯</button></div>
+<div class="mu" style="font-size:13px;line-height:1.5">課文已切成短句，方便重複聽。勾選「單段循環」會自動重播目前這句；也可以按 🔁 再聽。速度與「自動接下一段」照舊。長按或點兩下單字，或反白片語，可加入我的單字。黃色底線的字單擊仍可看本課小卡。</div>
 </div>
-<div id="mmtexts" class="showzh" style="display:flex;flex-direction:column;gap:12px"></div>
+<div id="mmtexts" class="showzh" style="display:flex;flex-direction:column;gap:8px"></div>
 </section>
 
 <section id="sec-v" class="panel" hidden>
@@ -143,12 +148,12 @@
 <p class="mu mm-foot">英文原文與朗讀音檔出自 Oaktree Capital, Howard Marks memo “Sea Change”（2022 年 12 月 13 日）與 Oaktree 官方播客 The Memo by Howard Marks（由 LJ Ganser 朗讀，不是 Marks 本人），僅供個人學習；中文為學習用途自行撰寫。市場數據與圖表為本站整理，出處見「當時的市場」卡，僅供對照原文，不是投資建議。</p>
 </div>
 <div class="mm-mini" id="mmmini" hidden><span id="mmmt"></span><button type="button" id="mmmp">⏸ 暫停</button><button type="button" id="mmms">■ 停止</button></div>
-<script>window.PAGEVER="15"</script><script src="version.js?v=15"></script>
-<script src="mywords.js?v=15"></script>
-<script src="speech.js?v=15"></script>
-<script src="sea-change-vocab-audio.js?v=15"></script>
-<script src="sea-change-data.js?v=15"></script>
-<script src="sea-change-segs.js?v=15"></script>
+<script>window.PAGEVER="16"</script><script src="version.js?v=16"></script>
+<script src="mywords.js?v=16"></script>
+<script src="speech.js?v=16"></script>
+<script src="sea-change-vocab-audio.js?v=16"></script>
+<script src="sea-change-data.js?v=16"></script>
+<script src="sea-change-segs.js?v=16"></script>
 <script>
 (function(){
 "use strict";
@@ -176,12 +181,13 @@ function boldW(ex,w){var i=ex.toLowerCase().indexOf(w.toLowerCase());if(i<0)retu
 var au=new Audio();au.preload="none";
 var cur=null,rate=1,auto=false,loop=false,loopT=null,LOOPK="invLoop1sea";function clearLoopT(){if(loopT){clearTimeout(loopT);loopT=null}}function syncToggles(){var a=$("mmauto"),l=$("mmloop");if(a)a.checked=!!auto;if(l)l.checked=!!loop}function setAuto(on){auto=!!on;if(auto){loop=false;clearLoopT()}try{localStorage.setItem(LOOPK,loop?"1":"0")}catch(e){}syncToggles()}function setLoop(on){loop=!!on;if(loop)auto=false;if(!loop)clearLoopT();try{localStorage.setItem(LOOPK,loop?"1":"0")}catch(e){}syncToggles()}try{if(localStorage.getItem(LOOPK)==="1"){loop=true;auto=false}}catch(e){}
 function fmt(d){if(!d||d<=0)return"";d=Math.round(d);return Math.floor(d/60)+":"+String(d%60).padStart(2,"0")}
-function segOf(b){for(var i=0;i<SEGS.length;i++)if(SEGS[i].blocks.indexOf(b)>=0)return i;return -1}
+function segOf(b){for(var i=0;i<SEGS.length;i++){var s=SEGS[i];if(s.block===b)return i;if(s.blocks&&s.blocks.indexOf(b)>=0)return i}return -1}
 function toast(m){var t=document.getElementById("mwtoast");if(!t){t=document.createElement("div");t.id="mwtoast";t.className="mw-toast";document.body.appendChild(t)}t.textContent=m;t.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(function(){t.style.display="none"},1800)}
 function sync(){
  var playing=cur!==null&&!au.paused&&!au.ended;
  document.querySelectorAll(".mm-seg").forEach(function(el){var k=+el.dataset.k,on=k===cur;el.classList.toggle("on",on);
-  var b=el.querySelector(".pl");if(b)b.textContent=on&&playing?"⏸ 暫停本段":(on&&!au.ended&&au.currentTime>0?"▶ 繼續播放":"▶ 播放本段（Oaktree 官方朗讀）")});
+  var b=el.querySelector(".pl");if(b)b.textContent=on&&playing?"⏸ 暫停":(on&&!au.ended&&au.currentTime>0?"▶ 繼續":"▶ 播放");
+  var r=el.querySelector(".pr");if(r)r.classList.toggle("on",on&&loop)});
  var mini=$("mmmini");mini.hidden=cur===null;
  if(cur!==null){$("mmmt").textContent="第 "+(cur+1)+" / "+SEGS.length+" 段";$("mmmp").textContent=playing?"⏸ 暫停":"▶ 播放"}}
 function playSeg(k,scroll){
@@ -190,6 +196,7 @@ function playSeg(k,scroll){
  if(window.TTS)TTS.cancel();clearLoopT();au.pause();cur=k;au.src=s.file;au.playbackRate=rate;au.defaultPlaybackRate=rate;
  var p=au.play();if(p&&p.catch)p.catch(function(){});
  sync();if(scroll){var el=$("seg-"+s.id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}}
+function replaySeg(k){var s=SEGS[k];if(!s||!s.file)return;if(window.TTS)TTS.cancel();clearLoopT();if(cur===k){try{au.currentTime=0}catch(e){}au.playbackRate=rate;au.defaultPlaybackRate=rate;au.play().catch(function(){});sync();return}playSeg(k)}
 function stopAll(){clearLoopT();au.pause();try{au.removeAttribute("src");au.load()}catch(e){}cur=null;sync()}
 au.addEventListener("play",sync);au.addEventListener("pause",sync);
 au.addEventListener("error",function(){if(cur===null)return;toast("這段音檔還沒準備好");cur=null;sync()});
@@ -240,13 +247,39 @@ function studySegs(){
  });
  return g;
 }
+function notesForSent(s){var i=s.block,en=s.en||"",last=!!s.noAudio||s.i===s.n-1;
+ function pick(obj,force){var a=obj&&obj[i];if(!a||!a.length)return force?a:null;var hit=a.filter(function(y){return !y[0]||en.indexOf(y[0])>=0});return (hit.length?hit:(force?a:[]))}
+ var n=pick(M.notes,last),g=pick(M.gram,last);var vw;
+ if(M.vw&&M.vw[i]&&M.vw[i].length){var keep=M.vw[i].filter(function(k){var v=V[k];return v&&en.toLowerCase().indexOf(String(v.w).toLowerCase())>=0});vw=keep.length?keep:(last?M.vw[i]:[])}
+ var lex=pick(M.lex,false);
+ var h="";
+ if((vw&&vw.length)||(lex&&lex.length))h+=vwHTMLCustom(vw||[],lex||[]);
+ if(g&&g.length)h+=grHTMLFrom(g);
+ if(n&&n.length)h+=noteHTML(n);
+ if(last){h+=(M.gaps[i]||[]).map(function(g){return'<div class="bb-gap">'+esc(g.note)+"</div>"}).join("");h+=(M.figs[i]||[]).map(figHTML).join("")}
+ return h}
+function vwHTMLCustom(l,x){if(!l.length&&!x.length)return"";
+ return'<div class="mm-note vw"><div class="mm-lab">📌 重要單字</div>'+(l.length?'<div class="mm-chips">'+l.map(function(k){var v=V[k];return'<button type="button" class="mm-chip" data-vi="'+k+'"><b>'+esc(v.w)+'</b><small>'+esc(v.pos)+'</small><span>'+esc(v.zh)+'</span></button>'}).join("")+"</div>":"")
+  +(x.length?"<ul>"+x.map(function(y){return"<li><b>"+esc(y[0])+"</b>：<span>"+esc(y[1])+"</span></li>"}).join("")+"</ul>":"")+"</div>"}
+function grHTMLFrom(g){return g&&g.length?'<div class="mm-note gr"><div class="mm-lab">🧩 文法解釋</div><ul>'+g.map(function(y){return'<li><b class="q">'+esc(y[0])+"</b>：<span>"+esc(y[1])+"</span></li>"}).join("")+"</ul></div>":""}
 function renderTexts(){
  var SS=studySegs();
  var notice=(!SEGS.length && M.no_audio_note)?'<div class="mm-na">'+M.no_audio_note+"</div>":"";
  $("mmtexts").innerHTML=notice+SS.map(function(s,k){
-  var btn=s.file?'<button type="button" class="b p pl">▶ 播放本段（Oaktree 官方朗讀）</button><span class="t">第 '+(k+1)+" / "+SS.length+" 段"+(fmt(s.dur)?"・"+fmt(s.dur):"")+"</span>":'<span class="t">第 '+(k+1)+" / "+SS.length+" 節</span>";
-  return'<div class="mm-seg" id="seg-'+s.id+'" data-k="'+k+'"><div class="mm-sh">'+btn+"</div>"+s.blocks.map(blockHTML).join("")+"</div>"}).join("")}
+  var meta='<span class="t">第 '+(k+1)+" / "+SS.length+(fmt(s.dur)?"・"+fmt(s.dur):"")+" 段</span>";
+  var btn=s.file?'<div class="mm-acts"><button type="button" class="b p pl">▶ 播放</button><button type="button" class="b pr" title="再聽這一句">🔁 再聽</button></div>':'';
+  var body, head;
+  if(s.en!=null&&s.file){
+    var bid=(s.i===0||s.show_table?' id="b-'+s.block+'"':"");
+    head='<div class="mm-sh">'+btn+'<div class="mm-stxt">'+meta+(s.en?'<p class="mm-en">'+rich(s.en,true)+"</p>":"")+"</div></div>";
+    body='<div class="mm-b '+(s.kind||"p")+'"'+bid+'>'+(s.zh?'<p class="mm-zh">'+rich(s.zh)+"</p>":"")+(s.show_table?tableHTML(s.block,B[s.block]):"")+notesForSent(s)+"</div>";
+    return'<div class="mm-seg" id="seg-'+s.id+'" data-k="'+k+'">'+head+body+"</div>";
+  }
+  var blocks=s.blocks||[s.block];
+  head='<div class="mm-sh">'+btn+meta+"</div>";
+  return'<div class="mm-seg" id="seg-'+s.id+'" data-k="'+k+'">'+head+blocks.map(blockHTML).join("")+"</div>"}).join("")}
 $("mmtexts").addEventListener("click",function(e){var c=e.target.closest(".mm-chip");if(c){openPop(+c.dataset.vi);return}
+ var r=e.target.closest(".pr");if(r){replaySeg(+r.closest(".mm-seg").dataset.k);return}
  var p=e.target.closest(".pl");if(p){playSeg(+p.closest(".mm-seg").dataset.k)}});
 
 /* ---------- 我的單字：長按／雙擊／拖選（mywords.js bindRich）---------- */
