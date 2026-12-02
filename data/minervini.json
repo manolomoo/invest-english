@@ -131,22 +131,62 @@
         {
           "title": "祈使句 + and + 結果：做了這個，就會怎樣",
           "quote": "Keep an open mind, and you may eventually see things differently and more clearly.",
-          "note": "祈使句（動詞原形開頭）後面接 and，表示「只要你這樣做，就會有這個結果」。類似句型：Study hard, and you will pass."
+          "note": "祈使句（動詞原形開頭）後面接 and，表示「只要你這樣做，就會有這個結果」。類似句型：Study hard, and you will pass.",
+          "examples": [
+            {
+              "en": "Cut your losses quickly, and you may keep a small mistake from turning into a big one.",
+              "zh": "迅速停損，你或許就能避免小錯變大錯。"
+            },
+            {
+              "en": "Stick with your process, and your results will become more consistent over time.",
+              "zh": "堅持你的流程，久了之後成果會比較穩定。"
+            }
+          ]
         },
         {
           "title": "you may think…, when in fact…：你以為…其實…",
           "quote": "you may think you’re sitting beside a lake, when in fact, you’re staring at your neighbor’s fence",
-          "note": "when in fact 用來對比「以為的」和「真實的」狀況，這裡的 when 不是「當…時」，而是「然而實際上」。"
+          "note": "when in fact 用來對比「以為的」和「真實的」狀況，這裡的 when 不是「當…時」，而是「然而實際上」。",
+          "examples": [
+            {
+              "en": "You may think the stock has broken out, when in fact it is only a short squeeze.",
+              "zh": "你可能以為這檔股票已經突破，其實那只是軋空。"
+            },
+            {
+              "en": "You may think you are diversified, when in fact most of your holdings move together.",
+              "zh": "你可能以為自己有分散投資，其實大部分持股走勢都差不多。"
+            }
+          ]
         },
         {
           "title": "主詞動詞一致：experience and skill grows（原文不一致）",
           "quote": "While experience and skill grows, perception changes.",
-          "note": "兩個名詞用 and 連起來當主詞，通常視為複數，動詞要用 grow。原文寫 grows，文法上不一致（可能是把「經驗和技巧」當成一個整體來看，但一般還是寫 grow）。我們保留原文，自己寫的時候用：While experience and skill grow, perception changes."
+          "note": "兩個名詞用 and 連起來當主詞，通常視為複數，動詞要用 grow。原文寫 grows，文法上不一致（可能是把「經驗和技巧」當成一個整體來看，但一般還是寫 grow）。我們保留原文，自己寫的時候用：While experience and skill grow, perception changes.",
+          "examples": [
+            {
+              "en": "Risk and reward go together in every trade.",
+              "zh": "每一筆交易裡，風險和報酬是一起出現的。"
+            },
+            {
+              "en": "Experience and discipline help you stay in the game longer.",
+              "zh": "經驗和紀律能幫你在市場裡待得更久。"
+            }
+          ]
         },
         {
           "title": "while 表示「隨著／在…的同時」",
           "quote": "While experience and skill grows, perception changes.",
-          "note": "這裡的 while 是「在…的同時、隨著」，表示兩件事一起發生；和上一則「表示對比」的 while 不同，要看上下文判斷。也可以改寫成 As experience and skill grow, perception changes."
+          "note": "這裡的 while 是「在…的同時、隨著」，表示兩件事一起發生；和上一則「表示對比」的 while 不同，要看上下文判斷。也可以改寫成 As experience and skill grow, perception changes.",
+          "examples": [
+            {
+              "en": "While the market is trending higher, I trail my stop to protect gains.",
+              "zh": "當市場往上走的同時，我會把停損往上移來保護獲利。"
+            },
+            {
+              "en": "While you add to a position, keep your risk per trade under control.",
+              "zh": "在加碼部位的同時，把每筆交易的風險控制好。"
+            }
+          ]
         }
       ],
       "market": {
@@ -282,22 +322,62 @@
         {
           "title": "A, not B：對比強調",
           "quote": "The goal is to follow rules, not opinion.",
-          "note": "用 not 接在後面，直接把要排除的東西說出來，語氣很乾脆。常見句型：It’s the process, not the outcome."
+          "note": "用 not 接在後面，直接把要排除的東西說出來，語氣很乾脆。常見句型：It’s the process, not the outcome.",
+          "examples": [
+            {
+              "en": "I trade the chart, not the headline.",
+              "zh": "我交易的是線圖，不是新聞標題。"
+            },
+            {
+              "en": "The job is to manage risk, not to predict every move.",
+              "zh": "工作是管理風險，不是預測每一個波動。"
+            }
+          ]
         },
         {
           "title": "逗號連接兩個完整句（逗號拼接）",
           "quote": "I don't change my mind, I change my positions.",
-          "note": "嚴格文法上兩個完整句不能只用逗號接，應改成分號或加 but。這在推文與口語很常見，用逗號製造停頓與對比的節奏。"
+          "note": "嚴格文法上兩個完整句不能只用逗號接，應改成分號或加 but。這在推文與口語很常見，用逗號製造停頓與對比的節奏。",
+          "examples": [
+            {
+              "en": "I don't chase the move, I wait for a setup.",
+              "zh": "我不追價，我等一個進場型態。（教學句，同樣用逗號連接兩個完整句，寫正式文章時可改成分號或加 but。）"
+            },
+            {
+              "en": "The thesis can stay the same, the position size can change.",
+              "zh": "看法可以不變，部位大小可以改變。"
+            }
+          ]
         },
         {
           "title": "while 表示對比",
           "quote": "My mind stays neutral while my process is dynamic.",
-          "note": "while 不只是「當…時」，也可以表示「然而／相對地」，連接兩個對比的內容，等於 whereas。"
+          "note": "while 不只是「當…時」，也可以表示「然而／相對地」，連接兩個對比的內容，等於 whereas。",
+          "examples": [
+            {
+              "en": "I keep my bias light while my stops stay tight.",
+              "zh": "我的偏向很輕，而我的停損則設得緊。"
+            },
+            {
+              "en": "Price can look strong while volume is fading.",
+              "zh": "價格看起來可能很強，成交量卻在萎縮。"
+            }
+          ]
         },
         {
           "title": "be + to 不定詞：說明目標內容",
           "quote": "The goal is to follow rules",
-          "note": "The goal is + to + 動詞原形：用不定詞說明目標的內容。類似句型：My plan is to wait."
+          "note": "The goal is + to + 動詞原形：用不定詞說明目標的內容。類似句型：My plan is to wait.",
+          "examples": [
+            {
+              "en": "My plan is to wait for a pullback before I buy.",
+              "zh": "我的計畫是先等回檔再買。"
+            },
+            {
+              "en": "The first job is to protect the downside.",
+              "zh": "第一件事是先保護下跌的風險。"
+            }
+          ]
         }
       ],
       "market": {
@@ -452,22 +532,62 @@
         {
           "title": "If - and only if - … will I …：否定／限定副詞片語造成的倒裝",
           "quote": "If - and only if - we gain traction will I become more aggressive",
-          "note": "only if 這類限定詞放句首，後面的主句要倒裝（will I，而不是 I will）。平常說 I will become aggressive only if we gain traction；把條件搬到前面，是為了強調「只有這個條件」。"
+          "note": "only if 這類限定詞放句首，後面的主句要倒裝（will I，而不是 I will）。平常說 I will become aggressive only if we gain traction；把條件搬到前面，是為了強調「只有這個條件」。",
+          "examples": [
+            {
+              "en": "Only if the breakout holds will I add to the position.",
+              "zh": "只有在突破站穩的情況下，我才會加碼。"
+            },
+            {
+              "en": "Only after the market confirms the move will I raise my exposure.",
+              "zh": "只有在市場確認這波走勢之後，我才會提高曝險。"
+            }
+          ]
         },
         {
           "title": "before + V-ing：在…之前",
           "quote": "before shoving my chips in aggressively",
-          "note": "before 後面可以直接接動名詞，主詞和主要子句相同（都是 I）時很常省略主詞。等於 before I shove my chips in。"
+          "note": "before 後面可以直接接動名詞，主詞和主要子句相同（都是 I）時很常省略主詞。等於 before I shove my chips in。",
+          "examples": [
+            {
+              "en": "I always check the risk before entering a trade.",
+              "zh": "進場之前，我會先檢查風險。"
+            },
+            {
+              "en": "Review your thesis before adding to a loser.",
+              "zh": "加碼虧損部位之前，先重新檢視你的想法。"
+            }
+          ]
         },
         {
           "title": "with + 名詞 + 分詞：伴隨狀況",
           "quote": "with a handful of stocks meeting my buy criteria",
-          "note": "with + 名詞 + V-ing，表示「因為／在…的情況下」，口語很常用。這裡是「有幾檔股票符合條件」的背景，下面接結論 I’m willing to…"
+          "note": "with + 名詞 + V-ing，表示「因為／在…的情況下」，口語很常用。這裡是「有幾檔股票符合條件」的背景，下面接結論 I’m willing to…",
+          "examples": [
+            {
+              "en": "With several setups lining up, I am ready to take a starter position.",
+              "zh": "有好幾個型態都對上了，我準備先下一筆試單。"
+            },
+            {
+              "en": "With volatility picking up, I cut my position size.",
+              "zh": "波動變大的情況下，我會縮小部位。"
+            }
+          ]
         },
         {
           "title": "to be + 過去分詞：待被…的（被動不定詞）",
           "quote": "These are advantages to be used.",
-          "note": "名詞 + to be + p.p. = 該被…的東西。例如 a lesson to be learned（該記取的教訓）。"
+          "note": "名詞 + to be + p.p. = 該被…的東西。例如 a lesson to be learned（該記取的教訓）。",
+          "examples": [
+            {
+              "en": "These are warning signs to be respected.",
+              "zh": "這些是該被重視的警訊。"
+            },
+            {
+              "en": "A stop-loss is a tool to be used, not a suggestion to be ignored.",
+              "zh": "停損是該拿來用的工具，不是可以忽略的建議。"
+            }
+          ]
         }
       ],
       "market": {
@@ -623,22 +743,62 @@
         {
           "title": "It’s … that …：強調句（分裂句）",
           "quote": "It’s estimate revisions that move stocks.",
-          "note": "把要強調的部分放在 It’s 和 that 中間。平常會說 Estimate revisions move stocks，加上強調後語氣變成「真正推動股價的，是預估修正」。"
+          "note": "把要強調的部分放在 It’s 和 that 中間。平常會說 Estimate revisions move stocks，加上強調後語氣變成「真正推動股價的，是預估修正」。",
+          "examples": [
+            {
+              "en": "It's the selling pressure that ends a rally, not a high valuation alone.",
+              "zh": "真正結束一波漲勢的是賣壓，而不只是高估值。"
+            },
+            {
+              "en": "It's risk control that keeps you in the game.",
+              "zh": "讓你繼續留在市場的，是風險控管。"
+            }
+          ]
         },
         {
           "title": "When + 現在簡單式：講通則",
           "quote": "When stocks top, … become deceptive liars.",
-          "note": "when 子句和主句都用現在簡單式，表示「只要發生 A，通常就是 B」，是在講規律，不是某一次的事。"
+          "note": "when 子句和主句都用現在簡單式，表示「只要發生 A，通常就是 B」，是在講規律，不是某一次的事。",
+          "examples": [
+            {
+              "en": "When a breakout fails, volume often dries up on the next bounce.",
+              "zh": "當突破失敗時，下一次反彈的成交量常常會縮掉。"
+            },
+            {
+              "en": "When fear takes over, good stocks can be sold with the rest.",
+              "zh": "當恐懼主導市場時，好股票也可能跟著被賣出。"
+            }
+          ]
         },
         {
           "title": "動名詞當主詞 ＋ a good way to + 原形",
           "quote": "waiting for fundamentals to show up is a good way to give back a huge portion of your profits",
-          "note": "waiting 是動名詞，整串當主詞，後面用單數動詞 is。a good way to + 原形動詞 = 「做…的好方法」，這裡是反諷，其實是在說「這很容易讓你虧」。"
+          "note": "waiting 是動名詞，整串當主詞，後面用單數動詞 is。a good way to + 原形動詞 = 「做…的好方法」，這裡是反諷，其實是在說「這很容易讓你虧」。",
+          "examples": [
+            {
+              "en": "Chasing an extended move is a good way to buy the top.",
+              "zh": "追已經漲一大段的行情，很容易買在高點。"
+            },
+            {
+              "en": "Ignoring your stop is a good way to turn a small loss into a large one.",
+              "zh": "忽略停損，很容易把小虧變成大虧。"
+            }
+          ]
         },
         {
           "title": "worth 後置修飾 ＋ Any + 單數名詞",
           "quote": "Any trader worth his weight in toilet paper knows…",
-          "note": "worth … 放在名詞後面修飾它，等於 any trader who is worth …。Any + 單數名詞，意思是「任何一個…」，所以動詞 knows 要加 s。"
+          "note": "worth … 放在名詞後面修飾它，等於 any trader who is worth …。Any + 單數名詞，意思是「任何一個…」，所以動詞 knows 要加 s。",
+          "examples": [
+            {
+              "en": "Any setup worth taking should have a clear exit.",
+              "zh": "任何值得做的型態，都該有清楚的出場點。"
+            },
+            {
+              "en": "Any investor worth their salt reviews risk before reward.",
+              "zh": "稍微夠格的投資人，都會先看風險再看報酬。"
+            }
+          ]
         }
       ],
       "market": {

@@ -1,5 +1,5 @@
 # 用法：python3 tools/build_minervini_audio.py
-# 讀 data/minervini.json，為每則貼文的原文句子、單字、例句產生 mp3（已存在的不重產），
+# 讀 data/minervini.json，為每則貼文的原文句子、單字、單字例句、文法教學例句產生 mp3（已存在的不重產），
 # 聲音：en-US-AndrewNeural（男聲、對話式，Whisper 檢查逐字準確；Multilingual 版對含粗話的句子會間歇失敗，所以不用）。
 # 檔名雜湊含聲音名稱，換聲音會自動重產；不再被任何貼文用到的舊 mp3 會被刪除。
 # 並輸出 minervini-audio.js（window.UNIT_C：字串→mp3 路徑，speech.js 用）。
@@ -14,6 +14,8 @@ for p in D["posts"]:
     for s in p["sentences"]:add(s["en"])
     if p.get("earlier"):add(p["earlier"]["en"])
     for v in p["vocab"]:add(v["w"]);add(v["ex"])
+    for g in p.get("grammar") or []:
+        for ex in g.get("examples") or []:add(ex.get("en"))
 os.makedirs("minervini-audio",exist_ok=True)
 def fn(t):return "minervini-audio/en_"+hashlib.sha1((VOICE+"|"+t).encode()).hexdigest()[:16]+".mp3"
 def spoken(t):
