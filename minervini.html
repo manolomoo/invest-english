@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Minervini 推文精讀｜學英文</title><link rel="stylesheet" href="style.css?v=18">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Minervini 推文精讀｜學英文</title><link rel="stylesheet" href="style.css?v=19">
 <style>
 .mv-post{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .mv-post h2{margin:0;font-size:19px;line-height:1.4}
@@ -51,7 +51,7 @@
 <div id="mvlist" style="display:flex;flex-direction:column;gap:12px"><div class="mu">載入中…</div></div>
 <p class="mv-foot">推文原文版權屬於作者，這裡僅為英文學習而引用；中譯、單字與文法說明為自行撰寫。內容只是學習用，不構成投資建議，投資有風險。</p>
 </div>
-<script src="minervini-audio.js?v=18"></script>
+<script src="minervini-audio.js?v=19"></script>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
@@ -121,7 +121,7 @@ function render(D){var L=$("mvlist");L.innerHTML="";
     card.appendChild(tabs);panes.forEach(function(x){card.appendChild(x[1])});L.appendChild(card)})}
 $("mvzh").onchange=function(){$("mvlist").classList.toggle("mv-hide",!this.checked)};
 $("mvrate").onclick=function(e){var b=e.target.closest("button");if(!b)return;rate=+b.dataset.r;this.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)})};
-fetch("data/minervini.json?v=18").then(function(r){if(!r.ok)throw 0;return r.json()}).then(render).catch(function(){$("mvlist").textContent="載入失敗，請重新整理。"});
+fetch("data/minervini.json?v=19").then(function(r){if(!r.ok)throw 0;return r.json()}).then(render).catch(function(){$("mvlist").textContent="載入失敗，請重新整理。"});
 })();
 </script>
-<script>window.PAGEVER="18"</script><script src="version.js?v=18"></script><script src="speech.js?v=18"></script><script src="mywords.js?v=18"></script></body></html>
+<script>window.PAGEVER="19"</script><script src="version.js?v=19"></script><script src="speech.js?v=19"></script><script src="mywords.js?v=19"></script></body></html>
