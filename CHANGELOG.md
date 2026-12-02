@@ -1,0 +1,14 @@
+# CHANGELOG
+
+## 2026-12-02 — v17（同一 PR）：Minervini 音檔改用較自然的男聲，句子加逐句控制
+- 原因：使用者想要「真人語音」。沒有 Minervini 本人朗讀的錄音，所以改用盒子上最自然的合成聲音：edge-tts `en-US-AndrewNeural`（美式男聲、對話式）。Whisper 轉寫檢查 30 個音檔，平均字錯率約 0.10，只有「worth his weight in」這個短片語被誤聽。
+- 原本的 Jenny 音檔已刪除，句子和單字（含例句）全部重產；檔名雜湊含聲音名稱，換聲音會自動重產。
+- 逐句分頁：每句獨立音檔，附 ▶ 播放／🔁 再聽按鈕；新增「單段循環」勾選、「▶ 全文連續播放」按鈕。每個單字也有獨立音檔（🔊）。
+- `tools/build_minervini_audio.py` 同步更新，之後新貼文用同一個聲音。
+
+## 2026-12-02 — v17：新增「Minervini 推文精讀」
+- 原因：使用者要追蹤 Mark Minervini（@markminervini）的 X 貼文，每篇都做成逐句翻譯＋單字＋文法的英文課。
+- 新增 `minervini.html`（單頁，每則貼文一張卡，分頁：逐句／單字／單字卡／文法／解讀）。
+- 貼文資料存在 `data/minervini.json`，之後只要加一筆；音檔由 `tools/build_minervini_audio.py` 產生（edge-tts en-US-JennyNeural）→ `minervini-audio/`、`minervini-audio.js`。
+- 首頁新增入口卡；網站版本 16 → 17。
+- 第一則貼文：2026-11-30（UTC）〈股票見頂時，預估指標會騙人〉。
