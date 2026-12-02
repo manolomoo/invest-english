@@ -6,6 +6,156 @@
   },
   "posts": [
     {
+      "id": "2128137527320088971",
+      "url": "https://x.com/markminervini/status/2128137527320088971",
+      "created_at": "2026-12-02T14:41:40Z",
+      "title": "保持開放心態：你以為坐在湖邊，其實在盯著鄰居的籬笆",
+      "kind": "original post（附圖）",
+      "sentences": [
+        {
+          "en": "Keep an open mind, and you may eventually see things differently and more clearly.",
+          "zh": "保持開放的心態，你最後可能會用不同的角度、更清楚地看事情。"
+        },
+        {
+          "en": "Be patient and give yourself time to grow.",
+          "zh": "要有耐心，給自己時間成長。"
+        },
+        {
+          "en": "Right now, you may think you’re sitting beside a lake, when in fact, you’re staring at your neighbor’s fence.",
+          "zh": "現在的你，可能以為自己坐在湖邊，其實你只是盯著鄰居家的籬笆（圍牆）。"
+        },
+        {
+          "en": "While experience and skill grows, perception changes.",
+          "zh": "隨著經驗和技巧增長，你的看法（眼界）也會跟著改變。（註：原文 experience and skill 是兩個主詞，照文法應該用 grow，他寫成 grows，這裡保留原文。）"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "open mind",
+          "pos": "n. phr.",
+          "zh": "開放的心態",
+          "note": "keep an open mind = 不預設立場。交易上指不要死抱自己對行情的看法，讓市場告訴你答案。",
+          "ex": "Keep an open mind",
+          "ex_zh": "保持開放的心態"
+        },
+        {
+          "w": "eventually",
+          "pos": "adv.",
+          "zh": "最後、終究",
+          "note": "強調要經過一段時間才會發生。交易功力也是慢慢累積，不是一夕之間。",
+          "ex": "you may eventually see things differently",
+          "ex_zh": "你最後可能會用不同角度看事情"
+        },
+        {
+          "w": "differently",
+          "pos": "adv.",
+          "zh": "不同地、換個角度",
+          "note": "see things differently = 對事情有不同看法。例如同一張線圖，新手和老手看到的重點不一樣。",
+          "ex": "see things differently and more clearly",
+          "ex_zh": "用不同角度、更清楚地看事情"
+        },
+        {
+          "w": "clearly",
+          "pos": "adv.",
+          "zh": "清楚地",
+          "note": "more clearly 是比較級：比現在更清楚。",
+          "ex": "see things differently and more clearly",
+          "ex_zh": "用不同角度、更清楚地看事情"
+        },
+        {
+          "w": "patient",
+          "pos": "adj.",
+          "zh": "有耐心的",
+          "note": "交易人常講 be patient：等到好的進場點再動手，也給自己的學習時間。名詞是 patience。",
+          "ex": "Be patient and give yourself time to grow.",
+          "ex_zh": "要有耐心，給自己時間成長。"
+        },
+        {
+          "w": "grow",
+          "pos": "v.",
+          "zh": "成長、增長",
+          "note": "這裡指人（交易人）的成長，不是股價上漲。",
+          "ex": "give yourself time to grow",
+          "ex_zh": "給自己時間成長"
+        },
+        {
+          "w": "beside",
+          "pos": "prep.",
+          "zh": "在…旁邊",
+          "note": "beside = next to。小心別和 besides（此外、除了）搞混。",
+          "ex": "you’re sitting beside a lake",
+          "ex_zh": "你坐在湖邊"
+        },
+        {
+          "w": "in fact",
+          "pos": "phr.",
+          "zh": "事實上、其實",
+          "note": "用來推翻前面「你以為」的內容，點出真相。",
+          "ex": "when in fact, you’re staring at your neighbor’s fence",
+          "ex_zh": "其實你是盯著鄰居的籬笆"
+        },
+        {
+          "w": "stare at",
+          "pos": "v. phr.",
+          "zh": "盯著看、凝視",
+          "note": "比 look at 更久、更專注。比喻你盯著眼前的東西，以為那就是全貌，像只盯著一根 K 棒或一檔股票。",
+          "ex": "you’re staring at your neighbor’s fence",
+          "ex_zh": "你在盯著鄰居的籬笆"
+        },
+        {
+          "w": "fence",
+          "pos": "n.",
+          "zh": "籬笆、圍牆",
+          "note": "比喻擋住視野的東西：經驗不夠時，你看到的只是一面牆，卻以為是美景。",
+          "ex": "your neighbor’s fence",
+          "ex_zh": "鄰居家的籬笆"
+        },
+        {
+          "w": "skill",
+          "pos": "n.",
+          "zh": "技巧、技術",
+          "note": "交易技巧，例如選股、抓進場點、停損紀律，要靠反覆練習累積。",
+          "ex": "While experience and skill grows",
+          "ex_zh": "隨著經驗和技巧增長"
+        },
+        {
+          "w": "perception",
+          "pos": "n.",
+          "zh": "認知、看法、眼界",
+          "note": "你怎麼解讀看到的東西。同樣的走勢，認知不同，判斷就不同。動詞是 perceive。",
+          "ex": "perception changes",
+          "ex_zh": "看法會改變"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "祈使句 + and + 結果：做了這個，就會怎樣",
+          "quote": "Keep an open mind, and you may eventually see things differently and more clearly.",
+          "note": "祈使句（動詞原形開頭）後面接 and，表示「只要你這樣做，就會有這個結果」。類似句型：Study hard, and you will pass."
+        },
+        {
+          "title": "you may think…, when in fact…：你以為…其實…",
+          "quote": "you may think you’re sitting beside a lake, when in fact, you’re staring at your neighbor’s fence",
+          "note": "when in fact 用來對比「以為的」和「真實的」狀況，這裡的 when 不是「當…時」，而是「然而實際上」。"
+        },
+        {
+          "title": "主詞動詞一致：experience and skill grows（原文不一致）",
+          "quote": "While experience and skill grows, perception changes.",
+          "note": "兩個名詞用 and 連起來當主詞，通常視為複數，動詞要用 grow。原文寫 grows，文法上不一致（可能是把「經驗和技巧」當成一個整體來看，但一般還是寫 grow）。我們保留原文，自己寫的時候用：While experience and skill grow, perception changes."
+        },
+        {
+          "title": "while 表示「隨著／在…的同時」",
+          "quote": "While experience and skill grows, perception changes.",
+          "note": "這裡的 while 是「在…的同時、隨著」，表示兩件事一起發生；和上一則「表示對比」的 while 不同，要看上下文判斷。也可以改寫成 As experience and skill grow, perception changes."
+        }
+      ],
+      "market": {
+        "fact": "這則發文時間是 2026-12-02 14:41 UTC（台北 22:41），內容沒有提到任何價格、指數或個股，是一則談心態的勵志貼文。附圖是一個穿黑衣、黑色長捲髮的人背對鏡頭盤腿坐在綠色草地上，面前是一道高高的白色圍牆，左邊有一棵沒有葉子的樹，牆外露出常綠樹，天空陰陰的——畫面裡看不到湖，對應文中「以為坐在湖邊，其實在盯著鄰居的籬笆」。",
+        "opinion": "Minervini 的意思是：交易新手常以為自己看懂了市場，其實視野被經驗限制住；保持開放、耐心累積經驗，看法自然會改變。這是他對學習與成長的觀點，不是對行情的判斷。",
+        "risk": "心態和耐心很重要，但不保證獲利；經驗累積也不代表不會虧損。看法改變之前，仍要靠停損和部位控制保護自己。這不是買賣建議，投資有風險。"
+      }
+    },
+    {
       "id": "2127828211870367796",
       "url": "https://x.com/markminervini/status/2127828211870367796",
       "created_at": "2026-12-01T18:12:33Z",
