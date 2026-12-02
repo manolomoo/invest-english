@@ -1,6 +1,331 @@
 {
-  "author": {"name": "Mark Minervini", "handle": "markminervini", "url": "https://x.com/markminervini"},
+  "author": {
+    "name": "Mark Minervini",
+    "handle": "markminervini",
+    "url": "https://x.com/markminervini"
+  },
   "posts": [
+    {
+      "id": "2127828211870367796",
+      "url": "https://x.com/markminervini/status/2127828211870367796",
+      "created_at": "2026-12-01T18:12:33Z",
+      "title": "我不改變看法，我改變部位",
+      "kind": "original post（引用推文）",
+      "sentences": [
+        {
+          "en": "I don't change my mind, I change my positions.",
+          "zh": "我不改變想法，我改變的是部位。"
+        },
+        {
+          "en": "My mind stays neutral while my process is dynamic.",
+          "zh": "我的心態保持中立，而我的流程是動態的。"
+        },
+        {
+          "en": "The goal is to follow rules, not opinion.",
+          "zh": "目標是遵守規則，而不是追隨意見。"
+        }
+      ],
+      "quote": {
+        "label": "他引用的推文（背景）",
+        "by": "@WillTradeYou",
+        "url": "https://x.com/WillTradeYou/status/2127804466485150115",
+        "summary": "這位網友回覆 Minervini 前一則推文（修正後用試單），原文是：「Good to see you change your mind with market behavior. It sets a good example.」意思是：很高興看到你隨著市場表現改變想法，這是個好榜樣。",
+        "note": "這段是別人說的，不是 Minervini 本人。Minervini 這則是在回應這句話，並糾正「改變想法」的說法。"
+      },
+      "earlier": {
+        "label": "他前一則推文（12/1，被回覆的那篇，本站另有一課）",
+        "url": "https://x.com/markminervini/status/2127801731266314586",
+        "en": "We’ve added some long positions, but my initial entries after a correction are test trades by design.",
+        "zh": "我們已經加了一些多單，但修正之後我的第一批進場，本來就是刻意設計成試單。"
+      },
+      "vocab": [
+        {
+          "w": "mind",
+          "pos": "n.",
+          "zh": "想法、看法、心",
+          "note": "change my mind = 改變主意；要小心別跟 brain（大腦）搞混。",
+          "ex": "I don't change my mind",
+          "ex_zh": "我不改變想法"
+        },
+        {
+          "w": "position",
+          "pos": "n.",
+          "zh": "部位、持倉",
+          "note": "交易裡指你手上持有的多單或空單。",
+          "ex": "I change my positions",
+          "ex_zh": "我改變的是部位"
+        },
+        {
+          "w": "neutral",
+          "pos": "adj.",
+          "zh": "中立的",
+          "note": "沒有預設立場，不偏多也不偏空。",
+          "ex": "My mind stays neutral",
+          "ex_zh": "我的心態保持中立"
+        },
+        {
+          "w": "stay",
+          "pos": "v.",
+          "zh": "保持（某狀態）",
+          "note": "stay + 形容詞 = 維持某狀態，例如 stay calm。",
+          "ex": "My mind stays neutral",
+          "ex_zh": "我的心態保持中立"
+        },
+        {
+          "w": "process",
+          "pos": "n.",
+          "zh": "流程、做法",
+          "note": "交易人常說 trust the process，指一套固定的買賣流程。",
+          "ex": "my process is dynamic",
+          "ex_zh": "我的流程是動態的"
+        },
+        {
+          "w": "dynamic",
+          "pos": "adj.",
+          "zh": "動態的、會隨情況調整的",
+          "note": "反義詞 static（固定的）。",
+          "ex": "my process is dynamic",
+          "ex_zh": "我的流程是動態的"
+        },
+        {
+          "w": "goal",
+          "pos": "n.",
+          "zh": "目標",
+          "note": "和 target 類似，但 goal 比較偏想達成的結果。",
+          "ex": "The goal is to follow rules",
+          "ex_zh": "目標是遵守規則"
+        },
+        {
+          "w": "follow",
+          "pos": "v.",
+          "zh": "遵守、跟隨",
+          "note": "follow rules 遵守規則；follow the trend 順勢。",
+          "ex": "to follow rules, not opinion",
+          "ex_zh": "遵守規則，而不是意見"
+        },
+        {
+          "w": "rule",
+          "pos": "n.",
+          "zh": "規則",
+          "note": "交易規則，例如進場條件、停損點。",
+          "ex": "follow rules",
+          "ex_zh": "遵守規則"
+        },
+        {
+          "w": "opinion",
+          "pos": "n.",
+          "zh": "意見、主觀看法",
+          "note": "相對於 rule（規則）和 fact（事實）。",
+          "ex": "not opinion",
+          "ex_zh": "不是意見"
+        },
+        {
+          "w": "while",
+          "pos": "conj.",
+          "zh": "然而、同時（對比）",
+          "note": "這裡不是「當…時」，而是前後對比：心保持中立，但流程是動態的。",
+          "ex": "while my process is dynamic",
+          "ex_zh": "而我的流程是動態的"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "A, not B：對比強調",
+          "quote": "The goal is to follow rules, not opinion.",
+          "note": "用 not 接在後面，直接把要排除的東西說出來，語氣很乾脆。常見句型：It’s the process, not the outcome."
+        },
+        {
+          "title": "逗號連接兩個完整句（逗號拼接）",
+          "quote": "I don't change my mind, I change my positions.",
+          "note": "嚴格文法上兩個完整句不能只用逗號接，應改成分號或加 but。這在推文與口語很常見，用逗號製造停頓與對比的節奏。"
+        },
+        {
+          "title": "while 表示對比",
+          "quote": "My mind stays neutral while my process is dynamic.",
+          "note": "while 不只是「當…時」，也可以表示「然而／相對地」，連接兩個對比的內容，等於 whereas。"
+        },
+        {
+          "title": "be + to 不定詞：說明目標內容",
+          "quote": "The goal is to follow rules",
+          "note": "The goal is + to + 動詞原形：用不定詞說明目標的內容。類似句型：My plan is to wait."
+        }
+      ],
+      "market": {
+        "fact": "這則沒有提到價格、指數或個股，只是一種操作觀念。能確認的事實是：他是回應 @WillTradeYou 的那句話。",
+        "opinion": "「改變部位而不是想法」「遵守規則而不是意見」是 Minervini 的交易哲學，不是定論。這種說法有點文字遊戲：他前一則其實就是在市場轉好後改變了操作（加多單），他的重點是依規則行動，而不是預測或堅持立場。",
+        "risk": "有規則不等於會賺錢；規則也可能失效，或執行時因情緒走樣。你要有自己測試過、能遵守的規則。這不是買賣建議，投資有風險。"
+      }
+    },
+    {
+      "id": "2127801731266314586",
+      "url": "https://x.com/markminervini/status/2127801731266314586",
+      "created_at": "2026-12-01T16:27:20Z",
+      "title": "修正後先用試單，看到跟進才加碼",
+      "kind": "original post",
+      "sentences": [
+        {
+          "en": "We’ve added some long positions, but my initial entries after a correction are test trades by design.",
+          "zh": "我們已經加了一些多單，但修正之後我的第一批進場，本來就是刻意設計成「試單」。"
+        },
+        {
+          "en": "If - and only if - we gain traction will I become more aggressive in terms of position sizing and overall exposure.",
+          "zh": "只有在──而且是唯有在──行情站穩、有了動能的時候，我才會在部位大小和整體曝險上變得積極。"
+        },
+        {
+          "en": "We are not completely out of the woods.",
+          "zh": "我們還沒有完全脫離險境。"
+        },
+        {
+          "en": "I need to see more cards come out of the deck before shoving my chips in aggressively.",
+          "zh": "我得先看到牌堆裡多翻出幾張牌，才會把籌碼大舉推出去。（撲克比喻：多看一點市場的證據再重押）"
+        },
+        {
+          "en": "But with a handful of stocks meeting my buy criteria' I'm willing to put a toe or two in the water.",
+          "zh": "不過有少數幾檔股票符合我的買進條件，所以我願意先把一兩隻腳趾頭放進水裡試水溫。（原文 criteria 後面多了一個撇號 '，是打字小瑕疵）"
+        },
+        {
+          "en": "Some areas I've become interested in include: cybersecurity and biotech.",
+          "zh": "我開始有興趣的領域包括：資安和生技。"
+        },
+        {
+          "en": "Remember, investing is not an on/off business.",
+          "zh": "記住，投資不是「全開或全關」的生意。"
+        },
+        {
+          "en": "We have the luxury of being able to move gradually and incrementally, and changing course as conditions change.",
+          "zh": "我們有餘裕可以慢慢來、一點一點地加，而且隨著情況改變就調整方向。（原文 changing 與前面的 to move 並列，文法上不太工整，口語寫法）"
+        },
+        {
+          "en": "These are advantages to be used.",
+          "zh": "這些都是該拿來用的優勢。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "correction",
+          "pos": "n.",
+          "zh": "（股市）修正、回檔",
+          "note": "一般指從高點下跌約 10% 以上的回檔，比熊市輕。",
+          "ex": "my initial entries after a correction",
+          "ex_zh": "修正之後我的第一批進場"
+        },
+        {
+          "w": "test trade",
+          "pos": "n.",
+          "zh": "試單",
+          "note": "用小部位先試市場反應，對了再加碼。",
+          "ex": "my initial entries after a correction are test trades by design",
+          "ex_zh": "我修正後的第一批進場，本來就是試單"
+        },
+        {
+          "w": "by design",
+          "pos": "phr.",
+          "zh": "刻意設計的、本來就是這樣",
+          "note": "表示不是意外，而是計畫的一部分。",
+          "ex": "are test trades by design",
+          "ex_zh": "本來就是設計成試單"
+        },
+        {
+          "w": "gain traction",
+          "pos": "phr.",
+          "zh": "站穩腳步、有了動能",
+          "note": "traction 原指輪胎抓地力；行情「抓到地」才會往前走。",
+          "ex": "If - and only if - we gain traction",
+          "ex_zh": "只有在行情有了動能的時候"
+        },
+        {
+          "w": "position sizing",
+          "pos": "n.",
+          "zh": "部位大小的決定",
+          "note": "每次買多少，是風控的核心。",
+          "ex": "more aggressive in terms of position sizing",
+          "ex_zh": "在部位大小上更積極"
+        },
+        {
+          "w": "exposure",
+          "pos": "n.",
+          "zh": "曝險（持股水位）",
+          "note": "整體資金暴露在市場風險下的程度。",
+          "ex": "overall exposure",
+          "ex_zh": "整體曝險"
+        },
+        {
+          "w": "out of the woods",
+          "pos": "idiom",
+          "zh": "脫離險境",
+          "note": "not out of the woods = 還沒安全，危險還在。",
+          "ex": "We are not completely out of the woods.",
+          "ex_zh": "我們還沒完全脫離險境"
+        },
+        {
+          "w": "shove",
+          "pos": "v.",
+          "zh": "用力推",
+          "note": "撲克用語 shove chips in = 全押、重押，語氣比 push 更粗。",
+          "ex": "before shoving my chips in aggressively",
+          "ex_zh": "才把籌碼大舉推出去"
+        },
+        {
+          "w": "criteria",
+          "pos": "n.",
+          "zh": "條件、標準（複數）",
+          "note": "單數是 criterion；criteria 當複數用，動詞用 meet。",
+          "ex": "meeting my buy criteria",
+          "ex_zh": "符合我的買進條件"
+        },
+        {
+          "w": "a handful of",
+          "pos": "phr.",
+          "zh": "少數幾個",
+          "note": "直譯「一把」，數量不多。",
+          "ex": "a handful of stocks",
+          "ex_zh": "少數幾檔股票"
+        },
+        {
+          "w": "incrementally",
+          "pos": "adv.",
+          "zh": "漸進地、一點一點地",
+          "note": "名詞 increment（增量），形容詞 incremental。",
+          "ex": "move gradually and incrementally",
+          "ex_zh": "慢慢地、一點一點地行動"
+        },
+        {
+          "w": "luxury",
+          "pos": "n.",
+          "zh": "奢侈、餘裕（難得的好處）",
+          "note": "the luxury of + V-ing/being able to，意思是「有餘裕可以…」。",
+          "ex": "We have the luxury of being able to move gradually",
+          "ex_zh": "我們有餘裕可以慢慢來"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "If - and only if - … will I …：否定／限定副詞片語造成的倒裝",
+          "quote": "If - and only if - we gain traction will I become more aggressive",
+          "note": "only if 這類限定詞放句首，後面的主句要倒裝（will I，而不是 I will）。平常說 I will become aggressive only if we gain traction；把條件搬到前面，是為了強調「只有這個條件」。"
+        },
+        {
+          "title": "before + V-ing：在…之前",
+          "quote": "before shoving my chips in aggressively",
+          "note": "before 後面可以直接接動名詞，主詞和主要子句相同（都是 I）時很常省略主詞。等於 before I shove my chips in。"
+        },
+        {
+          "title": "with + 名詞 + 分詞：伴隨狀況",
+          "quote": "with a handful of stocks meeting my buy criteria",
+          "note": "with + 名詞 + V-ing，表示「因為／在…的情況下」，口語很常用。這裡是「有幾檔股票符合條件」的背景，下面接結論 I’m willing to…"
+        },
+        {
+          "title": "to be + 過去分詞：待被…的（被動不定詞）",
+          "quote": "These are advantages to be used.",
+          "note": "名詞 + to be + p.p. = 該被…的東西。例如 a lesson to be learned（該記取的教訓）。"
+        }
+      ],
+      "market": {
+        "fact": "貼文本身沒有給任何價格或指數數字。能確認的只有他自己說的：已經加了一些多單、第一批進場是試單、有興趣的領域是資安和生技。他沒有提個股名稱。",
+        "opinion": "「還沒脫離險境」「等行情站穩才積極」「投資不是全開全關」都是 Minervini 的操作哲學與看法，不是市場事實。「資安與生技值得關注」也只是他的興趣方向，不是推薦。",
+        "risk": "他是自己的資金與規則在操作，你的風險承受度、資金規模不同，不能直接照抄。試單也可能虧損，記得先想好停損。這不是買賣建議，投資有風險。"
+      }
+    },
     {
       "id": "2127547846517776551",
       "url": "https://x.com/markminervini/status/2127547846517776551",
@@ -8,12 +333,30 @@
       "title": "股票見頂時，預估指標會騙人",
       "kind": "original post（引用推文）",
       "sentences": [
-        {"en": "When stocks top, forward P/Es, PEG ratios and the like become deceptive liars.", "zh": "股票見頂的時候，預估本益比、PEG 這類指標，會變成騙人的說謊精。"},
-        {"en": "Remember, these are estimates.", "zh": "記住，這些都只是預估。"},
-        {"en": "It’s estimate revisions that move stocks, and even they usually lag price.", "zh": "真正推動股價的是「預估修正」，而且連預估修正通常也落後股價。"},
-        {"en": "After a multiyear run with years of upward revisions, downward revisions can severely lag price.", "zh": "一檔股票連漲好幾年、預估也一路上修之後，下修的動作可能會嚴重落後股價。"},
-        {"en": "Any trader worth his weight in toilet paper knows stocks top on tecnicals.", "zh": "稍微有兩把刷子的交易員，都知道股票是在技術面上見頂的。（原文 tecnicals 是他的筆誤，應為 technicals）"},
-        {"en": "When a stock is showing clear signs of topping, waiting for fundamentals to show up is a good way to give back a huge portion of your profits, or worse, lose your ass.", "zh": "當一檔股票出現明顯的見頂跡象時，還在等基本面出現，很容易把一大部分獲利吐回去，更慘的話，會賠到脫褲子。"}
+        {
+          "en": "When stocks top, forward P/Es, PEG ratios and the like become deceptive liars.",
+          "zh": "股票見頂的時候，預估本益比、PEG 這類指標，會變成騙人的說謊精。"
+        },
+        {
+          "en": "Remember, these are estimates.",
+          "zh": "記住，這些都只是預估。"
+        },
+        {
+          "en": "It’s estimate revisions that move stocks, and even they usually lag price.",
+          "zh": "真正推動股價的是「預估修正」，而且連預估修正通常也落後股價。"
+        },
+        {
+          "en": "After a multiyear run with years of upward revisions, downward revisions can severely lag price.",
+          "zh": "一檔股票連漲好幾年、預估也一路上修之後，下修的動作可能會嚴重落後股價。"
+        },
+        {
+          "en": "Any trader worth his weight in toilet paper knows stocks top on tecnicals.",
+          "zh": "稍微有兩把刷子的交易員，都知道股票是在技術面上見頂的。（原文 tecnicals 是他的筆誤，應為 technicals）"
+        },
+        {
+          "en": "When a stock is showing clear signs of topping, waiting for fundamentals to show up is a good way to give back a huge portion of your profits, or worse, lose your ass.",
+          "zh": "當一檔股票出現明顯的見頂跡象時，還在等基本面出現，很容易把一大部分獲利吐回去，更慘的話，會賠到脫褲子。"
+        }
       ],
       "quote": {
         "label": "他引用的推文（背景）",
@@ -29,24 +372,124 @@
         "zh": "最近的反彈感覺像是週期性空頭市場裡的超賣反彈。也許還能撐幾天，但我認為至少需要回頭整理，甚至可能重測部分指數的低點。"
       },
       "vocab": [
-        {"w": "forward P/E", "pos": "n.", "zh": "預估本益比", "note": "用「預估獲利」算出的本益比，不是已經發生的數字。", "ex": "When stocks top, forward P/Es become deceptive liars.", "ex_zh": "股票見頂時，預估本益比會變成騙人的說謊精。"},
-        {"w": "PEG ratio", "pos": "n.", "zh": "本益成長比", "note": "本益比除以預估獲利成長率，常被拿來判斷成長股貴不貴，也靠預估。", "ex": "PEG ratios are based on estimates.", "ex_zh": "PEG 是建立在預估上的。"},
-        {"w": "deceptive", "pos": "adj.", "zh": "騙人的、有誤導性的", "note": "名詞是 deception，動詞是 deceive。這裡擬人化，說指標會「說謊」。", "ex": "The numbers can be deceptive at a market top.", "ex_zh": "在市場頂部，數字可能很有誤導性。"},
-        {"w": "estimate revision", "pos": "n.", "zh": "預估修正（分析師上修／下修預估）", "note": "upward revision 是上修，downward revision 是下修，是基本面派常看的訊號。", "ex": "It’s estimate revisions that move stocks.", "ex_zh": "推動股價的是預估修正。"},
-        {"w": "lag", "pos": "v.", "zh": "落後、滯後", "note": "lag price 就是「落後股價」，不加 behind。名詞也是 lag（時間差）。", "ex": "Downward revisions can severely lag price.", "ex_zh": "下修的動作可能嚴重落後股價。"},
-        {"w": "severely", "pos": "adv.", "zh": "嚴重地", "note": "形容詞是 severe。常見搭配：severely lag、severely damaged。", "ex": "Revisions can severely lag price.", "ex_zh": "預估修正可能嚴重落後股價。"},
-        {"w": "top", "pos": "v.", "zh": "（股價）見頂", "note": "這裡當動詞用：stocks top = 股票做頭。名詞 a top 是頭部，對應 a bottom 底部。", "ex": "Stocks top on technicals.", "ex_zh": "股票是在技術面上見頂的。"},
-        {"w": "worth his weight in", "pos": "idiom", "zh": "（反話）值他體重那麼多的…", "note": "原句型是 worth one’s weight in gold（極有價值）。他故意換成 toilet paper，帶點諷刺，意思是「稍微像樣的交易員」。", "ex": "Any trader worth his weight in toilet paper knows this.", "ex_zh": "稍微像樣的交易員都知道這點。"},
-        {"w": "technicals", "pos": "n. (pl.)", "zh": "技術面（價格、成交量、趨勢等）", "note": "常用複數，與 fundamentals（基本面）相對。technical analysis 是技術分析。", "ex": "Stocks top on technicals.", "ex_zh": "股票是在技術面上見頂的。"},
-        {"w": "fundamentals", "pos": "n. (pl.)", "zh": "基本面（獲利、營收、財務體質）", "note": "show up 在這裡指「數據上看得出來」，也就是財報或預估跟著轉差。", "ex": "Don’t wait for fundamentals to show up.", "ex_zh": "別等基本面出現。"},
-        {"w": "give back", "pos": "phr. v.", "zh": "吐回（賺到的錢）", "note": "give back profits 就是把已經賺到的獲利還回市場。", "ex": "You may give back a huge portion of your profits.", "ex_zh": "你可能把一大部分獲利吐回去。"},
-        {"w": "lose your ass", "pos": "slang", "zh": "賠到脫褲子（很粗的俚語）", "note": "口語、不禮貌，只在非正式場合聽到。正式寫作會用 suffer heavy losses。", "ex": "Or worse, you lose your ass.", "ex_zh": "或更糟，賠到脫褲子。"}
+        {
+          "w": "forward P/E",
+          "pos": "n.",
+          "zh": "預估本益比",
+          "note": "用「預估獲利」算出的本益比，不是已經發生的數字。",
+          "ex": "When stocks top, forward P/Es become deceptive liars.",
+          "ex_zh": "股票見頂時，預估本益比會變成騙人的說謊精。"
+        },
+        {
+          "w": "PEG ratio",
+          "pos": "n.",
+          "zh": "本益成長比",
+          "note": "本益比除以預估獲利成長率，常被拿來判斷成長股貴不貴，也靠預估。",
+          "ex": "PEG ratios are based on estimates.",
+          "ex_zh": "PEG 是建立在預估上的。"
+        },
+        {
+          "w": "deceptive",
+          "pos": "adj.",
+          "zh": "騙人的、有誤導性的",
+          "note": "名詞是 deception，動詞是 deceive。這裡擬人化，說指標會「說謊」。",
+          "ex": "The numbers can be deceptive at a market top.",
+          "ex_zh": "在市場頂部，數字可能很有誤導性。"
+        },
+        {
+          "w": "estimate revision",
+          "pos": "n.",
+          "zh": "預估修正（分析師上修／下修預估）",
+          "note": "upward revision 是上修，downward revision 是下修，是基本面派常看的訊號。",
+          "ex": "It’s estimate revisions that move stocks.",
+          "ex_zh": "推動股價的是預估修正。"
+        },
+        {
+          "w": "lag",
+          "pos": "v.",
+          "zh": "落後、滯後",
+          "note": "lag price 就是「落後股價」，不加 behind。名詞也是 lag（時間差）。",
+          "ex": "Downward revisions can severely lag price.",
+          "ex_zh": "下修的動作可能嚴重落後股價。"
+        },
+        {
+          "w": "severely",
+          "pos": "adv.",
+          "zh": "嚴重地",
+          "note": "形容詞是 severe。常見搭配：severely lag、severely damaged。",
+          "ex": "Revisions can severely lag price.",
+          "ex_zh": "預估修正可能嚴重落後股價。"
+        },
+        {
+          "w": "top",
+          "pos": "v.",
+          "zh": "（股價）見頂",
+          "note": "這裡當動詞用：stocks top = 股票做頭。名詞 a top 是頭部，對應 a bottom 底部。",
+          "ex": "Stocks top on technicals.",
+          "ex_zh": "股票是在技術面上見頂的。"
+        },
+        {
+          "w": "worth his weight in",
+          "pos": "idiom",
+          "zh": "（反話）值他體重那麼多的…",
+          "note": "原句型是 worth one’s weight in gold（極有價值）。他故意換成 toilet paper，帶點諷刺，意思是「稍微像樣的交易員」。",
+          "ex": "Any trader worth his weight in toilet paper knows this.",
+          "ex_zh": "稍微像樣的交易員都知道這點。"
+        },
+        {
+          "w": "technicals",
+          "pos": "n. (pl.)",
+          "zh": "技術面（價格、成交量、趨勢等）",
+          "note": "常用複數，與 fundamentals（基本面）相對。technical analysis 是技術分析。",
+          "ex": "Stocks top on technicals.",
+          "ex_zh": "股票是在技術面上見頂的。"
+        },
+        {
+          "w": "fundamentals",
+          "pos": "n. (pl.)",
+          "zh": "基本面（獲利、營收、財務體質）",
+          "note": "show up 在這裡指「數據上看得出來」，也就是財報或預估跟著轉差。",
+          "ex": "Don’t wait for fundamentals to show up.",
+          "ex_zh": "別等基本面出現。"
+        },
+        {
+          "w": "give back",
+          "pos": "phr. v.",
+          "zh": "吐回（賺到的錢）",
+          "note": "give back profits 就是把已經賺到的獲利還回市場。",
+          "ex": "You may give back a huge portion of your profits.",
+          "ex_zh": "你可能把一大部分獲利吐回去。"
+        },
+        {
+          "w": "lose your ass",
+          "pos": "slang",
+          "zh": "賠到脫褲子（很粗的俚語）",
+          "note": "口語、不禮貌，只在非正式場合聽到。正式寫作會用 suffer heavy losses。",
+          "ex": "Or worse, you lose your ass.",
+          "ex_zh": "或更糟，賠到脫褲子。"
+        }
       ],
       "grammar": [
-        {"title": "It’s … that …：強調句（分裂句）", "quote": "It’s estimate revisions that move stocks.", "note": "把要強調的部分放在 It’s 和 that 中間。平常會說 Estimate revisions move stocks，加上強調後語氣變成「真正推動股價的，是預估修正」。"},
-        {"title": "When + 現在簡單式：講通則", "quote": "When stocks top, … become deceptive liars.", "note": "when 子句和主句都用現在簡單式，表示「只要發生 A，通常就是 B」，是在講規律，不是某一次的事。"},
-        {"title": "動名詞當主詞 ＋ a good way to + 原形", "quote": "waiting for fundamentals to show up is a good way to give back a huge portion of your profits", "note": "waiting 是動名詞，整串當主詞，後面用單數動詞 is。a good way to + 原形動詞 = 「做…的好方法」，這裡是反諷，其實是在說「這很容易讓你虧」。"},
-        {"title": "worth 後置修飾 ＋ Any + 單數名詞", "quote": "Any trader worth his weight in toilet paper knows…", "note": "worth … 放在名詞後面修飾它，等於 any trader who is worth …。Any + 單數名詞，意思是「任何一個…」，所以動詞 knows 要加 s。"}
+        {
+          "title": "It’s … that …：強調句（分裂句）",
+          "quote": "It’s estimate revisions that move stocks.",
+          "note": "把要強調的部分放在 It’s 和 that 中間。平常會說 Estimate revisions move stocks，加上強調後語氣變成「真正推動股價的，是預估修正」。"
+        },
+        {
+          "title": "When + 現在簡單式：講通則",
+          "quote": "When stocks top, … become deceptive liars.",
+          "note": "when 子句和主句都用現在簡單式，表示「只要發生 A，通常就是 B」，是在講規律，不是某一次的事。"
+        },
+        {
+          "title": "動名詞當主詞 ＋ a good way to + 原形",
+          "quote": "waiting for fundamentals to show up is a good way to give back a huge portion of your profits",
+          "note": "waiting 是動名詞，整串當主詞，後面用單數動詞 is。a good way to + 原形動詞 = 「做…的好方法」，這裡是反諷，其實是在說「這很容易讓你虧」。"
+        },
+        {
+          "title": "worth 後置修飾 ＋ Any + 單數名詞",
+          "quote": "Any trader worth his weight in toilet paper knows…",
+          "note": "worth … 放在名詞後面修飾它，等於 any trader who is worth …。Any + 單數名詞，意思是「任何一個…」，所以動詞 knows 要加 s。"
+        }
       ],
       "market": {
         "fact": "貼文內容是他的看法；預估本益比、PEG 的確都是靠分析師預估算出來的，這點是定義。圖片裡引述的數字是 S&P 500 預估本益比 16.4（David Kass 轉述 Ed Yardeni，2026/11/22 的貼文），不是 Minervini 的數字。",
