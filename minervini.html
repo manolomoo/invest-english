@@ -12,6 +12,11 @@
 .mv-en{font-size:21px;line-height:1.65;overflow-wrap:anywhere;cursor:pointer;margin:0;-webkit-tap-highlight-color:transparent}
 .mv-zh{font-size:19px;line-height:1.7;color:var(--mu);margin:0;overflow-wrap:anywhere}
 .mv-hide .mv-zh{display:none}
+.mv-sh{display:flex;gap:8px}.mv-sh .b{flex:1 1 0;padding:11px 6px;font-size:16px}
+.mv-s.on .mv-sh .p{background:var(--ac);color:#fff;border-color:var(--ac)}
+.mv-bar2{display:flex;flex-direction:column;gap:8px}.mv-bar2 .r{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.mv-bar2 label{font-size:15px;display:flex;align-items:center;gap:6px}.mv-bar2 input[type=checkbox]{width:20px;height:20px}
+.mv-bar2 .b{flex:1 1 auto;padding:11px 10px;font-size:16px}
 .mv-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mv-bar .b{flex:0 0 auto;padding:9px 14px;font-size:15px}
 .mv-bar .seg{flex:1 1 auto}
 .mv-bx{background:var(--tint);border-radius:10px;padding:10px 12px;font-size:16px;line-height:1.65;overflow-wrap:anywhere}
@@ -40,7 +45,9 @@
 <div class="wk-top"><div class="navrow"><a class="nav" href="index.html">← 回首頁</a><button type="button" class="mw-open" id="mwo">⭐ 我的單字</button></div>
 <h1>Minervini 推文精讀</h1><div class="en">Mark Minervini（<a class="nav" href="https://x.com/markminervini">@markminervini</a>）的貼文：逐句翻譯、單字、文法</div></div>
 </header>
-<div class="mv-bar"><label style="font-size:15px;display:flex;align-items:center;gap:6px"><input type="checkbox" id="mvzh" checked style="width:20px;height:20px">顯示中譯</label><div class="seg" id="mvrate"><button type="button" data-r="0.75">0.75</button><button type="button" data-r="1" class="on">1</button><button type="button" data-r="1.25">1.25</button></div></div>
+<div class="mv-post mv-bar2"><div class="r"><span class="mu" style="font-size:14px">速度</span><div class="seg" id="mvrate" style="flex:1 1 auto"><button type="button" data-r="0.75">0.75</button><button type="button" data-r="1" class="on">1</button><button type="button" data-r="1.25">1.25</button></div></div>
+<div class="r"><label><input type="checkbox" id="mvzh" checked>顯示中譯</label><label><input type="checkbox" id="mvloop">🔁 單段循環</label></div>
+<div class="mu" style="font-size:13px;line-height:1.5">聲音：en-US-AndrewNeural（美式男聲，電腦合成，不是 Minervini 本人）。</div></div>
 <div id="mvlist" style="display:flex;flex-direction:column;gap:12px"><div class="mu">載入中…</div></div>
 <p class="mv-foot">推文原文版權屬於作者，這裡僅為英文學習而引用；中譯、單字與文法說明為自行撰寫。內容只是學習用，不構成投資建議，投資有風險。</p>
 </div>
@@ -50,13 +57,34 @@
 var $=function(i){return document.getElementById(i)};
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 var rate=1;
-function play(t){try{TTS.unlock();TTS.play(t,rate)}catch(e){}}
+function play(t){try{stopAll();TTS.unlock();TTS.play(t,rate)}catch(e){}}
 function toast(m){var t=el("div","mv-toast",m);document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
 function fmt(iso){try{return new Intl.DateTimeFormat("zh-TW",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(iso))+"（台北時間）"}catch(e){return iso}}
 function addMW(v,pid){try{if(!window.MW)return;MW.add({w:v.w,zh:v.zh,s:v.ex,l:"minervini",n:0,t:Date.now()});toast("已加入「"+v.w+"」到我的單字")}catch(e){}}
-function sentences(p){var d=el("div","mv-pn");
-  p.sentences.forEach(function(s,i){var r=el("div","mv-s");var en=el("p","mv-en",(i+1)+". "+s.en);en.onclick=function(){document.querySelectorAll(".mv-s.on").forEach(function(x){x.classList.remove("on")});r.classList.add("on");play(s.en)};r.appendChild(en);r.appendChild(el("p","mv-zh",s.zh));d.appendChild(r)});
-  d.appendChild(el("div","mv-foot","點英文句子可以播放發音（Jenny 美式女聲）。"));return d}
+var token=0,curBtn=null;
+function stopAll(){token++;try{TTS.cancel()}catch(e){}document.querySelectorAll(".mv-s.on").forEach(function(x){x.classList.remove("on")});document.querySelectorAll(".mv-sh .p").forEach(function(x){x.textContent="▶ 播放"});document.querySelectorAll(".mv-all").forEach(function(x){x.textContent="▶ 全文連續播放"})}
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function sentences(p){var d=el("div","mv-pn");var rows=[],pbs=[];
+  function mark(i){rows.forEach(function(r,k){r.classList.toggle("on",k===i)});pbs.forEach(function(b,k){b.textContent=k===i?"⏹ 停止":"▶ 播放"})}
+  function playOne(i,my){/* 播放第 i 句；開啟單段循環時重複播放，直到停止 */
+    mark(i);rows[i].scrollIntoView({block:"nearest",behavior:"smooth"});
+    return TTS.play(p.sentences[i].en,rate).then(function(dur){
+      if(dur===null||my!==token)return false;
+      if($("mvloop").checked)return sleep(450).then(function(){return my===token?playOne(i,my):false});
+      return true})}
+  function one(i,restart){var cur=rows[i].classList.contains("on");stopAll();if(cur&&!restart)return;var my=token;try{TTS.unlock()}catch(e){}playOne(i,my).then(function(ok){if(ok&&my===token)mark(-1)})}
+  var all=el("button","b mv-all","▶ 全文連續播放");all.type="button";
+  all.onclick=function(){if(all.textContent.indexOf("停止")>=0){stopAll();return}
+    stopAll();var my=token;all.textContent="⏹ 停止全文";try{TTS.unlock()}catch(e){}
+    (function next(i){if(i>=p.sentences.length||my!==token){if(my===token)stopAll();return}
+      playOne(i,my).then(function(ok){if(!ok||my!==token)return;sleep(700).then(function(){next(i+1)})})})(0)};
+  d.appendChild(all);
+  p.sentences.forEach(function(s,i){var r=el("div","mv-s");
+    var h=el("div","mv-sh");var pb=el("button","b p","▶ 播放");pb.type="button";pb.onclick=function(){one(i,false)};
+    var rb=el("button","b","🔁 再聽");rb.type="button";rb.onclick=function(){one(i,true)};h.appendChild(pb);h.appendChild(rb);
+    var en=el("p","mv-en",(i+1)+". "+s.en);en.onclick=function(){one(i,true)};
+    r.appendChild(h);r.appendChild(en);r.appendChild(el("p","mv-zh",s.zh));rows.push(r);pbs.push(pb);d.appendChild(r)});
+  d.appendChild(el("div","mv-foot","每句都有獨立音檔。開啟上方「單段循環」可重複聽同一句練聽力；點英文句子也能重聽。"));return d}
 function context(p){var d=el("div","mv-pn");
   var m=p.market||{};
   if(p.quote){var b=el("div","mv-bx");b.appendChild(el("b","l",p.quote.label));b.appendChild(document.createTextNode(p.quote.by+"："+p.quote.summary+" "));var a=el("a",null,"看原文");a.href=p.quote.url;a.target="_blank";a.rel="noopener";b.appendChild(a);b.appendChild(el("div","mv-vn",p.quote.note));d.appendChild(b)}
