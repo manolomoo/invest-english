@@ -6,6 +6,656 @@
   },
   "posts": [
     {
+      "id": "2128249546065273248",
+      "url": "https://x.com/markminervini/status/2128249546065273248",
+      "created_at": "2026-12-02T22:06:47Z",
+      "title": "平倉鎖住大賺之後的心情（橘貓開車影片）",
+      "kind": "original post（附影片・梗圖）",
+      "sentences": [
+        {
+          "en": "After closing out a trade and nailing down a big profit. 🤑",
+          "zh": "在一筆交易平倉、把一大筆獲利落袋之後（的我）。🤑（註：這是影片的圖說，不是完整句子。）"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "after",
+          "pos": "prep.",
+          "zh": "在…之後",
+          "note": "after 當介系詞，後面接名詞或動名詞（V-ing）。",
+          "ex": "After closing out a trade",
+          "ex_zh": "在一筆交易平倉之後"
+        },
+        {
+          "w": "close out",
+          "pos": "phr. v.",
+          "zh": "平倉、結清（部位）",
+          "note": "close out a trade / a position = 把部位全部出掉，交易結束。和「收盤 close」不同。",
+          "ex": "closing out a trade",
+          "ex_zh": "把一筆交易平倉"
+        },
+        {
+          "w": "trade",
+          "pos": "n.",
+          "zh": "一筆交易",
+          "note": "a trade 是從進場到出場的一整筆。動詞 trade = 交易。",
+          "ex": "closing out a trade",
+          "ex_zh": "把一筆交易平倉"
+        },
+        {
+          "w": "nail down",
+          "pos": "phr. v.",
+          "zh": "確定、拿穩（像用釘子釘牢）",
+          "note": "nail down a profit = 把獲利確定下來、落袋為安。也可說 nail down a deal（敲定交易）。",
+          "ex": "nailing down a big profit",
+          "ex_zh": "把一大筆獲利落袋"
+        },
+        {
+          "w": "nail",
+          "pos": "n. / v.",
+          "zh": "釘子；用釘子釘",
+          "note": "nail down 的字面意思就是用釘子釘住，引申為「固定下來、不會跑掉」。口語 nail it = 做得超好。",
+          "ex": "nailing down a big profit",
+          "ex_zh": "把一大筆獲利落袋"
+        },
+        {
+          "w": "profit",
+          "pos": "n.",
+          "zh": "獲利、利潤",
+          "note": "反義 loss（虧損）。take profits = 獲利了結。",
+          "ex": "a big profit",
+          "ex_zh": "一大筆獲利"
+        },
+        {
+          "w": "big",
+          "pos": "adj.",
+          "zh": "大的",
+          "note": "a big profit 口語說法；正式一點可說 a large / substantial profit。",
+          "ex": "a big profit",
+          "ex_zh": "一大筆獲利"
+        },
+        {
+          "w": "lock in",
+          "pos": "phr. v.",
+          "zh": "鎖住（獲利）",
+          "note": "補充同義說法：nail down a profit ≈ lock in a profit，都是把帳面獲利變成真正的獲利。",
+          "ex": "nailing down a big profit",
+          "ex_zh": "把一大筆獲利落袋（≈ locking in a big profit）"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "after + V-ing：介系詞後面接動名詞",
+          "quote": "After closing out a trade and nailing down a big profit.",
+          "note": "after 當介系詞時，後面的動詞要改成 V-ing（closing、nailing）。and 連接兩個平行的動名詞，形式要一致。也可以寫成子句：After I closed out a trade and nailed down a big profit…",
+          "examples": [
+            {
+              "en": "After taking a loss, I reduce my position size.",
+              "zh": "虧損之後，我會縮小部位。"
+            },
+            {
+              "en": "After reviewing the chart, she decided to wait.",
+              "zh": "看完線圖之後，她決定先等等。"
+            }
+          ]
+        },
+        {
+          "title": "片語動詞 + 受詞：close out a trade / nail down a profit",
+          "quote": "closing out a trade and nailing down a big profit",
+          "note": "close out、nail down 是「動詞 + 副詞」的片語動詞。受詞是一般名詞時，可以放後面（close out a trade）或中間（close a trade out）；受詞是代名詞時一定放中間：close it out，不能說 close out it。",
+          "examples": [
+            {
+              "en": "The stock hit my target, so I closed it out.",
+              "zh": "股價到了我的目標價，所以我把它平倉了。"
+            },
+            {
+              "en": "Raise your stop to nail down part of the gain.",
+              "zh": "把停損往上移，先把部分獲利確定下來。"
+            }
+          ]
+        },
+        {
+          "title": "不完整句（fragment）當圖說",
+          "quote": "After closing out a trade and nailing down a big profit. 🤑",
+          "note": "這句只有時間副詞片語，沒有主詞和主要動詞，文法上不是完整句子。社群上配圖、配影片時常這樣寫，意思是「（這是）…之後的我」，畫面本身就是後半句。正式寫作不要這樣用。",
+          "examples": [
+            {
+              "en": "Me after my stop gets hit for the third time.",
+              "zh": "第三次被停損掃出場之後的我。"
+            },
+            {
+              "en": "When the market finally confirms your trade.",
+              "zh": "當市場終於證明你的交易是對的時候。"
+            }
+          ]
+        }
+      ],
+      "market": {
+        "fact": "發文時間 2026-12-02 22:06 UTC（台北 12/3 06:06）。附一段約 13 秒的影片：一隻橘色的貓坐在車子（看起來是貨車或廂型車）駕駛座上，前掌放在方向盤上，張大嘴像在唱歌，還舉起一隻前掌揮動，窗外是草原和陰天。貼文沒有說是哪一筆交易、哪檔股票，也沒有獲利金額或報酬率。",
+        "opinion": "這是搞笑貼文，表達大賺平倉後的開心心情。從文字看不出他對大盤或個股的看法。",
+        "risk": "「大賺」沒有附任何數字或標的，無法驗證，也看不到他同期間其他賠錢的交易；社群上比較常看到賺錢的分享（倖存者偏差）。不要因為別人賺錢就急著進場。這不是買賣建議，投資有風險。"
+      }
+    },
+    {
+      "id": "2128238004082774062",
+      "url": "https://x.com/markminervini/status/2128238004082774062",
+      "created_at": "2026-12-02T21:20:55Z",
+      "title": "同一則廣告再發一次：這次附圖多了網址",
+      "kind": "original post（附圖・宣傳文・重複發文）",
+      "sentences": [
+        {
+          "en": "Access the tools and strategy that won two U.S. Investing Championships.",
+          "zh": "取得曾經贏得兩屆美國投資冠軍賽的工具和策略。"
+        },
+        {
+          "en": "The best way to become a champion trader... is to learn from one.",
+          "zh": "想成為冠軍交易人，最好的方法……就是跟冠軍學。"
+        },
+        {
+          "en": "Start today and your membership will include the MinerviniMarkets360 real-time quote, charting and research package.",
+          "zh": "今天就加入，你的會員資格會包含 MinerviniMarkets360 即時報價、看盤畫圖和研究工具組合。"
+        },
+        {
+          "en": "Stop waiting and",
+          "zh": "別再等了，然後……（註：原文停在 and，句子沒寫完；這次排版多了空行，所以比上一則更早碰到字數上限。）"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "tool",
+          "pos": "n.",
+          "zh": "工具",
+          "note": "trading tools = 交易工具，例如選股器、畫圖軟體、警示功能。",
+          "ex": "Access the tools and strategy",
+          "ex_zh": "取得這些工具和策略"
+        },
+        {
+          "w": "win",
+          "pos": "v.",
+          "zh": "贏得（過去式 won）",
+          "note": "不規則動詞 win–won–won。won 念 /wʌn/，和 one 同音。",
+          "ex": "that won two U.S. Investing Championships",
+          "ex_zh": "贏得兩屆美國投資冠軍賽的"
+        },
+        {
+          "w": "trader",
+          "pos": "n.",
+          "zh": "交易人、操盤手",
+          "note": "trader 偏短中線買賣；investor 偏長期持有。",
+          "ex": "a champion trader",
+          "ex_zh": "冠軍交易人"
+        },
+        {
+          "w": "become",
+          "pos": "v.",
+          "zh": "成為",
+          "note": "become + 名詞／形容詞：become a trader、become profitable。",
+          "ex": "The best way to become a champion trader",
+          "ex_zh": "成為冠軍交易人最好的方法"
+        },
+        {
+          "w": "wait",
+          "pos": "v.",
+          "zh": "等待",
+          "note": "stop waiting = 別再等了；交易裡 wait for a setup = 等進場型態出現。",
+          "ex": "Stop waiting and",
+          "ex_zh": "別再等了，然後……"
+        },
+        {
+          "w": "learning curve",
+          "pos": "n.",
+          "zh": "學習曲線（學會所需的時間與難度）",
+          "note": "accelerate your learning curve = 縮短學會的時間。（附圖文字）",
+          "ex": "Accelerate Your Learning Curve",
+          "ex_zh": "加快你的學習速度"
+        },
+        {
+          "w": "accelerate",
+          "pos": "v.",
+          "zh": "加速",
+          "note": "也可說股價或營收成長 accelerate（加速成長）。名詞 acceleration。（附圖文字）",
+          "ex": "Accelerate Your Learning Curve",
+          "ex_zh": "加快你的學習速度"
+        },
+        {
+          "w": "proven",
+          "pos": "adj.",
+          "zh": "經過驗證的",
+          "note": "prove 的過去分詞當形容詞。廣告常用 proven process、proven results，但「誰驗證、怎麼驗證」通常沒寫。（附圖文字）",
+          "ex": "Master a Proven Process",
+          "ex_zh": "掌握一套經過驗證的流程"
+        },
+        {
+          "w": "master",
+          "pos": "v.",
+          "zh": "精通、掌握",
+          "note": "名詞 mastery（精通），附圖也有 market mastery。（附圖文字）",
+          "ex": "Master a Proven Process",
+          "ex_zh": "掌握一套經過驗證的流程"
+        },
+        {
+          "w": "institutional-quality",
+          "pos": "adj.",
+          "zh": "機構等級的",
+          "note": "institutional 指法人、機構投資人（基金、銀行）。意思是「跟專業機構用的一樣好」。（附圖文字）",
+          "ex": "institutional-quality research",
+          "ex_zh": "機構等級的研究"
+        },
+        {
+          "w": "dramatically",
+          "pos": "adv.",
+          "zh": "大幅地、顯著地",
+          "note": "誇張度很高的副詞，廣告愛用。（附圖文字）",
+          "ex": "Dramatically Improve Your Results",
+          "ex_zh": "大幅改善你的成果"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "and 連接兩個祈使句（原文沒寫完）",
+          "quote": "Stop waiting and",
+          "note": "完整寫法會是「祈使句 + and + 祈使句」，例如 Stop waiting and start learning.（這是示範，不是原文）。這次原文停在 and，是推文字數用完了。",
+          "examples": [
+            {
+              "en": "Make a plan and follow it.",
+              "zh": "訂好計畫，然後照著做。"
+            },
+            {
+              "en": "Take a small loss and move on.",
+              "zh": "認個小賠，然後往前走。"
+            }
+          ]
+        },
+        {
+          "title": "不規則動詞 win–won–won",
+          "quote": "that won two U.S. Investing Championships",
+          "note": "win 的過去式和過去分詞都是 won，念起來和 one 一樣。常見同類：lose–lost–lost、sell–sold–sold、buy–bought–bought。",
+          "examples": [
+            {
+              "en": "He sold half of his position and won back his confidence.",
+              "zh": "他賣掉一半部位，也找回了信心。"
+            },
+            {
+              "en": "We bought the breakout and sold into strength.",
+              "zh": "我們在突破時買進，在強勢上漲時分批賣出。"
+            }
+          ]
+        },
+        {
+          "title": "附圖標語：祈使動詞 + 副詞修飾動詞",
+          "quote": "Accelerate Your Learning Curve / Master a Proven Process / Dramatically Improve Your Results",
+          "note": "三行都是祈使句。Dramatically 是副詞，放在動詞 Improve 前面修飾它（大幅地改善）。標語把每個字首字母大寫，是標題寫法。",
+          "examples": [
+            {
+              "en": "Gradually increase your position size as you gain experience.",
+              "zh": "隨著經驗增加，慢慢加大你的部位。"
+            },
+            {
+              "en": "Quickly cut any trade that goes against you.",
+              "zh": "走勢跟你相反的交易，要迅速砍掉。"
+            }
+          ]
+        }
+      ],
+      "market": {
+        "fact": "發文時間 2026-12-02 21:20 UTC（台北 12/3 05:20），距離第一則同內容宣傳文約 2 小時。文字和第一則幾乎一樣，只是排版加了空行，最後停在「Stop waiting and」。附圖跟第一則同一張 Minervini Private Access 廣告圖，多了一行網址「MinerviniPrivateAccess.com」。沒有提到任何價格、指數或個股。",
+        "opinion": "純行銷內容，重複發文是為了曝光。圖上的「Proven | Trusted | Time-Tested」「Dramatically Improve Your Results」都是廣告說法，不是可驗證的數據。",
+        "risk": "廣告用語（proven、dramatically）不等於保證成果。學交易要花錢、花時間，結果因人而異。這不是買賣或訂閱建議，投資有風險。"
+      }
+    },
+    {
+      "id": "2128206821559058910",
+      "url": "https://x.com/markminervini/status/2128206821559058910",
+      "created_at": "2026-12-02T19:17:01Z",
+      "title": "MPA 會員包含什麼：選股工具、排名、每週直播指導、即時買賣通知",
+      "kind": "original post（引用自己的推文・宣傳文）",
+      "sentences": [
+        {
+          "en": "The Minervini Private Access (MPA) membership includes my proprietary stock screens, advanced trading tools, rankings, and research, along with live weekly mentorship and daily, real-time access to my buy and sell alerts.",
+          "zh": "Minervini Private Access（MPA）會員包含我獨家的選股篩選條件、進階交易工具、排名和研究，另外還有每週一次的直播指導，以及每天即時收到我的買進和賣出通知。"
+        },
+        {
+          "en": "Have questions?",
+          "zh": "有問題嗎？"
+        },
+        {
+          "en": "Speak directly with a live team member.",
+          "zh": "可以直接跟真人客服（團隊成員）對話。"
+        }
+      ],
+      "quote": {
+        "label": "他引用的推文（背景）",
+        "by": "@markminervini（他自己）",
+        "url": "https://x.com/markminervini/status/2128204783907373236",
+        "summary": "他引用自己 8 分鐘前的宣傳文（本站另有一課）：「Access the tools and strategy that won two U.S. Investing Championships. The best way to become a champion trader... is to learn from one. Start today and your membership will include the MinerviniMarkets360 real-time quote, charting and research package. Stop waiting and start」（取得贏得兩屆美國投資冠軍賽的工具和策略……今天加入就包含 MinerviniMarkets360 即時報價、看盤和研究組合……）",
+        "note": "被引用的也是 Minervini 自己的廣告。這則是在補充說明會員內容。"
+      },
+      "vocab": [
+        {
+          "w": "proprietary",
+          "pos": "adj.",
+          "zh": "獨家的、自家專有的",
+          "note": "proprietary tools / proprietary screens = 自己開發、別人沒有的。行銷文常用來強調獨特性。",
+          "ex": "my proprietary stock screens",
+          "ex_zh": "我獨家的選股篩選條件"
+        },
+        {
+          "w": "stock screen",
+          "pos": "n.",
+          "zh": "選股篩選條件（選股器）",
+          "note": "用條件（例如營收成長、股價強勢）從幾千檔股票裡篩出名單。動詞 screen = 篩選。",
+          "ex": "my proprietary stock screens",
+          "ex_zh": "我獨家的選股篩選條件"
+        },
+        {
+          "w": "advanced",
+          "pos": "adj.",
+          "zh": "進階的、高階的",
+          "note": "advanced 是「程度高的」；不要和 advance（前進、上漲）搞混。",
+          "ex": "advanced trading tools",
+          "ex_zh": "進階交易工具"
+        },
+        {
+          "w": "ranking",
+          "pos": "n.",
+          "zh": "排名",
+          "note": "例如把股票依相對強度排名。",
+          "ex": "rankings, and research",
+          "ex_zh": "排名和研究"
+        },
+        {
+          "w": "along with",
+          "pos": "prep. phr.",
+          "zh": "再加上、連同",
+          "note": "along with 用來附加更多東西，語氣像「另外還有」。",
+          "ex": "along with live weekly mentorship",
+          "ex_zh": "另外還有每週直播指導"
+        },
+        {
+          "w": "live",
+          "pos": "adj.",
+          "zh": "直播的、現場的；真人的",
+          "note": "當形容詞念 /laɪv/（和 five 押韻）。live mentorship = 直播指導；a live team member = 真人客服。",
+          "ex": "Speak directly with a live team member.",
+          "ex_zh": "直接跟真人團隊成員對話。"
+        },
+        {
+          "w": "weekly",
+          "pos": "adj.",
+          "zh": "每週的",
+          "note": "daily 每天的、weekly 每週的、monthly 每月的。",
+          "ex": "live weekly mentorship",
+          "ex_zh": "每週直播指導"
+        },
+        {
+          "w": "mentorship",
+          "pos": "n.",
+          "zh": "指導、師徒式教學",
+          "note": "mentor 是導師；-ship 表示關係或狀態。",
+          "ex": "live weekly mentorship",
+          "ex_zh": "每週直播指導"
+        },
+        {
+          "w": "alert",
+          "pos": "n.",
+          "zh": "通知、警示",
+          "note": "buy and sell alerts = 買進、賣出的通知。交易軟體的「價格警示」也叫 price alert。",
+          "ex": "real-time access to my buy and sell alerts",
+          "ex_zh": "即時收到我的買進和賣出通知"
+        },
+        {
+          "w": "directly",
+          "pos": "adv.",
+          "zh": "直接地",
+          "note": "speak directly with = 直接跟…對話，中間沒有轉手。",
+          "ex": "Speak directly with a live team member.",
+          "ex_zh": "直接跟真人團隊成員對話。"
+        },
+        {
+          "w": "team member",
+          "pos": "n.",
+          "zh": "團隊成員（工作人員）",
+          "note": "這裡指客服或業務人員，不是 Minervini 本人。",
+          "ex": "a live team member",
+          "ex_zh": "一位真人團隊成員"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "along with：附加的東西，不影響主詞動詞",
+          "quote": "…includes my proprietary stock screens, …, along with live weekly mentorship…",
+          "note": "along with 後面的東西是「附帶」的，句子的主詞和動詞不受影響（主詞還是 membership，動詞 includes）。類似的還有 as well as、together with。",
+          "examples": [
+            {
+              "en": "The report covers earnings, along with guidance for next quarter.",
+              "zh": "這份報告講了財報，另外也有下一季的財測。"
+            },
+            {
+              "en": "Position size, along with your stop, determines your risk.",
+              "zh": "部位大小，加上你的停損位置，決定了你的風險。"
+            }
+          ]
+        },
+        {
+          "title": "省略主詞的口語問句：Have questions?",
+          "quote": "Have questions?",
+          "note": "完整句是 Do you have questions?。廣告和口語常把 Do you 省掉，讀起來更短、更親切。",
+          "examples": [
+            {
+              "en": "Need help with your watchlist? Ask the group.",
+              "zh": "觀察名單需要幫忙嗎？問問群組。"
+            },
+            {
+              "en": "Missed the breakout? Wait for the next setup.",
+              "zh": "錯過突破了嗎？等下一個進場型態。"
+            }
+          ]
+        },
+        {
+          "title": "兩個形容詞並列：daily, real-time access",
+          "quote": "daily, real-time access to my buy and sell alerts",
+          "note": "兩個形容詞都獨立修飾同一個名詞（每天的、即時的 access）時，中間用逗號隔開，也可以換成 and：daily and real-time access。",
+          "examples": [
+            {
+              "en": "Traders want clear, simple rules.",
+              "zh": "交易人想要清楚、簡單的規則。"
+            },
+            {
+              "en": "A tight, orderly base is often a constructive sign.",
+              "zh": "緊密、有秩序的整理底部，常常是健康的訊號。"
+            }
+          ]
+        }
+      ],
+      "market": {
+        "fact": "發文時間 2026-12-02 19:17 UTC（台北 12/3 03:17），引用他自己 8 分鐘前的宣傳文。內容只列出 MPA 會員包含的項目：獨家選股篩選、進階交易工具、排名、研究、每週直播指導、每天即時的買賣通知，以及可以找真人客服。沒有提到價格、費用、績效數字或任何個股。",
+        "opinion": "這是行銷內容。proprietary（獨家）、advanced（進階）這些形容詞是賣點包裝，好不好用要自己評估。",
+        "risk": "跟著別人的買賣通知下單，你看到通知時價格可能已經變了，而且部位大小、停損還是要自己負責；通知不等於保證獲利。訂閱前先看清楚費用和條款。這不是買賣或訂閱建議，投資有風險。"
+      }
+    },
+    {
+      "id": "2128204783907373236",
+      "url": "https://x.com/markminervini/status/2128204783907373236",
+      "created_at": "2026-12-02T19:08:55Z",
+      "title": "會員招募廣告：向拿過兩次美國投資冠軍的人學交易",
+      "kind": "original post（附圖・宣傳文・有編輯過）",
+      "sentences": [
+        {
+          "en": "Access the tools and strategy that won two U.S. Investing Championships.",
+          "zh": "取得曾經贏得兩屆美國投資冠軍賽的工具和策略。"
+        },
+        {
+          "en": "The best way to become a champion trader... is to learn from one.",
+          "zh": "想成為冠軍交易人，最好的方法……就是跟冠軍學。（one 指 a champion trader）"
+        },
+        {
+          "en": "Start today and your membership will include the MinerviniMarkets360 real-time quote, charting and research package.",
+          "zh": "今天就加入，你的會員資格會包含 MinerviniMarkets360 即時報價、看盤畫圖和研究工具組合。"
+        },
+        {
+          "en": "Stop waiting and start",
+          "zh": "別再等了，開始……（註：原文就停在這裡，推文寫到 280 字上限，句子沒寫完。）"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "access",
+          "pos": "v.",
+          "zh": "取得、使用（權限）",
+          "note": "行銷文常用：access the tools = 可以用到這些工具。名詞也是 access（使用權）。",
+          "ex": "Access the tools and strategy",
+          "ex_zh": "取得這些工具和策略"
+        },
+        {
+          "w": "strategy",
+          "pos": "n.",
+          "zh": "策略",
+          "note": "交易策略：選什麼股、何時進出場、怎麼控制風險的一整套方法。",
+          "ex": "the tools and strategy that won two U.S. Investing Championships",
+          "ex_zh": "贏得兩屆美國投資冠軍賽的工具和策略"
+        },
+        {
+          "w": "championship",
+          "pos": "n.",
+          "zh": "冠軍賽；冠軍頭銜",
+          "note": "U.S. Investing Championship 是美國的實盤投資競賽。這裡的「兩屆冠軍」是他自己的宣傳說法。",
+          "ex": "won two U.S. Investing Championships",
+          "ex_zh": "贏得兩屆美國投資冠軍賽"
+        },
+        {
+          "w": "champion",
+          "pos": "n. / adj.",
+          "zh": "冠軍（的）",
+          "note": "champion trader 裡 champion 當形容詞用，修飾 trader：冠軍級的交易人。",
+          "ex": "The best way to become a champion trader",
+          "ex_zh": "成為冠軍交易人最好的方法"
+        },
+        {
+          "w": "learn from",
+          "pos": "v. phr.",
+          "zh": "向…學習",
+          "note": "learn from someone = 跟某人學；learn from mistakes = 從錯誤中學。",
+          "ex": "is to learn from one",
+          "ex_zh": "就是跟冠軍學"
+        },
+        {
+          "w": "membership",
+          "pos": "n.",
+          "zh": "會員資格",
+          "note": "付費訂閱服務常用字。-ship 字尾表示身分、狀態（friendship、leadership）。",
+          "ex": "your membership will include",
+          "ex_zh": "你的會員資格會包含"
+        },
+        {
+          "w": "include",
+          "pos": "v.",
+          "zh": "包含",
+          "note": "行銷文列出「買了有什麼」時最常用的動詞。",
+          "ex": "your membership will include the MinerviniMarkets360 real-time quote",
+          "ex_zh": "你的會員資格會包含 MinerviniMarkets360 即時報價"
+        },
+        {
+          "w": "real-time",
+          "pos": "adj.",
+          "zh": "即時的",
+          "note": "real-time quote = 即時報價（沒有延遲）。當形容詞放名詞前面要加連字號。",
+          "ex": "real-time quote",
+          "ex_zh": "即時報價"
+        },
+        {
+          "w": "quote",
+          "pos": "n.",
+          "zh": "報價",
+          "note": "交易裡 quote 是股價報價，不是「引用」的意思。動詞 quote 也可以指「報價」。",
+          "ex": "real-time quote, charting and research package",
+          "ex_zh": "即時報價、看盤畫圖和研究工具組合"
+        },
+        {
+          "w": "charting",
+          "pos": "n.",
+          "zh": "畫線圖、看盤圖表（功能）",
+          "note": "chart 是線圖；charting 指畫圖、看技術線型的功能或軟體。",
+          "ex": "charting and research package",
+          "ex_zh": "看盤畫圖和研究工具組合"
+        },
+        {
+          "w": "package",
+          "pos": "n.",
+          "zh": "套裝、組合方案",
+          "note": "把幾種服務打包在一起賣，像「方案」「套餐」。",
+          "ex": "research package",
+          "ex_zh": "研究工具組合"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "祈使句開頭：廣告最愛的命令語氣",
+          "quote": "Access the tools… / Start today… / Stop waiting and start",
+          "note": "動詞原形放句首、沒有主詞，就是祈使句，直接叫讀者「去做」。廣告文案幾乎每句都這樣寫，讀起來有催促感——看到這種句型，就知道是在推銷。",
+          "examples": [
+            {
+              "en": "Review your trades every weekend.",
+              "zh": "每個週末檢討你的交易。"
+            },
+            {
+              "en": "Set your stop before you enter a position.",
+              "zh": "進場之前先設好停損。"
+            }
+          ]
+        },
+        {
+          "title": "關係代名詞 that：修飾前面的名詞",
+          "quote": "the tools and strategy that won two U.S. Investing Championships",
+          "note": "that won … 是形容詞子句，說明是「哪些」工具和策略；that 在子句裡當主詞，所以後面直接接動詞 won（win 的過去式）。",
+          "examples": [
+            {
+              "en": "Focus on the setups that have worked for you in the past.",
+              "zh": "專注在過去對你有效的進場型態。"
+            },
+            {
+              "en": "A stock that leads the market often shows strength early.",
+              "zh": "領漲市場的股票，常常很早就顯示出強勢。"
+            }
+          ]
+        },
+        {
+          "title": "The best way to + V … is to + V；one 代替前面的名詞",
+          "quote": "The best way to become a champion trader... is to learn from one.",
+          "note": "「做 A 最好的方法是做 B」。句尾的 one 代替前面出現過的 a champion trader，避免重複。省略號 ... 是故意停頓，製造懸念。",
+          "examples": [
+            {
+              "en": "The best way to control risk is to keep your losses small.",
+              "zh": "控制風險最好的方法，就是讓虧損維持很小。"
+            },
+            {
+              "en": "If you need a good mentor, look for one with a long track record.",
+              "zh": "如果你需要好導師，就找一個有長期績效紀錄的。"
+            }
+          ]
+        },
+        {
+          "title": "stop + V-ing（停止做某事）",
+          "quote": "Stop waiting and start",
+          "note": "stop waiting = 不要再等了。對比 stop to wait = 停下來「去」等，意思完全不同。原文 start 後面沒寫完，常見寫法是 start + V-ing 或 start + to V。",
+          "examples": [
+            {
+              "en": "Stop chasing stocks that are already extended.",
+              "zh": "別再追已經漲太遠的股票了。"
+            },
+            {
+              "en": "Stop averaging down on losing positions.",
+              "zh": "別再對賠錢的部位攤平了。"
+            }
+          ]
+        }
+      ],
+      "market": {
+        "fact": "發文時間 2026-12-02 19:08 UTC（台北 12/3 03:08）。這是一則付費會員的招募廣告，沒有提到任何價格、指數或個股。依 X 資料這則有編輯過（較早版本 id 2128204667368972396），本課用的是最新版本。文字寫到推文 280 字上限，最後一句「Stop waiting and start」沒寫完。附圖是 Minervini Private Access 的廣告圖：標語「Proven | Trusted | Time-Tested」、標題「A Comprehensive Program for High-Level Learning.」，下面列三點「Accelerate Your Learning Curve / Master a Proven Process / Dramatically Improve Your Results」，底部「Training | Research | Tools | Community」，背景是上升的 K 線和古典石柱。",
+        "opinion": "這是行銷內容，不是行情看法。「兩屆美國投資冠軍」是他自己的宣傳說法（本課沒有另外查證細節）；「向冠軍學是成為冠軍最好的方法」是廣告訴求，不是事實。",
+        "risk": "冠軍紀錄是過去的成績，不代表你跟著學或付費就會賺錢；工具和課程也不能保證獲利。考慮訂閱前，先看清楚費用、退費規定和自己實際會不會用。這不是買賣或訂閱建議，投資有風險。"
+      }
+    },
+    {
       "id": "2128137527320088971",
       "url": "https://x.com/markminervini/status/2128137527320088971",
       "created_at": "2026-12-02T14:41:40Z",
