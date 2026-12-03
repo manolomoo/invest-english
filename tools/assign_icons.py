@@ -45,7 +45,7 @@ def load_js_week(path, key=None):
     return text
 
 def collect():
-    """Return list of {w, zh, src} from lessons, memos, minervini."""
+    """Return list of {w, zh, src} from lessons, memos, minervini, and x-reads."""
     import subprocess, tempfile
     script = r'''
 const fs=require("fs");const vm=require("vm");
@@ -62,6 +62,8 @@ for (const [f,k] of [["sea-change-data.js","SEA"],["race-to-the-bottom-data.js",
 }
 const mj=JSON.parse(fs.readFileSync("data/minervini.json","utf8"));
 (mj.posts||[]).forEach(p=>{(p.vocab||[]).forEach(c=>all.push({src:"minervini/"+p.id,w:c.w,zh:c.zh||""}))});
+const xj=JSON.parse(fs.readFileSync("data/x-reads.json","utf8"));
+(xj.posts||[]).forEach(p=>{(p.vocab||[]).forEach(c=>all.push({src:"x-reads/"+p.id,w:c.w,zh:c.zh||""}))});
 process.stdout.write(JSON.stringify(all));
 '''
     r = subprocess.run(["node", "-e", script], cwd=ROOT, capture_output=True, text=True)

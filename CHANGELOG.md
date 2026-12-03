@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-03 — v25：新增「交易者推文精讀」專區（msclz X Article）
+- 原因：使用者要求把 @mscIzzz（msclz）這篇 X 長文做成跟 Minervini 推文精讀同一套格式。這篇不是 Minervini 的文，所以另開專區，不混進 Minervini 頁。
+- 新增 `x-reads.html`＋`data/x-reads.json`：可接不同作者的貼文／長文。第一篇是 2026-11-29 20:32 UTC（台北 11/30 04:32）的 X Article〈Learn Anything So Fast People Think You’re Cheating〉（學得這麼快，別人以為你在作弊），逐句英中（約 251 句，分 7 段）、16 個單字、4 點文法（各 2 個交易情境教學例句）、事實／觀點／風險；封面與文中兩段短影片一併放上。
+- 音檔用 edge-tts en-US-AndrewNeural 產生（句子、單字、例句、文法例句）。單字走 `tools/assign_icons.py` 配記憶圖示；反白查字沿用全站系統。大螢幕沿用 v24 的雙欄規則（左逐句、右單字／文法）。
+- 首頁新增「交易者推文精讀」入口。版本 v24 → v25。
+
+
 ## 2026-12-03 — v24：大螢幕撐開版面，並優化 iPhone 排版
 - 原因：使用者希望大螢幕可以把版面撐開、手機版維持不變，同時優化 iPhone 排版。
 - 大螢幕（≥900px）：主欄加寬到 1160px。首頁課程與精選卡片改兩欄格狀；課程頁與 Marks memo 改為左課文、右單字／文法／重點（側欄可 sticky）；Minervini 每則貼文改為左逐句、右單字或文法。英文明行長上限約 75ch，避免一行過長。所有新版面規則都寫在 `min-width:900px` 裡，900px 以下外觀不變。
