@@ -1,4 +1,13 @@
-# CHANGELOG
+# Changelog
+
+## 2026-12-03 v31
+- 新增「X 投資名人」專區：Minervini 與 Bill Ackman 的推文精讀合併為同一頁 `x-investors.html`，可用「全部／Minervini／Ackman」篩選，貼文依時間由新到舊並標作者。首頁改成一個入口。
+- 新增 Ackman 第一課：2026-12-02 悼念巴菲特的長文（含 2025-09-21 感謝信全文；信寫在貼文裡，不是圖片）。`data/ackman.json`，音檔 `ackman-audio/`。
+- `minervini.html`、`ackman.html` 保留為別名（預設篩到該作者），舊連結、`?hl=`、每日功課與例行檢查仍可用；`data/minervini.json` 路徑不變。
+- 每日功課加入 Ackman 為來源（1 句 Minervini＋1 句 Ackman＋1 句 Marks；單字 1＋1＋3）。
+- 逐句播放改版：「全文連續播放」改成小膠囊按鈕；每句右邊放 36px 的 🔊／🔁 小圖示，不再用整排大按鈕。練習模式的 🎙 錄音與 📍 定位也改成同一套小圖示，放在句旁。
+- `tools/build_minervini_audio.py` 可加 `--source ackman`（預設仍是 minervini）。
+
 
 ## 2026-12-03 — v30：單字卡標題的圖和字垂直置中
 - 原因：換成插畫後，Minervini 單字列表裡圖在左、單字和詞性在右，看起來沒置中（使用者回報「文字沒置中？」）。

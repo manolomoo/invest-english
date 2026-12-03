@@ -78,10 +78,10 @@ img,video,canvas,svg{max-width:100%;height:auto}
 }
 
 /* ≥44px hit area without changing the visible box (jump uses ::after for the underline). */
-.seg button,.mv-tabs button,.mm-mini button,.mw-open,.mm-link,.mm-q summary{
+.seg button,.mv-tabs button,.xi-filters button,.mm-mini button,.mw-open,.mm-link,.mm-q summary{
   position:relative;
 }
-.seg button::before,.mv-tabs button::before,.mm-mini button::before,.mw-open::before{
+.seg button::before,.mv-tabs button::before,.xi-filters button::before,.mm-mini button::before,.mw-open::before{
   content:"";
   position:absolute;
   top:50%;left:50%;
