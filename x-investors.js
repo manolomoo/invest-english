@@ -156,8 +156,23 @@ function showPop(v,anchor){
   if(v.ex){var ex=el("div","xi-wpop-ex",v.ex);if(v.ex_zh)ex.appendChild(el("div","z",v.ex_zh));ex.onclick=function(e){e.stopPropagation();try{TTS.unlock();TTS.play(v.ex,rate)}catch(x){}};box.appendChild(ex)}
   document.body.appendChild(box);popEl=box;
   var r=anchor.getBoundingClientRect();
-  var top=r.bottom+window.scrollY+6,left=Math.max(8,Math.min(r.left+window.scrollX,window.scrollX+document.documentElement.clientWidth-box.offsetWidth-8));
-  box.style.top=top+"px";box.style.left=left+"px";
+  var pad=8,gap=6,bw=box.offsetWidth,bh=box.offsetHeight;
+  var vw=document.documentElement.clientWidth,vh=document.documentElement.clientHeight;
+  var left=Math.max(pad,Math.min(r.left+window.scrollX,window.scrollX+vw-bw-pad));
+  var topVP;
+  if(r.bottom+gap+bh<=vh-pad||r.top<bh+pad){
+    topVP=r.bottom+gap;
+    if(topVP+bh>vh-pad){
+      var room=Math.max(120,vh-topVP-pad);
+      box.style.maxHeight=room+"px";
+      box.style.overflow="auto";
+      bh=box.offsetHeight;
+      if(topVP+bh>vh-pad)topVP=Math.max(pad,vh-pad-bh);
+    }
+  }else{
+    topVP=Math.max(pad,r.top-bh-gap);
+  }
+  box.style.top=(topVP+window.scrollY)+"px";box.style.left=left+"px";
   try{TTS.unlock();TTS.play(v.w,rate)}catch(e){}
 }
 function popOutside(e){
