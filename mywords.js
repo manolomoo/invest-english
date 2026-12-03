@@ -187,7 +187,10 @@ function bindSn(box,playFn){
   last={t:now,x:e.clientX,y:e.clientY};clearPlay();
   if(selInfo())return;
   if(window.TTS&&TTS.unlock)TTS.unlock();   // 在使用者點擊當下解鎖音訊，延遲播放才不會被擋
-  playT=setTimeout(()=>{playT=0;if(lpFired||selInfo())return;playFn(sn)},300)});
+  playT=setTimeout(()=>{playT=0;if(lpFired||selInfo())return;
+    const kw=e.target.closest&&e.target.closest(".kw,.mm-v");
+    if(kw&&sn.contains(kw)){const w=(kw.getAttribute("data-w")||kw.textContent||"").trim();if(w&&window.TTS)TTS.play(w);return}
+    playFn(sn)},300)});
  box.addEventListener("dblclick",e=>{const sn=e.target.closest&&e.target.closest(".sn");if(!sn)return;clearPlay();const h=wordAtPoint(e.clientX,e.clientY,sn);if(h)openPop(h)});
 }
 
@@ -224,6 +227,10 @@ function bindRich(box,opts){opts=opts||{};const SEL=opts.sel||".mm-en";covered.p
   if(now-last.t<400&&Math.hypot(e.clientX-last.x,e.clientY-last.y)<30){last.t=0;clearTap();const h=wordAt(e.clientX,e.clientY,c);if(h)openPop(h);return}
   last={t:now,x:e.clientX,y:e.clientY};clearTap();
   if(selRich())return;
+  if(window.TTS&&TTS.unlock)TTS.unlock();   // 使用者點擊當下解鎖音訊，延遲播放才不會被擋
+  const kw=e.target.closest&&e.target.closest(".kw,.mm-v");
+  if(kw&&c.contains(kw)){const w=(kw.getAttribute("data-w")||kw.textContent||"").trim();
+    tapT=setTimeout(()=>{tapT=0;if(lpFired||selRich())return;if(w&&window.TTS)TTS.play(w)},300);return}
   if(!opts.onTap)return;
   tapT=setTimeout(()=>{tapT=0;if(lpFired||selRich())return;opts.onTap(c,e)},300)});
  box.addEventListener("dblclick",e=>{const c=ctOf(e.target);if(!c)return;clearTap();const h=wordAt(e.clientX,e.clientY,c);if(h)openPop(h)});

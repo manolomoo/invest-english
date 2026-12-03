@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 備忘錄｜競相探底（The Race to the Bottom）｜學英文</title><link rel="stylesheet" href="style.css?v=32">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 備忘錄｜競相探底（The Race to the Bottom）｜學英文</title><link rel="stylesheet" href="style.css?v=33">
 <style>
 .mm-card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .mm-card h2{margin:0;font-size:19px;line-height:1.4}
@@ -100,7 +100,12 @@
 .mm-env td small{display:block;color:var(--mu);font-size:12px;margin-top:2px;line-height:1.45}
 .mm-env col.c2{width:50%}.mm-env col.c3{width:33.33%}
 .mm-na{font-size:14px;line-height:1.6;background:var(--tint);border-radius:10px;padding:8px 10px;margin:0 0 8px}
-</style><link rel="stylesheet" href="layout.css?v=32"></head><body><div class="w">
+/* tap-sentence */.mm-en{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mm-bar .ctrl{flex-wrap:nowrap;gap:6px}
+.mm-bar .ctrl .b{flex:1 1 0;min-width:0;padding:7px 6px;min-height:36px;font-size:13px;font-weight:700;line-height:1.2;border-radius:999px;white-space:nowrap}
+.mm-bar .ctrl .b.loop{flex:0 0 36px;width:36px;min-width:36px;padding:0;font-size:16px}
+.mm-bar .ctrl .b.loop.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+</style><link rel="stylesheet" href="layout.css?v=33"></head><body><div class="w">
 <header class="wk">
 <div class="wk-top"><div class="navrow"><a class="nav" href="index.html">← 回首頁</a><button type="button" class="mw-open" id="mwo">⭐ 我的單字</button></div>
 <h1 id="ttl"></h1><div class="en" id="ten"></div></div>
@@ -119,8 +124,8 @@
 <section id="sec-t" class="panel" hidden>
 <div class="mm-card mm-bar">
 <div class="r"><span class="mu" style="font-size:14px">速度</span><div class="seg" id="mmrate"><button type="button" data-r="0.75">0.75</button><button type="button" data-r="1" class="on">1</button><button type="button" data-r="1.25">1.25</button></div></div>
-<div class="r"><label><input type="checkbox" id="mmauto">自動接下一段</label><label><input type="checkbox" id="mmloop">🔁 單段循環</label><button type="button" class="b" id="mmzt">隱藏中譯</button></div>
-<div class="mu" style="font-size:13px;line-height:1.5">長按或點兩下單字，或反白片語，可加入我的單字。黃色底線的字單擊仍可看本課小卡。圖表點一下可放大。</div>
+<div class="r ctrl"><button type="button" class="b p" id="mmall">▶ 全文連播</button><button type="button" class="b" id="mmstop">⏹ 停止</button><button type="button" class="b" id="mmzt">隱藏中文</button><button type="button" class="b loop" id="mmloop" title="單段循環" aria-label="單段循環">🔁</button></div>
+<div class="mu" style="font-size:13px;line-height:1.5">點英文句子就播放這段朗讀，再點一次從頭重聽。點黃底單字聽單字；長按、雙擊或反白可加入我的單字。單字小卡改點下方的單字按鈕。右上角 🔁 可單段循環，暫停用畫面下方小播放列。圖表點一下可放大。</div>
 </div>
 <div id="mmtexts" class="showzh" style="display:flex;flex-direction:column;gap:12px"></div>
 </section>
@@ -143,12 +148,12 @@
 <p class="mu mm-foot">英文原文出自 Oaktree Capital, Howard Marks memo “The Race to the Bottom”（2007 年 2 月 14 日），僅供個人學習；中文為學習用途自行撰寫。這一篇沒有 Oaktree 官方逐段朗讀。市場數據與圖表為本站整理，出處見「當時的市場」卡，僅供對照原文，不是投資建議。</p>
 </div>
 <div class="mm-mini" id="mmmini" hidden><span id="mmmt"></span><button type="button" id="mmmp">⏸ 暫停</button><button type="button" id="mmms">■ 停止</button></div>
-<script>window.PAGEVER="32"</script><script src="version.js?v=32"></script>
-<script src="dict/icons.js?v=32"></script><script src="mywords.js?v=32"></script><script src="practice.js?v=32"></script>
-<script src="speech.js?v=32"></script>
-<script src="race-to-the-bottom-vocab-audio.js?v=32"></script>
-<script src="race-to-the-bottom-data.js?v=32"></script>
-<script src="race-to-the-bottom-segs.js?v=32"></script>
+<script>window.PAGEVER="33"</script><script src="version.js?v=33"></script>
+<script src="dict/icons.js?v=33"></script><script src="mywords.js?v=33"></script><script src="practice.js?v=33"></script>
+<script src="speech.js?v=33"></script>
+<script src="race-to-the-bottom-vocab-audio.js?v=33"></script>
+<script src="race-to-the-bottom-data.js?v=33"></script>
+<script src="race-to-the-bottom-segs.js?v=33"></script>
 <script>
 (function(){
 "use strict";
@@ -165,7 +170,7 @@ function findV(t){t=t.toLowerCase();for(var k=0;k<alts.length;k++)if(t.indexOf(a
 function hl(s){var out="",last=0,m;RX.lastIndex=0;
  while((m=RX.exec(s))){var st=m.index+m[1].length,en=RX.lastIndex,i=findV(s.slice(st,en));
   out+=esc(s.slice(last,st));
-  out+=i<0?esc(s.slice(st,en)):'<span class="mm-v" data-i="'+i+'">'+esc(s.slice(st,en))+"</span>";last=en}
+  out+=i<0?esc(s.slice(st,en)):'<span class="mm-v" data-i="'+i+'" data-w="'+esc(V[i].w)+'">'+esc(s.slice(st,en))+"</span>";last=en}
  return out+esc(s.slice(last))}
 function rich(t,vocab){var parts=String(t).split("**"),o="";parts.forEach(function(p,k){if(!p)return;var h=vocab?hl(p):esc(p);o+=k%2?"<b>"+h+"</b>":h});return o}
 function boldW(ex,w){var i=ex.toLowerCase().indexOf(w.toLowerCase());if(i<0)return esc(ex);
@@ -173,8 +178,9 @@ function boldW(ex,w){var i=ex.toLowerCase().indexOf(w.toLowerCase());if(i<0)retu
  return esc(ex.slice(0,i))+"<b>"+esc(ex.slice(i,j))+"</b>"+esc(ex.slice(j))}
 
 /* ---------- 音檔 ---------- */
-var au=new Audio();au.preload="none";
-var cur=null,rate=1,auto=false,loop=false,loopT=null,LOOPK="invLoop1race";function clearLoopT(){if(loopT){clearTimeout(loopT);loopT=null}}function syncToggles(){var a=$("mmauto"),l=$("mmloop");if(a)a.checked=!!auto;if(l)l.checked=!!loop}function setAuto(on){auto=!!on;if(auto){loop=false;clearLoopT()}try{localStorage.setItem(LOOPK,loop?"1":"0")}catch(e){}syncToggles()}function setLoop(on){loop=!!on;if(loop)auto=false;if(!loop)clearLoopT();try{localStorage.setItem(LOOPK,loop?"1":"0")}catch(e){}syncToggles()}try{if(localStorage.getItem(LOOPK)==="1"){loop=true;auto=false}}catch(e){}
+var au=new Audio();au.preload="none";au.setAttribute("playsinline","");au.setAttribute("webkit-playsinline","");au.playsInline=true;au.style.cssText="position:absolute;width:0;height:0;opacity:0;pointer-events:none";
+(document.body||document.documentElement).appendChild(au);
+var cur=null,rate=1,chain=false,loop=false,loopT=null,LOOPK="invLoop1race";function clearLoopT(){if(loopT){clearTimeout(loopT);loopT=null}}function syncToggles(){var l=$("mmloop");if(l)l.classList.toggle("on",!!loop)}function setLoop(on){loop=!!on;if(loop)chain=false;if(!loop)clearLoopT();try{localStorage.setItem(LOOPK,loop?"1":"0")}catch(e){}syncToggles()}try{if(localStorage.getItem(LOOPK)==="1"){loop=true}}catch(e){}
 function fmt(d){if(!d||d<=0)return"";d=Math.round(d);return Math.floor(d/60)+":"+String(d%60).padStart(2,"0")}
 function segOf(b){for(var i=0;i<SEGS.length;i++)if(SEGS[i].blocks.indexOf(b)>=0)return i;return -1}
 function toast(m){var t=document.getElementById("mwtoast");if(!t){t=document.createElement("div");t.id="mwtoast";t.className="mw-toast";document.body.appendChild(t)}t.textContent=m;t.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(function(){t.style.display="none"},1800)}
@@ -184,21 +190,29 @@ function sync(){
   var b=el.querySelector(".pl");if(b)b.textContent=on&&playing?"⏸ 暫停本段":(on&&!au.ended&&au.currentTime>0?"▶ 繼續播放":"▶ 播放本段（Oaktree 官方朗讀）")});
  var mini=$("mmmini");mini.hidden=cur===null;
  if(cur!==null){$("mmmt").textContent="第 "+(cur+1)+" / "+SEGS.length+" 段";$("mmmp").textContent=playing?"⏸ 暫停":"▶ 播放"}}
-function playSeg(k,scroll){
- var s=SEGS[k];if(!s)return;
- if(cur===k){if(au.paused||au.ended){if(au.ended)au.currentTime=0;au.play().catch(function(){})}else{clearLoopT();au.pause()}sync();return}
+function playSegFrom(k,scroll){
+ var s=SEGS[k];if(!s||!s.file)return;
  if(window.TTS)TTS.cancel();clearLoopT();au.pause();cur=k;au.src=s.file;au.playbackRate=rate;au.defaultPlaybackRate=rate;
  var p=au.play();if(p&&p.catch)p.catch(function(){});
  sync();if(scroll){var el=$("seg-"+s.id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}}
-function stopAll(){clearLoopT();au.pause();try{au.removeAttribute("src");au.load()}catch(e){}cur=null;sync()}
+function playSeg(k,scroll){
+ var s=SEGS[k];if(!s||!s.file)return;
+ if(cur===k){if(au.paused||au.ended){if(au.ended)try{au.currentTime=0}catch(e){}au.play().catch(function(){})}else{clearLoopT();au.pause()}sync();return}
+ playSegFrom(k,scroll)}
+function replaySeg(k){chain=false;var s=SEGS[k];if(!s||!s.file)return;if(cur===k){try{au.currentTime=0}catch(e){}au.playbackRate=rate;au.defaultPlaybackRate=rate;au.play().catch(function(){});sync();return}playSegFrom(k,false)}
+function playAll(){var start=0;while(start<SEGS.length&&!(SEGS[start]&&SEGS[start].file))start++;if(start>=SEGS.length){toast("這篇沒有分段音檔");return}chain=true;if(loop)setLoop(false);playSegFrom(start,true)}
+function unlockAu(){if(window.TTS&&TTS.unlock)TTS.unlock();if(cur!==null&&!au.paused)return;try{var empty=!au.src;if(empty)au.src="data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=";var p=au.play();if(p&&p.then)p.then(function(){if(cur===null){try{au.pause();if(empty){au.removeAttribute("src");au.load()}}catch(e){}}}).catch(function(){})}catch(e){}}
+function stopAll(){chain=false;clearLoopT();au.pause();try{au.removeAttribute("src");au.load()}catch(e){}cur=null;sync()}
 au.addEventListener("play",sync);au.addEventListener("pause",sync);
 au.addEventListener("error",function(){if(cur===null)return;toast("這段音檔還沒準備好");cur=null;sync()});
-au.addEventListener("ended",function(){var k=cur;sync();clearLoopT();if(loop&&k!==null){try{au.currentTime=0}catch(e){}loopT=setTimeout(function(){loopT=null;if(!loop||cur!==k)return;au.playbackRate=rate;au.defaultPlaybackRate=rate;var p=au.play();if(p&&p.catch)p.catch(function(){});},500)}else if(auto&&k!==null&&k+1<SEGS.length){cur=null;playSeg(k+1,true)}else if(k!==null){cur=null;sync()}});
+au.addEventListener("ended",function(){var k=cur;sync();clearLoopT();if(loop&&k!==null){try{au.currentTime=0}catch(e){}loopT=setTimeout(function(){loopT=null;if(!loop||cur!==k)return;au.playbackRate=rate;au.defaultPlaybackRate=rate;var p=au.play();if(p&&p.catch)p.catch(function(){});},500)}else if(chain&&k!==null){var n=k+1;while(n<SEGS.length&&!(SEGS[n]&&SEGS[n].file))n++;if(n<SEGS.length){cur=null;playSegFrom(n,true)}else{chain=false;cur=null;sync()}}else if(k!==null){chain=false;cur=null;sync()}});
 $("mmmp").onclick=function(){if(cur!==null)playSeg(cur)};$("mmms").onclick=stopAll;
 $("mmrate").onclick=function(e){var b=e.target.closest("button[data-r]");if(!b)return;rate=+b.dataset.r;au.playbackRate=rate;au.defaultPlaybackRate=rate;
  this.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)})};
-$("mmauto").onchange=function(){setAuto(this.checked)};$("mmloop").onchange=function(){setLoop(this.checked)};syncToggles();
-$("mmzt").onclick=function(){var t=$("mmtexts"),on=t.classList.toggle("showzh");this.textContent=on?"隱藏中譯":"顯示中譯"};
+$("mmall").onclick=function(){playAll()};$("mmstop").onclick=function(){stopAll()};
+$("mmloop").onclick=function(){setLoop(!loop)};syncToggles();
+$("mmzt").onclick=function(){var t=$("mmtexts"),on=t.classList.toggle("showzh");this.textContent=on?"隱藏中文":"顯示中文"};
+$("mmtexts").addEventListener("pointerdown",function(){unlockAu()},{passive:true});
 
 /* ---------- 圖表 ---------- */
 function srcLine(f){return'<div class="bb-src">資料來源：'+esc((f.src||[]).join("；"))+"</div>"}
@@ -244,15 +258,14 @@ function renderTexts(){
  var SS=studySegs();
  var notice=(!SEGS.length && M.no_audio_note)?'<div class="mm-na">'+M.no_audio_note+"</div>":"";
  $("mmtexts").innerHTML=notice+SS.map(function(s,k){
-  var btn=s.file?'<button type="button" class="b p pl">▶ 播放本段（Oaktree 官方朗讀）</button><span class="t">第 '+(k+1)+" / "+SS.length+" 段"+(fmt(s.dur)?"・"+fmt(s.dur):"")+"</span>":'<span class="t">第 '+(k+1)+" / "+SS.length+" 節</span>";
+  var btn='<span class="t">第 '+(k+1)+" / "+SS.length+(s.file?" 段":" 節")+(fmt(s.dur)?"・"+fmt(s.dur):"")+"</span>";
   return'<div class="mm-seg" id="seg-'+s.id+'" data-k="'+k+'"><div class="mm-sh">'+btn+"</div>"+s.blocks.map(blockHTML).join("")+"</div>"}).join("")}
-$("mmtexts").addEventListener("click",function(e){var c=e.target.closest(".mm-chip");if(c){openPop(+c.dataset.vi);return}
- var p=e.target.closest(".pl");if(p){playSeg(+p.closest(".mm-seg").dataset.k)}});
+$("mmtexts").addEventListener("click",function(e){var c=e.target.closest(".mm-chip");if(c){openPop(+c.dataset.vi);return}});
 
 /* ---------- 我的單字：長按／雙擊／拖選（mywords.js bindRich）---------- */
 window.WEEK={id:"race-to-the-bottom",n:0,cards:V.map(function(v){return{w:v.w,zh:v.zh}})};
 if(window.MW){MW.dict();window.addEventListener("mw-open",function(){closePop()});
- MW.bindRich($("mmtexts"),{sel:".mm-en,.mm-nm td",onTap:function(c,ev){var v=ev.target.closest&&ev.target.closest(".mm-v");if(v)openPop(+v.dataset.i)}})}
+ MW.bindRich($("mmtexts"),{sel:".mm-en,.mm-nm td",onTap:function(c){var seg=c.closest&&c.closest(".mm-seg");if(seg&&seg.dataset.k!=null)replaySeg(+seg.dataset.k)}})}
 
 /* ---------- 單字小卡 ---------- */
 var pop=null;

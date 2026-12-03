@@ -4,6 +4,12 @@ const C=W.cards,R=[0.7,0.85,1.0];
 let i=0,rate=0.85,run=0,playing=false;
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 const plain=s=>s.replace(/\s+/g," ").trim();
+const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+function hlEn(s,words){const terms=[...new Set((words||[]).map(w=>String(w||"").trim()).filter(w=>w.length>1))].sort((a,b)=>b.length-a.length);
+ if(!terms.length)return esc(s);
+ let rx;try{rx=new RegExp("(^|[^A-Za-z])("+terms.map(reEsc).join("|")+")(?:'s|s|es|ed|ing)?(?![A-Za-z])","gi")}catch(e){return esc(s)}
+ let out="",last=0,m;while((m=rx.exec(s))){const st=m.index+m[1].length,en=rx.lastIndex;const lemma=terms.find(w=>w.toLowerCase()===m[2].toLowerCase())||m[2];out+=esc(s.slice(last,st))+'<mark class="kw" data-w="'+esc(lemma)+'">'+esc(s.slice(st,en))+"</mark>";last=en}
+ return out+esc(s.slice(last))}
 const key=c=>c.say||c.w;
 const startIdx=()=>0;
 /* 全域函式（不是 const）：rw.js 會包裝 window.play1 / quiz / render 來發 XP。tag 只給 rw.js 看：c:i 單字卡、e:i 回音法、s:j 課文句、g:k 文法 */
@@ -42,15 +48,15 @@ async function play(){if(window.TTS&&TTS.unlock)TTS.unlock();TTS.cancel();const 
 /* ===== 課文 ===== */
 const SENT=[];
 const zhOf=(t,pi,si)=>{const z=t.zh&&t.zh[pi]&&t.zh[pi][si];return z?`<div class="zhs">${esc(z)}</div>`:""};
-function textsHTML(){return W.texts.map(t=>{const ids=[];const meta=t.meta||[];
+function textsHTML(){const words=(W.cards||[]).map(c=>c.w);
+ return W.texts.map(t=>{const ids=[];const meta=t.meta||[];
  const body=t.paras.map((p,pi)=>{const m=meta[pi]||{};
-  const inner=p.map((s,si)=>{const j=SENT.length;SENT.push(plain(s));ids.push(j);return `<div class="sn" id="s${j}" data-j="${j}">${esc(s)}${zhOf(t,pi,si)}</div>`}).join("");
+  const inner=p.map((s,si)=>{const j=SENT.length;SENT.push(plain(s));ids.push(j);return `<div class="sn" id="s${j}" data-j="${j}">${hlEn(s,words)}${zhOf(t,pi,si)}</div>`}).join("");
   return `<div class="pa${m.k?" "+m.k:""}">${inner}${m.cite?`<div class="cite">${esc(m.cite)}</div>`:""}</div>${m.src?`<div class="src">${esc(m.src)}</div>`:""}`}).join("");
  t.ids=ids;
- return `<div class="box tx" id="tx-${t.id}">${t.title?`<b style="font-size:18px">${esc(t.title)}</b>`:""}
-  <div class="row"><button class="b p" data-a="all">▶ 全文連播</button><button class="b" data-a="echo">回音法逐句</button></div>
-  <div class="row"><button class="b" data-a="stop">⏹ 停止</button><button class="b" data-a="zh">顯示中文</button></div><div class="cue"></div>
-  <div class="story">${body}</div><div class="tip">點任一句可單獨聽。長按或雙擊單字、拖選片語，可加入「我的單字」。</div></div>`}).join("")}
+ return `<div class="box tx showzh" id="tx-${t.id}">${t.title?`<b style="font-size:18px">${esc(t.title)}</b>`:""}
+  <div class="row ctrl"><button class="b p" data-a="all">▶ 全文連播</button><button class="b" data-a="stop">⏹ 停止</button><button class="b" data-a="zh">隱藏中文</button></div><div class="cue"></div>
+  <div class="story">${body}</div><div class="tip">點句子聽整句，再點一次重聽；點黃底單字聽單字。長按、雙擊或反白片語，可加入「我的單字」。</div></div>`}).join("")}
 function bindTexts(){W.texts.forEach(t=>{const box=$("tx-"+t.id),cue=box.querySelector(".cue");
  const playSn=e=>{if(window.TTS&&TTS.unlock)TTS.unlock();stop();e.classList.add("hl");play1(SENT[+e.dataset.j],"s:"+e.dataset.j).then(()=>e.classList.remove("hl"))};
  /* 單擊播放整句；長按／雙擊／拖選 → 我的單字彈窗（mywords.js）。沒載入時退回單純點擊播放。 */
@@ -59,10 +65,7 @@ function bindTexts(){W.texts.forEach(t=>{const box=$("tx-"+t.id),cue=box.querySe
  box.querySelector('[data-a="stop"]').onclick=stop;
  const zb=box.querySelector('[data-a="zh"]');zb.onclick=()=>{const on=box.classList.toggle("showzh");zb.textContent=on?"隱藏中文":"顯示中文"};
  box.querySelector('[data-a="all"]').onclick=async()=>{stop();const r=run,s0=TTS.sess();const ok=()=>run===r&&TTS.sess()===s0;
-  for(let n=0;n<t.ids.length&&ok();n++){const j=t.ids[n];const e=$("s"+j);e.classList.add("hl");cueEl(cue,"listen","【"+(n+1)+"/"+t.ids.length+"】");const d=await play1(SENT[j],"s:"+j);e.classList.remove("hl");if(d==null||!ok())return;if(!await wait(.35))return}if(ok())cue.textContent=""};
- box.querySelector('[data-a="echo"]').onclick=async()=>{stop();const r=run,s0=TTS.sess();const ok=()=>run===r&&TTS.sess()===s0;
-  for(let n=0;n<t.ids.length&&ok();n++){const j=t.ids[n],e=$("s"+j),lb="【"+(n+1)+"/"+t.ids.length+"】";e.classList.add("hl");cueEl(cue,"listen",lb);const d=await play1(SENT[j],"s:"+j);if(d==null||!ok()){e.classList.remove("hl");return}
-   cueEl(cue,"echo",lb);if(!await wait(echoGap(d))||!ok()){e.classList.remove("hl");return}cueEl(cue,"shadow",lb);if(!await wait(shadowGap(d))||!ok()){e.classList.remove("hl");return}e.classList.remove("hl")}if(ok())cue.textContent="完成 ✔"}})}
+  for(let n=0;n<t.ids.length&&ok();n++){const j=t.ids[n];const e=$("s"+j);e.classList.add("hl");cueEl(cue,"listen","【"+(n+1)+"/"+t.ids.length+"】");const d=await play1(SENT[j],"s:"+j);e.classList.remove("hl");if(d==null||!ok())return;if(!await wait(.35))return}if(ok())cue.textContent=""}})}
 /* ===== 文法 ===== */
 function grammarHTML(){const G=W.grammar||[];if(!G.length)return `<div class="box mu">這一課沒有特別需要講的文法。</div>`;
  return G.map((g,k)=>`<div class="box gm"><h3>${k+1}. ${esc(g.title)}</h3><div class="gq" data-q="${k}">${esc(g.quote)} 🔊</div><div class="gn">${g.note.split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}</div></div>`).join("")}

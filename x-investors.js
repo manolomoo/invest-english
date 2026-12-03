@@ -15,40 +15,47 @@ function play(t){try{stopAll();TTS.unlock();TTS.play(t,rate)}catch(e){}}
 function toast(m){var t=el("div","mv-toast",m);document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
 function fmt(iso){try{return new Intl.DateTimeFormat("zh-TW",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(iso))+"（台北時間）"}catch(e){return iso}}
 function addMW(v,aid){try{if(!window.MW)return;MW.add({w:v.w,zh:v.zh,s:v.ex,l:aid||"x-investors",n:0,t:Date.now()});toast("已加入「"+v.w+"」到我的單字")}catch(e){}}
-function stopAll(){token++;try{TTS.cancel()}catch(e){}document.querySelectorAll(".mv-s.on").forEach(function(x){x.classList.remove("on")});document.querySelectorAll(".mv-act.p").forEach(function(x){x.textContent="🔊";x.classList.remove("on");x.setAttribute("aria-label","播放")});document.querySelectorAll(".mv-all").forEach(function(x){x.textContent="▶ 全文播放";x.classList.remove("on")})}
+function stopAll(){token++;try{TTS.cancel()}catch(e){}document.querySelectorAll(".mv-s.on").forEach(function(x){x.classList.remove("on")});document.querySelectorAll(".mv-all").forEach(function(x){x.classList.remove("on")})}
 function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function escText(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function reEsc(s){return String(s).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}
+function hlWords(s,vocab){var terms=[],seen={};(vocab||[]).forEach(function(v){var w=String(v&&v.w||"").trim();if(w.length>1&&!seen[w.toLowerCase()]){seen[w.toLowerCase()]=1;terms.push(w)}});terms.sort(function(a,b){return b.length-a.length});
+  if(!terms.length)return escText(s);
+  var rx;try{rx=new RegExp("(^|[^A-Za-z])("+terms.map(reEsc).join("|")+")(?:'s|s|es|ed|ing)?(?![A-Za-z])","gi")}catch(e){return escText(s)}
+  var out="",last=0,m;while((m=rx.exec(s))){var st=m.index+m[1].length,en=rx.lastIndex,lemma=m[2];for(var ti=0;ti<terms.length;ti++)if(terms[ti].toLowerCase()===m[2].toLowerCase()){lemma=terms[ti];break}out+=escText(s.slice(last,st))+'<mark class="kw" data-w="'+escText(lemma)+'">'+escText(s.slice(st,en))+"</mark>";last=en}
+  return out+escText(s.slice(last))}
+function zhOn(){return !($("mvlist")&&$("mvlist").classList.contains("mv-hide"))}
+function setZh(on){if($("mvlist"))$("mvlist").classList.toggle("mv-hide",!on);document.querySelectorAll("[data-a=zh]").forEach(function(b){b.textContent=on?"隱藏中文":"顯示中文"})}
 function paramWho(){try{var q=new URLSearchParams(location.search).get("who");if(q)return q}catch(e){}return window.XI_DEFAULT_WHO||"all"}
 
 function actBtn(icon,label){var b=el("button","mv-act",icon);b.type="button";b.setAttribute("aria-label",label);return b}
 
-function sentences(p){var d=el("div","mv-pn");var rows=[],pbs=[];
-  function mark(i){rows.forEach(function(r,k){r.classList.toggle("on",k===i)});pbs.forEach(function(b,k){var on=k===i;b.textContent=on?"⏹":"🔊";b.classList.toggle("on",on);b.setAttribute("aria-label",on?"停止":"播放")})}
+function sentences(p){var d=el("div","mv-pn");var rows=[];
+  function mark(i){rows.forEach(function(r,k){r.classList.toggle("on",k===i)})}
   function playOne(i,my){
     mark(i);rows[i].scrollIntoView({block:"nearest",behavior:"smooth"});
-    return TTS.play(p.sentences[i].en,rate).then(function(dur){
-      if(dur===null||my!==token)return false;
-      if($("mvloop")&&$("mvloop").checked)return sleep(450).then(function(){return my===token?playOne(i,my):false});
-      return true})}
-  function one(i,restart){var cur=rows[i].classList.contains("on");stopAll();if(cur&&!restart)return;var my=token;try{TTS.unlock()}catch(e){}playOne(i,my).then(function(ok){if(ok&&my===token)mark(-1)})}
-  var allrow=el("div","mv-allrow");
-  var all=el("button","mv-all","▶ 全文播放");all.type="button";all.setAttribute("aria-label","全文連續播放");
-  all.onclick=function(){if(all.classList.contains("on")){stopAll();return}
-    stopAll();var my=token;all.textContent="⏹ 停止";all.classList.add("on");try{TTS.unlock()}catch(e){}
+    return TTS.play(p.sentences[i].en,rate).then(function(dur){return !(dur===null||my!==token)})}
+  function one(i){stopAll();var my=token;try{TTS.unlock()}catch(e){}playOne(i,my).then(function(ok){if(ok&&my===token)mark(-1)})}
+  var ctrl=el("div","row ctrl");
+  var all=el("button","b p mv-all","▶ 全文連播");all.type="button";all.setAttribute("aria-label","全文連續播放");
+  var st=el("button","b","⏹ 停止");st.type="button";st.onclick=function(){stopAll()};
+  var zb=el("button","b");zb.type="button";zb.setAttribute("data-a","zh");zb.textContent=zhOn()?"隱藏中文":"顯示中文";
+  zb.onclick=function(){setZh(!zhOn())};
+  all.onclick=function(){stopAll();var my=token;all.classList.add("on");try{TTS.unlock()}catch(e){}
     (function next(i){if(i>=p.sentences.length||my!==token){if(my===token)stopAll();return}
-      playOne(i,my).then(function(ok){if(!ok||my!==token)return;sleep(700).then(function(){next(i+1)})})})(0)};
-  allrow.appendChild(all);d.appendChild(allrow);
+      playOne(i,my).then(function(ok){if(!ok||my!==token)return;sleep(350).then(function(){next(i+1)})})})(0)};
+  ctrl.appendChild(all);ctrl.appendChild(st);ctrl.appendChild(zb);d.appendChild(ctrl);
   p.sentences.forEach(function(s,i){
     if(s.heading)d.appendChild(el("div","mv-part",s.heading));
-    var r=el("div","mv-s");
-    var en=el("p","mv-en",(i+1)+". "+s.en);en.onclick=function(){one(i,true)};
+    var r=el("div","mv-s");r.setAttribute("data-i",i);
+    var en=el("p","mv-en");en.innerHTML=hlWords(s.en,p.vocab);
     var zh=el("p","mv-zh",s.zh);
-    var acts=el("div","mv-acts");
-    var pb=actBtn("🔊","播放");pb.classList.add("p");pb.onclick=function(e){e.stopPropagation();one(i,false)};
-    var rb=actBtn("🔁","再聽");rb.onclick=function(e){e.stopPropagation();one(i,true)};
-    acts.appendChild(pb);acts.appendChild(rb);
-    r.appendChild(en);r.appendChild(zh);r.appendChild(acts);
-    rows.push(r);pbs.push(pb);d.appendChild(r)});
-  d.appendChild(el("div","mv-foot","每句右上角：🔊 播放、🔁 再聽。開啟上方「單段循環」可重複聽同一句；點英文句子也能重聽。"));return d}
+    r.appendChild(en);r.appendChild(zh);
+    rows.push(r);d.appendChild(r)});
+  var playSn=function(c){var r=c.closest(".mv-s");if(!r)return;one(+r.getAttribute("data-i"))};
+  if(window.MW&&MW.bindRich)MW.bindRich(d,{sel:".mv-en",onTap:playSn});
+  else d.querySelectorAll(".mv-en").forEach(function(e){e.onclick=function(){playSn(e)}});
+  d.appendChild(el("div","mv-foot","點句子聽整句，再點一次重聽；點黃底單字聽單字。長按、雙擊或反白片語，可加入「我的單字」。"));return d}
 
 function context(p){var d=el("div","mv-pn");
   var m=p.market||{};
@@ -80,14 +87,10 @@ function cards(p){var d=el("div","mv-pn");var pg=el("div","mv-pg");var fc=el("di
 
 function grammar(p){var d=el("div","mv-pn");
   p.grammar.forEach(function(g){var c=el("div","mv-g");c.appendChild(el("h3",null,g.title));c.appendChild(el("div","mv-bx gq",g.quote));c.appendChild(el("p",null,g.note));
-    var exs=g.examples||[];if(exs.length){c.appendChild(el("div","mv-gex-l","教學例句（自行撰寫，不是原文）"));
-      exs.forEach(function(ex){var row=el("div","mv-gex");var h=el("div","mv-acts");h.style.float="right";h.style.gridColumn="auto";h.style.gridRow="auto";h.style.flexDirection="row";
-        /* grammar examples keep a single compact play icon */
-        var pb=actBtn("🔊","播放例句");pb.onclick=function(){play(ex.en)};h.appendChild(pb);
-        var wrap=el("div");wrap.style.minWidth="0";wrap.style.overflow="hidden";
-        var en=el("p","mv-gex-en",ex.en);en.onclick=function(){play(ex.en)};wrap.appendChild(en);wrap.appendChild(el("p","mv-gex-zh",ex.zh));
-        row.style.display="grid";row.style.gridTemplateColumns="minmax(0,1fr) auto";row.style.columnGap="8px";row.style.alignItems="start";
-        row.appendChild(wrap);row.appendChild(h);c.appendChild(row)})}
+    var exs=g.examples||[];if(exs.length){c.appendChild(el("div","mv-gex-l","教學例句（自行撰寫，不是原文；點句子可聽）"));
+      exs.forEach(function(ex){var row=el("div","mv-gex");
+        var en=el("p","mv-gex-en",ex.en);en.onclick=function(){play(ex.en)};row.appendChild(en);row.appendChild(el("p","mv-gex-zh",ex.zh));
+        c.appendChild(row)})}
     d.appendChild(c)});return d}
 
 function authorOf(p){return p._author||{}}
@@ -133,7 +136,6 @@ function paintFilters(){
 }
 
 function wireChrome(){
-  var zh=$("mvzh");if(zh)zh.onchange=function(){$("mvlist").classList.toggle("mv-hide",!this.checked)};
   var rt=$("mvrate");if(rt)rt.onclick=function(e){var b=e.target.closest("button");if(!b)return;rate=+b.dataset.r;this.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)})};
 }
 
