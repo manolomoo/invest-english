@@ -113,7 +113,7 @@ function markPassage(text,p){
     if(r[0]<last)return;
     out+=escText(raw.slice(last,r[0]));
     var slice=escText(raw.slice(r[0],r[1]));
-    if(r[2].k==="v")out+='<mark class="kw" data-w="'+escText(r[2].lemma)+'" data-n="'+r[2].n+'"><sup>'+r[2].n+'</sup>'+slice+"</mark>";
+    if(r[2].k==="v")out+='<mark class="kw" data-w="'+escText(r[2].lemma)+'" data-n="'+r[2].n+'">'+slice+"</mark>";
     else out+='<span class="gm" data-g="'+r[2].n+'" title="'+escText((r[2].g&&r[2].g.title)||"文法")+'">'+slice+"</span>";
     last=r[1];
   });
@@ -138,13 +138,18 @@ var popEl=null;
 function closePop(){if(popEl){popEl.remove();popEl=null}}
 function showPop(v,anchor){
   closePop();
+  try{if(window.MW&&MW.closeDrawer)MW.closeDrawer()}catch(e){}
   var box=el("div","xi-wpop");
+  box.setAttribute("role","dialog");
+  box.setAttribute("aria-label",(v.w||"單字")+" 意思");
   var ic=window.VICON&&VICON.get(v.w);
   var h=el("div","xi-wpop-h");
   if(ic){var s=el("span","vic",ic);s.setAttribute("aria-hidden","true");h.appendChild(s)}
   var wt=el("div","xi-wpop-w",v.w);if(v.pos)wt.appendChild(el("span","pos"," "+v.pos));h.appendChild(wt);
-  var sp=el("button","mv-ic","🔊");sp.type="button";sp.setAttribute("aria-label","播放 "+v.w);sp.onclick=function(e){e.stopPropagation();try{TTS.unlock();TTS.play(v.w,rate)}catch(x){}};
-  h.appendChild(sp);
+  var acts=el("div","xi-wpop-acts");
+  var sp=el("button","mv-ic","🔊");sp.type="button";sp.setAttribute("aria-label","播放 "+v.w);sp.onclick=function(e){e.preventDefault();e.stopPropagation();try{TTS.unlock();TTS.play(v.w,rate)}catch(x){}};
+  var xb=el("button","mv-ic xi-wpop-x","✕");xb.type="button";xb.setAttribute("aria-label","關閉");xb.onclick=function(e){e.preventDefault();e.stopPropagation();closePop()};
+  acts.appendChild(sp);acts.appendChild(xb);h.appendChild(acts);
   box.appendChild(h);
   if(v.zh)box.appendChild(el("div","xi-wpop-zh",v.zh));
   if(v.note)box.appendChild(el("div","xi-wpop-n",v.note));
@@ -155,7 +160,15 @@ function showPop(v,anchor){
   box.style.top=top+"px";box.style.left=left+"px";
   try{TTS.unlock();TTS.play(v.w,rate)}catch(e){}
 }
-document.addEventListener("click",function(e){if(popEl&&!popEl.contains(e.target)&&!(e.target.closest&&e.target.closest(".kw,.vw")))closePop()});
+function popOutside(e){
+  if(!popEl)return;
+  if(popEl.contains(e.target))return;
+  if(e.target.closest&&e.target.closest(".kw,.vw"))return;
+  closePop();
+}
+document.addEventListener("click",popOutside);
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closePop()});
+window.addEventListener("mw-open",closePop);
 
 function findVocab(p,w){
   w=fold(String(w||"")).toLowerCase();
@@ -287,7 +300,7 @@ function cardOf(p){
     var pa=c&&c.closest?c.closest(".pa[data-play]"):null;
     if(!pa||!story.contains(pa))return;
     var kw=ev&&ev.target&&ev.target.closest&&ev.target.closest(".kw");
-    if(kw&&pa.contains(kw)){var v=findVocab(p,kw.getAttribute("data-w")||kw.textContent);if(v)showPop(v,kw);return}
+    if(kw&&pa.contains(kw)){var v=findVocab(p,kw.getAttribute("data-w")||kw.textContent.replace(/^\d+(?=[A-Za-z])/,""));if(v)showPop(v,kw);return}
     playParaEl(pa);
   }
   if(window.MW&&MW.bindRich)MW.bindRich(story,{sel:".pa[data-play]",onTap:onTapPass});
@@ -296,7 +309,7 @@ function cardOf(p){
   story.addEventListener("click",function(e){
     var kw=e.target.closest&&e.target.closest(".kw");
     if(!kw||!story.contains(kw))return;
-    var v=findVocab(p,kw.getAttribute("data-w")||kw.textContent);
+    var v=findVocab(p,kw.getAttribute("data-w")||kw.textContent.replace(/^\d+(?=[A-Za-z])/,""))
     if(v)setTimeout(function(){showPop(v,kw)},320);
   });
   return card;

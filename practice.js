@@ -46,6 +46,8 @@ function loadJs(src){var e=document.createElement("script");e.src=src+"?v="+(win
 function ensureAudio(){if(AUD)return;AUD=1;/* 預錄 AndrewNeural：Marks 池、Minervini、交易者推文；載入後 speech.js 會優先播 mp3，找不到才用瀏覽器語音 */
   ["daily-audio.js","minervini-audio.js","ackman-audio.js","x-reads-audio.js"].forEach(loadJs)}
 function nm(s){return String(s).replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/^\s*\d+\.\s*/,"").replace(/\s+/g," ").trim().toLowerCase()}
+function stripSupNum(s){return String(s==null?"":s).replace(/(^|[^A-Za-z0-9])\d{1,2}(?=[A-Za-z]{3,})/g,"$1")}
+function nodePlain(el){if(!el)return"";var c=el.cloneNode(true),ns=c.querySelectorAll("sup,.kw-n"),i;for(i=0;i<ns.length;i++)ns[i].remove();return stripSupNum((c.textContent||"").replace(/\s+/g," ").trim())}
 function srcQ(it){return nm(it.k==="w"?(it.s||it.en):it.en).slice(0,90)}
 function srcHref(it){if(!it.p||it.p==="index.html")return null;var q=srcQ(it);if(!q)return null;var h=it.p+(it.p.indexOf("?")>=0?"&":"?")+"hl="+encodeURIComponent(q);if(it.pid)h+="#p"+it.pid;return h}
 function srcRow(it,txt){var r=el("div","pr-src"),t=el("span",null,"📍 來源："+(it.pl||it.p||"未知"));r.appendChild(t);var a=srcLink(it,function(){var o=document.querySelector(".pr-ov");if(o){o.remove();document.body.style.overflow=""}},txt||"先讀課文");if(a){a.className="pr-b";r.appendChild(a)}return r}
@@ -158,7 +160,7 @@ function passages(p){var out=[],map={};
 function boldIn(en,ws){var h=esc(en);ws.forEach(function(w){var t=esc(w.en).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");try{h=h.replace(new RegExp("("+t+")","i"),"<b>$1</b>")}catch(e){}});return h}
 function pline(en,zh,main,ws){var r=el("div","pr-pl"+(main?" main":""));r.setAttribute("role","button");r.tabIndex=0;
   var t=el("div","pr-pt");t.innerHTML='<div class="e">'+(main?boldIn(en,ws||[]):esc(en))+'</div><div class="z">'+esc(zh)+'</div>';r.appendChild(t);
-  r.onclick=function(ev){var kw=ev.target.closest&&ev.target.closest("b,.kw");var txt=(kw&&r.contains(kw)&&kw.textContent.trim())||en;
+  r.onclick=function(ev){var kw=ev.target.closest&&ev.target.closest("b,.kw");var txt=(kw&&r.contains(kw)&&stripSupNum((kw.getAttribute("data-w")||kw.textContent||"").trim()))||en;
     document.querySelectorAll(".pr-pl.hl").forEach(function(x){x.classList.remove("hl")});r.classList.add("hl");speak(txt)};
   return r}
 function passageCard(o){var c=el("div","pr-card");c.appendChild(srcRow(o.it,"看完整課文"));
@@ -238,7 +240,7 @@ function hwView(){overlay("✍️ 今日造句",function(sh){var box=el("div");s
 var UNITSEL=".mv-s,.sn,.mm-seg,.mm-b";
 function findUnit(q){q=nm(q);var us=document.querySelectorAll(UNITSEL+",.mv-pass");for(var i=0;i<us.length;i++){var inf=unitInfo(us[i]);if(inf&&nm(inf.en).indexOf(q)>=0)return us[i]}
   /* 找不到逐句時，改標整則貼文卡 */
-  us=document.querySelectorAll(".mv-pass,.mv-post");for(i=0;i<us.length;i++){var t=nm(us[i].textContent||"");if(t.indexOf(q)>=0)return us[i].closest(".mv-post")||us[i]}return null}
+  us=document.querySelectorAll(".mv-pass,.mv-post,.pa");for(i=0;i<us.length;i++){var t=nm(nodePlain(us[i]));if(t.indexOf(q)>=0)return us[i].closest(".mv-post")||us[i]}return null}
 function openTabs(u){for(var n=0;n<6;n++){var e=u.parentElement,h=null;while(e&&e!==document.body){if(e.hidden){h=e;break}e=e.parentElement}if(!h)return;
   if(h.id&&h.id.indexOf("sec-")===0){var b=document.querySelector('button[data-sec="'+h.id.slice(4)+'"]');if(b)b.click();else h.hidden=false}
   else if(h.classList.contains("mv-pn")){var card=h.closest(".mv-post"),pn=[].slice.call(card.querySelectorAll(":scope > .mv-pn")),i=pn.indexOf(h),tb=card.querySelectorAll(".mv-tabs button");if(tb[i])tb[i].click();else h.hidden=false}
@@ -250,11 +252,12 @@ function hlText(q){var tries=0;(function go(){var u=findUnit(q);if(!u){if(++trie
 var rec={cur:null};
 function recType(){var T=["audio/mp4","audio/webm;codecs=opus","audio/webm"];if(!window.MediaRecorder)return null;for(var i=0;i<T.length;i++){try{if(MediaRecorder.isTypeSupported(T[i]))return T[i]}catch(e){}}return""}
 function unitInfo(u){var en,zh;
-  if(u.classList.contains("mv-pass")){var z=u.parentNode&&u.parentNode.querySelector(".mv-zh");return{en:(u.textContent||"").trim(),zh:z?z.textContent.trim():""}}
-  if(u.classList.contains("mv-s")){en=$(".mv-en",u);zh=$(".mv-zh",u);return en&&zh?{en:en.textContent.replace(/^\s*\d+\.\s*/,""),zh:zh.textContent}:null}
-  if(u.classList.contains("sn")){var z=$(".zhs",u);if(!z)return null;var c=u.cloneNode(true);var zz=c.querySelector(".zhs");zz&&zz.remove();return{en:c.textContent.trim(),zh:z.textContent}}
-  if(u.classList.contains("mm-seg")){var ens=u.querySelectorAll(".mm-en"),zhs=u.querySelectorAll(".mm-zh");return ens.length===1&&zhs.length===1?{en:ens[0].textContent.trim(),zh:zhs[0].textContent.trim()}:null}
-  en=u.querySelector(":scope > .mm-en");zh=u.querySelector(":scope > .mm-zh");return en&&zh?{en:en.textContent.trim(),zh:zh.textContent.trim()}:null}
+  if(u.classList.contains("mv-pass")){var z=u.parentNode&&u.parentNode.querySelector(".mv-zh");return{en:nodePlain(u),zh:z?z.textContent.trim():""}}
+  if(u.classList.contains("pa")){en=$(".et",u);zh=$(".zhs",u);return en?{en:nodePlain(en),zh:zh?zh.textContent.trim():""}:null}
+  if(u.classList.contains("mv-s")){en=$(".mv-en",u);zh=$(".mv-zh",u);return en&&zh?{en:stripSupNum(en.textContent.replace(/^\s*\d+\.\s*/,"")),zh:zh.textContent}:null}
+  if(u.classList.contains("sn")){var z=$(".zhs",u);if(!z)return null;var c=u.cloneNode(true);var zz=c.querySelector(".zhs");zz&&zz.remove();return{en:nodePlain(c),zh:z.textContent}}
+  if(u.classList.contains("mm-seg")){var ens=u.querySelectorAll(".mm-en"),zhs=u.querySelectorAll(".mm-zh");return ens.length===1&&zhs.length===1?{en:nodePlain(ens[0]),zh:zhs[0].textContent.trim()}:null}
+  en=u.querySelector(":scope > .mm-en");zh=u.querySelector(":scope > .mm-zh");return en&&zh?{en:nodePlain(en),zh:zh.textContent.trim()}:null}
 function iconBtn(label,text,extra){var b=el("button",(extra?extra+" ":"")+"mv-act",text);b.type="button";b.setAttribute("aria-label",label);return b}
 function buildBar(u,info){var p=location.pathname.split("/").pop()||"index.html",pl=(document.title||"").split("｜")[0];
   var it={k:"s",id:sId(info.en),en:info.en,zh:info.zh,p:p,pl:pl},bar=el("div","pr-bar");

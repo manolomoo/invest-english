@@ -81,7 +81,6 @@
 .mv-zh{font-size:18px;line-height:1.75;color:var(--mu);margin:0;padding:2px 10px 8px;overflow-wrap:anywhere;white-space:pre-wrap}
 .mv-hide .mv-zh,.mv-hide .mv-gex-zh,.mv-hide .xi-qsum,.mv-hide .zhs,.mv-hide .pa .zhs{display:none}
 .mv-pass .kw{background:#ffe9a8;color:#1b1d24;border-radius:4px;padding:0 3px;font-weight:700;border-bottom:0;cursor:pointer}
-.mv-pass .kw sup{color:#c0392b;font-size:11px;margin-right:2px;font-weight:800}
 .mv-pass .gm{border-bottom:1.5px dotted var(--ac);padding-bottom:0}
 
 /* ===== v37 課文小段（對齊新聞英文：約兩句一段，中譯在下面） ===== */
@@ -92,7 +91,6 @@
 .pa .et{font-size:18px;line-height:1.55;overflow-wrap:anywhere}
 .pa .zhs{display:block;font-size:15px;line-height:1.5;color:var(--mu);font-weight:400;margin-top:2px;overflow-wrap:anywhere}
 .pa .kw{background:#ffe9a8;color:#1b1d24;border-radius:4px;padding:0 3px;font-weight:700;border-bottom:0;cursor:pointer}
-.pa .kw sup{color:#c0392b;font-size:11px;margin-right:2px;font-weight:800}
 .pa .gm{border-bottom:1.5px dotted var(--ac);padding-bottom:0}
 .pa.rule{cursor:default;height:0;padding:0;margin:16px 0 18px;border:0;border-top:1px solid var(--ln);outline:0;background:none}
 
@@ -108,6 +106,23 @@
 .xi-gram,.xi-notes,.xi-quotes{display:flex;flex-direction:column;gap:8px}
 .xi-quote .xi-qtext{white-space:pre-wrap;font-size:17px;line-height:1.65;margin:4px 0}
 .xi-qsum{font-size:16px;line-height:1.7;overflow-wrap:anywhere;margin:4px 0}
+
+
+/* 單字編號用 ::before，不寫進 textContent，避免練習／我的單字／語音吃到「1consolation」 */
+.kw[data-n]::before{
+  content:attr(data-n);
+  color:#c0392b;font-size:11px;font-weight:800;margin-right:2px;
+  vertical-align:super;line-height:1;
+}
+
+.xi-wpop-acts{display:flex;align-items:center;gap:6px;flex:none}
+.xi-wpop-acts .mv-ic,.xi-wpop-x{
+  box-sizing:border-box;
+  width:44px;height:44px;min-width:44px;min-height:44px;padding:0;
+  border-radius:12px;border:1px solid var(--ln);background:var(--cd);color:var(--fg);
+  font-size:20px;line-height:1;display:inline-flex;align-items:center;justify-content:center;
+  -webkit-tap-highlight-color:transparent;cursor:pointer;
+}
 
 .xi-wpop{
   position:absolute;z-index:80;max-width:min(360px,calc(100vw - 24px));
