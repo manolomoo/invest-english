@@ -129,7 +129,7 @@ document.addEventListener("click",function(e){if(popEl&&!popEl.contains(e.target
 
 function findVocab(p,w){
   w=fold(String(w||"")).toLowerCase();
-  var list=p.vocab||[],i,v,vw;
+  var list=p.vocab||[],i,v,vw,vf;
   for(i=0;i<list.length;i++){v=list[i];vw=fold(v.w||"").toLowerCase();vf=fold(v.form||"").toLowerCase();
     if(vw===w||(vw&&(w.indexOf(vw)===0||vw.indexOf(w)===0))||(vf&&(vf===w||w.indexOf(vf)===0)))return v}
   return null;
