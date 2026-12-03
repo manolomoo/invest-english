@@ -64,6 +64,8 @@ const mj=JSON.parse(fs.readFileSync("data/minervini.json","utf8"));
 (mj.posts||[]).forEach(p=>{(p.vocab||[]).forEach(c=>all.push({src:"minervini/"+p.id,w:c.w,zh:c.zh||""}))});
 const xj=JSON.parse(fs.readFileSync("data/x-reads.json","utf8"));
 (xj.posts||[]).forEach(p=>{(p.vocab||[]).forEach(c=>all.push({src:"x-reads/"+p.id,w:c.w,zh:c.zh||""}))});
+const aj=JSON.parse(fs.readFileSync("data/ackman.json","utf8"));
+(aj.posts||[]).forEach(p=>{(p.vocab||[]).forEach(c=>all.push({src:"ackman/"+p.id,w:c.w,zh:c.zh||""}))});
 process.stdout.write(JSON.stringify(all));
 '''
     r = subprocess.run(["node", "-e", script], cwd=ROOT, capture_output=True, text=True)
