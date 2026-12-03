@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-03 — v23：單字加上記憶圖示
+- 原因：使用者希望單字可以加一點圖或 icon，幫助記憶。
+- 沿用 bubble-watch 單字卡「詞頭上方放圖、沒有圖就不留空框」的作法，改成全站共用的輕量圖示：為課文單字挑貼切的 Unicode emoji（系統字型顯示，不必另裝圖檔；抽象詞用好記的隱喻，例如 perception→👁️、eventually→⏳、open mind→🧠）。對不上就不放，避免亂配。
+- 出現在：10 課的單字練習卡與單字表、三篇 Marks memo 與 Minervini 的單字表／單字卡、反白查字彈窗，以及「我的單字」列表。小測驗不放圖示，以免透露意思。bubble-watch 既有歷史照片的單字仍用照片，其餘改用圖示。
+- 對照表：`dict/icons.json`（由 `tools/build_icons.py` 產生 `dict/icons.js`）。之後 Minervini 新文加單字時跑 `python3 tools/assign_icons.py`，會用詞形還原自動配上已有圖示，對不上的再手動補。
+- 版本：主線已先有 Minervini 新文的 v22，本項為 v22 → v23。
+
+
 ## 2026-12-03 — v22：Minervini 推文精讀新增 4 則（12/3 台北）
 - 原因：新增 Mark Minervini 2026-12-02（UTC）／12-03（台北）4 則原創／引用貼文的精讀與語音。
 - 2128204783907373236（台北 03:08）：MPA 會員招募宣傳文（有編輯過），附廣告圖；原文寫到字數上限，最後一句沒寫完。

@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 備忘錄｜留意泡沫（On Bubble Watch）｜學英文</title><link rel="stylesheet" href="style.css?v=22">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 備忘錄｜留意泡沫（On Bubble Watch）｜學英文</title><link rel="stylesheet" href="style.css?v=23">
 <style>
 .mm-card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .mm-card h2{margin:0;font-size:19px;line-height:1.4}
@@ -136,13 +136,13 @@
 <p class="mu mm-foot">英文原文與朗讀音檔出自 Oaktree Capital, Howard Marks memo “On Bubble Watch” (Jan 2, 2025) 與 Oaktree 官方 podcast 朗讀，僅供個人學習；中文為學習用途自行撰寫。市場數據與圖表為本站整理，出處見各圖與「當時的市場」卡，僅供對照原文，不是投資建議。</p>
 </div>
 <div class="mm-mini" id="mmmini" hidden><span id="mmmt"></span><button type="button" id="mmmp">⏸ 暫停</button><button type="button" id="mmms">■ 停止</button></div>
-<script>window.PAGEVER="22"</script><script src="version.js?v=22"></script>
-<script src="mywords.js?v=22"></script>
-<script src="speech.js?v=22"></script>
-<script src="bubble-vocab-audio.js?v=22"></script>
-<script src="bubble-data.js?v=22"></script>
-<script src="bubble-vocab-img.js?v=22"></script>
-<script src="bubble-segs.js?v=22"></script>
+<script>window.PAGEVER="23"</script><script src="version.js?v=23"></script>
+<script src="dict/icons.js?v=23"></script><script src="mywords.js?v=23"></script>
+<script src="speech.js?v=23"></script>
+<script src="bubble-vocab-audio.js?v=23"></script>
+<script src="bubble-data.js?v=23"></script>
+<script src="bubble-vocab-img.js?v=23"></script>
+<script src="bubble-segs.js?v=23"></script>
 <script>
 (function(){
 "use strict";
@@ -264,7 +264,7 @@ function renderSummary(){var S=M.summary;
 $("sec-s").addEventListener("click",function(e){var g=e.target.closest("[data-go]");if(!g)return;show("t",false);var el=$("b-"+g.dataset.go);if(el)setTimeout(function(){el.scrollIntoView({block:"start"});window.scrollBy(0,-56)},30)});
 
 /* ---------- 單字表 ---------- */
-function vimg(v){var m=window.BUBBLE_VIMG&&window.BUBBLE_VIMG[v.w];if(!m)return"";return'<figure class="vimg"><img src="'+esc(m.f)+'" width="400" height="200" loading="lazy" alt="'+esc(m.alt)+'" title="'+esc(m.t)+'">'+(m.c?"<figcaption>"+esc(m.c)+"</figcaption>":"")+"</figure>"}
+function vimg(v){var m=window.BUBBLE_VIMG&&window.BUBBLE_VIMG[v.w];if(m)return'<figure class="vimg"><img src="'+esc(m.f)+'" width="400" height="200" loading="lazy" alt="'+esc(m.alt)+'" title="'+esc(m.t)+'">'+(m.c?"<figcaption>"+esc(m.c)+"</figcaption>":"")+"</figure>";return (window.VICON&&VICON.html(v.w,"vic-lg"))||""}
 function renderVocab(){var q=$("mmsr").value.trim().toLowerCase();
  var arr=V.map(function(v,i){return i}).filter(function(i){var v=V[i];return!q||(v.w+" "+v.zh+" "+v.exp).toLowerCase().indexOf(q)>=0});
  $("mmvc").textContent="共 "+V.length+" 個"+(q?"，符合 "+arr.length+" 個":"");

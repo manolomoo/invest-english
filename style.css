@@ -100,3 +100,13 @@ a.nav{color:var(--ac);text-decoration:none}
 body:has(.rp-mini) .wk-top{position:relative}
 body:has(.rp-mini) .navrow{display:block}
 body:has(.rp-mini) .mw-open{position:absolute;left:0;top:30px;padding:6px 12px;font-size:13px}
+
+/* 單字記憶圖示（Unicode emoji；沒有對應圖示就不顯示） */
+.vic{display:inline-block;font-style:normal;line-height:1;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji","Twemoji Mozilla",sans-serif;vertical-align:middle}
+.vic-lg{display:block;font-size:52px;line-height:1;margin:2px auto 6px;text-align:center}
+.ca .vic{display:block;font-size:28px;margin:0 auto 4px;line-height:1}
+.mm-vi .vic-lg{font-size:44px;margin:0 auto 4px}
+.mm-fc .vic-lg,.mv-fc .vic-lg{font-size:56px;margin:0 auto 6px}
+.mv-vh .vic{font-size:28px;flex:none}
+.mw-ph .vic,.mw-r1 .vic{font-size:28px;flex:none;line-height:1}
+#vic:empty,[hidden]#vic{display:none}
