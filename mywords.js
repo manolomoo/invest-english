@@ -21,6 +21,8 @@ function del(w){const k=nkey(w);save(load().filter(x=>nkey(x.w)!==k));refresh()}
 /* ===== 離線詞典 ===== */
 let dictP=null;
 function dict(){if(!dictP)dictP=fetch("dict/en-zh.json?v="+VER).then(r=>r.ok?r.json():Promise.reject()).catch(()=>{dictP=null;return {}});return dictP}
+let lexP=null;
+function lex(){if(!lexP)lexP=fetch("dict/lex.json?v="+VER).then(r=>r.ok?r.json():Promise.reject()).catch(()=>{lexP=null;return {e:{},l:{}}});return lexP}
 function cands(w){w=nkey(w);const o=[w],b=w.replace(/'s$/,""),p=x=>{if(x&&x.length>1&&o.indexOf(x)<0)o.push(x)};
  p(b);
  if(/ies$/.test(b))p(b.slice(0,-3)+"y");if(/ied$/.test(b))p(b.slice(0,-3)+"y");
@@ -33,7 +35,9 @@ function cands(w){w=nkey(w);const o=[w],b=w.replace(/'s$/,""),p=x=>{if(x&&x.leng
  return o}
 /* → Promise<{zh,src:"card"|"dict"|""}> */
 async function lookup(text){
- const cs=cands(text),single=!/\s/.test(text.trim()),W=window.WEEK;
+ const cs=cands(text);
+ if(!/\s/.test(text.trim())){try{const L=(await lex()).l,k=nkey(text),m=L[k]||L[k.replace(/'s$/,"")];if(m&&cs.indexOf(m)<0)cs.splice(1,0,m)}catch(e){}}
+ const single=!/\s/.test(text.trim()),W=window.WEEK;
  if(W&&W.cards)for(const c of (single?cs:[cs[0]])){const h=W.cards.find(x=>nkey(x.w)===c);if(h&&h.zh)return{zh:h.zh,src:"card"}}
  const d=await dict();
  for(const c of (single?cs:[cs[0]]))if(d[c])return{zh:d[c],src:"dict"};
@@ -123,12 +127,15 @@ async function openPop(h){
  if(!pop){pop=document.createElement("div");pop.className="mw-pop";pop.setAttribute("role","dialog");document.body.appendChild(pop)}
  const mine=cur;
  pop.innerHTML=`<div class="mw-ph"><div class="mw-w" id="mwW"></div><button type="button" class="mw-sp" data-a="sp" aria-label="發音">🔊</button><button type="button" class="mw-x" data-a="x" aria-label="關閉">✕</button></div>
- <div class="mw-sub" id="mwSub"></div><input class="mw-in" id="mwZh" type="text" placeholder="中文意思（可自己輸入）" enterkeyhint="done" autocomplete="off" autocapitalize="off">
+ <div class="mw-ipa" id="mwIpa"></div><div class="mw-sub" id="mwSub"></div><input class="mw-in" id="mwZh" type="text" placeholder="中文意思（可自己輸入）" enterkeyhint="done" autocomplete="off" autocapitalize="off">
  <div class="mw-ps">${hiSent(sent,text)}</div><button type="button" class="b p mw-ok" data-a="ok"></button>`;
  const $=s=>pop.querySelector(s),inp=$("#mwZh");
  const setText=x=>{mine.text=x;$("#mwW").textContent=x;$("[data-a=ok]").textContent=find(x)?"更新":"加入我的單字"};
  setText(text);inp.addEventListener("input",()=>{mine.dirty=true});
  if(ex){$("#mwSub").textContent="⭐ 已在我的單字，可改意思後按「更新」";inp.value=ex.zh||""}else $("#mwSub").textContent="查詢中…";
+ lex().then(L=>{if(cur!==mine||!pop)return;const k=nkey(text),lm=L.l[k]||L.l[k.replace(/'s$/,"")]||"",e=L.e[k]||L.e[lm]||(/\s/.test(k)?null:L.e[k.replace(/'s$/,"")]);
+  if(!e&&!lm)return;const el=pop.querySelector("#mwIpa");if(!el)return;
+  el.textContent=(e&&e[0]?"/"+e[0]+"/ ":"")+(e&&e[1]?e[1]+" ":"")+(lm&&lm!==k?"（原形 "+lm+"）":"")});
  const hit=await lookup(text);if(cur!==mine||!pop)return;
  let shown=text;
  if(first&&hit.src==="dict"){shown=text.toLowerCase();setText(shown)}   // 句首大寫的普通字 → 小寫
@@ -153,6 +160,10 @@ function commit(mine,h,zh){const W=window.WEEK||{};const w=mine.text.replace(/\s
  const upd=!!find(w);add({w,zh:String(zh||"").trim(),s:mine.sent,l:W.id||"",n:W.n||0,t:Date.now()});closePop();toast(upd?"已更新「"+w+"」":"已加入「"+w+"」")}
 
 /* ===== 課文綁定：單擊播放整句；長按／雙擊／選字 → 彈窗 ===== */
+const covered=[];
+function inCovered(n){const e=n&&(n.nodeType===3?n.parentElement:n);if(!e||!e.closest)return false;
+ if(e.closest(".sn")&&e.closest(".tx"))return true;
+ return covered.some(c=>c.box.contains(e)&&e.closest(c.sel)&&c.box.contains(e.closest(c.sel)))}
 function bindSn(box,playFn){
  let down=null,lpT=0,lpFired=false,moved=false,playT=0,mouse=false,selT=0,last={t:0,x:0,y:0};
  const clearPlay=()=>{clearTimeout(playT);playT=0};
@@ -178,7 +189,7 @@ function bindSn(box,playFn){
 }
 
 /* ===== 富文字句子（句內有 span／b，如 memo-ai 的 .mm-en）：同一套長按／雙擊／選字 ===== */
-function bindRich(box,opts){opts=opts||{};const SEL=opts.sel||".mm-en";
+function bindRich(box,opts){opts=opts||{};const SEL=opts.sel||".mm-en";covered.push({box,sel:SEL});
  let down=null,lpT=0,lpFired=false,moved=false,tapT=0,mouse=false,selT=0,last={t:0,x:0,y:0};
  const ctOf=n=>{const e=n&&(n.nodeType===3?n.parentElement:n);const c=e&&e.closest?e.closest(SEL):null;return c&&box.contains(c)?c:null};
  const flat=(c,n,o)=>{const r=document.createRange();r.setStart(c,0);r.setEnd(n,o);return r.toString().length};
@@ -216,7 +227,35 @@ function bindRich(box,opts){opts=opts||{};const SEL=opts.sel||".mm-en";
 }
 function closeDrawer(){closePop()}
 
-function init(){const o=document.getElementById("mwo");if(o)o.onclick=openPanel;if(window.WEEK)dict()}
+/* ===== 全站反白查字：沒被 bindSn／bindRich 管到的任何文字（手機長按選取、桌機拖選／雙擊）===== */
+const SKIP="button,a,input,textarea,select,summary,script,style,.mw-pop,.mw-panel,.mw-toast,[data-nolookup],[contenteditable=true]";
+const BLK=/^(block|flex|grid|list-item|table|table-cell|flow-root)$/;
+function blockOf(n){let e=n.nodeType===3?n.parentElement:n;while(e&&e!==document.body){if(BLK.test(getComputedStyle(e).display))return e;e=e.parentElement}return document.body}
+function anyInfo(){const s=window.getSelection&&getSelection();if(!s||!s.rangeCount||s.isCollapsed)return null;const r=s.getRangeAt(0);
+ const sc=r.startContainer,ec=r.endContainer;if(sc.nodeType!==3||ec.nodeType!==3)return null;
+ const se=sc.parentElement,ee=ec.parentElement;if(!se||!ee||se.closest(SKIP)||ee.closest(SKIP)||inCovered(sc)||inCovered(ec))return null;
+ const c=blockOf(sc);if(c===document.body||!c.contains(ec)||blockOf(ec)!==c)return null;
+ const flat=(n,o)=>{const q=document.createRange();q.setStart(c,0);q.setEnd(n,o);return q.toString().length};
+ const t=c.textContent;let a=flat(sc,r.startOffset),b=flat(ec,r.endOffset);if(a>=b)return null;
+ while(a>0&&isW(t,a-1)&&isW(t,a))a--;while(b<t.length&&isW(t,b)&&isW(t,b-1))b++;
+ [a,b]=trimR(t,a,b);if(b<=a)return null;const txt=t.slice(a,b);
+ if(!HASL.test(txt)||!/[A-Za-z]/.test(txt)||CJK.test(txt)||txt.length>80||txt.split(/\s+/).length>8)return null;
+ const rngOf=()=>{const w=document.createTreeWalker(c,NodeFilter.SHOW_TEXT),q=document.createRange();let p=0,n,st=false;
+  while((n=w.nextNode())){const l=n.data.length;if(!st&&a<=p+l){q.setStart(n,a-p);st=true}if(st&&b<=p+l){q.setEnd(n,b-p);return q}p+=l}return q};
+ /* 例句：取所在句子（以 .!? 分隔），太長就截斷 */
+ let ss=a,se2=b;while(ss>0&&!/[.!?。！？\n]/.test(t[ss-1]))ss--;while(se2<t.length&&!/[.!?。！？\n]/.test(t[se2]))se2++;if(se2<t.length)se2++;
+ let sent=plain(t.slice(ss,se2));if(sent.length>220)sent=plain(t.slice(Math.max(ss,a-90),Math.min(se2,b+90)));
+ return{text:txt,sent,first:/^\s*$/.test(t.slice(0,a)),rng:rngOf}}
+function bindAny(){let selT=0,mouse=false;
+ const check=()=>{const h=anyInfo();if(h)openPop(h)};
+ document.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse")mouse=true},{passive:true});
+ document.addEventListener("pointerup",e=>{mouse=false;if(e.target.closest&&e.target.closest(".mw-pop,.mw-panel"))return;setTimeout(check,80)},{passive:true});
+ document.addEventListener("pointercancel",()=>{mouse=false},{passive:true});
+ document.addEventListener("selectionchange",()=>{clearTimeout(selT);selT=setTimeout(()=>{if(!mouse)check()},450)});
+ document.addEventListener("dblclick",e=>{if(e.target.closest&&e.target.closest(SKIP))return;setTimeout(check,30)});
+ lex();dict()}
+
+function init(){try{bindAny()}catch(e){}const o=document.getElementById("mwo");if(o)o.onclick=openPanel;if(window.WEEK)dict()}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
-window.MW={home,bindSn,bindRich,closeDrawer,openPanel,closePanel,list:sorted,add,del,find,lookup,speak,dict,key:K};
+window.MW={bindAny,open:openPop,home,bindSn,bindRich,closeDrawer,openPanel,closePanel,list:sorted,add,del,find,lookup,speak,dict,key:K};
 })();

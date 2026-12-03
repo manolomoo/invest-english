@@ -79,6 +79,7 @@ a.nav{color:var(--ac);text-decoration:none}
 .mw-ph{display:flex;align-items:center;gap:8px}.mw-w{flex:1;min-width:0;font-size:24px;font-weight:800;line-height:1.25;overflow-wrap:anywhere}
 .mw-sp,.mw-x{flex:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--ln);background:var(--cd);color:var(--fg);font-size:20px;-webkit-tap-highlight-color:transparent}
 .mw-sub{font-size:13px;color:var(--mu);min-height:17px}
+.mw-ipa{font-size:15px;color:var(--ac);min-height:0}.mw-ipa:empty{display:none}
 .mw-in{width:100%;padding:12px;font-size:18px;border:1px solid var(--ln);border-radius:10px;background:var(--bg);color:var(--fg)}
 .mw-ps{font-size:14px;line-height:1.55;color:var(--mu);max-height:4.7em;overflow:auto}.mw-ps b,.mw-is b{color:var(--ac)}
 .mw-ok{flex:none;min-height:50px;font-size:18px}
