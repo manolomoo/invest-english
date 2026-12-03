@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Minervini 推文精讀｜學英文</title><link rel="stylesheet" href="style.css?v=27">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Minervini 推文精讀｜學英文</title><link rel="stylesheet" href="style.css?v=28">
 <style>
 .mv-post{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .mv-post h2{margin:0;font-size:19px;line-height:1.4}
@@ -44,7 +44,7 @@
 .mv-gex{display:flex;flex-direction:column;gap:2px;padding:8px 0 4px;border-top:1px solid var(--ln);min-width:0}
 .mv-g p.mv-gex-en{font-size:20px;line-height:1.7;overflow-wrap:anywhere;cursor:pointer;margin:0;-webkit-tap-highlight-color:transparent}
 .mv-g p.mv-gex-zh{font-size:18px;line-height:1.75;color:var(--mu);margin:0;overflow-wrap:anywhere}
-</style><link rel="stylesheet" href="layout.css?v=27"></head><body><div class="w">
+</style><link rel="stylesheet" href="layout.css?v=28"></head><body><div class="w">
 <header class="wk">
 <div class="wk-top"><div class="navrow"><a class="nav" href="index.html">← 回首頁</a><button type="button" class="mw-open" id="mwo">⭐ 我的單字</button></div>
 <h1>Minervini 推文精讀</h1><div class="en">Mark Minervini（<a class="nav" href="https://x.com/markminervini">@markminervini</a>）的貼文：逐句翻譯、單字、文法</div></div>
@@ -55,8 +55,8 @@
 <div id="mvlist" style="display:flex;flex-direction:column;gap:12px"><div class="mu">載入中…</div></div>
 <p class="mv-foot">推文原文版權屬於作者，這裡僅為英文學習而引用；中譯、單字與文法說明為自行撰寫。內容只是學習用，不構成投資建議，投資有風險。</p>
 </div>
-<script src="dict/icons.js?v=27"></script>
-<script src="minervini-audio.js?v=27"></script>
+<script src="dict/icons.js?v=28"></script>
+<script src="minervini-audio.js?v=28"></script>
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
@@ -131,7 +131,7 @@ function render(D){var L=$("mvlist");L.innerHTML="";
     card.appendChild(tabs);panes.forEach(function(x){card.appendChild(x[1])});L.appendChild(card)})}
 $("mvzh").onchange=function(){$("mvlist").classList.toggle("mv-hide",!this.checked)};
 $("mvrate").onclick=function(e){var b=e.target.closest("button");if(!b)return;rate=+b.dataset.r;this.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b)})};
-fetch("data/minervini.json?v=27").then(function(r){if(!r.ok)throw 0;return r.json()}).then(render).catch(function(){$("mvlist").textContent="載入失敗，請重新整理。"});
+fetch("data/minervini.json?v=28").then(function(r){if(!r.ok)throw 0;return r.json()}).then(render).catch(function(){$("mvlist").textContent="載入失敗，請重新整理。"});
 })();
 </script>
-<script>window.PAGEVER="27"</script><script src="version.js?v=27"></script><script src="speech.js?v=27"></script><script src="mywords.js?v=27"></script><script src="practice.js?v=27"></script></body></html>
+<script>window.PAGEVER="28"</script><script src="version.js?v=28"></script><script src="speech.js?v=28"></script><script src="mywords.js?v=28"></script><script src="practice.js?v=28"></script></body></html>
