@@ -22,3 +22,5 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+dict/lex.json (phonetics, parts of speech, lemma links) is also extracted from ECDICT, restricted to words that appear on this site. Parts of speech are taken from ECDICT's translation field; phonetics are ECDICT's own notation (ә shown as ə).
