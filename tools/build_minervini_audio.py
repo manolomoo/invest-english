@@ -6,7 +6,7 @@
 import asyncio,hashlib,json,os,subprocess,sys,edge_tts
 root=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..");os.chdir(root)
 D=json.load(open("data/minervini.json",encoding="utf-8"));VOICE="en-US-AndrewNeural";RATE="-5%"
-SAY={"P/Es":"P E's","P/E":"P E","tecnicals":"technicals"}   # 念法替換（只影響發音，不影響 key）
+SAY={"P/Es":"P E's","P/E":"P E","tecnicals":"technicals","MinerviniMarkets360":"Minervini Markets 360","(MPA)":"(M P A)"," 🤑":"","...":","}   # 念法替換（只影響發音，不影響 key）
 texts=[]
 def add(t):
     if t and t not in texts:texts.append(t)
