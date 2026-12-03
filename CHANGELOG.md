@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-03 — v29：單字 emoji 圖示換成 AI 生成的統一風格插畫
+- 原因：使用者希望單字圖示用圖片、不要 emoji；選了「AI 生成統一風格插畫」。
+- 風格：扁平極簡向量、柔和粉彩（青綠／珊瑚／淡黃／薰衣草／淡藍／深藍點綴）、圓潤造型、淡淡陰影、白底、圖中不放文字。以 3×3 圖組一次生成（同一組提示確保風格一致），再裁成單張 256×256 webp（每張 ≤25KB，實際約 3–6KB），放在 `vocab-img/`。
+- 範圍與取捨：255 張，對應 `dict/icons.json` 裡 255 種不同的 emoji 概念（約 500 個單字共用，同概念共用一張圖，以節省花費）。尚未做成「每個單字一張專屬圖」；之後要加可在 `tools/vocab_img_map.json` 補。少數圖偶有小字樣（如 💯、鈔票面額）。
+- 做法：`dict/icons.js`（`tools/build_icons.py` 產生）新增 `VICON_IMG`（emoji→檔名）與 `VICON.img()`；有圖的 `.vic` 元素由 MutationObserver 換成 `<img loading="lazy">`，圖載入失敗就退回原本的 emoji，所以版面（單字旁 inline、Minervini 清單置中、單字卡、查字彈窗）沿用原樣。`style.css` 加 `.vic .vic-i`。工具：`tools/vocab_img_crop.py`、`tools/vocab_img_map.json`。
+- 版本 v28 → v29。
+
 ## 2026-12-03 — v28：英文彎引號改用拉丁字體，避免全形空隙
 - 原因：使用者回報 memo 課文裡 I’m 的撇號空格好大。繁體中文字型（Noto Sans TC、PingFang TC）把 U+2018–201D、U+2026 畫成全形字形，Safari／WebKit 會用這些字形，I 和 m 中間就出現一大段空隙。有檢查 `text-spacing-trim` 與 `font-feature-settings`，兩者都是初始值，不是這次的原因。
 - 作法：全站 `style.css` 加上 `@font-face`（`unicode-range` 只涵蓋這些標點，指向本機拉丁字型），並且 `font-family` 先列拉丁字型、再列中文字型。課文資料本身不改字。
