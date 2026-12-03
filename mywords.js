@@ -11,7 +11,9 @@ const load=()=>{try{const v=localStorage.getItem(K);if(v){const a=JSON.parse(v);
 const save=a=>{MEM=a;try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}};
 const esc=s=>String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const nkey=s=>String(s).toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g," ").trim();
-const plain=s=>String(s).replace(/\s+/g," ").trim();
+const stripSupNum=s=>String(s==null?"":s).replace(/(^|[^A-Za-z0-9])\d{1,2}(?=[A-Za-z]{3,})/g,"$1");
+const plain=s=>stripSupNum(String(s)).replace(/\s+/g," ").trim();
+function nodePlain(el){if(!el)return"";const c=el.cloneNode(true);c.querySelectorAll("sup,.kw-n").forEach(n=>n.remove());return plain(c.textContent||"")}
 const LTR=/[\p{L}\p{N}]/u,HASL=/\p{L}/u;
 const sorted=()=>load().slice().sort((a,b)=>(b.t||0)-(a.t||0));
 const find=w=>{const k=nkey(w);return load().find(x=>nkey(x.w)===k)};
@@ -120,7 +122,7 @@ async function mtTranslate(text){const q=encodeURIComponent(text);
  try{const j=JSON.parse(await jget("https://api.mymemory.translated.net/get?q="+q+"&langpair=en%7Czh-TW",5000));if(Number(j.responseStatus)===200){const z=okZh(j.responseData&&j.responseData.translatedText,text);if(z)return z}}catch(e){}
  return""}
 async function openPop(h){
- const t=h.en?h.en.data:"",text=(h.text!=null?h.text:t.slice(h.a,h.b)).replace(/\s+/g," "),sent=h.sent!=null?h.sent:plain(t),key=nkey(text);
+ const t=h.en?h.en.data:"",text=plain(h.text!=null?h.text:t.slice(h.a,h.b)),sent=plain(h.sent!=null?h.sent:t),key=nkey(text);
  try{window.dispatchEvent(new Event("mw-open"))}catch(e){}
  if(pop&&cur&&cur.key===key&&cur.sent===sent)return;
  const ex=find(text);cur={key,sent,dirty:false,text};
@@ -189,7 +191,7 @@ function bindSn(box,playFn){
   if(window.TTS&&TTS.unlock)TTS.unlock();   // 在使用者點擊當下解鎖音訊，延遲播放才不會被擋
   playT=setTimeout(()=>{playT=0;if(lpFired||selInfo())return;
     const kw=e.target.closest&&e.target.closest(".kw,.mm-v");
-    if(kw&&sn.contains(kw)){const w=(kw.getAttribute("data-w")||kw.textContent||"").trim();if(w&&window.TTS)TTS.play(w);return}
+    if(kw&&sn.contains(kw)){const w=plain(kw.getAttribute("data-w")||kw.textContent||"");if(w&&window.TTS)TTS.play(w);return}
     playFn(sn)},300)});
  box.addEventListener("dblclick",e=>{const sn=e.target.closest&&e.target.closest(".sn");if(!sn)return;clearPlay();const h=wordAtPoint(e.clientX,e.clientY,sn);if(h)openPop(h)});
 }
@@ -201,7 +203,7 @@ function bindRich(box,opts){opts=opts||{};const SEL=opts.sel||".mm-en";covered.p
  const flat=(c,n,o)=>{const r=document.createRange();r.setStart(c,0);r.setEnd(n,o);return r.toString().length};
  const rngOf=(c,a,b)=>{const w=document.createTreeWalker(c,NodeFilter.SHOW_TEXT),r=document.createRange();let p=0,n,s=false;
   while((n=w.nextNode())){const l=n.data.length;if(!s&&a<=p+l){r.setStart(n,a-p);s=true}if(s&&b<=p+l){r.setEnd(n,b-p);return r}p+=l}return r};
- const mk=(c,t,a,b)=>{const txt=t.slice(a,b);return{text:txt,sent:plain(t),first:/^\s*$/.test(t.slice(0,a)),rng:()=>rngOf(c,a,b)}};
+ const mk=(c,t,a,b)=>{const txt=plain(t.slice(a,b));return{text:txt,sent:plain(t),first:/^\s*$/.test(t.slice(0,a)),rng:()=>rngOf(c,a,b)}};
  const wordAt=(x,y,c)=>{const cp=caretAt(x,y);if(!cp||!cp.n||cp.n.nodeType!==3||!c.contains(cp.n))return null;const t=c.textContent;let i=flat(c,cp.n,cp.o);
   if(!isW(t,i)&&isW(t,i-1))i--;if(!isW(t,i))return null;let a=i,b=i+1;while(a>0&&isW(t,a-1))a--;while(b<t.length&&isW(t,b))b++;
   const rr=rngOf(c,a,b);if(![...rr.getClientRects()].some(q=>x>=q.left-10&&x<=q.right+10&&y>=q.top-10&&y<=q.bottom+10))return null;
@@ -229,7 +231,7 @@ function bindRich(box,opts){opts=opts||{};const SEL=opts.sel||".mm-en";covered.p
   if(selRich())return;
   if(window.TTS&&TTS.unlock)TTS.unlock();   // 使用者點擊當下解鎖音訊，延遲播放才不會被擋
   const kw=e.target.closest&&e.target.closest(".kw,.mm-v");
-  if(kw&&c.contains(kw)){const w=(kw.getAttribute("data-w")||kw.textContent||"").trim();
+  if(kw&&c.contains(kw)){const w=plain(kw.getAttribute("data-w")||kw.textContent||"");
     tapT=setTimeout(()=>{tapT=0;if(lpFired||selRich())return;if(w&&window.TTS)TTS.play(w)},300);return}
   if(!opts.onTap)return;
   tapT=setTimeout(()=>{tapT=0;if(lpFired||selRich())return;opts.onTap(c,e)},300)});
@@ -238,7 +240,7 @@ function bindRich(box,opts){opts=opts||{};const SEL=opts.sel||".mm-en";covered.p
 function closeDrawer(){closePop()}
 
 /* ===== 全站反白查字：沒被 bindSn／bindRich 管到的任何文字（手機長按選取、桌機拖選／雙擊）===== */
-const SKIP="button,a,input,textarea,select,summary,script,style,.mw-pop,.mw-panel,.mw-toast,[data-nolookup],[contenteditable=true]";
+const SKIP="button,a,input,textarea,select,summary,script,style,.mw-pop,.mw-panel,.mw-toast,.xi-wpop,[data-nolookup],[contenteditable=true]";
 const BLK=/^(block|flex|grid|list-item|table|table-cell|flow-root)$/;
 function blockOf(n){let e=n.nodeType===3?n.parentElement:n;while(e&&e!==document.body){if(BLK.test(getComputedStyle(e).display))return e;e=e.parentElement}return document.body}
 function anyInfo(){const s=window.getSelection&&getSelection();if(!s||!s.rangeCount||s.isCollapsed)return null;const r=s.getRangeAt(0);
@@ -255,7 +257,7 @@ function anyInfo(){const s=window.getSelection&&getSelection();if(!s||!s.rangeCo
  /* 例句：取所在句子（以 .!? 分隔），太長就截斷 */
  let ss=a,se2=b;while(ss>0&&!/[.!?。！？\n]/.test(t[ss-1]))ss--;while(se2<t.length&&!/[.!?。！？\n]/.test(t[se2]))se2++;if(se2<t.length)se2++;
  let sent=plain(t.slice(ss,se2));if(sent.length>220)sent=plain(t.slice(Math.max(ss,a-90),Math.min(se2,b+90)));
- return{text:txt,sent,first:/^\s*$/.test(t.slice(0,a)),rng:rngOf}}
+ return{text:plain(txt),sent,first:/^\s*$/.test(t.slice(0,a)),rng:rngOf}}
 function bindAny(){let selT=0,mouse=false;
  const check=()=>{const h=anyInfo();if(h)openPop(h)};
  document.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse")mouse=true},{passive:true});
@@ -267,5 +269,5 @@ function bindAny(){let selT=0,mouse=false;
 
 function init(){try{bindAny()}catch(e){}const o=document.getElementById("mwo");if(o)o.onclick=openPanel;if(window.WEEK)dict()}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
-window.MW={bindAny,open:openPop,home,bindSn,bindRich,closeDrawer,openPanel,closePanel,list:sorted,add,del,find,lookup,speak,dict,key:K};
+window.MW={bindAny,open:openPop,home,bindSn,bindRich,closeDrawer,openPanel,closePanel,list:sorted,add,del,find,lookup,speak,dict,key:K,plain,stripSupNum,nodePlain};
 })();
