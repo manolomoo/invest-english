@@ -47,7 +47,7 @@ function ensureAudio(){if(AUD)return;AUD=1;/* 預錄 AndrewNeural：Marks 池、
   ["daily-audio.js","minervini-audio.js","ackman-audio.js","x-reads-audio.js"].forEach(loadJs)}
 function nm(s){return String(s).replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/^\s*\d+\.\s*/,"").replace(/\s+/g," ").trim().toLowerCase()}
 function srcQ(it){return nm(it.k==="w"?(it.s||it.en):it.en).slice(0,90)}
-function srcHref(it){if(!it.p||it.p==="index.html")return null;var q=srcQ(it);if(!q)return null;return it.p+(it.p.indexOf("?")>=0?"&":"?")+"hl="+encodeURIComponent(q)}
+function srcHref(it){if(!it.p||it.p==="index.html")return null;var q=srcQ(it);if(!q)return null;var h=it.p+(it.p.indexOf("?")>=0?"&":"?")+"hl="+encodeURIComponent(q);if(it.pid)h+="#p"+it.pid;return h}
 function srcRow(it,txt){var r=el("div","pr-src"),t=el("span",null,"📍 來源："+(it.pl||it.p||"未知"));r.appendChild(t);var a=srcLink(it,function(){var o=document.querySelector(".pr-ov");if(o){o.remove();document.body.style.overflow=""}},txt||"先讀課文");if(a){a.className="pr-b";r.appendChild(a)}return r}
 function srcLink(it,closeFn,txt){var h=srcHref(it);if(!h)return null;var a=el("a","pr-b",txt||"📖 回課文看這句");a.href=h;a.style.textDecoration="none";a.style.display="inline-flex";a.style.alignItems="center";
   a.onclick=function(e){var here=location.pathname.split("/").pop()||"index.html";var dest=(it.p||"").split("?")[0];if(here===dest){e.preventDefault();try{var wh=/[?&]who=([^&]+)/.exec(it.p||"");if(wh&&window.XI&&XI.setWho)XI.setWho(decodeURIComponent(wh[1]))}catch(err){}if(closeFn)closeFn();hlText(srcQ(it))}};return a}
@@ -118,30 +118,37 @@ function reviewList(box,onChange){box.innerHTML="";var d=dueList();
 function pickBy(a,n,seed){return a.slice().sort(function(x,y){return hash(seed+"|"+x.id)-hash(seed+"|"+y.id)}).slice(0,n)}
 function sId(en){return "s:"+h36(nkey(en))}
 function wId(w){return "w:"+nkey(w)}
-function mkS(x,pl,p){return{k:"s",id:sId(x.en),en:x.en,zh:x.zh,p:x.p||p,pl:x.pl||pl,pe:x.pe||"",pz:x.pz||"",ne:x.ne||"",nz:x.nz||""}}
-function mkW(x,pl,p){return{k:"w",id:wId(x.w),en:x.w,zh:x.zh,ipa:x.ipa||"",pos:x.pos||"",s:x.s||"",szh:x.szh||"",p:x.p||p,pl:x.pl||pl,ctx:x.ctx||null}}
+function mkS(x,pl,p){return{k:"s",id:sId(x.en),en:x.en,zh:x.zh,p:x.p||p,pl:x.pl||pl,pe:x.pe||"",pz:x.pz||"",ne:x.ne||"",nz:x.nz||"",pid:x.pid||""}}
+function mkW(x,pl,p){return{k:"w",id:wId(x.w),en:x.w,zh:x.zh,ipa:x.ipa||"",pos:x.pos||"",s:x.s||"",szh:x.szh||"",p:x.p||p,pl:x.pl||pl,ctx:x.ctx||null,pid:x.pid||""}}
 function jget(u){return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()})}
 function md(iso){try{var p=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Taipei",month:"numeric",day:"numeric"}).formatToParts(new Date(iso)),m="",d="";p.forEach(function(x){if(x.type==="month")m=x.value;if(x.type==="day")d=x.value});return m+"/"+d}catch(e){return""}}
 function around(a,i){var o={},x=a[i-1],y=a[i+1];if(x){o.pe=x.en;o.pz=x.zh}if(y){o.ne=y.en;o.nz=y.zh}return o}
+function xUnits(p){
+  var u=(p.units||p.sentences||[]).filter(function(x){return x.en&&x.zh&&x.role!=="media"});
+  if(u.length)return u;
+  var te=(p.text||"").split(/\n+/),tz=(p.zh||"").split(/\n+/),out=[],i;
+  for(i=0;i<te.length;i++){var en=te[i].trim(),zh=(tz[i]||"").trim();if(en&&zh)out.push({en:en,zh:zh})}
+  return out;
+}
 function xPostPool(file,label,page){return jget(file).then(function(d){var S=[],W=[],seen={};
-  d.posts.forEach(function(p){var PL=label+md(p.created_at)+" 推文",fl=(p.sentences||[]).filter(function(x){return x.en&&x.zh&&x.role!=="media"});
-    fl.forEach(function(x,i){var n=x.en.split(/\s+/).length;if(n>=5&&n<=40)S.push(mkS(Object.assign({en:x.en,zh:x.zh},around(fl,i)),PL,page))});
+  d.posts.forEach(function(p){var PL=label+md(p.created_at)+" 推文",fl=xUnits(p),pid=p.id;
+    fl.forEach(function(x,i){var n=x.en.split(/\s+/).length;if(n>=5&&n<=40)S.push(mkS(Object.assign({en:x.en,zh:x.zh,pid:pid},around(fl,i)),PL,page))});
     (p.vocab||[]).forEach(function(v){if(seen[nkey(v.w)])return;seen[nkey(v.w)]=1;var k=nm(v.ex||""),ctx=null;
-      if(k)for(var i=0;i<fl.length;i++){if(nm(fl[i].en).indexOf(k)>=0){ctx=Object.assign({en:fl[i].en,zh:fl[i].zh},around(fl,i));break}}
-      W.push(mkW({w:v.w,zh:v.zh,pos:v.pos,s:v.ex,szh:v.ex_zh,ctx:ctx},PL,page))})});
+      if(k)for(var i=0;i<fl.length;i++){if(nm(fl[i].en).indexOf(k)>=0){ctx=Object.assign({en:fl[i].en,zh:fl[i].zh,pid:pid},around(fl,i));break}}
+      W.push(mkW({w:v.w,zh:v.zh,pos:v.pos,s:v.ex,szh:v.ex_zh,ctx:ctx,pid:pid},PL,page))})});
   return{s:S,w:W}}).catch(function(){return{s:[],w:[]}})}
 function minerviniPool(){return xPostPool("data/minervini.json","Minervini ","minervini.html")}
 function ackmanPool(){return xPostPool("data/ackman.json","Ackman ","x-investors.html?who=ackman")}
 function marksPool(){return jget("data/marks-pool.json").then(function(d){return{s:d.sentences.map(function(x){return mkS(x)}),w:d.words.map(function(x){return mkW(x)})}}).catch(function(){return{s:[],w:[]}})}
 function dailyPick(){var s=load(),k=dkey(),c=s.daily[k]&&s.daily[k].pick;
-  if(c&&c.v===3)return Promise.resolve(c);
+  if(c&&c.v===4)return Promise.resolve(c);
   return Promise.all([minerviniPool(),ackmanPool(),marksPool()]).then(function(r){var m=r[0],a=r[1],h=r[2],seed="daily-"+k;
     var ss=pickBy(m.s,1,seed).concat(pickBy(a.s,1,seed+"a")).concat(pickBy(h.s,1,seed+"h"));
     var ww=pickBy(m.w,1,seed).concat(pickBy(a.w,1,seed+"a")).concat(pickBy(h.w,3,seed+"h"));
     var sAll=m.s.concat(a.s,h.s),wAll=m.w.concat(a.w,h.w);
     if(ss.length<3)ss=ss.concat(pickBy(sAll.filter(function(x){return ss.indexOf(x)<0}),3-ss.length,seed+"b"));
     if(ww.length<5)ww=ww.concat(pickBy(wAll.filter(function(x){return ww.indexOf(x)<0}),5-ww.length,seed+"b"));
-    var p={s:ss,w:ww,v:3},s2=load();s2.daily[k]=s2.daily[k]||{};s2.daily[k].pick=p;save(s2);return p})}
+    var p={s:ss,w:ww,v:4},s2=load();s2.daily[k]=s2.daily[k]||{};s2.daily[k].pick=p;save(s2);return p})}
 function dailyMark(id,grade){var s=load(),k=dkey(),d=s.daily[k]=s.daily[k]||{};d.g=d.g||{};d.g[id]=grade;
   if(d.pick){var all=d.pick.s.concat(d.pick.w);d.done=all.every(function(x){return d.g[x.id]})}save(s)}
 function passages(p){var out=[],map={};
@@ -229,7 +236,9 @@ function hwView(){overlay("✍️ 今日造句",function(sh){var box=el("div");s
       copyText(msg).then(function(){toast("已複製，貼到 Grok Bot 聊天就可以了")})}})})}
 /* ---------- 回課文：?hl=句子片段 → 切到正確分頁、捲動並標示該句 ---------- */
 var UNITSEL=".mv-s,.sn,.mm-seg,.mm-b";
-function findUnit(q){q=nm(q);var us=document.querySelectorAll(UNITSEL);for(var i=0;i<us.length;i++){var inf=unitInfo(us[i]);if(inf&&nm(inf.en).indexOf(q)>=0)return us[i]}return null}
+function findUnit(q){q=nm(q);var us=document.querySelectorAll(UNITSEL+",.mv-pass");for(var i=0;i<us.length;i++){var inf=unitInfo(us[i]);if(inf&&nm(inf.en).indexOf(q)>=0)return us[i]}
+  /* 找不到逐句時，改標整則貼文卡 */
+  us=document.querySelectorAll(".mv-pass,.mv-post");for(i=0;i<us.length;i++){var t=nm(us[i].textContent||"");if(t.indexOf(q)>=0)return us[i].closest(".mv-post")||us[i]}return null}
 function openTabs(u){for(var n=0;n<6;n++){var e=u.parentElement,h=null;while(e&&e!==document.body){if(e.hidden){h=e;break}e=e.parentElement}if(!h)return;
   if(h.id&&h.id.indexOf("sec-")===0){var b=document.querySelector('button[data-sec="'+h.id.slice(4)+'"]');if(b)b.click();else h.hidden=false}
   else if(h.classList.contains("mv-pn")){var card=h.closest(".mv-post"),pn=[].slice.call(card.querySelectorAll(":scope > .mv-pn")),i=pn.indexOf(h),tb=card.querySelectorAll(".mv-tabs button");if(tb[i])tb[i].click();else h.hidden=false}
@@ -241,6 +250,7 @@ function hlText(q){var tries=0;(function go(){var u=findUnit(q);if(!u){if(++trie
 var rec={cur:null};
 function recType(){var T=["audio/mp4","audio/webm;codecs=opus","audio/webm"];if(!window.MediaRecorder)return null;for(var i=0;i<T.length;i++){try{if(MediaRecorder.isTypeSupported(T[i]))return T[i]}catch(e){}}return""}
 function unitInfo(u){var en,zh;
+  if(u.classList.contains("mv-pass")){var z=u.parentNode&&u.parentNode.querySelector(".mv-zh");return{en:(u.textContent||"").trim(),zh:z?z.textContent.trim():""}}
   if(u.classList.contains("mv-s")){en=$(".mv-en",u);zh=$(".mv-zh",u);return en&&zh?{en:en.textContent.replace(/^\s*\d+\.\s*/,""),zh:zh.textContent}:null}
   if(u.classList.contains("sn")){var z=$(".zhs",u);if(!z)return null;var c=u.cloneNode(true);var zz=c.querySelector(".zhs");zz&&zz.remove();return{en:c.textContent.trim(),zh:z.textContent}}
   if(u.classList.contains("mm-seg")){var ens=u.querySelectorAll(".mm-en"),zhs=u.querySelectorAll(".mm-zh");return ens.length===1&&zhs.length===1?{en:ens[0].textContent.trim(),zh:zhs[0].textContent.trim()}:null}

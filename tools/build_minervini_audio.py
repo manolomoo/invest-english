@@ -1,12 +1,12 @@
 # 用法：
 #   python3 tools/build_minervini_audio.py                 # 預設 minervini（例行任務相容）
 #   python3 tools/build_minervini_audio.py --source ackman
-#   python3 tools/build_minervini_audio.py --source minervini
-# 讀 data/{source}.json，為每則貼文的原文句子、單字、單字例句、文法教學例句產生 mp3（已存在的不重產），
-# 聲音：en-US-AndrewNeural（男聲、對話式；Multilingual 版對含粗話的句子會間歇失敗，所以不用）。
-# 檔名雜湊含聲音名稱，換聲音會自動重產；不再被任何貼文用到的舊 mp3 會被刪除。
+# 讀 data/{source}.json，為每則貼文的整段課文、單字、單字例句、文法教學例句、
+# 以及 units（每日功課抽句用）產生 mp3（已存在的不重產）。
+# 聲音：en-US-AndrewNeural。檔名雜湊含聲音名稱，換聲音會自動重產；
+# 不再被任何貼文用到的舊 mp3 會被刪除。
 # 並輸出 {source}-audio.js（window.UNIT_C：字串→mp3 路徑，speech.js 用）。
-import argparse,asyncio,hashlib,json,os,subprocess,sys,edge_tts
+import argparse,asyncio,hashlib,json,os,re,subprocess,sys,tempfile,edge_tts
 root=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..");os.chdir(root)
 ap=argparse.ArgumentParser();ap.add_argument("--source",default="minervini");args=ap.parse_args()
 src=args.source
@@ -16,24 +16,53 @@ js_path=f"{src}-audio.js"
 if not os.path.exists(data_path):
     sys.exit(f"missing {data_path}")
 D=json.load(open(data_path,encoding="utf-8"));VOICE="en-US-AndrewNeural";RATE="-5%"
-SAY={"P/Es":"P E's","P/E":"P E","tecnicals":"technicals","MinerviniMarkets360":"Minervini Markets 360","(MPA)":"(M P A)"," 🤑":"","...":","}   # 念法替換（只影響發音，不影響 key）
+SAY={"P/Es":"P E's","P/E":"P E","tecnicals":"technicals","MinerviniMarkets360":"Minervini Markets 360","(MPA)":"(M P A)"," 🤑":"","...":","}
 texts=[]
 def add(t):
     if t and t not in texts:texts.append(t)
-for p in D["posts"]:
-    for s in p["sentences"]:add(s["en"])
-    if p.get("earlier"):add(p["earlier"]["en"])
-    for v in p["vocab"]:add(v["w"]);add(v["ex"])
+posts=D["posts"]
+post_texts=set()
+for p in posts:
+    if p.get("text"):
+        add(p["text"]);post_texts.add(p["text"])
+    for u in p.get("units") or p.get("sentences") or []:
+        add(u.get("en"))
+    if p.get("earlier"):add(p["earlier"].get("en"))
+    for v in p.get("vocab") or []:
+        add(v.get("w"));add(v.get("ex"));add(v.get("form"))
     for g in p.get("grammar") or []:
         for ex in g.get("examples") or []:add(ex.get("en"))
 os.makedirs(audio_dir,exist_ok=True)
 def fn(t):return audio_dir+"/en_"+hashlib.sha1((VOICE+"|"+t).encode()).hexdigest()[:16]+".mp3"
 def spoken(t):
+    t=re.sub(r"https?://\S+","",t or "")
+    t=re.sub(r"-{8,}","",t)
     for a,b in SAY.items():t=t.replace(a,b)
+    t=re.sub(r"\s+"," ",t).strip()
     return t
-async def one(t,sem):
-    out=fn(t)
-    if os.path.exists(out):return
+def concat_units(p,out):
+    units=[u.get("en") for u in (p.get("units") or []) if u.get("en")]
+    paths=[os.path.abspath(fn(u)) for u in units]
+    if not units or not all(os.path.exists(x) and os.path.getsize(x)>500 for x in paths):
+        return False
+    sil=os.path.abspath(os.path.join(audio_dir,"_sil350.mp3"))
+    if not os.path.exists(sil):
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-f","lavfi","-i","anullsrc=r=24000:cl=mono","-t","0.35","-ac","1","-ar","24000","-b:a","96k",sil],check=True)
+    with tempfile.TemporaryDirectory() as td:
+        lst=os.path.join(td,"list.txt")
+        with open(lst,"w") as f:
+            for i,x in enumerate(paths):
+                if i: f.write("file '"+sil.replace("'","'\\''")+"'\n")
+                f.write("file '"+x.replace("'","'\\''")+"'\n")
+        tmp=os.path.abspath(out)+".concat.mp3"
+        r=subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",lst,"-c","copy",tmp])
+        if r.returncode!=0 or not os.path.exists(tmp) or os.path.getsize(tmp)<500:
+            if os.path.exists(tmp):os.remove(tmp)
+            return False
+        os.replace(tmp,os.path.abspath(out))
+    return True
+
+async def tts_one(t,out,sem):
     async with sem:
         for n in range(4):
             try:
@@ -42,15 +71,38 @@ async def one(t,sem):
                 if n==3:raise
                 await asyncio.sleep(2)
     subprocess.run(["ffmpeg","-y","-loglevel","error","-i",out+".raw","-ac","1","-ar","24000","-b:a","96k","-f","mp3",out],check=True);os.remove(out+".raw")
+
+async def one(t,sem):
+    out=fn(t)
+    if os.path.exists(out) and os.path.getsize(out)>500:return
+    # 整段課文：優先把已有的逐句音檔接起來（長信比較穩）
+    if t in post_texts:
+        for p in posts:
+            if p.get("text")==t and concat_units(p,out):
+                return
+    await tts_one(t,out,sem)
+
 async def main():
     sem=asyncio.Semaphore(4);await asyncio.gather(*[one(t,sem) for t in texts])
 asyncio.run(main())
 keep={os.path.basename(fn(t)) for t in texts}
+# keep silence helper out of the published map, delete it after
+sil_name="_sil350.mp3"
 for f in os.listdir(audio_dir):
-    if f.endswith(".mp3") and f not in keep:os.remove(audio_dir+"/"+f)
+    if f.endswith(".mp3") and f not in keep and f!=sil_name:
+        os.remove(audio_dir+"/"+f)
+if os.path.exists(audio_dir+"/"+sil_name):
+    os.remove(audio_dir+"/"+sil_name)
+# stamp audio path onto posts (optional, page 用 UNIT_C 對 text)
+changed=False
+for p in posts:
+    if p.get("text"):
+        path=fn(p["text"])
+        if p.get("audio")!=path:
+            p["audio"]=path;changed=True
+if changed:
+    json.dump(D,open(data_path,"w",encoding="utf-8"),ensure_ascii=False,indent=2)
+    open(data_path,"a").write("\n")
 with open(js_path,"w") as f:
     f.write("window.UNIT_C=window.UNIT_C||{};\nObject.assign(window.UNIT_C,{\n"+",\n".join(f"  {json.dumps(t,ensure_ascii=False)}: {json.dumps(fn(t))}" for t in texts)+"\n});\n")
-print(src,"audio",len(texts))
-
-# After adding new vocab, also run: python3 tools/assign_icons.py
-# (matches new words to dict/icons.json and rebuilds dict/icons.js)
+print(src,"audio",len(texts),"files",len([x for x in os.listdir(audio_dir) if x.endswith('.mp3')]))
