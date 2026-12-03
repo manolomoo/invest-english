@@ -1,0 +1,230 @@
+/* Wide-screen layout + iPhone safe-area polish.
+   Mobile (<900px) typography and structure stay as they are:
+   new layout rules live in min-width queries; iOS tweaks use
+   env() / max() so they are no-ops when insets are 0. */
+
+/* ---------- iPhone / iOS (appearance unchanged when insets are 0) ---------- */
+html{
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+  overflow-x:clip;
+}
+body{
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+  -webkit-tap-highlight-color:transparent;
+  overflow-x:clip;
+  min-height:100vh;
+  min-height:100dvh;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:calc(70px + env(safe-area-inset-bottom,0px));
+}
+input,select,textarea{font-size:max(16px,1em)}
+img,video,canvas,svg{max-width:100%;height:auto}
+.bb-zoom img{max-width:none;height:auto}
+
+/* Keep the existing 16px side padding unless a notch needs more. */
+.w{
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+.jump{
+  top:env(safe-area-inset-top,0px);
+  margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)));
+  margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)));
+  padding-left:max(8px,env(safe-area-inset-left,0px));
+  padding-right:max(8px,env(safe-area-inset-right,0px));
+}
+.jump::before{
+  content:"";
+  position:absolute;
+  left:0;right:0;bottom:100%;
+  height:env(safe-area-inset-top,0px);
+  background:var(--bg);
+}
+
+/* Fixed sheets / player: extend into the home indicator, keep content clear.
+   When insets are 0 these max() values equal the original padding. */
+.mw-pop{
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));
+  max-height:75vh;
+  max-height:75dvh;
+}
+.mw-pin{
+  padding-top:calc(12px + env(safe-area-inset-top,0px));
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-bottom:calc(40px + env(safe-area-inset-bottom,0px));
+}
+.mw-toast{
+  bottom:calc(30px + env(safe-area-inset-bottom,0px));
+}
+.mm-pop{
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));
+  max-height:75vh;
+  max-height:75dvh;
+}
+.mm-mini{
+  padding-left:max(12px,env(safe-area-inset-left,0px));
+  padding-right:max(12px,env(safe-area-inset-right,0px));
+  padding-bottom:calc(8px + env(safe-area-inset-bottom,0px));
+}
+.mv-toast{
+  bottom:calc(30px + env(safe-area-inset-bottom,0px));
+}
+
+/* ≥44px hit area without changing the visible box (jump uses ::after for the underline). */
+.seg button,.mv-tabs button,.mm-mini button,.mw-open,.mm-link,.mm-q summary{
+  position:relative;
+}
+.seg button::before,.mv-tabs button::before,.mm-mini button::before,.mw-open::before{
+  content:"";
+  position:absolute;
+  top:50%;left:50%;
+  width:max(100%,44px);
+  height:max(100%,44px);
+  transform:translate(-50%,-50%);
+}
+.jump button{position:relative}
+.jump button::before{
+  content:"";
+  position:absolute;
+  top:50%;left:50%;
+  width:max(100%,44px);
+  height:max(100%,44px);
+  transform:translate(-50%,-50%);
+}
+/* Invisible 44px hit area for compact controls; do not grow visible bars. */
+.b,.mw-open,.mm-fcb .b,.mv-fb .b,.mv-sh .b,.mm-sh .mm-acts .b{
+  position:relative;
+}
+.b::before,.mm-fcb .b::before,.mv-fb .b::before,.mv-sh .b::before,.mm-sh .mm-acts .b::before{
+  content:"";
+  position:absolute;
+  top:50%;left:50%;
+  width:max(100%,44px);
+  height:max(100%,44px);
+  transform:translate(-50%,-50%);
+}
+/* Already specified as 44–50px in style.css; keep the floor. */
+.mw-del,.mw-sp,.mw-x,.mv-ic,.mw-it .mw-sp,.mw-ok{min-height:44px}
+
+/* Landscape: keep content inside the short viewport, do not shrink type. */
+@media (orientation:landscape) and (max-height:500px){
+  .jump{z-index:30}
+  .mm-mini,.mw-pop,.mm-pop{max-width:100%}
+}
+
+/* ---------- Large screens: widen and, where useful, two columns ---------- */
+@media (min-width:900px){
+  .w{
+    max-width:1160px;
+    padding-left:24px;
+    padding-right:24px;
+  }
+  .jump{
+    margin-left:-24px;
+    margin-right:-24px;
+    padding-left:16px;
+    padding-right:16px;
+  }
+  .mw-pop,.mm-pop,.mm-mini,.mw-pin{
+    max-width:1160px;
+  }
+
+  /* English measure: cap line length even when the shell is wide. */
+  .sn,.mv-en,.mm-en,.mm-sh .mm-en,.lead,.gn,.gq,.mv-g p,.mv-vx{
+    max-width:75ch;
+  }
+
+  /* Homepage: featured cards + lesson list become a 2-column grid. */
+  body:has(#list) .w{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px 16px;
+  }
+  body:has(#list) .w > header,
+  body:has(#list) .w > #rpgc,
+  body:has(#list) .w > #mywc,
+  body:has(#list) .w > #list,
+  body:has(#list) .w > p{
+    grid-column:1/-1;
+  }
+  #list{
+    display:grid !important;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+  }
+
+  /* Lesson + memo pages: 課文 on the left, 單字／文法／重點 sticky on the right. */
+  .w:has(> #sec-t){
+    display:grid;
+    grid-template-columns:minmax(0,1.35fr) minmax(300px,0.85fr);
+    column-gap:24px;
+    row-gap:10px;
+    align-items:start;
+  }
+  .w:has(> #sec-t) > .wk{grid-column:1/-1;grid-row:1}
+  .w:has(> #sec-t) > #nov{grid-column:1/-1;grid-row:2}
+  .w:has(> #sec-t) > #sec-t{grid-column:1;grid-row:3;min-width:0}
+  .w:has(> #sec-t) > #sec-v,
+  .w:has(> #sec-t) > #sec-g,
+  .w:has(> #sec-t) > #sec-s,
+  .w:has(> #sec-t) > #sec-c{
+    grid-column:2;
+    grid-row:3;
+    min-width:0;
+    position:sticky;
+    top:calc(52px + env(safe-area-inset-top,0px));
+    max-height:calc(100vh - 72px);
+    max-height:calc(100dvh - 72px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
+    overflow:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+  .w:has(> #sec-t) > #rw{grid-column:1/-1;grid-row:4}
+  .w:has(> #sec-t) > .mm-foot,
+  .w:has(> #sec-t) > p{grid-column:1/-1;grid-row:5}
+
+  /* Always show 課文 on the left; tabs switch the right-hand pane.
+     If the 課文 tab is selected, keep a useful pane on the right. */
+  #sec-t.panel[hidden]{display:flex !important}
+  .w:has(#sec-g):has(#sec-v[hidden]):has(#sec-g[hidden]) #sec-v{display:flex !important}
+  .w:has(#sec-s):has(#sec-s[hidden]):has(#sec-v[hidden]):has(#sec-c[hidden]) #sec-s{display:flex !important}
+
+  /* Minervini posts: 逐句 left, 單字／文法／解讀 sticky right. */
+  .mv-post{
+    display:grid;
+    grid-template-columns:minmax(0,1.3fr) minmax(300px,0.9fr);
+    column-gap:20px;
+    align-items:start;
+  }
+  .mv-post > h2,
+  .mv-post > .mv-meta,
+  .mv-post > .mv-tabs{grid-column:1/-1}
+  .mv-post > .mv-pn{
+    grid-column:2;
+    grid-row:4;
+    min-width:0;
+    position:sticky;
+    top:calc(12px + env(safe-area-inset-top,0px));
+    max-height:calc(100vh - 24px);
+    max-height:calc(100dvh - 24px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
+    overflow:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+  .mv-post > .mv-tabs + .mv-pn{
+    display:flex !important;
+    grid-column:1;
+    grid-row:4;
+    position:static;
+    max-height:none;
+    overflow:visible;
+  }
+  .mv-post:has(.mv-tabs button:first-child.on) > .mv-tabs + .mv-pn + .mv-pn{
+    display:flex !important;
+  }
+}

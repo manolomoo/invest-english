@@ -107,6 +107,7 @@ body:has(.rp-mini) .mw-open{position:absolute;left:0;top:30px;padding:6px 12px;f
 .ca .vic{display:block;font-size:28px;margin:0 auto 4px;line-height:1}
 .mm-vi .vic-lg{font-size:44px;margin:0 auto 4px}
 .mm-fc .vic-lg,.mv-fc .vic-lg{font-size:56px;margin:0 auto 6px}
-.mv-vh .vic{font-size:28px;flex:none}
-.mw-ph .vic,.mw-r1 .vic{font-size:28px;flex:none;line-height:1}
+.mw-ph .vic,.mw-r1 .vic,.mv-vh .vic{font-size:28px;flex:none;line-height:1}
+.mw-r1 .mw-iw{flex:1;min-width:0}
+/* 單字表列：圖示與詞頭同一行靠左，右側保留播放／星號，避免大圖置中、詞頭靠左看起來歪斜 */
 #vic:empty,[hidden]#vic{display:none}
