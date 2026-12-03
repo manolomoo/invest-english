@@ -70,7 +70,7 @@ var css=".pr-bar{display:none;margin:6px 0 10px;padding:10px;border:1px dashed v
 +".pr-h{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}.pr-h b{font-size:18px}"
 +".pr-card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:14px;margin:10px 0;text-align:left;min-width:0}"
 +".pr-card .en{font-size:20px;line-height:1.6;overflow-wrap:anywhere}.pr-card .zh{font-size:19px;line-height:1.6;color:var(--ac);overflow-wrap:anywhere;margin-top:6px}"
-+".pr-card .big{font-size:28px;font-weight:800;text-align:center;overflow-wrap:anywhere}.pr-card .ic{font-size:44px;text-align:center}.pr-card .c{text-align:center}"
++".pr-card .big{font-size:28px;font-weight:800;text-align:center;overflow-wrap:anywhere}.pr-card .ic{font-size:44px;text-align:center}.pr-card .ic.vic{display:block;line-height:1.2}.pr-card .c{text-align:center}"
 +".pr-card .lab{font-size:13px;color:var(--mu);margin-bottom:4px}"
 +".pr-bar-p{height:14px;border-radius:7px;background:var(--ln);overflow:hidden}.pr-bar-p i{display:block;height:100%;background:var(--ok);width:0}"
 +".pr-days{display:flex;gap:4px;margin-top:8px}.pr-days div{flex:1;text-align:center;font-size:12px;color:var(--mu);border-radius:8px;background:var(--cd);border:1px solid var(--ln);padding:4px 0}.pr-days b{display:block;font-size:16px;color:var(--fg)}"
@@ -97,7 +97,7 @@ function sentCard(it,after){ensureAudio();var c=el("div","pr-card");
   sb.onclick=function(){ans.hidden=false;sb.hidden=true;c.appendChild(gradeRow(it,after))};return c}
 /* 反向單字卡：看中文（加圖示）想英文，翻面看英文與發音 */
 function wordCard(it,after){ensureAudio();var c=el("div","pr-card"),ic=icon(it.en);
-  c.appendChild(srcRow(it));c.insertAdjacentHTML('beforeend','<div class="lab">看中文，想想英文怎麼說</div>'+(ic?'<div class="ic" aria-hidden="true">'+esc(ic)+'</div>':"")+'<div class="big">'+esc(it.zh)+'</div>'+(it.pos?'<div class="c pr-note">'+esc(it.pos)+'</div>':""));
+  c.appendChild(srcRow(it));c.insertAdjacentHTML('beforeend','<div class="lab">看中文，想想英文怎麼說</div>'+(ic?'<div class="ic vic" aria-hidden="true">'+esc(ic)+'</div>':"")+'<div class="big">'+esc(it.zh)+'</div>'+(it.pos?'<div class="c pr-note">'+esc(it.pos)+'</div>':""));
   var r2=el("div","pr-row"),fb=el("button","pr-b p","翻面看英文");fb.type="button";r2.appendChild(fb);c.appendChild(r2);
   var back=el("div");back.hidden=true;back.innerHTML='<div class="big" style="color:var(--ac)">'+esc(it.en)+'</div>'+(it.ipa?'<div class="c pr-note">'+esc(it.ipa)+'</div>':"")+(it.s?'<div class="lab" style="margin-top:10px">例句（取自課文）</div><div class="en" style="font-size:17px">'+esc(it.s)+'</div>':"")+(it.szh?'<div class="pr-note">'+esc(it.szh)+'</div>':"");
   var sp=el("button","pr-b","🔊 發音");sp.type="button";sp.onclick=function(){speak(it.en)};var r3=el("div","pr-row");r3.appendChild(sp);if(it.s){var se=el("button","pr-b","▶ 例句");se.type="button";se.setAttribute("aria-label","播放例句");se.onclick=function(){speak(it.s)};r3.appendChild(se)}back.appendChild(r3);c.appendChild(back);
@@ -205,7 +205,7 @@ function hwView(){overlay("✍️ 今日造句",function(sh){var box=el("div");s
     var s=load(),due=v.filter(function(x){return s.items[x.id]}),rest=v.filter(function(x){return !s.items[x.id]}),k=dkey();
     var pick=due.slice(0,1).concat(pickBy(rest,3-Math.min(1,due.length),"hw-"+k)).slice(0,3);
     box.innerHTML="";box.appendChild(el("div","pr-note","用今天這幾個字各造一句自己的英文（最好跟交易有關）。寫完按「複製批改訊息」，貼到 Grok Bot 聊天，我幫你改。"));
-    var tas=[];pick.forEach(function(x,i){var c=el("div","pr-card pr-hw"),ic=icon(x.en);c.innerHTML='<div class="en"><b>'+(i+1)+'. '+(ic?esc(ic)+" ":"")+esc(x.en)+'</b> <span class="pr-note">'+esc(x.pos)+'　'+esc(x.zh)+'</span></div>'+(x.s?'<div class="pr-note">課文例句：'+esc(x.s)+'</div>':"");
+    var tas=[];pick.forEach(function(x,i){var c=el("div","pr-card pr-hw"),ic=icon(x.en);c.innerHTML='<div class="en"><b>'+(i+1)+'. '+(ic?'<span class="vic" aria-hidden="true" style="font-size:1.4em;vertical-align:middle;margin-right:4px">'+esc(ic)+'</span>':"")+esc(x.en)+'</b> <span class="pr-note">'+esc(x.pos)+'　'+esc(x.zh)+'</span></div>'+(x.s?'<div class="pr-note">課文例句：'+esc(x.s)+'</div>':"");
       var ta=el("textarea");ta.rows=2;ta.placeholder="用 "+x.en+" 造一句…";c.appendChild(ta);tas.push(ta);box.appendChild(c)});
     var r=el("div","pr-row"),cb=el("button","pr-b p","📋 複製批改訊息");cb.type="button";r.appendChild(cb);box.appendChild(r);
     cb.onclick=function(){var lines=[];pick.forEach(function(x,i){if(tas[i].value.trim())lines.push((i+1)+". "+x.en+"（"+x.zh+"）："+tas[i].value.trim())});
