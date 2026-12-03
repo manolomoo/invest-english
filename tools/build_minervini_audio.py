@@ -41,3 +41,6 @@ for f in os.listdir("minervini-audio"):
 with open("minervini-audio.js","w") as f:
     f.write("window.UNIT_C=window.UNIT_C||{};\nObject.assign(window.UNIT_C,{\n"+",\n".join(f"  {json.dumps(t,ensure_ascii=False)}: {json.dumps(fn(t))}" for t in texts)+"\n});\n")
 print("minervini audio",len(texts))
+
+# After adding new vocab, also run: python3 tools/assign_icons.py
+# (matches new words to dict/icons.json and rebuilds dict/icons.js)

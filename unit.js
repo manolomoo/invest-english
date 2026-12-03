@@ -21,13 +21,17 @@ window.__stopAll=stop;
 async function once(keys,tag){if(window.TTS&&TTS.unlock)TTS.unlock();stop();await seq(keys,tag)}
 /* ===== 單字 ===== */
 const posShort=c=>c.pos.split(/[,，（(\[]/)[0].trim();
-function grid(){$("ga").innerHTML=C.map((c,k)=>`<div class="ca${k===i?" cur":""}" data-k="${k}"><span class="sp">🔊</span><div class="en">${esc(c.w)}</div><div class="zh">${esc(c.zh)}</div><div class="tg">${esc(posShort(c))}</div></div>`).join("");
+function vicEl(w,cls){const e=window.VICON&&VICON.get(w);return e?`<span class="vic${cls?(" "+cls):""}" aria-hidden="true">${e}</span>`:""}
+function grid(){$("ga").innerHTML=C.map((c,k)=>`<div class="ca${k===i?" cur":""}" data-k="${k}"><span class="sp">🔊</span>${vicEl(c.w)}<div class="en">${esc(c.w)}</div><div class="zh">${esc(c.zh)}</div><div class="tg">${esc(posShort(c))}</div></div>`).join("");
  $("ga").querySelectorAll(".ca").forEach(el=>el.onclick=()=>{stop();i=+el.dataset.k;render();once(cardKeys(C[i]),"c:"+i)})}
 function cardKeys(c){return c.ex?[key(c),c.ex]:[key(c)]}
 function render(){if(i>=C.length)i=0;const c=C[i];$("pl").textContent=playing?"⏸ 暫停":"▶ 回音法播放";
  $("pos").textContent=(i+1)+" / "+C.length;$("w").textContent=c.w;$("zh").textContent=c.zh;$("ipa").textContent=c.ipa||"";$("tag").textContent=c.pos;
  $("def").textContent=c.def||"";$("def").style.display=c.def?"":"none";
- $("ex").innerHTML=c.ex?`<div>${esc(c.ex)}</div><div class="mu">${esc(c.exzh||"")}</div>`:"";grid()}
+ $("ex").innerHTML=c.ex?`<div>${esc(c.ex)}</div><div class="mu">${esc(c.exzh||"")}</div>`:"";
+ let ic=$("vic");if(!ic&&$("w")){ic=document.createElement("div");ic.id="vic";ic.className="vic vic-lg";ic.setAttribute("aria-hidden","true");$("w").parentNode.insertBefore(ic,$("w"))}
+ if(ic){const e=window.VICON&&VICON.get(c.w);ic.textContent=e||"";ic.hidden=!e}
+ grid()}
 async function play(){if(window.TTS&&TTS.unlock)TTS.unlock();TTS.cancel();const r=++run,s0=TTS.sess();playing=true;render();const ok=()=>run===r&&TTS.sess()===s0;
  while(ok()&&i<C.length){render();const c=C[i],parts=cardKeys(c);
   for(let j=0;j<parts.length;j++){const rounds=j===0?2:1;for(let k=0;k<rounds;k++){setCue("listen",(j?"例句":"單字")+"｜");$("w").classList.add("hl");const d=await play1(parts[j],j===0&&k===0?"e:"+i:undefined);$("w").classList.remove("hl");if(d==null||!ok())return;

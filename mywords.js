@@ -57,7 +57,8 @@ const lessonNo=it=>it.n||(String(it.l||"").match(/\d+/)||[""])[0];
 function hiSent(s,w){s=String(s||"");const i=s.toLowerCase().indexOf(String(w).toLowerCase());if(i<0||!w)return esc(s);return esc(s.slice(0,i))+"<b>"+esc(s.slice(i,i+w.length))+"</b>"+esc(s.slice(i+w.length))}
 function itemHTML(it){const n=lessonNo(it),cur=window.WEEK&&window.WEEK.id===it.l;
  const ls=n?(cur?`<span class="mw-ls">第 ${esc(n)} 課</span>`:`<a class="mw-ls" href="${esc(it.l||("lesson"+String(n).padStart(2,"0")))}.html">第 ${esc(n)} 課</a>`):"";
- return `<div class="mw-it" data-w="${esc(it.w)}"><div class="mw-r1"><span class="mw-iw">${esc(it.w)}</span><button type="button" class="mw-sp" data-a="sp" aria-label="發音">🔊</button></div>
+ const ic=(window.VICON&&VICON.get(it.w))||"";
+ return `<div class="mw-it" data-w="${esc(it.w)}"><div class="mw-r1">${ic?`<span class="vic" aria-hidden="true">${ic}</span>`:""}<span class="mw-iw">${esc(it.w)}</span><button type="button" class="mw-sp" data-a="sp" aria-label="發音">🔊</button></div>
  <div class="mw-zh${it.zh?"":" mu"}">${it.zh?esc(it.zh):"（還沒填意思）"}</div>${it.s?`<div class="mw-is">${hiSent(it.s,it.w)}</div>`:""}
  <div class="mw-r3">${ls}<button type="button" class="mw-del" data-a="del">刪除</button></div></div>`}
 function mount(el,opt){opt=opt||{};const m={el,limit:opt.limit||0,all:false,head:opt.head,draw:null};
@@ -130,7 +131,9 @@ async function openPop(h){
  <div class="mw-ipa" id="mwIpa"></div><div class="mw-sub" id="mwSub"></div><input class="mw-in" id="mwZh" type="text" placeholder="中文意思（可自己輸入）" enterkeyhint="done" autocomplete="off" autocapitalize="off">
  <div class="mw-ps">${hiSent(sent,text)}</div><button type="button" class="b p mw-ok" data-a="ok"></button>`;
  const $=s=>pop.querySelector(s),inp=$("#mwZh");
- const setText=x=>{mine.text=x;$("#mwW").textContent=x;$("[data-a=ok]").textContent=find(x)?"更新":"加入我的單字"};
+ const setIcon=x=>{const ph=pop.querySelector(".mw-ph");if(!ph)return;let ic=ph.querySelector(".vic");const e=window.VICON&&VICON.get(x);
+  if(e){if(!ic){ic=document.createElement("span");ic.className="vic";ic.setAttribute("aria-hidden","true");ph.insertBefore(ic,$("#mwW"))}ic.textContent=e}else if(ic)ic.remove()};
+ const setText=x=>{mine.text=x;$("#mwW").textContent=x;$("[data-a=ok]").textContent=find(x)?"更新":"加入我的單字";setIcon(x)};
  setText(text);inp.addEventListener("input",()=>{mine.dirty=true});
  if(ex){$("#mwSub").textContent="⭐ 已在我的單字，可改意思後按「更新」";inp.value=ex.zh||""}else $("#mwSub").textContent="查詢中…";
  lex().then(L=>{if(cur!==mine||!pop)return;const k=nkey(text),lm=L.l[k]||L.l[k.replace(/'s$/,"")]||"",e=L.e[k]||L.e[lm]||(/\s/.test(k)?null:L.e[k.replace(/'s$/,"")]);
