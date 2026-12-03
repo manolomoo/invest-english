@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026-12-03 — v26：練習功能（遮中文自己翻、反向單字卡、跟讀錄音、造句批改、錯題複習、每日功課）
+- 原因：使用者讀完 @mscIzzz 的學習法後，希望把「自己拿出來用、被糾正」做進網站，不要只停在「認得」。
+- 新增 `practice.js`（全站共用，資料只存 localStorage 鍵 `invPractice1`，不接外部 API；單字答錯會同步寫進既有「我的單字」`mywords.js`，不另做一套）。右下角「🎯 練習」按鈕開選單：
+  - 練習模式：每句中文先遮住，可打自己的翻譯、看答案、自評對／部分／錯；每句有 🎙 錄音（MediaRecorder，優先 audio/mp4 以支援 iPhone Safari，否則 webm），可播自己的錄音、原音、交替比較；錄音只留在記憶體，不上傳。套用在 Minervini、交易者推文精讀、三篇 Marks memo（含 bubble-watch）、第 1–10 課。
+  - 反向單字卡：看中文與圖示想英文，翻面看英文與發音，自評。
+  - 今日造句：每頁挑 3 個單字，一鍵複製「頁面＋單字＋我的句子」的批改訊息。
+  - 錯題複習：自評錯／部分對的句子與單字依 1、3、7、14 天間隔回來；新增 `review.html`，首頁顯示待複習數。
+  - 糾正次數：本週累計（自評錯＋部分＋手動記的被批改處數）與目標 12 的進度條。
+- 新增 `daily.html` 每日功課：依日期固定挑 1 句 Minervini＋2 句 Marks、2 個 Minervini＋3 個 Marks 單字，加上到期複習；有今日進度與連續完成天數。Marks 池由 `tools/build_daily_pool.js` 產生 `data/marks-pool.json`。首頁加兩個入口。
+- 順手修正：`memo-ai.html` 單字卡那行少一個右括號，造成整頁腳本無法執行（v24 起），已補上。版本 v25 → v26。
+
 ## 2026-12-03 — v25：新增「交易者推文精讀」專區（msclz X Article）
 - 原因：使用者要求把 @mscIzzz（msclz）這篇 X 長文做成跟 Minervini 推文精讀同一套格式。這篇不是 Minervini 的文，所以另開專區，不混進 Minervini 頁。
 - 新增 `x-reads.html`＋`data/x-reads.json`：可接不同作者的貼文／長文。第一篇是 2026-11-29 20:32 UTC（台北 11/30 04:32）的 X Article〈Learn Anything So Fast People Think You’re Cheating〉（學得這麼快，別人以為你在作弊），逐句英中（約 251 句，分 7 段）、16 個單字、4 點文法（各 2 個交易情境教學例句）、事實／觀點／風險；封面與文中兩段短影片一併放上。
