@@ -15,14 +15,12 @@
 .xi-badge{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;border:1px solid var(--ac);color:var(--ac);background:var(--tint);margin:0 6px 0 0;vertical-align:middle;line-height:1.6}
 .xi-empty{padding:18px 8px;font-size:16px;color:var(--mu);text-align:center}
 
-/* 逐句：播放鈕改成句塊右上小圖示，正文吃滿剩餘寬度 */
-.mv-s{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;row-gap:2px;padding:8px 4px 8px 8px;border-radius:10px;border:1px solid transparent;align-items:start}
+/* 逐句：點句子播放，正在播的句子反黃；不再放逐句按鈕 */
+.mv-s{display:flex;flex-direction:column;gap:2px;padding:8px 8px;border-radius:10px;border:1px solid transparent;min-width:0}
 .mv-s.on{background:var(--tint);border-color:var(--ac)}
-.mv-s .mv-en,.mv-s .mv-zh{grid-column:1;min-width:0}
 .mv-en{font-size:22px;line-height:1.7;overflow-wrap:anywhere;cursor:pointer;margin:0;-webkit-tap-highlight-color:transparent}
 .mv-zh{font-size:20px;line-height:1.75;color:var(--mu);margin:0;overflow-wrap:anywhere}
 .mv-hide .mv-zh,.mv-hide .mv-gex-zh{display:none}
-.mv-acts{grid-column:2;grid-row:1 / span 8;display:flex;flex-direction:column;align-items:center;gap:4px;padding-top:2px}
 .mv-act{
   flex:none;box-sizing:border-box;
   width:36px;height:36px;min-width:36px;min-height:36px;padding:0;
@@ -30,21 +28,10 @@
   font-size:16px;line-height:1;display:inline-flex;align-items:center;justify-content:center;
   -webkit-tap-highlight-color:transparent;cursor:pointer;
 }
-.mv-act.on,.mv-s.on .mv-act.p{background:var(--ac);color:#fff;border-color:var(--ac)}
+.mv-act.on{background:var(--ac);color:#fff;border-color:var(--ac)}
 .mv-act.rec{background:#c0392b;color:#fff;border-color:#c0392b}
-.mv-part{grid-column:1 / -1;margin:10px 0 0;padding:4px 0 0;font-size:15px;font-weight:700;color:var(--ac);border-top:1px dashed var(--ln)}
-.mv-s .mv-part{margin-top:2px}
-
-/* 全文播放：小膠囊，不要整排大按鈕 */
-.mv-allrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.mv-all{
-  display:inline-flex;align-items:center;justify-content:center;
-  padding:6px 12px;min-height:36px;width:auto;flex:none;
-  border-radius:999px;border:1px solid var(--ln);background:var(--cd);color:var(--fg);
-  font-size:13px;font-weight:700;line-height:1.2;cursor:pointer;
-  -webkit-tap-highlight-color:transparent;
-}
-.mv-all.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.mv-part{margin:10px 0 0;padding:4px 0 0;font-size:15px;font-weight:700;color:var(--ac);border-top:1px dashed var(--ln)}
+.mv-all.on{box-shadow:0 0 0 2px var(--ac) inset}
 
 .mv-sh{display:flex;gap:8px}.mv-sh .b{flex:1 1 0;padding:11px 6px;font-size:16px}
 .mv-bar2{display:flex;flex-direction:column;gap:8px}.mv-bar2 .r{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
