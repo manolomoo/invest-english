@@ -145,7 +145,29 @@
           "zh": "談財富保全，已經不只是你擁有什麼，而是你擁有得有多安全。"
         }
       ],
-      "audio": "minervini-audio/en_8683cd95b33bc52c.mp3"
+      "audio": "minervini-audio/en_8683cd95b33bc52c.mp3",
+      "paras": [
+        {
+          "en": "Almost overnight, the cybersecurity game has changed. Or perhaps our perception of the threat has finally caught up with reality.",
+          "zh": "幾乎一夜之間，資安這場遊戲就變了。又或者，是我們對威脅的認知終於追上了現實。"
+        },
+        {
+          "en": "AI has empowered bad actors with unprecedented tools to exploit vulnerabilities across virtually every aspect of our digital lives. What once required sophisticated expertise, significant resources, and considerable time can now be accomplished with alarming speed and scale.",
+          "zh": "AI 讓不法分子拿到前所未有的工具，可以利用我們數位生活中幾乎每個面向的漏洞。以前需要高深專業、大量資源和相當多時間才能做到的事，現在能以驚人的速度和規模完成。"
+        },
+        {
+          "en": "It's also becoming increasingly apparent that purely digital stores of wealth, such as Bitcoin, carry unique risks, particularly when custody arrangements lack adequate safeguards, redundancy, and insurance.",
+          "zh": "也越來越明顯的是，純數位的財富儲存形式，像比特幣，帶有獨特的風險，特別是當託管安排缺乏足夠的防護、備援和保險時。"
+        },
+        {
+          "en": "In an increasingly digital world, the importance of tangible assets, secure custody, and multiple layers of protection should not be underestimated.",
+          "zh": "在越來越數位化的世界裡，有形資產、安全託管和多層保護的重要性，不該被低估。"
+        },
+        {
+          "en": "The conversation about wealth preservation is no longer just about what you own, but how securely you own it.",
+          "zh": "談財富保全，已經不只是你擁有什麼，而是你擁有得有多安全。"
+        }
+      ]
     },
     {
       "id": "2128137527320088971",
@@ -274,7 +296,17 @@
           "zh": "隨著經驗和技巧增長，你的看法（眼界）也會跟著改變。（註：原文 experience and skill 是兩個主詞，照文法應該用 grow，他寫成 grows，這裡保留原文。）"
         }
       ],
-      "audio": "minervini-audio/en_edffb57fe5bb6e4b.mp3"
+      "audio": "minervini-audio/en_edffb57fe5bb6e4b.mp3",
+      "paras": [
+        {
+          "en": "Keep an open mind, and you may eventually see things differently and more clearly. Be patient and give yourself time to grow.",
+          "zh": "保持開放的心態，你最後可能會用不同的角度、更清楚地看事情。要有耐心，給自己時間成長。"
+        },
+        {
+          "en": "Right now, you may think you’re sitting beside a lake, when in fact, you’re staring at your neighbor’s fence. While experience and skill grows, perception changes.",
+          "zh": "現在的你，可能以為自己坐在湖邊，其實你只是盯著鄰居家的籬笆（圍牆）。隨著經驗和技巧增長，你的看法（眼界）也會跟著改變。（註：原文 experience and skill 是兩個主詞，照文法應該用 grow，他寫成 grows，這裡保留原文。）"
+        }
+      ]
     },
     {
       "id": "2127828211870367796",
@@ -413,7 +445,17 @@
           "zh": "目標是遵守規則，而不是追隨意見。"
         }
       ],
-      "audio": "minervini-audio/en_80a52f01854ac2dc.mp3"
+      "audio": "minervini-audio/en_80a52f01854ac2dc.mp3",
+      "paras": [
+        {
+          "en": "I don't change my mind, I change my positions. My mind stays neutral while my process is dynamic.",
+          "zh": "我不改變想法，我改變的是部位。我的心態保持中立，而我的流程是動態的。"
+        },
+        {
+          "en": "The goal is to follow rules, not opinion.",
+          "zh": "目標是遵守規則，而不是追隨意見。"
+        }
+      ]
     },
     {
       "id": "2127801731266314586",
@@ -578,7 +620,37 @@
           "zh": "這些都是該拿來用的優勢。"
         }
       ],
-      "audio": "minervini-audio/en_cdaf1771cb702080.mp3"
+      "audio": "minervini-audio/en_cdaf1771cb702080.mp3",
+      "paras": [
+        {
+          "en": "We’ve added some long positions, but my initial entries after a correction are test trades by design.",
+          "zh": "我們已經加了一些多單，但修正之後我的第一批進場，本來就是刻意設計成「試單」。"
+        },
+        {
+          "en": "If - and only if - we gain traction will I become more aggressive in terms of position sizing and overall exposure.",
+          "zh": "只有在──而且是唯有在──行情站穩、有了動能的時候，我才會在部位大小和整體曝險上變得積極。"
+        },
+        {
+          "en": "We are not completely out of the woods. I need to see more cards come out of the deck before shoving my chips in aggressively.",
+          "zh": "我們還沒有完全脫離險境。我得先看到牌堆裡多翻出幾張牌，才會把籌碼大舉推出去。（撲克比喻：多看一點市場的證據再重押）"
+        },
+        {
+          "en": "But with a handful of stocks meeting my buy criteria' I'm willing to put a toe or two in the water.",
+          "zh": "不過有少數幾檔股票符合我的買進條件，所以我願意先把一兩隻腳趾頭放進水裡試水溫。（原文 criteria 後面多了一個撇號 '，是打字小瑕疵）"
+        },
+        {
+          "en": "Some areas I've become interested in include: cybersecurity and biotech.",
+          "zh": "我開始有興趣的領域包括：資安和生技。"
+        },
+        {
+          "en": "Remember, investing is not an on/off business. We have the luxury of being able to move gradually and incrementally, and changing course as conditions change.",
+          "zh": "記住，投資不是「全開或全關」的生意。我們有餘裕可以慢慢來、一點一點地加，而且隨著情況改變就調整方向。（原文 changing 與前面的 to move 並列，文法上不太工整，口語寫法）"
+        },
+        {
+          "en": "These are advantages to be used.",
+          "zh": "這些都是該拿來用的優勢。"
+        }
+      ]
     },
     {
       "id": "2127547846517776551",
@@ -746,7 +818,25 @@
           "zh": "當一檔股票出現明顯的見頂跡象時，還在等基本面出現，很容易把一大部分獲利吐回去，更慘的話，會賠到脫褲子。"
         }
       ],
-      "audio": "minervini-audio/en_6875b9bcb829e614.mp3"
+      "audio": "minervini-audio/en_6875b9bcb829e614.mp3",
+      "paras": [
+        {
+          "en": "When stocks top, forward P/Es, PEG ratios and the like become deceptive liars.",
+          "zh": "股票見頂的時候，預估本益比、PEG 這類指標，會變成騙人的說謊精。"
+        },
+        {
+          "en": "Remember, these are estimates. It’s estimate revisions that move stocks, and even they usually lag price.",
+          "zh": "記住，這些都只是預估。真正推動股價的是「預估修正」，而且連預估修正通常也落後股價。"
+        },
+        {
+          "en": "After a multiyear run with years of upward revisions, downward revisions can severely lag price. Any trader worth his weight in toilet paper knows stocks top on tecnicals.",
+          "zh": "一檔股票連漲好幾年、預估也一路上修之後，下修的動作可能會嚴重落後股價。稍微有兩把刷子的交易員，都知道股票是在技術面上見頂的。（原文 tecnicals 是他的筆誤，應為 technicals）"
+        },
+        {
+          "en": "When a stock is showing clear signs of topping, waiting for fundamentals to show up is a good way to give back a huge portion of your profits, or worse, lose your ass.",
+          "zh": "當一檔股票出現明顯的見頂跡象時，還在等基本面出現，很容易把一大部分獲利吐回去，更慘的話，會賠到脫褲子。"
+        }
+      ]
     }
   ]
 }

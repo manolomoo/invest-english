@@ -1,7 +1,7 @@
 # 用法：
 #   python3 tools/build_minervini_audio.py                 # 預設 minervini（例行任務相容）
 #   python3 tools/build_minervini_audio.py --source ackman
-# 讀 data/{source}.json，為每則貼文的整段課文、單字、單字例句、文法教學例句、
+# 讀 data/{source}.json，為每則貼文的整段課文、各小段（paras）、單字、單字例句、文法教學例句、
 # 以及 units（每日功課抽句用）產生 mp3（已存在的不重產）。
 # 聲音：en-US-AndrewNeural。檔名雜湊含聲音名稱，換聲音會自動重產；
 # 不再被任何貼文用到的舊 mp3 會被刪除。
@@ -22,9 +22,17 @@ def add(t):
     if t and t not in texts:texts.append(t)
 posts=D["posts"]
 post_texts=set()
+def playable_para(pa):
+    if not pa or pa.get("kind") in ("rule","url"):
+        return False
+    t=(pa.get("en") or "").strip()
+    return bool(t) and not t.startswith("http://") and not t.startswith("https://") and not set(t)<={"-"}
 for p in posts:
     if p.get("text"):
         add(p["text"]);post_texts.add(p["text"])
+    for pa in p.get("paras") or []:
+        if playable_para(pa):
+            add(pa.get("en"))
     for u in p.get("units") or p.get("sentences") or []:
         add(u.get("en"))
     if p.get("earlier"):add(p["earlier"].get("en"))
@@ -40,10 +48,25 @@ def spoken(t):
     for a,b in SAY.items():t=t.replace(a,b)
     t=re.sub(r"\s+"," ",t).strip()
     return t
-def concat_units(p,out):
-    units=[u.get("en") for u in (p.get("units") or []) if u.get("en")]
-    paths=[os.path.abspath(fn(u)) for u in units]
-    if not units or not all(os.path.exists(x) and os.path.getsize(x)>500 for x in paths):
+def fold_ws(t):
+    return re.sub(r"\s+"," ",(t or "").replace("\u2019","'").replace("\u2018","'").replace("\u201c",'"').replace("\u201d",'"')).strip()
+def cover_with(text, parts):
+    """找到一段連續 parts，空白摺疊後剛好等於 text。"""
+    ft=fold_ws(text)
+    if not ft: return None
+    for i in range(len(parts)):
+        acc=""; used=[]
+        for j in range(i,len(parts)):
+            acc=(acc+" "+parts[j]).strip() if acc else parts[j]
+            used.append(parts[j])
+            if fold_ws(acc)==ft:
+                return used
+            if len(fold_ws(acc))>len(ft)+10:
+                break
+    return None
+def concat_clips(parts,out):
+    paths=[os.path.abspath(fn(u)) for u in parts]
+    if not parts or not all(os.path.exists(x) and os.path.getsize(x)>500 for x in paths):
         return False
     sil=os.path.abspath(os.path.join(audio_dir,"_sil350.mp3"))
     if not os.path.exists(sil):
@@ -61,6 +84,9 @@ def concat_units(p,out):
             return False
         os.replace(tmp,os.path.abspath(out))
     return True
+def concat_units(p,out):
+    units=[u.get("en") for u in (p.get("units") or []) if u.get("en")]
+    return concat_clips(units,out)
 
 async def tts_one(t,out,sem):
     async with sem:
@@ -75,11 +101,16 @@ async def tts_one(t,out,sem):
 async def one(t,sem):
     out=fn(t)
     if os.path.exists(out) and os.path.getsize(out)>500:return
-    # 整段課文：優先把已有的逐句音檔接起來（長信比較穩）
+    # 整段或小段：優先把已有的逐句音檔接起來（較長組合句，edge-tts 有時會 NoAudioReceived）
     if t in post_texts:
         for p in posts:
             if p.get("text")==t and concat_units(p,out):
                 return
+    for p in posts:
+        parts=[u.get("en") for u in (p.get("units") or p.get("sentences") or []) if u.get("en")]
+        cov=cover_with(t, parts)
+        if cov and concat_clips(cov,out):
+            return
     await tts_one(t,out,sem)
 
 async def main():

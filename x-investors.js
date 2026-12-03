@@ -1,5 +1,5 @@
-/* X 投資名人：每則貼文當成一段課文（對齊新聞英文）。讀 data/{author}.json，依 ?who= 篩選。
-   minervini.html 設 window.XI_DEFAULT_WHO="minervini"，舊連結與 ?hl= 仍可用。 */
+/* X 投資名人：每則貼文是一篇課文，約兩句一小段，中譯放在該段下面（對齊新聞英文）。
+   讀 data/{author}.json，依 ?who= 篩選。minervini.html 設 window.XI_DEFAULT_WHO="minervini"。 */
 (function(){
 "use strict";
 var $=function(i){return document.getElementById(i)};
@@ -14,7 +14,7 @@ var rate=1, token=0, allPosts=[], who="all", DATA={};
 function play(t){try{stopAll();TTS.unlock();return TTS.play(t,rate)}catch(e){return Promise.resolve(null)}}
 function toast(m){var t=el("div","mv-toast",m);document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
 function fmt(iso){try{return new Intl.DateTimeFormat("zh-TW",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(iso))+"（台北時間）"}catch(e){return iso}}
-function stopAll(){token++;try{TTS.cancel()}catch(e){}document.querySelectorAll(".mv-pass.on,.mv-all.on").forEach(function(x){x.classList.remove("on")})}
+function stopAll(){token++;try{TTS.cancel()}catch(e){}document.querySelectorAll(".pa.on,.mv-pass.on,.mv-all.on").forEach(function(x){x.classList.remove("on")})}
 function escText(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 function reEsc(s){return String(s).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}
 function fold(s){return String(s==null?"":s).replace(/[’‘]/g,"'").replace(/[“”]/g,'"')}
@@ -39,13 +39,43 @@ function matchTerm(raw,w){
 function zhOn(){return !($("mvlist")&&$("mvlist").classList.contains("mv-hide"))}
 function setZh(on){if($("mvlist"))$("mvlist").classList.toggle("mv-hide",!on);document.querySelectorAll("[data-a=zh]").forEach(function(b){b.textContent=on?"隱藏中文":"顯示中文"})}
 function paramWho(){try{var q=new URLSearchParams(location.search).get("who");if(q)return q}catch(e){}return window.XI_DEFAULT_WHO||"all"}
+function parasOf(p){return (p.paras&&p.paras.length)?p.paras:[{en:p.text||"",zh:p.zh||""}]}
+function isPlayable(pa){
+  if(!pa||pa.kind==="rule"||pa.kind==="url")return false;
+  var t=String(pa.en||"").trim();
+  return t && !/^https?:\/\//i.test(t) && !/^-{6,}$/.test(t);
+}
 function passageOf(p){return p.text||""}
-function playPassage(p,box,btn){
-  stopAll();var my=token,pass=box.querySelector(".mv-pass");
-  if(pass)pass.classList.add("on");if(btn)btn.classList.add("on");
+function clearOn(box){
+  if(!box){document.querySelectorAll(".pa.on,.mv-pass.on,.mv-all.on").forEach(function(x){x.classList.remove("on")});return}
+  box.querySelectorAll(".pa.on,.mv-pass.on,.mv-all.on").forEach(function(x){x.classList.remove("on")});
+}
+function playParaEl(el){
+  if(!el)return;
+  stopAll();var my=token,t=el.getAttribute("data-play")||"";
+  if(!t)return;
+  el.classList.add("on");
   try{TTS.unlock()}catch(e){}
-  var t=passageOf(p);
-  TTS.play(t,rate).then(function(dur){if(my===token){if(pass)pass.classList.remove("on");if(btn)btn.classList.remove("on")}});
+  TTS.play(t,rate).then(function(){if(my===token)el.classList.remove("on")});
+}
+function playPassage(p,box,btn){
+  stopAll();var my=token;
+  if(btn)btn.classList.add("on");
+  try{TTS.unlock()}catch(e){}
+  var nodes=box.querySelectorAll(".pa[data-play]");
+  var i=0;
+  function next(){
+    if(my!==token)return;
+    if(i>=nodes.length){if(btn)btn.classList.remove("on");return}
+    var el=nodes[i++],t=el.getAttribute("data-play")||"";
+    el.classList.add("on");
+    TTS.play(t,rate).then(function(dur){
+      el.classList.remove("on");
+      if(my!==token||dur==null){if(btn)btn.classList.remove("on");return}
+      setTimeout(function(){if(my===token)next()},280);
+    });
+  }
+  next();
 }
 
 /* ----- 課文標記：編號單字 + 文法原句底線 ----- */
@@ -225,27 +255,47 @@ function cardOf(p){
 
   var qb=quoteBlock(p);if(qb)card.appendChild(qb);
 
-  var pass=el("div","mv-pass");
-  pass.innerHTML=insertHeadings(markPassage(passageOf(p),p),p);
-  pass.setAttribute("role","button");pass.tabIndex=0;
-  card.appendChild(pass);
-  var zh=el("div","mv-zh",p.zh||"");card.appendChild(zh);
+  var story=el("div","story");
+  parasOf(p).forEach(function(pa,i){
+    if(pa.kind==="rule"||/^[-]{6,}$/.test(String(pa.en||"").trim())){
+      story.appendChild(el("div","pa rule"));
+      return;
+    }
+    var heading=null;
+    (p.units||[]).forEach(function(u){
+      if(u.heading&&u.en&&pa.en&&pa.en.indexOf(u.en)>=0&&!heading)heading=u.heading;
+    });
+    if(heading)story.appendChild(el("div","mv-part",heading));
+    var box=el("div","pa");
+    if(isPlayable(pa)){
+      box.setAttribute("data-play",pa.en);
+      box.setAttribute("role","button");
+      box.tabIndex=0;
+    }
+    var et=el("div","et");et.innerHTML=markPassage(pa.en||"",p);
+    box.appendChild(et);
+    if(pa.zh)box.appendChild(el("div","zhs",pa.zh));
+    story.appendChild(box);
+  });
+  card.appendChild(story);
 
   var vl=vocabList(p);if(vl)card.appendChild(vl);
   var g=grammarBlock(p);if(g)card.appendChild(g);
   var n=notesBlock(p);if(n)card.appendChild(n);
 
   function onTapPass(c,ev){
+    var pa=c&&c.closest?c.closest(".pa[data-play]"):null;
+    if(!pa||!story.contains(pa))return;
     var kw=ev&&ev.target&&ev.target.closest&&ev.target.closest(".kw");
-    if(kw&&pass.contains(kw)){var v=findVocab(p,kw.getAttribute("data-w")||kw.textContent);if(v)showPop(v,kw);return}
-    playPassage(p,card,all);
+    if(kw&&pa.contains(kw)){var v=findVocab(p,kw.getAttribute("data-w")||kw.textContent);if(v)showPop(v,kw);return}
+    playParaEl(pa);
   }
-  if(window.MW&&MW.bindRich)MW.bindRich(pass,{sel:".mv-pass",onTap:onTapPass});
-  else pass.addEventListener("click",function(e){onTapPass(pass,e)});
+  if(window.MW&&MW.bindRich)MW.bindRich(story,{sel:".pa[data-play]",onTap:onTapPass});
+  else story.addEventListener("click",function(e){var c=e.target.closest&&e.target.closest(".pa[data-play]");if(c)onTapPass(c,e)});
   /* 點黃底單字時，bindRich 會播單字；再補意思小卡 */
-  pass.addEventListener("click",function(e){
+  story.addEventListener("click",function(e){
     var kw=e.target.closest&&e.target.closest(".kw");
-    if(!kw||!pass.contains(kw))return;
+    if(!kw||!story.contains(kw))return;
     var v=findVocab(p,kw.getAttribute("data-w")||kw.textContent);
     if(v)setTimeout(function(){showPop(v,kw)},320);
   });
