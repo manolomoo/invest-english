@@ -1,5 +1,5 @@
 /* Wide-screen layout + iPhone safe-area polish.
-   Mobile (<900px) typography and structure stay as they are:
+   Mobile (<900px) structure stays as is; type sizes come from the shared tokens in style.css:
    new layout rules live in min-width queries; iOS tweaks use
    env() / max() so they are no-ops when insets are 0. */
 
@@ -122,7 +122,6 @@ img,video,canvas,svg{max-width:100%;height:auto}
 /* ---------- Large screens: widen and, where useful, two columns ---------- */
 @media (min-width:900px){
   .w{
-    max-width:1160px;
     padding-left:24px;
     padding-right:24px;
   }
@@ -139,6 +138,13 @@ img,video,canvas,svg{max-width:100%;height:auto}
   /* English measure: cap line length even when the shell is wide. */
   .sn,.mv-en,.mm-en,.mm-sh .mm-en,.lead,.gn,.gq,.mv-g p,.mv-vx{
     max-width:75ch;
+  }
+
+  /* Only two-column shells go wide; every other page keeps the centered
+     reading column (var(--col): 720 tablet / 800 desktop). */
+  body:has(#list) .w,
+  .w:has(> #sec-t){
+    max-width:1160px;
   }
 
   /* Homepage: featured cards + lesson list become a 2-column grid. */
@@ -194,37 +200,5 @@ img,video,canvas,svg{max-width:100%;height:auto}
   #sec-t.panel[hidden]{display:flex !important}
   .w:has(#sec-g):has(#sec-v[hidden]):has(#sec-g[hidden]) #sec-v{display:flex !important}
   .w:has(#sec-s):has(#sec-s[hidden]):has(#sec-v[hidden]):has(#sec-c[hidden]) #sec-s{display:flex !important}
-
-  /* Minervini posts: 逐句 left, 單字／文法／解讀 sticky right. */
-  .mv-post{
-    display:grid;
-    grid-template-columns:minmax(0,1.3fr) minmax(300px,0.9fr);
-    column-gap:20px;
-    align-items:start;
-  }
-  .mv-post > h2,
-  .mv-post > .mv-meta,
-  .mv-post > .mv-tabs{grid-column:1/-1}
-  .mv-post > .mv-pn{
-    grid-column:2;
-    grid-row:4;
-    min-width:0;
-    position:sticky;
-    top:calc(12px + env(safe-area-inset-top,0px));
-    max-height:calc(100vh - 24px);
-    max-height:calc(100dvh - 24px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));
-    overflow:auto;
-    -webkit-overflow-scrolling:touch;
-  }
-  .mv-post > .mv-tabs + .mv-pn{
-    display:flex !important;
-    grid-column:1;
-    grid-row:4;
-    position:static;
-    max-height:none;
-    overflow:visible;
-  }
-  .mv-post:has(.mv-tabs button:first-child.on) > .mv-tabs + .mv-pn + .mv-pn{
-    display:flex !important;
-  }
+  /* v39: x-investors cards are a single centered column (old 2-col .mv-post grid removed). */
 }

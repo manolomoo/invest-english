@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 備忘錄｜留意泡沫（On Bubble Watch）｜學英文</title><link rel="stylesheet" href="style.css?v=38">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Howard Marks 備忘錄｜留意泡沫（On Bubble Watch）｜學英文</title><link rel="stylesheet" href="style.css?v=39">
 <style>
 .mm-card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .mm-card h2{margin:0;font-size:19px;line-height:1.4}
@@ -22,9 +22,9 @@
 .mm-sh .b{flex:1 1 200px;padding:11px 8px;font-size:16px}
 .mm-sh .t{font-size:13px;color:var(--mu);white-space:nowrap}
 .mm-b{display:flex;flex-direction:column;gap:2px;min-width:0}
-.mm-en{font-size:23px;line-height:1.75;overflow-wrap:break-word;margin:0}.mm-en b{font-weight:800}
-.mm-b.h .mm-en{font-size:24px;font-weight:800;color:var(--ac);border-left:5px solid var(--ac);padding:4px 0 4px 10px;line-height:1.45;margin-top:4px}
-.mm-zh{display:none;font-size:21px;line-height:1.75;color:var(--mu);margin:0 0 4px;overflow-wrap:break-word}.mm-zh b{font-weight:700;color:var(--fg)}.showzh .mm-zh{display:block}
+.mm-en{font-size:max(23px,calc(var(--fs-en) + 2px));line-height:1.75;overflow-wrap:break-word;margin:0}.mm-en b{font-weight:800}
+.mm-b.h .mm-en{font-size:max(24px,calc(var(--fs-en) + 3px));font-weight:800;color:var(--ac);border-left:5px solid var(--ac);padding:4px 0 4px 10px;line-height:1.45;margin-top:4px}
+.mm-zh{display:none;font-size:max(21px,calc(var(--fs-zh) + 2px));line-height:1.75;color:var(--mu);margin:0 0 4px;overflow-wrap:break-word}.mm-zh b{font-weight:700;color:var(--fg)}.showzh .mm-zh{display:block}
 .mm-b.h .mm-zh{padding-left:15px}
 .mm-note{font-size:17px;line-height:1.7;background:var(--tint);border-radius:10px;padding:8px 10px;margin:2px 0 6px;overflow-wrap:break-word}
 .mm-en,.mm-tb td{-webkit-touch-callout:none;touch-action:manipulation}
@@ -34,7 +34,7 @@
 .mm-tb col.c1{width:46%}.mm-tb col.c2{width:20%}.mm-tb col.c3{width:34%}
 .mm-pop{position:fixed;left:0;right:0;bottom:0;z-index:61;max-width:600px;margin:0 auto;background:var(--cd);color:var(--fg);border:1px solid var(--ln);border-bottom:0;border-radius:18px 18px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25);padding:12px 16px calc(14px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:6px;max-height:75vh;overflow:auto}
 .mm-pop .w{font-size:24px;font-weight:800;overflow-wrap:anywhere}.mm-pop .m{font-size:14px;color:var(--mu)}
-.mm-zh1{font-size:19px;font-weight:700;color:var(--ac);overflow-wrap:anywhere}
+.mm-zh1{font-size:max(19px,var(--fs-zh));font-weight:700;color:var(--ac);overflow-wrap:anywhere}
 .mm-exp{font-size:16px;line-height:1.6;background:var(--tint);border-radius:10px;padding:8px 10px;overflow-wrap:anywhere}
 .mm-ex{font-size:16px;line-height:1.6;overflow-wrap:anywhere}.mm-ex b{color:var(--ac)}.mm-ex .z{color:var(--mu);font-size:15px}
 .mm-pop .row .b{padding:10px 6px;font-size:15px}
@@ -81,9 +81,9 @@
 .bb-zoom{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.86);display:flex;align-items:center;justify-content:center;overflow:auto;padding:10px}
 .bb-zoom img{width:auto;max-width:none;height:auto;max-height:none;min-width:100%;background:#fff;border-radius:6px}
 .bb-zoom span{position:fixed;top:8px;right:12px;color:#fff;font-size:14px}
-.mm-b.li .mm-en{font-size:22px;padding-left:16px;position:relative}.mm-b.li .mm-en::before{content:"•";position:absolute;left:2px;color:var(--ac);font-weight:800}
+.mm-b.li .mm-en{font-size:max(22px,calc(var(--fs-en) + 1px));padding-left:16px;position:relative}.mm-b.li .mm-en::before{content:"•";position:absolute;left:2px;color:var(--ac);font-weight:800}
 .mm-b.li .mm-zh{padding-left:16px}
-.mm-b.q .mm-en{font-size:22px;border-left:4px solid var(--ln);padding-left:12px;font-style:italic;color:var(--fg)}
+.mm-b.q .mm-en{font-size:max(22px,calc(var(--fs-en) + 1px));border-left:4px solid var(--ln);padding-left:12px;font-style:italic;color:var(--fg)}
 .mm-b.q .mm-zh{padding-left:16px}
 .mm-nm{width:100%;border-collapse:collapse;table-layout:fixed;font-size:16px;margin:4px 0}.mm-nm td{padding:3px 6px;border-bottom:1px dashed var(--ln);overflow-wrap:anywhere}
 .mm-note.vw,.mm-note.gr{padding:8px 10px}.mm-lab{font-size:15px;font-weight:800;color:var(--mu);margin-bottom:4px}
@@ -95,10 +95,10 @@
 @media(max-width:360px){.mm-en{font-size:22px}.mm-zh{font-size:19px}.mm-fc .w{font-size:32px}}
 /* tap-sentence */.mm-en{cursor:pointer;-webkit-tap-highlight-color:transparent}
 .mm-bar .ctrl{flex-wrap:nowrap;gap:6px}
-.mm-bar .ctrl .b{flex:1 1 0;min-width:0;padding:7px 6px;min-height:36px;font-size:13px;font-weight:700;line-height:1.2;border-radius:999px;white-space:nowrap}
+.mm-bar .ctrl .b{flex:1 1 0;min-width:0;padding:7px 4px;min-height:40px;font-size:var(--fs-meta);font-weight:700;line-height:1.2;border-radius:999px;white-space:nowrap}
 .mm-bar .ctrl .b.loop{flex:0 0 36px;width:36px;min-width:36px;padding:0;font-size:16px}
 .mm-bar .ctrl .b.loop.on{background:var(--ac);color:#fff;border-color:var(--ac)}
-</style><link rel="stylesheet" href="layout.css?v=38"></head><body><div class="w">
+</style><link rel="stylesheet" href="layout.css?v=39"></head><body><div class="w">
 <header class="wk">
 <div class="wk-top"><div class="navrow"><a class="nav" href="index.html">← 回首頁</a><button type="button" class="mw-open" id="mwo">⭐ 我的單字</button></div>
 <h1 id="ttl"></h1><div class="en" id="ten"></div></div>
@@ -141,13 +141,13 @@
 <p class="mu mm-foot">英文原文與朗讀音檔出自 Oaktree Capital, Howard Marks memo “On Bubble Watch” (Jan 2, 2025) 與 Oaktree 官方 podcast 朗讀，僅供個人學習；中文為學習用途自行撰寫。市場數據與圖表為本站整理，出處見各圖與「當時的市場」卡，僅供對照原文，不是投資建議。</p>
 </div>
 <div class="mm-mini" id="mmmini" hidden><span id="mmmt"></span><button type="button" id="mmmp">⏸ 暫停</button><button type="button" id="mmms">■ 停止</button></div>
-<script>window.PAGEVER="38"</script><script src="version.js?v=38"></script>
-<script src="dict/icons.js?v=38"></script><script src="mywords.js?v=38"></script><script src="practice.js?v=38"></script>
-<script src="speech.js?v=38"></script>
-<script src="bubble-vocab-audio.js?v=38"></script>
-<script src="bubble-data.js?v=38"></script>
-<script src="bubble-vocab-img.js?v=38"></script>
-<script src="bubble-segs.js?v=38"></script>
+<script>window.PAGEVER="39"</script><script src="version.js?v=39"></script>
+<script src="dict/icons.js?v=39"></script><script src="mywords.js?v=39"></script><script src="practice.js?v=39"></script>
+<script src="speech.js?v=39"></script>
+<script src="bubble-vocab-audio.js?v=39"></script>
+<script src="bubble-data.js?v=39"></script>
+<script src="bubble-vocab-img.js?v=39"></script>
+<script src="bubble-segs.js?v=39"></script>
 <script>
 (function(){
 "use strict";
