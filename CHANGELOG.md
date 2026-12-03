@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-03 — v32：Ackman 新增 7 則推文精讀＋語音
+- 原因：例行任務「X 投資名人新貼文精讀」發現 Bill Ackman 有 7 則新的原創／引用貼文（2026-12-02 04:22 至 12-03 04:58 UTC），Minervini 無新文。
+- 新增：推薦 Brian Chesky 的巴菲特午餐回憶、CNBC 悼念巴菲特訪談、謝謝 Liz Hoffman 訪談、「要正確看待並研究失敗」、轉問 NYPD 局長一則未證實爆料、「我已確認這是假的」、「Listen to this. Life is beautiful.」。每則有逐句英中對照、單字、文法、事實／觀點／風險分開。
+- 爭議內容（NYPD 爆料）只客觀陳述 Ackman 的提問與說法，不判斷真偽、不背書。
+- 語音：edge-tts en-US-AndrewNeural（句子、單字、單字例句、文法例句），`ackman-audio/` 共 166 檔。
+- 版本 v31 → v32。
+
 ## 2026-12-03 v31
 - 新增「X 投資名人」專區：Minervini 與 Bill Ackman 的推文精讀合併為同一頁 `x-investors.html`，可用「全部／Minervini／Ackman」篩選，貼文依時間由新到舊並標作者。首頁改成一個入口。
 - 新增 Ackman 第一課：2026-12-02 悼念巴菲特的長文（含 2025-09-21 感謝信全文；信寫在貼文裡，不是圖片）。`data/ackman.json`，音檔 `ackman-audio/`。
