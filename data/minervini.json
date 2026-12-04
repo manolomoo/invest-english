@@ -6,6 +6,275 @@
   },
   "posts": [
     {
+      "id": "2128870149663203699",
+      "url": "https://x.com/markminervini/status/2128870149663203699",
+      "created_at": "2026-12-04T15:12:50Z",
+      "title": "指數照劇本回檔：真正的考驗是市場能不能避開出貨",
+      "kind": "quote post（引用自己 12/1 的貼文）",
+      "text": "Indexes are pulling back right on schedule. Our longs are holding up relatively well - profitable on balance -  so I'm encouraged. Now comes the real test: can the market avoid distribution? Do stock setups and recent breakouts hold up?",
+      "zh": "指數正照著預期的時間表回檔。我們的多單撐得相對不錯──整體算起來是賺錢的──所以我覺得受到鼓舞。現在真正的考驗來了：市場能不能避開「出貨」？個股的進場型態和最近的突破，撐不撐得住？",
+      "quote": {
+        "label": "他引用自己的前一則（本站已有一課）",
+        "by": "@markminervini（他自己）",
+        "url": "https://x.com/markminervini/status/2127801731266314586",
+        "summary": "他引用自己 12/1 的貼文：修正後先用小部位試單，要看到行情跟進才加碼；市場還沒完全脫離險境，他對資安和生技有興趣。全文精讀見本站那一課。",
+        "note": "被引用的是 Minervini 自己的貼文，本站已收錄為一課（修正後先用試單，看到跟進才加碼），這裡不重複全文。這則是在回報：試單進場後，指數回檔時多單表現如何。"
+      },
+      "paras": [
+        {
+          "en": "Indexes are pulling back right on schedule. Our longs are holding up relatively well - profitable on balance - so I'm encouraged.",
+          "zh": "指數正照著預期的時間表回檔。我們的多單撐得相對不錯──整體算起來是賺錢的──所以我覺得受到鼓舞。"
+        },
+        {
+          "en": "Now comes the real test: can the market avoid distribution? Do stock setups and recent breakouts hold up?",
+          "zh": "現在真正的考驗來了：市場能不能避開「出貨」？個股的進場型態和最近的突破，撐不撐得住？"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "pull back",
+          "form": "pulling back",
+          "pos": "phr. v.",
+          "ipa": "/pʊl bæk/",
+          "zh": "（股價、指數）回檔、拉回",
+          "note": "漲一段之後往下修一點叫 pull back；名詞是 pullback（回檔）。比 correction（修正）的跌幅小。",
+          "ex": "Indexes are pulling back right on schedule.",
+          "ex_zh": "指數正照著預期的時間表回檔。"
+        },
+        {
+          "w": "on schedule",
+          "pos": "phr.",
+          "ipa": "/ˈskɛdʒʊl/",
+          "zh": "按照預定時間、如預期",
+          "note": "right on schedule = 剛好照時程來。他用這句表示回檔是意料中的事，不是意外。",
+          "ex": "pulling back right on schedule",
+          "ex_zh": "正照著預期的時間表回檔"
+        },
+        {
+          "w": "hold up",
+          "form": "holding up",
+          "pos": "phr. v.",
+          "ipa": "/hold ʌp/",
+          "zh": "撐住、表現不錯（沒有被拖垮）",
+          "note": "大盤跌、個股沒跟著崩，就叫 holding up well。句尾的 Do … breakouts hold up? 也是同一個片語。",
+          "ex": "Our longs are holding up relatively well",
+          "ex_zh": "我們的多單撐得相對不錯"
+        },
+        {
+          "w": "on balance",
+          "pos": "phr.",
+          "ipa": "/ˈbæləns/",
+          "zh": "整體來說、加總起來",
+          "note": "有賺有賠，但合起來是正的，就說 profitable on balance。",
+          "ex": "profitable on balance",
+          "ex_zh": "整體算起來是賺錢的"
+        },
+        {
+          "w": "distribution",
+          "pos": "n.",
+          "ipa": "/ˌdɪstrəˈbjuʃən/",
+          "zh": "出貨（大戶在高檔分批賣出）",
+          "note": "技術分析用語：指數或股票帶量下跌、大資金悄悄賣出，叫 distribution；相反的「吸籌、進貨」是 accumulation。",
+          "ex": "can the market avoid distribution?",
+          "ex_zh": "市場能不能避開出貨？"
+        },
+        {
+          "w": "breakout",
+          "form": "breakouts",
+          "pos": "n.",
+          "ipa": "/ˈbrekˌaʊt/",
+          "zh": "突破（股價衝出整理區間）",
+          "note": "stock setups 是「進場型態」，breakout 是股價從型態往上突破。突破後能不能站穩（hold up），是 Minervini 判斷行情健康與否的重點。",
+          "ex": "Do stock setups and recent breakouts hold up?",
+          "ex_zh": "個股的進場型態和最近的突破，撐不撐得住？"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Now comes + 主詞：副詞放句首的倒裝",
+          "quote": "Now comes the real test",
+          "spoken": "現在，真正的考驗來了。",
+          "align": [
+            {
+              "zh": "現在",
+              "en": "Now"
+            },
+            {
+              "zh": "來了",
+              "en": "comes"
+            },
+            {
+              "zh": "真正的考驗",
+              "en": "the real test"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Now comes 【主詞】.",
+              "examples": [
+                {
+                  "en": "Now comes the real test.",
+                  "zh": "現在真正的考驗來了。",
+                  "fills": [
+                    "the real test"
+                  ]
+                },
+                {
+                  "en": "Now comes the hard part.",
+                  "zh": "現在難的部分來了。",
+                  "fills": [
+                    "the hard part"
+                  ]
+                },
+                {
+                  "en": "Now comes the moment of truth.",
+                  "zh": "現在是見真章的時候了。",
+                  "fills": [
+                    "the moment of truth"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "正常語序是 The real test comes now.；把 Now 放前面、動詞搬到主詞前，讀起來更有「戲要開演了」的感覺。口語很常用 Here comes…、Now comes…。"
+        },
+        {
+          "title": "…, so …：前因後果",
+          "quote": "Our longs are holding up relatively well - profitable on balance - so I'm encouraged.",
+          "spoken": "多單撐得不錯，所以我覺得有信心。",
+          "align": [
+            {
+              "zh": "多單撐得相對不錯",
+              "en": "Our longs are holding up relatively well"
+            },
+            {
+              "zh": "所以我受到鼓舞",
+              "en": "so I'm encouraged"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【原因】, so 【結果】.",
+              "examples": [
+                {
+                  "en": "Our longs are holding up relatively well, so I'm encouraged.",
+                  "zh": "我們的多單撐得相對不錯，所以我受到鼓舞。",
+                  "fills": [
+                    "Our longs are holding up relatively well",
+                    "I'm encouraged"
+                  ]
+                },
+                {
+                  "en": "The breakout held, so I added a little.",
+                  "zh": "突破站穩了，所以我加碼了一點。",
+                  "fills": [
+                    "The breakout held",
+                    "I added a little"
+                  ]
+                },
+                {
+                  "en": "My stops were hit, so I cut my exposure.",
+                  "zh": "停損被打到，所以我降低了曝險。",
+                  "fills": [
+                    "My stops were hit",
+                    "I cut my exposure"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "原因",
+              "text": "Our longs are holding up relatively well"
+            },
+            "arrow": "so",
+            "to": {
+              "label": "結果",
+              "text": "I'm encouraged"
+            }
+          },
+          "note": "so 連接兩個完整句子，前面是原因、後面是結果。原文中間用破折號插了一句補充（profitable on balance），讀的時候可以先跳過。"
+        },
+        {
+          "title": "Can／Do + 主詞 + 原形動詞？：把考驗寫成問句",
+          "quote": "can the market avoid distribution? Do stock setups and recent breakouts hold up?",
+          "spoken": "市場能不能避開出貨？突破撐不撐得住？",
+          "align": [
+            {
+              "zh": "能不能",
+              "en": "can"
+            },
+            {
+              "zh": "市場",
+              "en": "the market"
+            },
+            {
+              "zh": "避開出貨",
+              "en": "avoid distribution"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Can 【主詞】 【動作】?",
+              "examples": [
+                {
+                  "en": "Can the market avoid distribution?",
+                  "zh": "市場能不能避開出貨？",
+                  "fills": [
+                    "the market",
+                    "avoid distribution"
+                  ]
+                },
+                {
+                  "en": "Can the leaders hold their gains?",
+                  "zh": "領漲股守得住漲幅嗎？",
+                  "fills": [
+                    "the leaders",
+                    "hold their gains"
+                  ]
+                },
+                {
+                  "en": "Can recent breakouts hold up?",
+                  "zh": "最近的突破撐得住嗎？",
+                  "fills": [
+                    "recent breakouts",
+                    "hold up"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "冒號後面用問句列出「接下來要看什麼」，是一種很好用的寫法。can 和 do 後面的動詞都用原形（avoid、hold up）。"
+        }
+      ],
+      "notes": {
+        "fact": "發文時間 2026-12-04 15:12 UTC（台北 23:12）。引用他自己 2026-12-01 16:27 UTC（台北 12/2 00:27）的貼文；那則說修正後的第一批多單是試單、看到跟進才加碼。這則沒有提任何指數點位、跌幅、個股或報酬數字，只說多單「整體是賺錢的」。",
+        "opinion": "他認為這次指數回檔在預期之中，多單撐得相對好，所以感到鼓舞。他把接下來的關鍵定為兩件事：市場能不能避免出貨（distribution），以及個股型態和最近的突破能不能站穩。",
+        "risk": "「整體賺錢」沒有附數字，無法驗證。回檔可能只是暫時，也可能演變成更大的下跌；突破失敗時試單也會停損。這是他依自己規則的操作紀錄，不是買賣建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "Indexes are pulling back right on schedule.",
+          "zh": "指數正照著預期的時間表回檔。"
+        },
+        {
+          "en": "Our longs are holding up relatively well - profitable on balance - so I'm encouraged.",
+          "zh": "我們的多單撐得相對不錯──整體算起來是賺錢的──所以我覺得受到鼓舞。"
+        },
+        {
+          "en": "Now comes the real test: can the market avoid distribution?",
+          "zh": "現在真正的考驗來了：市場能不能避開「出貨」？"
+        },
+        {
+          "en": "Do stock setups and recent breakouts hold up?",
+          "zh": "個股的進場型態和最近的突破，撐不撐得住？"
+        }
+      ],
+      "audio": "minervini-audio/en_c780a66c5c119cfd.mp3"
+    },
+    {
       "id": "2128508033198149636",
       "url": "https://x.com/markminervini/status/2128508033198149636",
       "created_at": "2026-12-03T15:13:55Z",

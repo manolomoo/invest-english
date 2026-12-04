@@ -9,6 +9,391 @@
   },
   "posts": [
     {
+      "id": "2128861062980153461",
+      "url": "https://x.com/AnnaEconomist/status/2128861062980153461",
+      "created_at": "2026-12-04T14:36:44Z",
+      "title": "11 月就業報告：時薪漲得溫吞，她認為是 AI 效應",
+      "kind": "original thread（她自己的 3 則串文合併為一課）",
+      "text": "The real surprise in the jobs report was the tepid increase in average hourly earnings. If the labor force is shrinking and slack is falling, wage growth shouldn’t be so weak — but it is.\n\nWe think it is the AI effect.\n\nThe divergence between goods and services wages continue.\n\nOne hypothesis we had from the super strong October payrolls was earlier than normal holiday hiring (did you also notice that retail started Christmas shopping even before Halloween this year)\n\nAnd November’s report confirmed this. The sectors that pulled forward holiday hiring paid back.\n\nSo don’t need to take Oct strength too seriously, nor the November weakness.\n\nAnother implication from this — the labor market won’t be a source of inflation for the FORESEEABLE FUTURE. Goods sector is but a small fraction of the economy. As long as the services wage trends move like this…",
+      "zh": "這份就業報告真正的意外，是平均時薪只溫吞地小漲。如果勞動力在縮小、勞動市場的閒置（slack）也在減少，薪資成長照理不該這麼弱──但它就是這麼弱。\n\n我們認為這是 AI 效應。\n\n商品業和服務業薪資之間的分歧還在持續。\n\n從超強的 10 月非農就業，我們當時有一個假設：假期旺季的招聘比平常更早開始（你有沒有也注意到，今年零售業連萬聖節都還沒到，就開始做聖誕購物了）\n\n而 11 月的報告證實了這一點。那些把假期招聘提前的產業，這次就回吐了。\n\n所以不必把 10 月的強勁看得太認真，11 月的疲弱也一樣。\n\n這還有另一個含意──在可預見的未來，勞動市場都不會是通膨的來源。商品部門只占經濟的一小部分。只要服務業的薪資趨勢照這樣走……",
+      "paras": [
+        {
+          "en": "The real surprise in the jobs report was the tepid increase in average hourly earnings. If the labor force is shrinking and slack is falling, wage growth shouldn’t be so weak — but it is.",
+          "zh": "這份就業報告真正的意外，是平均時薪只溫吞地小漲。如果勞動力在縮小、勞動市場的閒置（slack）也在減少，薪資成長照理不該這麼弱──但它就是這麼弱。"
+        },
+        {
+          "en": "We think it is the AI effect.",
+          "zh": "我們認為這是 AI 效應。"
+        },
+        {
+          "en": "The divergence between goods and services wages continue.",
+          "zh": "商品業和服務業薪資之間的分歧還在持續。"
+        },
+        {
+          "en": "One hypothesis we had from the super strong October payrolls was earlier than normal holiday hiring (did you also notice that retail started Christmas shopping even before Halloween this year)",
+          "zh": "從超強的 10 月非農就業，我們當時有一個假設：假期旺季的招聘比平常更早開始（你有沒有也注意到，今年零售業連萬聖節都還沒到，就開始做聖誕購物了）"
+        },
+        {
+          "en": "And November’s report confirmed this. The sectors that pulled forward holiday hiring paid back.",
+          "zh": "而 11 月的報告證實了這一點。那些把假期招聘提前的產業，這次就回吐了。"
+        },
+        {
+          "en": "So don’t need to take Oct strength too seriously, nor the November weakness.",
+          "zh": "所以不必把 10 月的強勁看得太認真，11 月的疲弱也一樣。"
+        },
+        {
+          "en": "Another implication from this — the labor market won’t be a source of inflation for the FORESEEABLE FUTURE. Goods sector is but a small fraction of the economy.",
+          "zh": "這還有另一個含意──在可預見的未來，勞動市場都不會是通膨的來源。商品部門只占經濟的一小部分。"
+        },
+        {
+          "en": "As long as the services wage trends move like this…",
+          "zh": "只要服務業的薪資趨勢照這樣走……"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "tepid",
+          "pos": "adj.",
+          "ipa": "/ˈtɛpɪd/",
+          "zh": "溫吞的、不冷不熱的（成長很弱）",
+          "note": "原意是「微溫的」水；經濟數據說 tepid，表示成長有、但很無力。近義：lukewarm、modest。",
+          "ex": "the tepid increase in average hourly earnings",
+          "ex_zh": "平均時薪溫吞的小漲"
+        },
+        {
+          "w": "average hourly earnings",
+          "pos": "n.",
+          "ipa": "/ˈɝnɪŋz/",
+          "zh": "平均時薪",
+          "note": "美國就業報告（非農）裡追蹤薪資成長的指標，市場常用它判斷薪資會不會推升通膨。",
+          "ex": "the tepid increase in average hourly earnings",
+          "ex_zh": "平均時薪溫吞的小漲"
+        },
+        {
+          "w": "slack",
+          "pos": "n.",
+          "ipa": "/slæk/",
+          "zh": "（勞動市場的）閒置、寬鬆程度",
+          "note": "labor market slack 指還沒被用上的勞動力，例如失業或想多工作的人。slack 減少，通常代表勞動市場變緊、薪資照理會漲。",
+          "ex": "If the labor force is shrinking and slack is falling",
+          "ex_zh": "如果勞動力在縮小、閒置也在減少"
+        },
+        {
+          "w": "divergence",
+          "pos": "n.",
+          "ipa": "/daɪˈvɝdʒəns/",
+          "zh": "分歧、背離（兩條走勢分開）",
+          "note": "動詞 diverge；投資上也常說「價量背離」「指標背離」。相反是 convergence（收斂）。",
+          "ex": "The divergence between goods and services wages continue.",
+          "ex_zh": "商品業和服務業薪資之間的分歧還在持續。"
+        },
+        {
+          "w": "pull forward",
+          "form": "pulled forward",
+          "pos": "phr. v.",
+          "ipa": "/ˈfɔrwɚd/",
+          "zh": "提前（把之後的需求或動作挪到現在）",
+          "note": "pull forward demand／hiring＝把本來之後才會發生的需求或招聘提前做掉；之後常會 pay back（回吐），數字變弱。",
+          "ex": "The sectors that pulled forward holiday hiring paid back.",
+          "ex_zh": "那些把假期招聘提前的產業，這次就回吐了。"
+        },
+        {
+          "w": "foreseeable",
+          "form": "FORESEEABLE",
+          "pos": "adj.",
+          "ipa": "/forˈsiəbl/",
+          "zh": "可預見的",
+          "note": "for the foreseeable future＝在可預見的未來（短中期內）。她用全大寫來加強語氣。",
+          "ex": "the labor market won’t be a source of inflation for the FORESEEABLE FUTURE",
+          "ex_zh": "在可預見的未來，勞動市場都不會是通膨的來源"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "If …, … shouldn’t be so … — but it is.：照理不該，但事實就是",
+          "quote": "If the labor force is shrinking and slack is falling, wage growth shouldn’t be so weak — but it is.",
+          "spoken": "照理說薪資不該這麼弱，但它就是這麼弱。",
+          "align": [
+            {
+              "zh": "如果勞動力縮小、閒置減少",
+              "en": "If the labor force is shrinking and slack is falling"
+            },
+            {
+              "zh": "薪資成長照理不該這麼弱",
+              "en": "wage growth shouldn’t be so weak"
+            },
+            {
+              "zh": "但它就是",
+              "en": "but it is"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "If 【條件】, 【主詞】 shouldn’t be so 【形容詞】 — but it is.",
+              "examples": [
+                {
+                  "en": "If the labor force is shrinking and slack is falling, wage growth shouldn’t be so weak — but it is.",
+                  "zh": "如果勞動力在縮小、閒置在減少，薪資成長照理不該這麼弱──但它就是這麼弱。",
+                  "fills": [
+                    "the labor force is shrinking and slack is falling",
+                    "wage growth",
+                    "weak"
+                  ]
+                },
+                {
+                  "en": "If hiring is this strong, the jobless rate shouldn’t be so high — but it is.",
+                  "zh": "如果招聘這麼強，失業率照理不該這麼高──但它就是這麼高。",
+                  "fills": [
+                    "hiring is this strong",
+                    "the jobless rate",
+                    "high"
+                  ]
+                },
+                {
+                  "en": "If rates are falling, the dollar shouldn’t be so strong — but it is.",
+                  "zh": "如果利率在降，美元照理不該這麼強──但它就是這麼強。",
+                  "fills": [
+                    "rates are falling",
+                    "the dollar",
+                    "strong"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "照理",
+              "text": "wage growth shouldn’t be so weak"
+            },
+            "arrow": "but",
+            "to": {
+              "label": "實際",
+              "text": "but it is"
+            }
+          },
+          "note": "shouldn’t 表示「照理不應該」；後面的 but it is 省略了 so weak，意思是「但它就是這麼弱」。這是點出「數據和理論對不上」的常見寫法。"
+        },
+        {
+          "title": "don’t need to … , nor …：兩邊都不必",
+          "quote": "So don’t need to take Oct strength too seriously, nor the November weakness.",
+          "spoken": "10 月的強不用太當真，11 月的弱也一樣。",
+          "align": [
+            {
+              "zh": "所以不必太認真看",
+              "en": "So don’t need to take … too seriously"
+            },
+            {
+              "zh": "10 月的強勁",
+              "en": "Oct strength"
+            },
+            {
+              "zh": "11 月的疲弱也不必",
+              "en": "nor the November weakness"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "So don’t need to take 【A】 too seriously, nor 【B】.",
+              "examples": [
+                {
+                  "en": "So don’t need to take Oct strength too seriously, nor the November weakness.",
+                  "zh": "所以不必把 10 月的強勁看得太認真，11 月的疲弱也一樣。",
+                  "fills": [
+                    "Oct strength",
+                    "the November weakness"
+                  ]
+                },
+                {
+                  "en": "So don’t need to take one hot month too seriously, nor one cold month.",
+                  "zh": "所以不必把一個很熱的月份看得太認真，一個很冷的月份也一樣。",
+                  "fills": [
+                    "one hot month",
+                    "one cold month"
+                  ]
+                },
+                {
+                  "en": "So don’t need to take the first estimate too seriously, nor the first revision.",
+                  "zh": "所以不必把初值看得太認真，第一次修正值也一樣。",
+                  "fills": [
+                    "the first estimate",
+                    "the first revision"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "這是口語寫法，省略了主詞 you（完整是 You don’t need to…）。nor 接在否定句後面，表示「後面那個也不」。"
+        },
+        {
+          "title": "be but a small fraction：but＝只、不過",
+          "quote": "Goods sector is but a small fraction of the economy.",
+          "spoken": "商品部門只占經濟的一小塊。",
+          "align": [
+            {
+              "zh": "商品部門",
+              "en": "Goods sector"
+            },
+            {
+              "zh": "只是",
+              "en": "is but"
+            },
+            {
+              "zh": "經濟的一小部分",
+              "en": "a small fraction of the economy"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 is but a small fraction of 【整體】.",
+              "examples": [
+                {
+                  "en": "Goods sector is but a small fraction of the economy.",
+                  "zh": "商品部門只占經濟的一小部分。",
+                  "fills": [
+                    "Goods sector",
+                    "the economy"
+                  ]
+                },
+                {
+                  "en": "Holiday hiring is but a small fraction of total jobs.",
+                  "zh": "假期招聘只占總就業的一小部分。",
+                  "fills": [
+                    "Holiday hiring",
+                    "total jobs"
+                  ]
+                },
+                {
+                  "en": "One month of data is but a small fraction of the trend.",
+                  "zh": "一個月的數據只是整個趨勢的一小部分。",
+                  "fills": [
+                    "One month of data",
+                    "the trend"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "這裡的 but 不是「但是」，而是 only（只是）的書面說法。is but a… = is only a…。"
+        },
+        {
+          "title": "As long as …：只要……（條件）",
+          "quote": "As long as the services wage trends move like this…",
+          "spoken": "只要服務業薪資照這樣走，勞動市場就不會推升通膨。",
+          "align": [
+            {
+              "zh": "只要",
+              "en": "As long as"
+            },
+            {
+              "zh": "服務業的薪資趨勢照這樣走",
+              "en": "the services wage trends move like this"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "As long as 【條件】, 【結果】.",
+              "examples": [
+                {
+                  "en": "As long as services wages keep cooling, the labor market won’t drive inflation.",
+                  "zh": "只要服務業薪資持續降溫，勞動市場就不會推升通膨。",
+                  "fills": [
+                    "services wages keep cooling",
+                    "the labor market won’t drive inflation"
+                  ]
+                },
+                {
+                  "en": "As long as wage growth stays tepid, the Fed has more room.",
+                  "zh": "只要薪資成長維持溫吞，聯準會就有更多空間。",
+                  "fills": [
+                    "wage growth stays tepid",
+                    "the Fed has more room"
+                  ]
+                },
+                {
+                  "en": "As long as the trend holds, I don’t change my view.",
+                  "zh": "只要趨勢不變，我就不改變看法。",
+                  "fills": [
+                    "the trend holds",
+                    "I don’t change my view"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "只要",
+              "text": "the services wage trends move like this"
+            },
+            "arrow": "as long as",
+            "to": {
+              "label": "就",
+              "text": "the labor market won’t be a source of inflation"
+            }
+          },
+          "note": "as long as 後面接條件，主句是在這個條件下會成立的結果。她原文只寫了條件就用「…」收尾，結果其實就是前一句：勞動市場不會成為通膨來源。"
+        }
+      ],
+      "notes": {
+        "fact": "這是 Anna Wong（Bloomberg Economics 首席美國經濟學家）的 3 則自己的串文：主貼 2026-12-04 14:36 UTC（台北 22:36），兩則續文 14:43 與 14:46 UTC（台北 22:43、22:46）。主貼原文另附 @TheTerminal 與 Bloomberg 文章連結（課文未收）。主貼附圖是 Bloomberg Economics 的「Goods-Sector Pay Pulls Away From Services」，來源 BLS，比較商品生產業（白線）與民間服務業（橘線）薪資年增率（YoY %），時間從 2024 到 2026：兩條線在 2025 年大致貼近，2026 年起服務業那條一路往下、和商品業拉開。第二則附圖「Restaurants and Couriers Drive November Job Losses」（來源 BLS、Bloomberg Economics），比較各產業 11 月就業變化和前 3 個月平均（單位：千人）：餐飲（Food Services and Drinking Places）和快遞（Couriers and messengers）在 11 月是明顯負值，而前 3 個月平均是正的；醫療照護仍是正成長。串文本身沒有給平均時薪的具體數字。",
+        "opinion": "她認為：時薪漲得弱是這次報告真正的意外，原因是「AI 效應」；10 月就業超強是因為假期招聘提前，11 月那些產業就回吐，所以兩個月都不必太當真；只要服務業薪資趨勢延續，在可預見的未來勞動市場不會成為通膨來源。「AI 效應」是她團隊的解讀與假設，串文沒有附證明。",
+        "risk": "單月就業數據常被大幅修正，薪資和就業的解讀也可能隨下個月數據改變。AI 壓低薪資只是一種假說；通膨也可能來自勞動市場以外的因素。若據此押注降息或特定資產，判斷錯了一樣會虧損。這是英文學習用，不構成投資建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "The real surprise in the jobs report was the tepid increase in average hourly earnings.",
+          "zh": "這份就業報告真正的意外，是平均時薪只溫吞地小漲。",
+          "heading": "串文 1／3"
+        },
+        {
+          "en": "If the labor force is shrinking and slack is falling, wage growth shouldn’t be so weak — but it is.",
+          "zh": "如果勞動力在縮小、閒置也在減少，薪資成長照理不該這麼弱──但它就是這麼弱。"
+        },
+        {
+          "en": "We think it is the AI effect.",
+          "zh": "我們認為這是 AI 效應。"
+        },
+        {
+          "en": "The divergence between goods and services wages continue.",
+          "zh": "商品業和服務業薪資之間的分歧還在持續。"
+        },
+        {
+          "en": "One hypothesis we had from the super strong October payrolls was earlier than normal holiday hiring",
+          "zh": "從超強的 10 月非農就業，我們當時有一個假設：假期旺季的招聘比平常更早開始。",
+          "heading": "串文 2／3"
+        },
+        {
+          "en": "And November’s report confirmed this.",
+          "zh": "而 11 月的報告證實了這一點。"
+        },
+        {
+          "en": "The sectors that pulled forward holiday hiring paid back.",
+          "zh": "那些把假期招聘提前的產業，這次就回吐了。"
+        },
+        {
+          "en": "So don’t need to take Oct strength too seriously, nor the November weakness.",
+          "zh": "所以不必把 10 月的強勁看得太認真，11 月的疲弱也一樣。"
+        },
+        {
+          "en": "Another implication from this — the labor market won’t be a source of inflation for the FORESEEABLE FUTURE.",
+          "zh": "這還有另一個含意──在可預見的未來，勞動市場都不會是通膨的來源。",
+          "heading": "串文 3／3"
+        },
+        {
+          "en": "Goods sector is but a small fraction of the economy.",
+          "zh": "商品部門只占經濟的一小部分。"
+        },
+        {
+          "en": "As long as the services wage trends move like this…",
+          "zh": "只要服務業的薪資趨勢照這樣走……"
+        }
+      ],
+      "audio": "annawong-audio/en_0df9fc470142b3e2.mp3"
+    },
+    {
       "id": "2126936551481385145",
       "url": "https://x.com/AnnaEconomist/status/2126936551481385145",
       "created_at": "2026-11-29T07:09:25Z",
