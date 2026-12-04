@@ -1,4 +1,4 @@
-/* X 投資名人（Minervini、Ackman）共用樣式。手機 390px 優先。 */
+/* X 投資名人（Minervini、Ackman、Anna Wong）共用樣式。手機 390px 優先。 */
 
 .mv-post{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .mv-post h2{margin:0;font-size:var(--fs-title);line-height:1.4}

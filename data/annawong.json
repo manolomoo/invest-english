@@ -1,0 +1,470 @@
+{
+  "author": {
+    "id": "annawong",
+    "name": "Anna Wong",
+    "handle": "AnnaEconomist",
+    "user_id": "1524434400401924097",
+    "url": "https://x.com/AnnaEconomist",
+    "bio": "Bloomberg LP 美國首席經濟學家"
+  },
+  "posts": [
+    {
+      "id": "2126936551481385145",
+      "url": "https://x.com/AnnaEconomist/status/2126936551481385145",
+      "created_at": "2026-11-29T07:09:25Z",
+      "title": "技術優勢不代表經濟主導：護城河可能藏在組織政治裡",
+      "kind": "quote tweet（引用貼文）",
+      "text": "The kind of market structure this news letter is describing is Bertrand competition, where the equilibrium outcome is that consumers capture the surplus and the oligopolistic competition drives prices to marginal costs.\n\nThe kind of market structure that Leopold’s newsletter describes is more of monopolistic one where ANT captures most of the rents as the superior in-house models in the labs cannibalize or subsumes other proven businesses that have moat.\n\nWhere I’m less convinced is in the jump from technical superiority to economic dominance. If AI is made in the image of the people building it in Silicon Valley, it may inherit some of their blind spots about politics and organizational behavior. A model can identify the most efficient decision and still misjudge who has the power to block it, who feels threatened by it, and what they’ll do to protect their position. Those reactions may look irrational from the standpoint of the organization as a whole, even when they’re entirely rational for the people involved. Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
+      "zh": "這份電子報在講的市場結構，是柏川競爭（Bertrand competition）：均衡的結果是消費者拿走剩餘，寡占競爭把價格壓到邊際成本。\n\nLeopold 電子報講的市場結構，比較像獨占：ANT（在 AI 實驗室語境通常指 Anthropic）拿走大部分租值，因為實驗室裡較強的自有模型，會吞掉或併掉其他已經有護城河的成熟生意。（註：原文寫 more of monopolistic one，一般會加冠詞 a；cannibalize or subsumes 的動詞單複數也不一致，這裡保留原文。）\n\n我比較沒被說服的，是從技術優勢直接跳到經濟主導這一步。如果 AI 是照著矽谷打造它的人的樣子做出來的，它可能也會繼承這些人在政治和組織行為上的盲點。一個模型可以找出最有效率的決策，卻仍然誤判：誰有權力擋下來、誰會覺得被威脅，以及他們會怎麼保護自己的位置。這些反應從整個組織的角度看可能顯得不理性，但對當事人來說卻完全理性。有些現任者的護城河之所以耐久，恰恰是因為它們是圍繞著如何應付這種動態而建立的。",
+      "paras": [
+        {
+          "en": "The kind of market structure this news letter is describing is Bertrand competition, where the equilibrium outcome is that consumers capture the surplus and the oligopolistic competition drives prices to marginal costs.",
+          "zh": "這份電子報在講的市場結構，是柏川競爭（Bertrand competition）：均衡的結果是消費者拿走剩餘，寡占競爭把價格壓到邊際成本。"
+        },
+        {
+          "en": "The kind of market structure that Leopold’s newsletter describes is more of monopolistic one where ANT captures most of the rents as the superior in-house models in the labs cannibalize or subsumes other proven businesses that have moat.",
+          "zh": "Leopold 電子報講的市場結構，比較像獨占：ANT（在 AI 實驗室語境通常指 Anthropic）拿走大部分租值，因為實驗室裡較強的自有模型，會吞掉或併掉其他已經有護城河的成熟生意。（註：原文寫 more of monopolistic one，一般會加冠詞 a；cannibalize or subsumes 的動詞單複數也不一致，這裡保留原文。）"
+        },
+        {
+          "en": "Where I’m less convinced is in the jump from technical superiority to economic dominance. If AI is made in the image of the people building it in Silicon Valley, it may inherit some of their blind spots about politics and organizational behavior.",
+          "zh": "我比較沒被說服的，是從技術優勢直接跳到經濟主導這一步。如果 AI 是照著矽谷打造它的人的樣子做出來的，它可能也會繼承這些人在政治和組織行為上的盲點。"
+        },
+        {
+          "en": "A model can identify the most efficient decision and still misjudge who has the power to block it, who feels threatened by it, and what they’ll do to protect their position.",
+          "zh": "一個模型可以找出最有效率的決策，卻仍然誤判：誰有權力擋下來、誰會覺得被威脅，以及他們會怎麼保護自己的位置。"
+        },
+        {
+          "en": "Those reactions may look irrational from the standpoint of the organization as a whole, even when they’re entirely rational for the people involved. Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
+          "zh": "這些反應從整個組織的角度看可能顯得不理性，但對當事人來說卻完全理性。有些現任者的護城河之所以耐久，恰恰是因為它們是圍繞著如何應付這種動態而建立的。"
+        }
+      ],
+      "quote": {
+        "label": "她引用的推文（背景）",
+        "by": "@InvestSpecial",
+        "url": "https://x.com/InvestSpecial/status/2126752995430088925",
+        "text": "There's been a lot of talk about AI in this quarter's hedge fund letters.\n\nGreenlight's take stood out: no hype, no bold predictions. Just a straightforward look at the $30 trillion AI TAM and who actually stands to benefit.\n\nGreat read👇",
+        "summary": "這則提到本季避險基金信很常討論 AI，並特別點出 Greenlight 的看法比較平實：直接談 30 兆美元的 AI TAM（總可尋址市場），以及誰真正受惠。這個數字是該則貼文對 Greenlight 的轉述，不是 Anna Wong 本人提出的。",
+        "note": "這段是別人說的，不是 Anna 本人。她這則是在評論該電子報所描述的市場結構。"
+      },
+      "vocab": [
+        {
+          "w": "Bertrand competition",
+          "pos": "n.",
+          "zh": "柏川競爭",
+          "note": "經濟學名詞：寡占廠商主要比價格，理論上均衡價格會被壓到接近邊際成本，多餘的好處多半落到消費者手上。",
+          "ex": "the market structure this news letter is describing is Bertrand competition",
+          "ex_zh": "這份電子報在講的市場結構，是柏川競爭"
+        },
+        {
+          "w": "oligopolistic",
+          "pos": "adj.",
+          "zh": "寡占的",
+          "note": "oligopoly 是寡占（少數幾家大廠掌控市場）；oligopolistic competition 就是這種市場裡的競爭。",
+          "ex": "the oligopolistic competition drives prices to marginal costs",
+          "ex_zh": "寡占競爭把價格壓到邊際成本"
+        },
+        {
+          "w": "rents",
+          "pos": "n.",
+          "zh": "租值、超額利潤",
+          "note": "這裡不是房租，而是 economic rents：靠市場力量或獨特優勢拿到、超過正常報酬的那部分利潤。captures most of the rents = 把大部分超額利潤拿走。",
+          "ex": "ANT captures most of the rents",
+          "ex_zh": "ANT 拿走大部分租值"
+        },
+        {
+          "w": "cannibalize",
+          "pos": "v.",
+          "zh": "吞掉、搶走（既有生意）",
+          "note": "原意是「同類相食」。商業上常指新產品搶走舊產品的銷售，或更強的業者把別人的生意吃掉。",
+          "ex": "in-house models in the labs cannibalize or subsumes other proven businesses",
+          "ex_zh": "實驗室裡的自有模型會吞掉或併掉其他已站穩的生意"
+        },
+        {
+          "w": "subsume",
+          "form": "subsumes",
+          "pos": "v.",
+          "zh": "併入、涵蓋進來",
+          "note": "把較小的事物收進一個更大的範疇。原文 cannibalize or subsumes 動詞單複數不一致（主詞 models 是複數，前面用原形 cannibalize，後面卻用 subsumes），寫作時兩邊都用原形較妥。",
+          "ex": "cannibalize or subsumes other proven businesses that have moat",
+          "ex_zh": "吞掉或併掉其他已經有護城河的成熟生意"
+        },
+        {
+          "w": "incumbent",
+          "pos": "adj.",
+          "zh": "現任的、既有的（業者）",
+          "note": "incumbent moats 指已經在位的公司所擁有的護城河。也可當名詞，指現任者、現有廠商。",
+          "ex": "Some incumbent moats may prove durable",
+          "ex_zh": "有些現任者的護城河可能會被證明很耐久"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Where I’m less convinced is…：用 where 子句當主詞",
+          "quote": "Where I’m less convinced is in the jump from technical superiority to economic dominance.",
+          "note": "Where I’m less convinced 等於 the point I’m less convinced about，整段當主詞，後面用單數動詞 is。這種寫法很適合用來對比「前面同意的部分」和「這裡比較保留的部分」。",
+          "examples": [
+            {
+              "en": "Where I’m less convinced is in the jump from a strong earnings report to a much higher valuation.",
+              "zh": "我比較沒被說服的，是從一份強勁財報直接跳到高很多的估值。"
+            },
+            {
+              "en": "Where the risk lies is not in the idea, but in the timing.",
+              "zh": "風險不在想法本身，而在時機。"
+            }
+          ]
+        },
+        {
+          "title": "cannibalize or subsumes：並列動詞的單複數要一致",
+          "quote": "the superior in-house models in the labs cannibalize or subsumes other proven businesses that have moat",
+          "note": "兩個動詞用 or 連在一起、共用同一個主詞時，詞形要一致。主詞 models 是複數，所以兩邊都該用原形：cannibalize or subsume。原文前面對了、後面写成 subsumes，是常見的筆誤。另外，more of monopolistic one 一般會寫成 more of a monopolistic one，少了冠詞 a。",
+          "examples": [
+            {
+              "en": "New products can cannibalize or subsume a firm’s older lines.",
+              "zh": "新產品可能會吞掉或併掉公司原有的產品線。"
+            },
+            {
+              "en": "The structure he describes is more of a monopolistic one.",
+              "zh": "他描述的結構，比較像是獨占的那一種。"
+            }
+          ]
+        },
+        {
+          "title": "even when… / precisely because…：讓步與強調原因",
+          "quote": "even when they’re entirely rational for the people involved. Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
+          "note": "even when 表示「即使在這種情況下仍然……」，用來讓步。precisely because 是「恰恰因為、正是因為」，用來強調原因，不是隨口的 because。兩個都常見於議論文。",
+          "examples": [
+            {
+              "en": "A sell-off may look irrational, even when holders are raising cash for sensible reasons.",
+              "zh": "一波賣壓看起來可能不理性，即使持股人是為了合理的理由在籌現金。"
+            },
+            {
+              "en": "The brand may prove durable precisely because customers trust it in a crisis.",
+              "zh": "這個品牌之所以可能耐久，恰恰是因為客戶在危機時仍信任它。"
+            }
+          ]
+        }
+      ],
+      "notes": {
+        "fact": "這則發文時間是 2026-11-29 07:09 UTC（台北 15:09）。Anna Wong 引用 @InvestSpecial 一則談到本季避險基金信與 Greenlight 對 AI TAM 看法的貼文，並對比兩種市場結構：一種接近柏川競爭（好處多落在消費者），一種較接近獨占（ANT 拿走大部分租值）。文中的 30 兆美元 AI TAM 來自被引用貼文對 Greenlight 的轉述，不是她本人提出的數字。文中的 ANT 在 AI 實驗室語境通常指 Anthropic；Leopold 指 Leopold Aschenbrenner 的電子報討論。",
+        "opinion": "她比較沒被說服的是「技術優勢會自動變成經濟主導」。她認為，若 AI 帶有矽谷打造者在政治和組織行為上的盲點，模型可能算得出最有效率的決策，卻誤判誰會擋、誰會反彈；因此有些既有業者的護城河，可能正因為擅長處理這些組織動態而更耐久。這是她的分析觀點，不是對特定公司的買賣建議。",
+        "risk": "市場結構和護城河的判斷都可能錯；技術領先的公司後來不一定贏家，看起來穩固的護城河也可能被打破。這篇文章是英文學習用，不構成投資建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "The kind of market structure this news letter is describing is Bertrand competition, where the equilibrium outcome is that consumers capture the surplus and the oligopolistic competition drives prices to marginal costs.",
+          "zh": "這份電子報在講的市場結構，是柏川競爭：均衡的結果是消費者拿走剩餘，寡占競爭把價格壓到邊際成本。"
+        },
+        {
+          "en": "The kind of market structure that Leopold’s newsletter describes is more of monopolistic one where ANT captures most of the rents as the superior in-house models in the labs cannibalize or subsumes other proven businesses that have moat.",
+          "zh": "Leopold 電子報講的市場結構，比較像獨占：ANT 拿走大部分租值，因為實驗室裡較強的自有模型，會吞掉或併掉其他已經有護城河的成熟生意。"
+        },
+        {
+          "en": "Where I’m less convinced is in the jump from technical superiority to economic dominance.",
+          "zh": "我比較沒被說服的，是從技術優勢直接跳到經濟主導這一步。"
+        },
+        {
+          "en": "If AI is made in the image of the people building it in Silicon Valley, it may inherit some of their blind spots about politics and organizational behavior.",
+          "zh": "如果 AI 是照著矽谷打造它的人的樣子做出來的，它可能也會繼承這些人在政治和組織行為上的盲點。"
+        },
+        {
+          "en": "A model can identify the most efficient decision and still misjudge who has the power to block it, who feels threatened by it, and what they’ll do to protect their position.",
+          "zh": "一個模型可以找出最有效率的決策，卻仍然誤判：誰有權力擋下來、誰會覺得被威脅，以及他們會怎麼保護自己的位置。"
+        },
+        {
+          "en": "Those reactions may look irrational from the standpoint of the organization as a whole, even when they’re entirely rational for the people involved.",
+          "zh": "這些反應從整個組織的角度看可能顯得不理性，但對當事人來說卻完全理性。"
+        },
+        {
+          "en": "Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
+          "zh": "有些現任者的護城河之所以耐久，恰恰是因為它們是圍繞著如何應付這種動態而建立的。"
+        }
+      ],
+      "audio": "annawong-audio/en_96ebf7a74b07bd3b.mp3"
+    },
+    {
+      "id": "2126925236352254135",
+      "url": "https://x.com/AnnaEconomist/status/2126925236352254135",
+      "created_at": "2026-11-29T06:24:27Z",
+      "title": "看對長期終點，不等於不會踩在週期的錯誤一邊",
+      "kind": "quote tweet（引用貼文）",
+      "text": "What Elon is saying here, in layman’s terms, is that there will be boom and bust cycles in the “AI trade” even if Leopold’s vision of AI is true in the long term.\n\nBeing right about the destination does not mean good returns if you get caught on the wrong side of the cycles.",
+      "zh": "Elon 這裡用白話來說，意思是：即使 Leopold 對 AI 的長期想像是對的，「AI 交易／題材」還是會有繁榮與崩跌的週期。\n\n就算終點看對了，只要你卡在週期的錯誤一邊，也不代表會有好報酬。",
+      "paras": [
+        {
+          "en": "What Elon is saying here, in layman’s terms, is that there will be boom and bust cycles in the “AI trade” even if Leopold’s vision of AI is true in the long term.",
+          "zh": "Elon 這裡用白話來說，意思是：即使 Leopold 對 AI 的長期想像是對的，「AI 交易／題材」還是會有繁榮與崩跌的週期。"
+        },
+        {
+          "en": "Being right about the destination does not mean good returns if you get caught on the wrong side of the cycles.",
+          "zh": "就算終點看對了，只要你卡在週期的錯誤一邊，也不代表會有好報酬。"
+        }
+      ],
+      "quote": {
+        "label": "她引用的推文（背景）",
+        "by": "@elonmusk",
+        "url": "https://x.com/elonmusk/status/2126785312546275631",
+        "text": "In my interactions with Leopold, he seems like a nice guy fwiw.\n\nLeopold is right that all human activity will be vastly exceeded by super intelligence and robots, but the exact timing of investment decisions matters immensely when dealing with an extremely sinusoidal exponential growth curve.",
+        "summary": "Elon Musk 說 Leopold 人很好；他同意長期來看超級智慧和機器人會大幅超越人類活動，但在這種「正弦波般的指數成長曲線」裡，投資決策的精確時點非常重要。",
+        "note": "這段是 Elon Musk 說的，不是 Anna 本人。她這則是在用白話解釋這句話對「AI 交易」週期的含義。"
+      },
+      "vocab": [
+        {
+          "w": "in layman’s terms",
+          "pos": "phr.",
+          "zh": "用白話來說、用外行人聽得懂的話",
+          "note": "layman 是外行、非專業人士。寫分析時常用來把專業論點翻成一般人能懂的說法。",
+          "ex": "What Elon is saying here, in layman’s terms, is that there will be boom and bust cycles",
+          "ex_zh": "Elon 這裡用白話來說，意思是會有繁榮與崩跌的週期"
+        },
+        {
+          "w": "boom and bust cycles",
+          "pos": "n.",
+          "zh": "繁榮與崩跌的週期、景氣循環",
+          "note": "boom 是快速繁榮，bust 是急跌或泡沫破裂。投資寫作裡常用來提醒：大趨勢對，中間仍可能大起大落。",
+          "ex": "there will be boom and bust cycles in the “AI trade”",
+          "ex_zh": "「AI 交易／題材」還是會有繁榮與崩跌的週期"
+        },
+        {
+          "w": "destination",
+          "pos": "n.",
+          "zh": "終點、目的地",
+          "note": "這裡不是旅遊景點，而是長期結局、最終會到達的狀態。being right about the destination = 長期方向看對了。",
+          "ex": "Being right about the destination does not mean good returns",
+          "ex_zh": "終點看對了，也不代表會有好報酬"
+        },
+        {
+          "w": "get caught",
+          "pos": "v. phr.",
+          "zh": "被困住、剛好碰上（不利的一邊）",
+          "note": "get caught on the wrong side 是投資常用說法：站錯邊、卡在錯誤的方向。不一定是被逮到做壞事。",
+          "ex": "if you get caught on the wrong side of the cycles",
+          "ex_zh": "如果你卡在週期的錯誤一邊"
+        },
+        {
+          "w": "the wrong side",
+          "pos": "n. phr.",
+          "zh": "錯誤的一邊、站錯邊",
+          "note": "the wrong side of the cycles / of a trade 都是說方向反了。對立說法是 the right side。",
+          "ex": "caught on the wrong side of the cycles",
+          "ex_zh": "卡在週期的錯誤一邊"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "What X is saying is that…：用名詞子句轉述重點",
+          "quote": "What Elon is saying here, in layman’s terms, is that there will be boom and bust cycles in the “AI trade”",
+          "note": "What Elon is saying 是名詞子句當主詞，後面用 is that 接他真正要表達的內容。中間插入 in layman’s terms，是補語，用來說明「用白話講」。這種句型很適合改寫別人的複雜論點。",
+          "examples": [
+            {
+              "en": "What the data is saying, in layman’s terms, is that demand is slowing.",
+              "zh": "用白話來說，數據的意思是需求正在放緩。"
+            },
+            {
+              "en": "What she is saying is that the risk is in the timing, not the idea.",
+              "zh": "她的意思是，風險在時機，不在想法本身。"
+            }
+          ]
+        },
+        {
+          "title": "even if：即使長期是對的，中間仍可能出錯",
+          "quote": "even if Leopold’s vision of AI is true in the long term",
+          "note": "even if 引導讓步子句，意思是「就算……也一樣」。這裡強調：即使長期願景成立，也不排除中間會有 boom and bust。和 even when（即使在某個情況下）很像，但 even if 更常用於假設。",
+          "examples": [
+            {
+              "en": "I would still size the position carefully, even if the long-term thesis is intact.",
+              "zh": "就算長期論點還在，我還是會把部位規模拿捏謹慎。"
+            },
+            {
+              "en": "Volatility can hurt you, even if you are right about the outcome.",
+              "zh": "即使結局你看對了，波動仍可能傷到你。"
+            }
+          ]
+        },
+        {
+          "title": "Being right… does not mean… if…：動名詞當主詞，再加條件",
+          "quote": "Being right about the destination does not mean good returns if you get caught on the wrong side of the cycles.",
+          "note": "Being right about the destination 是動名詞片語當主詞，動詞用單數 does not mean。後面再加 if 子句，補上「在什麼條件下這個結論不成立」。這是很常用的投資寫作句型：先承認「對了」，再提醒「還不夠」。",
+          "examples": [
+            {
+              "en": "Being early does not mean you are wrong if you can stay in the trade.",
+              "zh": "進場早並不代表你錯，前提是你撐得住這筆交易。"
+            },
+            {
+              "en": "Being right about the company does not mean good returns if you overpay.",
+              "zh": "公司看對了也不代表會有好報酬，如果你買貴了。"
+            }
+          ]
+        }
+      ],
+      "notes": {
+        "fact": "這則發文時間是 2026-11-29 06:24 UTC（台北 14:24）。Anna Wong 引用 Elon Musk 一則談到 Leopold、超級智慧，以及在「正弦波般的指數成長曲線」上投資時點很重要的貼文。她自己的正文沒有提出具體價格或報酬數字。",
+        "opinion": "她把 Elon 的話翻譯成投資語言：即使 Leopold 對 AI 的長期想像是對的，「AI 交易／題材」仍可能有繁榮與崩跌的週期；看對終點，若站在週期的錯誤一邊，也不代表會有好報酬。這是她對那則貼文的解讀。",
+        "risk": "週期的高低點很難事前抓準，長期看對也可能在中途虧損或被迫出場。這不是建議現在做多或做空 AI 相關資產，只是學習用的觀點整理，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "What Elon is saying here, in layman’s terms, is that there will be boom and bust cycles in the “AI trade” even if Leopold’s vision of AI is true in the long term.",
+          "zh": "Elon 這裡用白話來說，意思是：即使 Leopold 對 AI 的長期想像是對的，「AI 交易／題材」還是會有繁榮與崩跌的週期。"
+        },
+        {
+          "en": "Being right about the destination does not mean good returns if you get caught on the wrong side of the cycles.",
+          "zh": "就算終點看對了，只要你卡在週期的錯誤一邊，也不代表會有好報酬。"
+        }
+      ],
+      "audio": "annawong-audio/en_7485ef279a89ca0b.mp3"
+    },
+    {
+      "id": "2124713172183474364",
+      "url": "https://x.com/AnnaEconomist/status/2124713172183474364",
+      "created_at": "2026-11-23T03:54:30Z",
+      "title": "她認為還不是底部：關鍵在聯準會",
+      "kind": "original post",
+      "text": "To elaborate on that comment to @robin_j_brooks’s post before, the key reason why I think this is not the bottom is the Fed.\n\nThe Fed’s rhetoric suggests it is seeing the data as hawkishly as 2022.\n\nPlus, there appears to be some as-yet not well understood frictions with the Warsh FOMC that seems to be impeding a risk-neutral reaction to recent market developments. And that heightens the risk of a slow reaction from the Fed from market disfunctions.\n\nWill be writing more on this @TheTerminal In the coming days.",
+      "zh": "補充我先前對 @robin_j_brooks 那則貼文的評論：我認為這還不是底部，最關鍵的原因是聯準會。\n\n聯準會的對外說法顯示，它看待數據的鷹派程度，跟 2022 年差不多。\n\n此外，Warsh 主持下的 FOMC（聯準會決策會議）似乎還有一些目前仍不十分清楚的摩擦，正在妨礙聯準會對近期市場變化做出風險中性的反應。而這會提高一種風險：市場出現功能障礙時，聯準會反應會變慢。（註：原文 frictions … that seems 主詞是複數、動詞卻用單數；disfunctions 一般寫成 dysfunctions，這裡保留原文。）\n\n接下來幾天，我會在 @TheTerminal（Bloomberg Terminal）上再寫更多。",
+      "paras": [
+        {
+          "en": "To elaborate on that comment to @robin_j_brooks’s post before, the key reason why I think this is not the bottom is the Fed.",
+          "zh": "補充我先前對 @robin_j_brooks 那則貼文的評論：我認為這還不是底部，最關鍵的原因是聯準會。"
+        },
+        {
+          "en": "The Fed’s rhetoric suggests it is seeing the data as hawkishly as 2022.",
+          "zh": "聯準會的對外說法顯示，它看待數據的鷹派程度，跟 2022 年差不多。"
+        },
+        {
+          "en": "Plus, there appears to be some as-yet not well understood frictions with the Warsh FOMC that seems to be impeding a risk-neutral reaction to recent market developments. And that heightens the risk of a slow reaction from the Fed from market disfunctions.",
+          "zh": "此外，Warsh 主持下的 FOMC（聯準會決策會議）似乎還有一些目前仍不十分清楚的摩擦，正在妨礙聯準會對近期市場變化做出風險中性的反應。而這會提高一種風險：市場出現功能障礙時，聯準會反應會變慢。（註：原文 frictions … that seems 主詞是複數、動詞卻用單數；disfunctions 一般寫成 dysfunctions，這裡保留原文。）"
+        },
+        {
+          "en": "Will be writing more on this @TheTerminal In the coming days.",
+          "zh": "接下來幾天，我會在 @TheTerminal（Bloomberg Terminal）上再寫更多。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "elaborate on",
+          "pos": "v. phr.",
+          "zh": "進一步說明、補充說明",
+          "note": "elaborate on something 是針對先前已經提過的點再講清楚。比 explain 更強調「展開、加細節」。",
+          "ex": "To elaborate on that comment to @robin_j_brooks’s post before",
+          "ex_zh": "補充我先前對 @robin_j_brooks 那則貼文的評論"
+        },
+        {
+          "w": "rhetoric",
+          "pos": "n.",
+          "zh": "對外說法、修辭、論調",
+          "note": "在總經評論裡常指官員公開講話的語氣與立場，不一定等於已經做出的政策行動。The Fed’s rhetoric = 聯準會的對外說法。",
+          "ex": "The Fed’s rhetoric suggests it is seeing the data as hawkishly as 2022.",
+          "ex_zh": "聯準會的對外說法顯示，它看待數據的鷹派程度跟 2022 年差不多。"
+        },
+        {
+          "w": "hawkishly",
+          "pos": "adv.",
+          "zh": "鷹派地、偏緊縮地",
+          "note": "hawkish 形容央行偏重抗通膨、傾向把政策維持得較緊；dovish 則偏重成長與就業、較寬鬆。as hawkishly as 2022 = 鷹派程度不亞於 2022 年。",
+          "ex": "seeing the data as hawkishly as 2022",
+          "ex_zh": "看待數據的鷹派程度跟 2022 年差不多"
+        },
+        {
+          "w": "frictions",
+          "pos": "n.",
+          "zh": "摩擦、不順暢之處",
+          "note": "不一定是人吵架，也可以指決策流程、溝通或制度上的卡關，讓反應變慢。",
+          "ex": "some as-yet not well understood frictions with the Warsh FOMC",
+          "ex_zh": "與 Warsh 主持下的 FOMC 之間，一些目前仍不十分清楚的摩擦"
+        },
+        {
+          "w": "impede",
+          "form": "impeding",
+          "pos": "v.",
+          "zh": "妨礙、阻擋、拖慢",
+          "note": "比 stop 弱一點，強調讓事情進行不順或變慢。impeding a reaction = 正在妨礙（它做出）反應。",
+          "ex": "impeding a risk-neutral reaction to recent market developments",
+          "ex_zh": "妨礙對近期市場變化做出風險中性的反應"
+        },
+        {
+          "w": "risk-neutral",
+          "pos": "adj.",
+          "zh": "風險中性的",
+          "note": "風險中性不是「沒風險」，而是決策時不額外偏向前怕或偏愛風險，按機率與報酬本身來反應。這裡指聯準會若保持風險中性，應對市場變化時不該被其他摩擦拖住。",
+          "ex": "a risk-neutral reaction to recent market developments",
+          "ex_zh": "對近期市場變化做出風險中性的反應"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "the key reason why… is…：用 why 子句點出主因",
+          "quote": "the key reason why I think this is not the bottom is the Fed",
+          "note": "the reason why + 子句 + is + 原因，用來清楚標出「為什麼我這樣看」。why 有時可省略（the key reason I think… is…），但留著也很自然。this is not the bottom 裡的 the bottom 是市場底部。",
+          "examples": [
+            {
+              "en": "The key reason why I remain cautious is the Fed.",
+              "zh": "我仍保持謹慎，最關鍵的原因是聯準會。"
+            },
+            {
+              "en": "The reason why this rally may fade is that the data have not really improved.",
+              "zh": "這波反彈可能消退的原因是，數據其實還沒真正好轉。"
+            }
+          ]
+        },
+        {
+          "title": "as hawkishly as 2022：副詞原級比較",
+          "quote": "it is seeing the data as hawkishly as 2022",
+          "note": "as + 副詞 + as 表示「達到同樣的程度」。hawkishly 修飾 seeing，不是 as hawkish as（那是形容詞）。後面的 2022 是簡略說法，完整可以想成 as hawkishly as it did in 2022。",
+          "examples": [
+            {
+              "en": "The committee is talking as hawkishly as it did last year.",
+              "zh": "這個委員會現在的說法，鷹派程度跟去年差不多。"
+            },
+            {
+              "en": "They are treating the inflation data as seriously as 2022.",
+              "zh": "他們看待通膨數據的認真程度，跟 2022 年差不多。"
+            }
+          ]
+        },
+        {
+          "title": "frictions … that seems／disfunctions：主詞動詞一致與拼字",
+          "quote": "some as-yet not well understood frictions with the Warsh FOMC that seems to be impeding a risk-neutral reaction to recent market developments. And that heightens the risk of a slow reaction from the Fed from market disfunctions.",
+          "note": "frictions 是複數，後面的關係子句動詞一般要用 seem，不是 seems。原文用 seems，可能把整件事當成一個情況來看，但寫作時用 seem 較穩。另外 disfunctions 是少見拼法，標準寫法是 dysfunctions（功能障礙）。as-yet not well understood 是放在名詞前的複合修飾語，意思是「目前還不十分清楚的」。文末 Will be writing 省略了主詞 I，口語、貼文裡常見。",
+          "examples": [
+            {
+              "en": "There appear to be some frictions that seem to be slowing the policy response.",
+              "zh": "似乎有一些摩擦，正在拖慢政策反應。"
+            },
+            {
+              "en": "Market dysfunctions can escalate if the central bank reacts slowly.",
+              "zh": "如果央行反應太慢，市場功能障礙可能會擴大。"
+            }
+          ]
+        }
+      ],
+      "notes": {
+        "fact": "這則發文時間是 2026-11-23 03:54 UTC（台北 11:54）。Anna Wong 說這是在補充她先前對 @robin_j_brooks 一則貼文的評論。正文提到聯準會的對外說法、2022 年的鷹派程度，以及她所稱 Warsh FOMC 目前仍不十分清楚的摩擦；這則裡沒有列出具體指數、利率或就業數字。文末預告會在 Bloomberg Terminal 再寫更多。",
+        "opinion": "她認為當時還不是市場底部，主因是聯準會：對外說法顯示看待數據的鷹派程度不亞於 2022；再加上 Warsh 主持下的 FOMC 似乎有摩擦，可能妨礙對市場變化做出風險中性的反應，從而提高「市場失靈時聯準會反應偏慢」的風險。這是她當時的判斷，不是對行情的保證。",
+        "risk": "「是不是底部」很難當下證實，聯準會立場也可能快速轉變。若把「還不是底部」當成一定要做空或離場的訊號，判斷錯誤時虧損可能很大。這不是買賣建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "To elaborate on that comment to @robin_j_brooks’s post before, the key reason why I think this is not the bottom is the Fed.",
+          "zh": "補充我先前對 @robin_j_brooks 那則貼文的評論：我認為這還不是底部，最關鍵的原因是聯準會。"
+        },
+        {
+          "en": "The Fed’s rhetoric suggests it is seeing the data as hawkishly as 2022.",
+          "zh": "聯準會的對外說法顯示，它看待數據的鷹派程度，跟 2022 年差不多。"
+        },
+        {
+          "en": "Plus, there appears to be some as-yet not well understood frictions with the Warsh FOMC that seems to be impeding a risk-neutral reaction to recent market developments.",
+          "zh": "此外，Warsh 主持下的 FOMC 似乎還有一些目前仍不十分清楚的摩擦，正在妨礙聯準會對近期市場變化做出風險中性的反應。"
+        },
+        {
+          "en": "And that heightens the risk of a slow reaction from the Fed from market disfunctions.",
+          "zh": "而這會提高一種風險：市場出現功能障礙時，聯準會反應會變慢。"
+        },
+        {
+          "en": "Will be writing more on this @TheTerminal In the coming days.",
+          "zh": "接下來幾天，我會在 @TheTerminal（Bloomberg Terminal）上再寫更多。"
+        }
+      ],
+      "audio": "annawong-audio/en_f2637e70314bf519.mp3"
+    }
+  ]
+}

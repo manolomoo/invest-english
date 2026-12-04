@@ -6,7 +6,8 @@ var $=function(i){return document.getElementById(i)};
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 var AUTHORS=[
   {id:"minervini",name:"Mark Minervini",handle:"markminervini",data:"data/minervini.json",audio:"minervini-audio.js",short:"Minervini"},
-  {id:"ackman",name:"Bill Ackman",handle:"BillAckman",data:"data/ackman.json",audio:"ackman-audio.js",short:"Ackman"}
+  {id:"ackman",name:"Bill Ackman",handle:"BillAckman",data:"data/ackman.json",audio:"ackman-audio.js",short:"Ackman"},
+  {id:"annawong",name:"Anna Wong",handle:"AnnaEconomist",data:"data/annawong.json",audio:"annawong-audio.js",short:"Wong",badge:"Anna Wong"}
 ];
 var VER=window.PAGEVER||"1";
 var rate=1, token=0, allPosts=[], who="all", DATA={};
@@ -235,7 +236,7 @@ function grammarBlock(p){
 
 function notesBlock(p){
   var d=el("div","xi-notes"),m=p.notes||p.market||{},n=0;
-  [["f","事實",m.fact],["o","他的觀點",m.opinion],["r","風險提醒",m.risk]].forEach(function(x){
+  [["f","事實",m.fact],["o",(authorOf(p).id==="annawong"?"她的觀點":"他的觀點"),m.opinion],["r","風險提醒",m.risk]].forEach(function(x){
     if(!x[2])return;n++;var b=el("div","mv-bx");b.appendChild(el("span","mv-tag "+x[0],x[1]));b.appendChild(document.createTextNode(x[2]));d.appendChild(b);
   });
   return n?d:null;
@@ -268,7 +269,7 @@ function visible(){if(who==="all")return allPosts.slice();return allPosts.filter
 
 function cardOf(p){
   var card=el("article","mv-post");card.id="p"+p.id;
-  var h=el("h2");var au=authorOf(p);if(au.short){var bd=el("span","xi-badge",au.short);h.appendChild(bd)}h.appendChild(document.createTextNode(p.title));card.appendChild(h);
+  var h=el("h2");var au=authorOf(p);var badge=au.badge||au.short;if(badge){var bd=el("span","xi-badge",badge);h.appendChild(bd)}h.appendChild(document.createTextNode(p.title));card.appendChild(h);
   var m=el("div","mv-meta");m.appendChild(document.createTextNode(fmt(p.created_at)+"　"));
   if(au.handle){var ah=el("a",null,"@"+au.handle);ah.href=au.url||("https://x.com/"+au.handle);ah.target="_blank";ah.rel="noopener";m.appendChild(ah);m.appendChild(document.createTextNode("　"))}
   var a=el("a",null,"原貼文 ↗");a.href=p.url;a.target="_blank";a.rel="noopener";m.appendChild(a);card.appendChild(m);

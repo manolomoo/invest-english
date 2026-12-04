@@ -1,6 +1,7 @@
 # 用法：
 #   python3 tools/build_minervini_audio.py                 # 預設 minervini（例行任務相容）
 #   python3 tools/build_minervini_audio.py --source ackman
+#   python3 tools/build_minervini_audio.py --source annawong
 # 讀 data/{source}.json，為每則貼文的整段課文、各小段（paras）、單字、單字例句、文法教學例句、
 # 以及 units（每日功課抽句用）產生 mp3（已存在的不重產）。
 # 聲音：en-US-AndrewNeural。檔名雜湊含聲音名稱，換聲音會自動重產；
