@@ -19,6 +19,7 @@
         {
           "w": "consolation prize",
           "pos": "n.",
+          "ipa": "/ˌkɑnsəˈleʃən praɪz/",
           "zh": "安慰獎",
           "note": "比賽沒拿下主要名次時給的安慰獎。這裡用來強調：在他心中排第二，一點也不委屈。",
           "ex": "coming in second here is not the consolation prize",
@@ -27,6 +28,7 @@
         {
           "w": "shareholder returns",
           "pos": "n.",
+          "ipa": "/ˈʃɛrˌholdɚ rɪˈtɝnz/",
           "zh": "股東報酬",
           "note": "股東從公司得到的回報，通常包含股價上漲和股息。投資英文裡常和 shareholder value（股東價值）一起出現。",
           "ex": "He enriched many millions with his wisdom and shareholder returns",
@@ -35,6 +37,7 @@
         {
           "w": "procrastinate",
           "pos": "v.",
+          "ipa": "/proˈkræstəˌnet/",
           "zh": "拖延",
           "note": "把該做的事往後推。cause someone to procrastinate = 導致某人拖延。",
           "ex": "caused me to procrastinate",
@@ -43,6 +46,7 @@
         {
           "w": "pivotal",
           "pos": "adj.",
+          "ipa": "/ˈpɪvətəl/",
           "zh": "關鍵的、舉足輕重的",
           "note": "像樞紐（pivot）一樣，少了這個點，整件事就轉不起來。a pivotal person / a pivotal role。",
           "ex": "an incredibly pivotal person in my life",
@@ -51,6 +55,7 @@
         {
           "w": "investment acumen",
           "pos": "n.",
+          "ipa": "/əˈkjumən/",
           "zh": "投資眼力、投資判斷力",
           "note": "acumen 是敏銳的判斷力。investment acumen 指看公司、看市場、做決策的那份識見，不只是運氣。",
           "ex": "known as much for your teachings as for your investment acumen",
@@ -59,6 +64,7 @@
         {
           "w": "capital allocation",
           "pos": "n.",
+          "ipa": "/ˈkæpətəl ˌæləˈkeʃən/",
           "zh": "資本配置",
           "note": "把資金投到哪裡、留多少現金、要不要回購或併購，都是 capital allocation。巴菲特談的核心課題之一。",
           "ex": "guidance you have shared on capital allocation, accounting, compensation design, partnership, and business management",

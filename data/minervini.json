@@ -17,6 +17,7 @@
         {
           "w": "bad actors",
           "pos": "n.",
+          "ipa": "/bæd ˈæktɚz/",
           "zh": "不法分子、惡意人士",
           "note": "資安和政策新聞常用語，指駭客、詐騙集團等有惡意的人或組織。",
           "ex": "AI has empowered bad actors with unprecedented tools",
@@ -25,6 +26,7 @@
         {
           "w": "exploit vulnerabilities",
           "pos": "v. phr.",
+          "ipa": "/ɪkˈsplɔɪt ˌvʌlnərəˈbɪlətiz/",
           "zh": "利用（系統的）漏洞",
           "note": "exploit 當動詞是「利用（弱點）」，帶負面意思；vulnerability 是「漏洞、弱點」。資安新聞固定搭配。",
           "ex": "to exploit vulnerabilities across virtually every aspect of our digital lives",
@@ -34,6 +36,7 @@
           "w": "store of wealth",
           "form": "stores of wealth",
           "pos": "n.",
+          "ipa": "/stɔr wɛlθ/",
           "zh": "財富儲存工具（保值資產）",
           "note": "經濟用語，指能長期保存價值的東西，例如黃金。也常說 store of value。",
           "ex": "purely digital stores of wealth, such as Bitcoin",
@@ -42,6 +45,7 @@
         {
           "w": "custody",
           "pos": "n.",
+          "ipa": "/ˈkʌstədi/",
           "zh": "託管、保管（資產）",
           "note": "金融上指由誰保管你的資產，例如券商、銀行或交易所。custody arrangements = 託管安排；secure custody = 安全託管。",
           "ex": "particularly when custody arrangements lack adequate safeguards",
@@ -50,6 +54,7 @@
         {
           "w": "tangible assets",
           "pos": "n.",
+          "ipa": "/ˈtændʒəbəl ˈæsɛts/",
           "zh": "有形資產",
           "note": "看得到、摸得到的資產，例如不動產、黃金、設備；相對的是 intangible／digital assets。",
           "ex": "the importance of tangible assets, secure custody, and multiple layers of protection",
@@ -58,6 +63,7 @@
         {
           "w": "wealth preservation",
           "pos": "n.",
+          "ipa": "/wɛlθ ˌprɛzɚˈveʃən/",
           "zh": "財富保全、保住財富",
           "note": "重點在「守住」既有的財富，而不是追求增值（wealth creation）。",
           "ex": "The conversation about wealth preservation is no longer just about what you own",
@@ -181,6 +187,7 @@
         {
           "w": "open mind",
           "pos": "n. phr.",
+          "ipa": "/ˈopən maɪnd/",
           "zh": "開放的心態",
           "note": "keep an open mind = 不預設立場。交易上指不要死抱自己對行情的看法，讓市場告訴你答案。",
           "ex": "Keep an open mind",
@@ -189,6 +196,7 @@
         {
           "w": "eventually",
           "pos": "adv.",
+          "ipa": "/ɪˈvɛntʃuəli/",
           "zh": "最後、終究",
           "note": "強調要經過一段時間才會發生。交易功力也是慢慢累積，不是一夕之間。",
           "ex": "you may eventually see things differently",
@@ -197,6 +205,7 @@
         {
           "w": "stare at",
           "pos": "v. phr.",
+          "ipa": "/stɛr/",
           "zh": "盯著看、凝視",
           "note": "比 look at 更久、更專注。比喻你盯著眼前的東西，以為那就是全貌，像只盯著一根 K 棒或一檔股票。",
           "ex": "you’re staring at your neighbor’s fence",
@@ -205,6 +214,7 @@
         {
           "w": "perception",
           "pos": "n.",
+          "ipa": "/pɚˈsɛpʃən/",
           "zh": "認知、看法、眼界",
           "note": "你怎麼解讀看到的東西。同樣的走勢，認知不同，判斷就不同。動詞是 perceive。",
           "ex": "perception changes",
@@ -320,6 +330,7 @@
         {
           "w": "position",
           "pos": "n.",
+          "ipa": "/pəˈzɪʃən/",
           "zh": "部位、持倉",
           "note": "交易裡指你手上持有的多單或空單。",
           "ex": "I change my positions",
@@ -328,6 +339,7 @@
         {
           "w": "neutral",
           "pos": "adj.",
+          "ipa": "/ˈnutrəl/",
           "zh": "中立的",
           "note": "沒有預設立場，不偏多也不偏空。",
           "ex": "My mind stays neutral",
@@ -336,6 +348,7 @@
         {
           "w": "process",
           "pos": "n.",
+          "ipa": "/ˈprɑsɛs/",
           "zh": "流程、做法",
           "note": "交易人常說 trust the process，指一套固定的買賣流程。",
           "ex": "my process is dynamic",
@@ -344,6 +357,7 @@
         {
           "w": "dynamic",
           "pos": "adj.",
+          "ipa": "/daɪˈnæmɪk/",
           "zh": "動態的、會隨情況調整的",
           "note": "反義詞 static（固定的）。",
           "ex": "my process is dynamic",
@@ -469,6 +483,7 @@
         {
           "w": "correction",
           "pos": "n.",
+          "ipa": "/kəˈrɛkʃən/",
           "zh": "（股市）修正、回檔",
           "note": "一般指從高點下跌約 10% 以上的回檔，比熊市輕。",
           "ex": "my initial entries after a correction",
@@ -477,6 +492,7 @@
         {
           "w": "test trade",
           "pos": "n.",
+          "ipa": "/tɛst tred/",
           "zh": "試單",
           "note": "用小部位先試市場反應，對了再加碼。",
           "ex": "my initial entries after a correction are test trades by design",
@@ -485,6 +501,7 @@
         {
           "w": "gain traction",
           "pos": "phr.",
+          "ipa": "/ˈtrækʃən/",
           "zh": "站穩腳步、有了動能",
           "note": "traction 原指輪胎抓地力；行情「抓到地」才會往前走。",
           "ex": "If - and only if - we gain traction",
@@ -493,6 +510,7 @@
         {
           "w": "position sizing",
           "pos": "n.",
+          "ipa": "/pəˈzɪʃən ˈsaɪzɪŋ/",
           "zh": "部位大小的決定",
           "note": "每次買多少，是風控的核心。",
           "ex": "more aggressive in terms of position sizing",
@@ -501,6 +519,7 @@
         {
           "w": "exposure",
           "pos": "n.",
+          "ipa": "/ɪkˈspoʒɚ/",
           "zh": "曝險（持股水位）",
           "note": "整體資金暴露在市場風險下的程度。",
           "ex": "overall exposure",
@@ -509,6 +528,7 @@
         {
           "w": "out of the woods",
           "pos": "idiom",
+          "ipa": "/aʊt əv ðə wʊdz/",
           "zh": "脫離險境",
           "note": "not out of the woods = 還沒安全，危險還在。",
           "ex": "We are not completely out of the woods.",
@@ -664,6 +684,7 @@
         {
           "w": "forward P/E",
           "pos": "n.",
+          "ipa": "/ˈfɔrwɚd pi i/",
           "zh": "預估本益比",
           "note": "用「預估獲利」算出的本益比，不是已經發生的數字。",
           "ex": "When stocks top, forward P/Es become deceptive liars.",
@@ -672,6 +693,7 @@
         {
           "w": "PEG ratio",
           "pos": "n.",
+          "ipa": "/pɛɡ ˈreʃɪˌo/",
           "zh": "本益成長比",
           "note": "本益比除以預估獲利成長率，常被拿來判斷成長股貴不貴，也靠預估。",
           "ex": "PEG ratios are based on estimates.",
@@ -680,6 +702,7 @@
         {
           "w": "estimate revision",
           "pos": "n.",
+          "ipa": "/ˈɛstəmət rɪˈvɪʒən/",
           "zh": "預估修正（分析師上修／下修預估）",
           "note": "upward revision 是上修，downward revision 是下修，是基本面派常看的訊號。",
           "ex": "It’s estimate revisions that move stocks.",
@@ -688,6 +711,7 @@
         {
           "w": "lag",
           "pos": "v.",
+          "ipa": "/læg/",
           "zh": "落後、滯後",
           "note": "lag price 就是「落後股價」，不加 behind。名詞也是 lag（時間差）。",
           "ex": "Downward revisions can severely lag price.",
@@ -696,6 +720,7 @@
         {
           "w": "fundamentals",
           "pos": "n. (pl.)",
+          "ipa": "/ˌfʌndəˈmɛntəlz/",
           "zh": "基本面（獲利、營收、財務體質）",
           "note": "show up 在這裡指「數據上看得出來」，也就是財報或預估跟著轉差。",
           "ex": "Don’t wait for fundamentals to show up.",
@@ -704,6 +729,7 @@
         {
           "w": "technicals",
           "pos": "n. (pl.)",
+          "ipa": "/ˈtɛknɪkəlz/",
           "zh": "技術面（價格、成交量、趨勢等）",
           "note": "常用複數，與 fundamentals（基本面）相對。technical analysis 是技術分析。",
           "ex": "Stocks top on technicals.",

@@ -50,6 +50,7 @@
         {
           "w": "Bertrand competition",
           "pos": "n.",
+          "ipa": "/ˈbɝtrənd ˌkɑmpəˈtɪʃən/",
           "zh": "柏川競爭",
           "note": "經濟學名詞：寡占廠商主要比價格，理論上均衡價格會被壓到接近邊際成本，多餘的好處多半落到消費者手上。",
           "ex": "the market structure this news letter is describing is Bertrand competition",
@@ -58,6 +59,7 @@
         {
           "w": "oligopolistic",
           "pos": "adj.",
+          "ipa": "/ˌɑlɪɡɑpəˈlɪstɪk/",
           "zh": "寡占的",
           "note": "oligopoly 是寡占（少數幾家大廠掌控市場）；oligopolistic competition 就是這種市場裡的競爭。",
           "ex": "the oligopolistic competition drives prices to marginal costs",
@@ -66,6 +68,7 @@
         {
           "w": "rents",
           "pos": "n.",
+          "ipa": "/rɛnts/",
           "zh": "租值、超額利潤",
           "note": "這裡不是房租，而是 economic rents：靠市場力量或獨特優勢拿到、超過正常報酬的那部分利潤。captures most of the rents = 把大部分超額利潤拿走。",
           "ex": "ANT captures most of the rents",
@@ -74,6 +77,7 @@
         {
           "w": "cannibalize",
           "pos": "v.",
+          "ipa": "/ˈkænəbəˌlaɪz/",
           "zh": "吞掉、搶走（既有生意）",
           "note": "原意是「同類相食」。商業上常指新產品搶走舊產品的銷售，或更強的業者把別人的生意吃掉。",
           "ex": "in-house models in the labs cannibalize or subsumes other proven businesses",
@@ -83,6 +87,7 @@
           "w": "subsume",
           "form": "subsumes",
           "pos": "v.",
+          "ipa": "/səbˈsum/",
           "zh": "併入、涵蓋進來",
           "note": "把較小的事物收進一個更大的範疇。原文 cannibalize or subsumes 動詞單複數不一致（主詞 models 是複數，前面用原形 cannibalize，後面卻用 subsumes），寫作時兩邊都用原形較妥。",
           "ex": "cannibalize or subsumes other proven businesses that have moat",
@@ -91,6 +96,7 @@
         {
           "w": "incumbent",
           "pos": "adj.",
+          "ipa": "/ɪnˈkʌmbənt/",
           "zh": "現任的、既有的（業者）",
           "note": "incumbent moats 指已經在位的公司所擁有的護城河。也可當名詞，指現任者、現有廠商。",
           "ex": "Some incumbent moats may prove durable",
@@ -211,6 +217,7 @@
         {
           "w": "in layman’s terms",
           "pos": "phr.",
+          "ipa": "/ˈlemənz tɝmz/",
           "zh": "用白話來說、用外行人聽得懂的話",
           "note": "layman 是外行、非專業人士。寫分析時常用來把專業論點翻成一般人能懂的說法。",
           "ex": "What Elon is saying here, in layman’s terms, is that there will be boom and bust cycles",
@@ -219,6 +226,7 @@
         {
           "w": "boom and bust cycles",
           "pos": "n.",
+          "ipa": "/bum bʌst ˈsaɪkəlz/",
           "zh": "繁榮與崩跌的週期、景氣循環",
           "note": "boom 是快速繁榮，bust 是急跌或泡沫破裂。投資寫作裡常用來提醒：大趨勢對，中間仍可能大起大落。",
           "ex": "there will be boom and bust cycles in the “AI trade”",
@@ -227,6 +235,7 @@
         {
           "w": "destination",
           "pos": "n.",
+          "ipa": "/ˌdɛstəˈneʃən/",
           "zh": "終點、目的地",
           "note": "這裡不是旅遊景點，而是長期結局、最終會到達的狀態。being right about the destination = 長期方向看對了。",
           "ex": "Being right about the destination does not mean good returns",
@@ -235,6 +244,7 @@
         {
           "w": "get caught",
           "pos": "v. phr.",
+          "ipa": "/kɔt/",
           "zh": "被困住、剛好碰上（不利的一邊）",
           "note": "get caught on the wrong side 是投資常用說法：站錯邊、卡在錯誤的方向。不一定是被逮到做壞事。",
           "ex": "if you get caught on the wrong side of the cycles",
@@ -243,6 +253,7 @@
         {
           "w": "the wrong side",
           "pos": "n. phr.",
+          "ipa": "/rɔŋ saɪd/",
           "zh": "錯誤的一邊、站錯邊",
           "note": "the wrong side of the cycles / of a trade 都是說方向反了。對立說法是 the right side。",
           "ex": "caught on the wrong side of the cycles",
@@ -343,6 +354,7 @@
         {
           "w": "elaborate on",
           "pos": "v. phr.",
+          "ipa": "/ɪˈlæbəˌret/",
           "zh": "進一步說明、補充說明",
           "note": "elaborate on something 是針對先前已經提過的點再講清楚。比 explain 更強調「展開、加細節」。",
           "ex": "To elaborate on that comment to @robin_j_brooks’s post before",
@@ -351,6 +363,7 @@
         {
           "w": "rhetoric",
           "pos": "n.",
+          "ipa": "/ˈrɛtərɪk/",
           "zh": "對外說法、修辭、論調",
           "note": "在總經評論裡常指官員公開講話的語氣與立場，不一定等於已經做出的政策行動。The Fed’s rhetoric = 聯準會的對外說法。",
           "ex": "The Fed’s rhetoric suggests it is seeing the data as hawkishly as 2022.",
@@ -359,6 +372,7 @@
         {
           "w": "hawkishly",
           "pos": "adv.",
+          "ipa": "/ˈhɔkɪʃli/",
           "zh": "鷹派地、偏緊縮地",
           "note": "hawkish 形容央行偏重抗通膨、傾向把政策維持得較緊；dovish 則偏重成長與就業、較寬鬆。as hawkishly as 2022 = 鷹派程度不亞於 2022 年。",
           "ex": "seeing the data as hawkishly as 2022",
@@ -367,6 +381,7 @@
         {
           "w": "frictions",
           "pos": "n.",
+          "ipa": "/ˈfrɪkʃənz/",
           "zh": "摩擦、不順暢之處",
           "note": "不一定是人吵架，也可以指決策流程、溝通或制度上的卡關，讓反應變慢。",
           "ex": "some as-yet not well understood frictions with the Warsh FOMC",
@@ -376,6 +391,7 @@
           "w": "impede",
           "form": "impeding",
           "pos": "v.",
+          "ipa": "/ɪmˈpid/",
           "zh": "妨礙、阻擋、拖慢",
           "note": "比 stop 弱一點，強調讓事情進行不順或變慢。impeding a reaction = 正在妨礙（它做出）反應。",
           "ex": "impeding a risk-neutral reaction to recent market developments",
@@ -384,6 +400,7 @@
         {
           "w": "risk-neutral",
           "pos": "adj.",
+          "ipa": "/rɪsk ˈnutrəl/",
           "zh": "風險中性的",
           "note": "風險中性不是「沒風險」，而是決策時不額外偏向前怕或偏愛風險，按機率與報酬本身來反應。這裡指聯準會若保持風險中性，應對市場變化時不該被其他摩擦拖住。",
           "ex": "a risk-neutral reaction to recent market developments",
@@ -393,46 +410,268 @@
       "grammar": [
         {
           "title": "the key reason why… is…：用 why 子句點出主因",
+          "icon": "🎯",
+          "formula": [
+            {
+              "text": "the reason why + 子句",
+              "role": "subject",
+              "label": "主詞"
+            },
+            {
+              "text": "is",
+              "role": "verb",
+              "label": "動詞"
+            },
+            {
+              "text": "原因",
+              "role": "complement",
+              "label": "原因"
+            }
+          ],
           "quote": "the key reason why I think this is not the bottom is the Fed",
-          "note": "the reason why + 子句 + is + 原因，用來清楚標出「為什麼我這樣看」。why 有時可省略（the key reason I think… is…），但留著也很自然。this is not the bottom 裡的 the bottom 是市場底部。",
+          "parts": [
+            {
+              "text": "the key reason why I think this is not the bottom",
+              "role": "subject",
+              "label": "主詞"
+            },
+            {
+              "text": "is",
+              "role": "verb",
+              "label": "動詞"
+            },
+            {
+              "text": "the Fed",
+              "role": "complement",
+              "label": "原因"
+            }
+          ],
+          "note": "用 the reason why… is… 把「為什麼我這樣看」講清楚。why 有時可省略；the bottom 是市場底部。",
           "examples": [
             {
               "en": "The key reason why I remain cautious is the Fed.",
-              "zh": "我仍保持謹慎，最關鍵的原因是聯準會。"
+              "zh": "我仍保持謹慎，最關鍵的原因是聯準會。",
+              "parts": [
+                {
+                  "text": "The key reason why I remain cautious",
+                  "role": "subject",
+                  "label": "主詞"
+                },
+                {
+                  "text": "is",
+                  "role": "verb",
+                  "label": "動詞"
+                },
+                {
+                  "text": "the Fed",
+                  "role": "complement",
+                  "label": "原因"
+                }
+              ]
             },
             {
               "en": "The reason why this rally may fade is that the data have not really improved.",
-              "zh": "這波反彈可能消退的原因是，數據其實還沒真正好轉。"
+              "zh": "這波反彈可能消退的原因是，數據其實還沒真正好轉。",
+              "parts": [
+                {
+                  "text": "The reason why this rally may fade",
+                  "role": "subject",
+                  "label": "主詞"
+                },
+                {
+                  "text": "is",
+                  "role": "verb",
+                  "label": "動詞"
+                },
+                {
+                  "text": "that the data have not really improved",
+                  "role": "complement",
+                  "label": "原因"
+                }
+              ]
             }
           ]
         },
         {
           "title": "as hawkishly as 2022：副詞原級比較",
+          "icon": "📏",
+          "formula": [
+            {
+              "text": "動詞",
+              "role": "verb",
+              "label": "動詞"
+            },
+            {
+              "text": "as + 副詞 + as",
+              "role": "adverb",
+              "label": "比較"
+            },
+            {
+              "text": "比較對象",
+              "role": "compare",
+              "label": "對象"
+            }
+          ],
           "quote": "it is seeing the data as hawkishly as 2022",
-          "note": "as + 副詞 + as 表示「達到同樣的程度」。hawkishly 修飾 seeing，不是 as hawkish as（那是形容詞）。後面的 2022 是簡略說法，完整可以想成 as hawkishly as it did in 2022。",
+          "parts": [
+            {
+              "text": "it",
+              "role": "subject",
+              "label": "主詞"
+            },
+            {
+              "text": "is seeing",
+              "role": "verb",
+              "label": "動詞"
+            },
+            {
+              "text": "the data",
+              "role": "object",
+              "label": "受詞"
+            },
+            {
+              "text": "as hawkishly as",
+              "role": "adverb",
+              "label": "比較"
+            },
+            {
+              "text": "2022",
+              "role": "compare",
+              "label": "對象"
+            }
+          ],
+          "note": "as + 副詞 + as 表示「程度一樣」。hawkishly 修飾 seeing，不是 as hawkish as（那是形容詞）；2022 是簡略，完整可以想成 as it did in 2022。",
           "examples": [
             {
               "en": "The committee is talking as hawkishly as it did last year.",
-              "zh": "這個委員會現在的說法，鷹派程度跟去年差不多。"
+              "zh": "這個委員會現在的說法，鷹派程度跟去年差不多。",
+              "parts": [
+                {
+                  "text": "The committee",
+                  "role": "subject",
+                  "label": "主詞"
+                },
+                {
+                  "text": "is talking",
+                  "role": "verb",
+                  "label": "動詞"
+                },
+                {
+                  "text": "as hawkishly as",
+                  "role": "adverb",
+                  "label": "比較"
+                },
+                {
+                  "text": "it did last year",
+                  "role": "compare",
+                  "label": "對象"
+                }
+              ]
             },
             {
               "en": "They are treating the inflation data as seriously as 2022.",
-              "zh": "他們看待通膨數據的認真程度，跟 2022 年差不多。"
+              "zh": "他們看待通膨數據的認真程度，跟 2022 年差不多。",
+              "parts": [
+                {
+                  "text": "They",
+                  "role": "subject",
+                  "label": "主詞"
+                },
+                {
+                  "text": "are treating",
+                  "role": "verb",
+                  "label": "動詞"
+                },
+                {
+                  "text": "the inflation data",
+                  "role": "object",
+                  "label": "受詞"
+                },
+                {
+                  "text": "as seriously as",
+                  "role": "adverb",
+                  "label": "比較"
+                },
+                {
+                  "text": "2022",
+                  "role": "compare",
+                  "label": "對象"
+                }
+              ]
             }
           ]
         },
         {
           "title": "frictions … that seems／disfunctions：主詞動詞一致與拼字",
+          "icon": "✏️",
+          "formula": [
+            {
+              "text": "複數名詞",
+              "role": "subject",
+              "label": "主詞"
+            },
+            {
+              "text": "that + 複數動詞",
+              "role": "clause",
+              "label": "關係子句"
+            }
+          ],
           "quote": "some as-yet not well understood frictions with the Warsh FOMC that seems to be impeding a risk-neutral reaction to recent market developments. And that heightens the risk of a slow reaction from the Fed from market disfunctions.",
-          "note": "frictions 是複數，後面的關係子句動詞一般要用 seem，不是 seems。原文用 seems，可能把整件事當成一個情況來看，但寫作時用 seem 較穩。另外 disfunctions 是少見拼法，標準寫法是 dysfunctions（功能障礙）。as-yet not well understood 是放在名詞前的複合修飾語，意思是「目前還不十分清楚的」。文末 Will be writing 省略了主詞 I，口語、貼文裡常見。",
+          "parts": [
+            {
+              "text": "some as-yet not well understood frictions",
+              "role": "subject",
+              "label": "主詞（複數）"
+            },
+            {
+              "text": "with the Warsh FOMC",
+              "role": "modifier",
+              "label": "修飾"
+            },
+            {
+              "text": "that seems to be impeding…",
+              "role": "clause",
+              "label": "關係子句"
+            }
+          ],
+          "note": "frictions 是複數，關係子句動詞用 seem 比較穩。disfunctions 標準拼法是 dysfunctions；文末 Will be writing 省略了主詞 I，貼文裡常見。",
           "examples": [
             {
               "en": "There appear to be some frictions that seem to be slowing the policy response.",
-              "zh": "似乎有一些摩擦，正在拖慢政策反應。"
+              "zh": "似乎有一些摩擦，正在拖慢政策反應。",
+              "parts": [
+                {
+                  "text": "some frictions",
+                  "role": "subject",
+                  "label": "主詞（複數）"
+                },
+                {
+                  "text": "that seem to be slowing the policy response",
+                  "role": "clause",
+                  "label": "關係子句"
+                }
+              ]
             },
             {
               "en": "Market dysfunctions can escalate if the central bank reacts slowly.",
-              "zh": "如果央行反應太慢，市場功能障礙可能會擴大。"
+              "zh": "如果央行反應太慢，市場功能障礙可能會擴大。",
+              "parts": [
+                {
+                  "text": "Market dysfunctions",
+                  "role": "subject",
+                  "label": "主詞"
+                },
+                {
+                  "text": "can escalate",
+                  "role": "verb",
+                  "label": "動詞"
+                },
+                {
+                  "text": "if the central bank reacts slowly",
+                  "role": "condition",
+                  "label": "條件"
+                }
+              ]
             }
           ]
         }

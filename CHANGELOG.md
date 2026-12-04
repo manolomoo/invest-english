@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-04 — v41：文法色塊拆句預覽、單字放大並加上 KK 音標
+- 原因：使用者覺得 X 投資名人的文法說明偏難、希望更生動（例如圖示）；單字清單的字也要大一點，並在每個單字後附上台灣學生熟悉的 KK 音標。
+- 文法改成「色塊拆句」（風格 A）：上方一行公式 chip，原文與例句用彩色方塊切開並標角色（主詞／動詞／原因等），說明縮成一兩句白話。先示範 Anna Wong「the key reason why… is…」那則的 3 個文法點；沒有 `parts` 的舊資料仍用原本排版，不會壞。點色塊或例句可播音。
+- 另做比較頁 `grammar-styles.html`（不掛主選單），同一則文法用 A–F 六種方式並列：A 色塊拆句、B 生活化中文對照、C 套公式換字、D 普通版 vs 原文版、E 小流程圖、F 一句話口訣。課文目前仍用 A，等使用者選了再決定要不要整站換。
+- 「本篇單字」的英文單字明顯放大，中文意思也稍大；Minervini、Ackman、Anna Wong 全部單字補上 KK 音標（欄位 `ipa`，片語只標主要單字），單字小卡也會顯示。音標依 Cambridge / Merriam-Webster 美式發音再轉成 KK（如 elaborate on 作 /ɪˈlæbəˌret/）。
+- 這是預覽改動，先開 PR，不直接合併上線。
+
+
 ## 2026-12-04 — v40：X 投資名人新增 Anna Wong
 - 原因：使用者追蹤 Bloomberg 美國首席經濟學家 Anna Wong（@AnnaEconomist）的文章，希望也加入「X 投資名人」精讀。
 - 新增作者篩選與別名頁 `annawong.html`（預設 who=annawong），資料 `data/annawong.json`，音檔 `annawong-audio/`（en-US-AndrewNeural）。

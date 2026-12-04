@@ -1,0 +1,89 @@
+/* 文法講解風格比較頁（不掛主選單） */
+.gs-lead{font-size:max(17px,var(--fs-ui));line-height:1.7;color:var(--mu);margin:0 0 14px;overflow-wrap:anywhere}
+.gs-card{
+  background:var(--cd);border:1px solid var(--ln);border-radius:14px;
+  padding:14px 14px 16px;margin:0 0 16px;min-width:0;
+  display:flex;flex-direction:column;gap:10px;
+}
+.gs-tag{
+  display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;
+  font-size:max(15px,var(--fs-small));font-weight:800;color:var(--ac);
+  letter-spacing:.02em;
+}
+.gs-tag b{font-size:max(20px,var(--fs-title));color:var(--fg);font-weight:800}
+.gs-card h2{margin:0;font-size:max(20px,var(--fs-title));line-height:1.4;overflow-wrap:anywhere}
+.gs-now{font-size:max(14px,var(--fs-small));color:var(--ok);font-weight:700}
+
+/* B 生活化中文對照 */
+.gs-spoken{
+  background:var(--tint);border-radius:12px;padding:10px 12px;
+  font-size:max(19px,var(--fs-zh));line-height:1.7;overflow-wrap:anywhere;
+}
+.gs-spoken .k{display:block;font-size:max(13px,var(--fs-small));font-weight:800;color:var(--ac);margin-bottom:4px}
+.gs-pairs{display:flex;flex-direction:column;gap:8px;min-width:0}
+.gs-pair{
+  display:flex;flex-direction:column;gap:2px;border-radius:10px;
+  padding:8px 10px;min-width:0;overflow-wrap:anywhere;
+}
+.gs-pair .zh{font-size:max(16px,var(--fs-ui));font-weight:800;line-height:1.4}
+.gs-pair .en{font-size:max(18px,var(--fs-en));line-height:1.45;font-weight:650}
+
+/* C 套公式換字 */
+.gs-pattern{
+  background:var(--tint);border-radius:12px;padding:10px 12px;
+  font-size:max(17px,var(--fs-ui));line-height:1.6;overflow-wrap:anywhere;font-weight:700;
+}
+.gs-pattern .slot{display:inline;border-radius:6px;padding:0 5px;margin:0 1px}
+.gs-fills{display:flex;flex-direction:column;gap:10px}
+.gs-fill{
+  font-size:max(18px,var(--fs-en));line-height:1.65;overflow-wrap:anywhere;
+  padding:4px 0;border-top:1px solid var(--ln);
+}
+.gs-fill:first-child{border-top:0}
+.gs-fill .slot{
+  display:inline;border-radius:6px;padding:1px 5px;margin:0 1px;font-weight:800;
+  background:#ffedd5;color:#9a3412;
+}
+.gs-fill .zh{display:block;font-size:max(17px,var(--fs-zh));color:var(--mu);font-weight:400;margin-top:2px}
+
+/* D 普通 vs 原文 */
+.gs-vs{display:flex;flex-direction:column;gap:8px}
+.gs-col{border-radius:12px;padding:10px 12px;overflow-wrap:anywhere}
+.gs-col.plain{background:var(--tint)}
+.gs-col.orig{background:#dbeafe;color:#1e3a8a}
+.gs-col .k{display:block;font-size:max(13px,var(--fs-small));font-weight:800;margin-bottom:4px;opacity:.9}
+.gs-col .t{font-size:max(18px,var(--fs-en));line-height:1.6;font-weight:650}
+.gs-why{font-size:max(18px,var(--fs-zh));line-height:1.7;overflow-wrap:anywhere}
+.gs-why b{color:var(--ac)}
+
+/* E 流程圖 */
+.gs-flow{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0}
+.gs-node{
+  border-radius:12px;padding:10px 12px;text-align:center;overflow-wrap:anywhere;
+}
+.gs-node .k{display:block;font-size:max(13px,var(--fs-small));font-weight:800;margin-bottom:4px}
+.gs-node .t{font-size:max(18px,var(--fs-en));line-height:1.5;font-weight:650}
+.gs-node.look{background:#dbeafe;color:#1e3a8a}
+.gs-node.cause{background:#ffedd5;color:#9a3412}
+.gs-arrow{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:6px 8px;color:var(--mu);min-width:0;
+}
+.gs-arrow .lab{font-size:max(14px,var(--fs-small));font-weight:700;text-align:center;line-height:1.4;overflow-wrap:anywhere}
+.gs-arrow svg{width:28px;height:36px;flex:none;display:block}
+.gs-arrow svg path{stroke:currentColor;fill:currentColor}
+
+/* F 口訣 */
+.gs-moto{
+  background:var(--tint);border-left:4px solid var(--ac);border-radius:12px;
+  padding:14px 14px;font-size:max(22px,calc(var(--fs-title) + 1px));
+  font-weight:800;line-height:1.55;overflow-wrap:anywhere;
+}
+.gs-hint{font-size:max(16px,var(--fs-ui));color:var(--mu);line-height:1.6;margin:0;overflow-wrap:anywhere}
+
+@media (prefers-color-scheme:dark){
+  .gs-fill .slot{background:#7c2d12;color:#fed7aa}
+  .gs-col.orig{background:#1e3a5f;color:#bfdbfe}
+  .gs-node.look{background:#1e3a5f;color:#bfdbfe}
+  .gs-node.cause{background:#7c2d12;color:#fed7aa}
+}

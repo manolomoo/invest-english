@@ -137,6 +137,8 @@ function insertHeadings(html,p){
 /* ----- 單字意思小卡 ----- */
 var popEl=null;
 function closePop(){if(popEl){popEl.remove();popEl=null}}
+function ipaOf(v){return (v&&(v.ipa||v.kk))||""}
+
 function showPop(v,anchor){
   closePop();
   try{if(window.MW&&MW.closeDrawer)MW.closeDrawer()}catch(e){}
@@ -152,6 +154,7 @@ function showPop(v,anchor){
   var xb=el("button","mv-ic xi-wpop-x","✕");xb.type="button";xb.setAttribute("aria-label","關閉");xb.onclick=function(e){e.preventDefault();e.stopPropagation();closePop()};
   acts.appendChild(sp);acts.appendChild(xb);h.appendChild(acts);
   box.appendChild(h);
+  var ipa=ipaOf(v);if(ipa)box.appendChild(el("div","xi-wpop-ipa",ipa));
   if(v.zh)box.appendChild(el("div","xi-wpop-zh",v.zh));
   if(v.note)box.appendChild(el("div","xi-wpop-n",v.note));
   if(v.ex){var ex=el("div","xi-wpop-ex",v.ex);if(v.ex_zh)ex.appendChild(el("div","z",v.ex_zh));ex.onclick=function(e){e.stopPropagation();try{TTS.unlock();TTS.play(v.ex,rate)}catch(x){}};box.appendChild(ex)}
@@ -176,6 +179,7 @@ function showPop(v,anchor){
   box.style.top=(topVP+window.scrollY)+"px";box.style.left=left+"px";
   try{TTS.unlock();TTS.play(v.w,rate)}catch(e){}
 }
+
 function popOutside(e){
   if(!popEl)return;
   if(popEl.contains(e.target))return;
@@ -199,13 +203,17 @@ function vocabList(p){
   var d=el("div","vl");d.appendChild(el("b",null,"本篇單字"));
   (p.vocab||[]).forEach(function(v,i){
     var row=el("div","vw pl");
+    var top=el("div","vw-top");
     var ic=window.VICON&&VICON.get(v.w);
-    if(ic){var s=el("span","vic vic-sm",ic);s.setAttribute("aria-hidden","true");row.appendChild(s)}
-    row.appendChild(el("b","vn",(i+1)+"."));
-    var wb=el("b",null,v.w);row.appendChild(wb);
-    if(v.pos)row.appendChild(el("span","mu","  "+v.pos));
-    row.appendChild(document.createTextNode(" "));
-    row.appendChild(el("span","mu",v.zh||""));
+    if(ic){var s=el("span","vic vic-sm",ic);s.setAttribute("aria-hidden","true");top.appendChild(s)}
+    top.appendChild(el("b","vn",(i+1)+"."));
+    top.appendChild(el("b","vw-w",v.w));
+    row.appendChild(top);
+    var meta=el("div","vw-meta");
+    var ipa=ipaOf(v);if(ipa)meta.appendChild(el("span","vw-ipa",ipa));
+    if(v.pos)meta.appendChild(el("span","vw-pos",v.pos));
+    if(meta.childNodes.length)row.appendChild(meta);
+    if(v.zh)row.appendChild(el("span","vw-zh",v.zh));
     row.setAttribute("role","button");row.tabIndex=0;
     row.onclick=function(){showPop(v,row)};
     d.appendChild(row);
@@ -213,18 +221,58 @@ function vocabList(p){
   return d;
 }
 
+var GX_LABEL={subject:"主詞",verb:"動詞",object:"受詞",complement:"原因",reason:"原因",adverb:"副詞",compare:"對象",clause:"子句",modifier:"修飾",connector:"連接",condition:"條件"};
+function gxRole(role){return String(role||"other").toLowerCase().replace(/[^a-z0-9-]+/g,"")}
+function gxLabel(part){return (part&&(part.label||GX_LABEL[part.role]))||""}
+
+function gxParts(parts, playText){
+  var row=el("div","gx-parts");
+  if(playText){
+    row.setAttribute("role","button");row.tabIndex=0;
+    row.setAttribute("aria-label","播放例句");
+    row.onclick=function(){play(playText)};
+  }
+  (parts||[]).forEach(function(part,i){
+    if(i)row.appendChild(el("span","gx-arrow","→"));
+    var b=el("span","gx-chip gx-"+gxRole(part.role));
+    var lab=gxLabel(part);if(lab)b.appendChild(el("span","gx-lab",lab));
+    b.appendChild(el("span","gx-tx",part.text||""));
+    row.appendChild(b);
+  });
+  return row;
+}
+function gxFormula(formula){
+  var row=el("div","gx-formula");
+  (formula||[]).forEach(function(part,i){
+    if(i)row.appendChild(el("span","gx-plus","+"));
+    var b=el("span","gx-fchip gx-"+gxRole(part.role));
+    var lab=gxLabel(part);
+    if(lab)b.appendChild(el("span","gx-lab",lab));
+    b.appendChild(el("span","gx-tx",part.text||""));
+    row.appendChild(b);
+  });
+  return row;
+}
+
 function grammarBlock(p){
   if(!(p.grammar||[]).length)return null;
   var d=el("div","xi-gram");d.appendChild(el("b",null,"文法"));
   (p.grammar||[]).forEach(function(g){
-    var c=el("div","mv-g");c.appendChild(el("h3",null,g.title));
-    if(g.quote)c.appendChild(el("div","mv-bx gq",g.quote));
-    if(g.note)c.appendChild(el("p",null,g.note));
+    var c=el("div","mv-g");
+    var h=el("h3");
+    if(g.icon){var ico=el("span","gx-ico",g.icon);ico.setAttribute("aria-hidden","true");h.appendChild(ico)}
+    h.appendChild(document.createTextNode(g.title||""));
+    c.appendChild(h);
+    if(g.formula&&g.formula.length)c.appendChild(gxFormula(g.formula));
+    if(g.parts&&g.parts.length)c.appendChild(gxParts(g.parts,g.quote));
+    else if(g.quote)c.appendChild(el("div","mv-bx gq",g.quote));
+    if(g.note)c.appendChild(el("p","gx-note",g.note));
     var exs=g.examples||[];
     if(exs.length){
       exs.forEach(function(ex){
         var row=el("div","mv-gex");
-        var en=el("p","mv-gex-en",ex.en);en.onclick=function(){play(ex.en)};row.appendChild(en);
+        if(ex.parts&&ex.parts.length)row.appendChild(gxParts(ex.parts,ex.en));
+        else if(ex.en){var en=el("p","mv-gex-en",ex.en);en.onclick=function(){play(ex.en)};row.appendChild(en)}
         if(ex.zh)row.appendChild(el("p","mv-gex-zh",ex.zh));
         c.appendChild(row);
       });
