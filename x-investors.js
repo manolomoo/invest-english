@@ -221,37 +221,70 @@ function vocabList(p){
   return d;
 }
 
-var GX_LABEL={subject:"主詞",verb:"動詞",object:"受詞",complement:"原因",reason:"原因",adverb:"副詞",compare:"對象",clause:"子句",modifier:"修飾",connector:"連接",condition:"條件"};
-function gxRole(role){return String(role||"other").toLowerCase().replace(/[^a-z0-9-]+/g,"")}
-function gxLabel(part){return (part&&(part.label||GX_LABEL[part.role]))||""}
-
-function gxParts(parts, playText){
-  var row=el("div","gx-parts");
-  if(playText){
-    row.setAttribute("role","button");row.tabIndex=0;
-    row.setAttribute("aria-label","播放例句");
-    row.onclick=function(){play(playText)};
+function parsePattern(pat){
+  if(Array.isArray(pat))return pat;
+  var parts=[], re=/【([^】]+)】/g, last=0, m, t=String(pat||"");
+  while((m=re.exec(t))){
+    if(m.index>last)parts.push(t.slice(last,m.index));
+    parts.push({slot:m[1]});
+    last=re.lastIndex;
   }
-  (parts||[]).forEach(function(part,i){
-    if(i)row.appendChild(el("span","gx-arrow","→"));
-    var b=el("span","gx-chip gx-"+gxRole(part.role));
-    var lab=gxLabel(part);if(lab)b.appendChild(el("span","gx-lab",lab));
-    b.appendChild(el("span","gx-tx",part.text||""));
-    row.appendChild(b);
+  if(last<t.length)parts.push(t.slice(last));
+  return parts;
+}
+function patternLine(pat){
+  var row=el("div","gs-pattern");
+  row.appendChild(el("span","k","公式"));
+  parsePattern(pat).forEach(function(p){
+    if(typeof p==="string")row.appendChild(document.createTextNode(p));
+    else row.appendChild(el("span","gs-slot",p.slot||""));
   });
   return row;
 }
-function gxFormula(formula){
-  var row=el("div","gx-formula");
-  (formula||[]).forEach(function(part,i){
-    if(i)row.appendChild(el("span","gx-plus","+"));
-    var b=el("span","gx-fchip gx-"+gxRole(part.role));
-    var lab=gxLabel(part);
-    if(lab)b.appendChild(el("span","gx-lab",lab));
-    b.appendChild(el("span","gx-tx",part.text||""));
-    row.appendChild(b);
-  });
+function fillRow(ex, pat){
+  var row=el("div","mv-gex gs-fill");
+  var en=el("p","mv-gex-en");
+  var parts=parsePattern(pat), fills=ex.fills||[], fi=0, built="";
+  if(parts.length&&fills.length){
+    parts.forEach(function(p){
+      if(typeof p==="string"){en.appendChild(document.createTextNode(p));built+=p;}
+      else{var t=fills[fi++]||"";en.appendChild(el("span","gs-slot",t));built+=t;}
+    });
+    var fold=function(x){return String(x||"").replace(/[’‘]/g,"'").replace(/\s+/g," ").trim()};
+    if(ex.en&&fold(built)!==fold(ex.en)){en.textContent=ex.en;}
+  }else if(ex.en){en.textContent=ex.en;}
+  if(ex.en){
+    row.setAttribute("role","button");row.tabIndex=0;
+    row.setAttribute("aria-label","播放例句");
+    var playEx=function(){play(ex.en)};
+    row.onclick=playEx;
+  }
+  row.appendChild(en);
+  if(ex.zh)row.appendChild(el("p","mv-gex-zh",ex.zh));
   return row;
+}
+function flowBlock(f){
+  if(!f||!(f.from||f.to))return null;
+  var wrap=el("div","gs-flow gs-flow-"+(f.kind||"cause"));
+  function node(n,cls){
+    var b=el("div","gs-node "+cls);
+    if(n.label)b.appendChild(el("span","k",n.label));
+    if(n.text)b.appendChild(el("div","t",n.text));
+    return b;
+  }
+  if(f.from)wrap.appendChild(node(f.from,"from"));
+  var ar=el("div","gs-arrow");
+  if(f.arrow)ar.appendChild(el("div","lab",f.arrow));
+  var svg=document.createElementNS("http://www.w3.org/2000/svg","svg");
+  svg.setAttribute("viewBox","0 0 28 36");svg.setAttribute("aria-hidden","true");
+  var sh=document.createElementNS("http://www.w3.org/2000/svg","path");
+  sh.setAttribute("d","M14 2v26");sh.setAttribute("stroke-width","2.5");sh.setAttribute("fill","none");sh.setAttribute("stroke-linecap","round");
+  var hd=document.createElementNS("http://www.w3.org/2000/svg","path");
+  hd.setAttribute("d","M6 20l8 12 8-12");
+  svg.appendChild(sh);svg.appendChild(hd);ar.appendChild(svg);
+  wrap.appendChild(ar);
+  if(f.to)wrap.appendChild(node(f.to,"to"));
+  return wrap;
 }
 
 function grammarBlock(p){
@@ -259,24 +292,35 @@ function grammarBlock(p){
   var d=el("div","xi-gram");d.appendChild(el("b",null,"文法"));
   (p.grammar||[]).forEach(function(g){
     var c=el("div","mv-g");
-    var h=el("h3");
-    if(g.icon){var ico=el("span","gx-ico",g.icon);ico.setAttribute("aria-hidden","true");h.appendChild(ico)}
-    h.appendChild(document.createTextNode(g.title||""));
-    c.appendChild(h);
-    if(g.formula&&g.formula.length)c.appendChild(gxFormula(g.formula));
-    if(g.parts&&g.parts.length)c.appendChild(gxParts(g.parts,g.quote));
-    else if(g.quote)c.appendChild(el("div","mv-bx gq",g.quote));
-    if(g.note)c.appendChild(el("p","gx-note",g.note));
-    var exs=g.examples||[];
-    if(exs.length){
-      exs.forEach(function(ex){
-        var row=el("div","mv-gex");
-        if(ex.parts&&ex.parts.length)row.appendChild(gxParts(ex.parts,ex.en));
-        else if(ex.en){var en=el("p","mv-gex-en",ex.en);en.onclick=function(){play(ex.en)};row.appendChild(en)}
-        if(ex.zh)row.appendChild(el("p","mv-gex-zh",ex.zh));
-        c.appendChild(row);
-      });
+    c.appendChild(el("h3",null,g.title||""));
+    if(g.spoken){
+      var sp=el("div","gs-spoken");
+      sp.appendChild(el("span","k","先用中文同樣口氣說"));
+      sp.appendChild(document.createTextNode(g.spoken));
+      c.appendChild(sp);
     }
+    if(g.align&&g.align.length){
+      var pairs=el("div","gs-pairs");
+      g.align.forEach(function(a){
+        var pair=el("div","gs-pair");
+        if(a.zh)pair.appendChild(el("span","zh",a.zh));
+        if(a.en)pair.appendChild(el("span","en",a.en));
+        pairs.appendChild(pair);
+      });
+      c.appendChild(pairs);
+    }
+    var drills=g.drills&&g.drills.length?g.drills:null;
+    if(!drills&&(g.pattern||(g.examples||[]).length))drills=[{pattern:g.pattern,examples:g.examples||[]}];
+    if(drills){
+      drills.forEach(function(dr){
+        if(dr.pattern)c.appendChild(patternLine(dr.pattern));
+        (dr.examples||[]).forEach(function(ex){c.appendChild(fillRow(ex,dr.pattern));});
+      });
+    }else if(g.quote){
+      c.appendChild(el("div","mv-bx gq",g.quote));
+    }
+    var fl=flowBlock(g.flow);if(fl)c.appendChild(fl);
+    if(g.note)c.appendChild(el("p","gx-note",g.note));
     d.appendChild(c);
   });
   return d;

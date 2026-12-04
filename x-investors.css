@@ -156,62 +156,65 @@
 .xi-speed .mu{font-size:var(--fs-meta);flex:none}
 .xi-speed .seg{flex:1 1 auto}
 
-/* 文法色塊拆句（風格 A） */
-.gx-ico{margin-right:6px}
-.gx-formula,.gx-parts{
-  display:flex;flex-wrap:wrap;align-items:stretch;gap:6px 4px;
-  min-width:0;max-width:100%;
+
+/* 文法 B 生活化對照 + C 套公式換字 + E 小流程圖 */
+.gs-spoken{
+  background:var(--tint);border-radius:12px;padding:10px 12px;
+  font-size:max(18px,var(--fs-zh));line-height:1.7;overflow-wrap:anywhere;
 }
-.gx-parts[role=button]{cursor:pointer;-webkit-tap-highlight-color:transparent}
-.gx-parts[role=button]:focus{outline:2px solid var(--ac);outline-offset:2px;border-radius:10px}
-.gx-arrow,.gx-plus{
-  flex:none;align-self:center;color:var(--mu);font-weight:800;
-  padding:0 2px;line-height:1;
+.gs-spoken .k{display:block;font-size:max(13px,var(--fs-small));font-weight:800;color:var(--ac);margin-bottom:4px}
+.gs-pairs{display:flex;flex-direction:column;gap:8px;min-width:0}
+.gs-pair{
+  display:flex;flex-direction:column;gap:2px;border-radius:10px;
+  padding:8px 10px;min-width:0;overflow-wrap:anywhere;background:var(--tint);
 }
-.gx-plus{font-size:16px}
-.gx-arrow{font-size:16px}
-.gx-chip,.gx-fchip{
-  display:flex;flex-direction:column;gap:2px;
-  min-width:0;max-width:100%;flex:0 1 auto;
-  overflow-wrap:anywhere;word-break:break-word;
+.gs-pair .zh{font-size:max(16px,var(--fs-ui));font-weight:800;line-height:1.4;color:var(--ac)}
+.gs-pair .en{font-size:max(18px,calc(var(--fs-en) - 1px));line-height:1.45;font-weight:650}
+
+.gs-pattern{
+  background:var(--tint);border-radius:12px;padding:10px 12px;
+  font-size:max(17px,var(--fs-ui));line-height:1.65;overflow-wrap:anywhere;font-weight:700;
 }
-.gx-chip{
-  border-radius:10px;padding:6px 10px;
-  font-size:max(18px,calc(var(--fs-en) - 1px));line-height:1.45;
+.gs-pattern .k{display:block;font-size:max(13px,var(--fs-small));font-weight:800;color:var(--ac);margin-bottom:4px}
+.gs-pattern .gs-slot,.gs-fill .gs-slot{
+  display:inline;border-radius:6px;padding:1px 3px;margin:0;font-weight:800;
+  background:#ffedd5;color:#9a3412;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone;
 }
-.gx-fchip{
-  border-radius:12px;padding:4px 10px;
-  font-size:max(14px,var(--fs-small));line-height:1.4;font-weight:700;
-}
-.gx-lab{
-  font-size:11px;font-weight:800;letter-spacing:.04em;line-height:1.2;
-  opacity:.9;
-}
-.gx-fchip .gx-tx,.gx-chip .gx-tx{font-weight:650}
+.gs-fill{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.gs-fill[role=button]:focus{outline:2px solid var(--ac);outline-offset:2px;border-radius:8px}
 .gx-note{margin:0;font-size:max(18px,var(--fs-zh));line-height:1.7}
 
-.gx-subject{background:#dbeafe;color:#1e3a8a}
-.gx-verb{background:#dcfce7;color:#14532d}
-.gx-complement,.gx-reason{background:#ffedd5;color:#9a3412}
-.gx-object{background:#fce7f3;color:#9d174d}
-.gx-adverb{background:#f3e8ff;color:#6b21a8}
-.gx-compare{background:#fef9c3;color:#854d0e}
-.gx-clause{background:#ccfbf1;color:#115e59}
-.gx-modifier{background:#e0e7ff;color:#3730a3}
-.gx-connector{background:#f1f5f9;color:#334155}
-.gx-condition{background:#ffe4e6;color:#9f1239}
-.gx-other{background:var(--tint);color:var(--fg)}
+.gs-flow{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;margin-top:2px}
+.gs-node{border-radius:12px;padding:10px 12px;text-align:center;overflow-wrap:anywhere}
+.gs-node .k{display:block;font-size:max(13px,var(--fs-small));font-weight:800;margin-bottom:4px}
+.gs-node .t{font-size:max(18px,calc(var(--fs-en) - 1px));line-height:1.5;font-weight:650}
+.gs-node.from{background:#dbeafe;color:#1e3a8a}
+.gs-node.to{background:#ffedd5;color:#9a3412}
+.gs-flow-condition .gs-node.from{background:#f3e8ff;color:#6b21a8}
+.gs-flow-condition .gs-node.to{background:#dcfce7;color:#14532d}
+.gs-flow-sequence .gs-node.from{background:#dbeafe;color:#1e3a8a}
+.gs-flow-sequence .gs-node.to{background:#dcfce7;color:#14532d}
+.gs-flow-contrast .gs-node.from{background:#dbeafe;color:#1e3a8a}
+.gs-flow-contrast .gs-node.to{background:#fce7f3;color:#9d174d}
+.gs-flow-equal .gs-node.from,.gs-flow-equal .gs-node.to{background:#e0e7ff;color:#3730a3}
+.gs-arrow{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:6px 8px;color:var(--mu);min-width:0;
+}
+.gs-arrow .lab{font-size:max(14px,var(--fs-small));font-weight:700;text-align:center;line-height:1.4;overflow-wrap:anywhere}
+.gs-arrow svg{width:28px;height:36px;flex:none;display:block}
+.gs-arrow svg path{stroke:currentColor;fill:currentColor}
 
 @media (prefers-color-scheme:dark){
-  .gx-subject{background:#1e3a5f;color:#bfdbfe}
-  .gx-verb{background:#14532d;color:#bbf7d0}
-  .gx-complement,.gx-reason{background:#7c2d12;color:#fed7aa}
-  .gx-object{background:#701a3a;color:#fbcfe8}
-  .gx-adverb{background:#4c1d95;color:#e9d5ff}
-  .gx-compare{background:#713f12;color:#fde68a}
-  .gx-clause{background:#134e4a;color:#99f6e4}
-  .gx-modifier{background:#312e81;color:#c7d2fe}
-  .gx-connector{background:#1e293b;color:#cbd5e1}
-  .gx-condition{background:#881337;color:#fecdd3}
-  .gx-other{background:var(--tint);color:var(--fg)}
+  .gs-pattern .gs-slot,.gs-fill .gs-slot{background:#7c2d12;color:#fed7aa}
+  .gs-node.from{background:#1e3a5f;color:#bfdbfe}
+  .gs-node.to{background:#7c2d12;color:#fed7aa}
+  .gs-flow-condition .gs-node.from{background:#4c1d95;color:#e9d5ff}
+  .gs-flow-condition .gs-node.to{background:#14532d;color:#bbf7d0}
+  .gs-flow-sequence .gs-node.from{background:#1e3a5f;color:#bfdbfe}
+  .gs-flow-sequence .gs-node.to{background:#14532d;color:#bbf7d0}
+  .gs-flow-contrast .gs-node.from{background:#1e3a5f;color:#bfdbfe}
+  .gs-flow-contrast .gs-node.to{background:#701a3a;color:#fbcfe8}
+  .gs-flow-equal .gs-node.from,.gs-flow-equal .gs-node.to{background:#312e81;color:#c7d2fe}
 }

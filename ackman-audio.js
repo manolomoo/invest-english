@@ -87,12 +87,16 @@ Object.assign(window.UNIT_C,{
   "known as much for your teachings as for your investment acumen": "ackman-audio/en_2c139af2bd5588a7.mp3",
   "capital allocation": "ackman-audio/en_5767fa82dae473ce.mp3",
   "guidance you have shared on capital allocation, accounting, compensation design, partnership, and business management": "ackman-audio/en_cb619aeb8f9cffbc.mp3",
+  "Coming in second here is not the consolation prize, as man number one was responsible for my very existence.": "ackman-audio/en_f62d9ae3b1fcf768.mp3",
   "Buying at a low price is not enough, as you still have to wait for the market to agree.": "ackman-audio/en_1393e8ba2243f8cf.mp3",
   "Coming in first is not the point, as surviving the drawdown matters more.": "ackman-audio/en_6bf5f8994cca3b72.mp3",
+  "The import of doing so and getting it right caused me to procrastinate.": "ackman-audio/en_a13f455c7dcf0970.mp3",
   "The import of sizing the position correctly caused her to wait one more day.": "ackman-audio/en_d50dc70ccde5fa02.mp3",
   "The fear of looking wrong caused him to procrastinate.": "ackman-audio/en_aac5d5bb0104ba36.mp3",
   "He is a mentor to whom I still write once a year.": "ackman-audio/en_31389d6ec485a81f.mp3",
   "She is a partner with whom I have worked for a decade.": "ackman-audio/en_5ca16225686a2c34.mp3",
+  "She is a colleague with whom I share an office.": "ackman-audio/en_2839c61976eae0df.mp3",
+  "You will be known as much for your teachings as for your investment acumen.": "ackman-audio/en_3cac836551a91f59.mp3",
   "This investor is known as much for his risk control as for his returns.": "ackman-audio/en_4297952b7729b05d.mp3",
   "The memo is useful as much for its tone as for its facts.": "ackman-audio/en_276b55c8ef2c8c66.mp3"
 });
