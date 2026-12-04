@@ -44,7 +44,7 @@ function speak(t){ensureAudio();try{if(window.TTS){TTS.unlock&&TTS.unlock();TTS.
 var AUD=0;
 function loadJs(src){var e=document.createElement("script");e.src=src+"?v="+(window.PAGEVER||"1");e.async=true;document.head.appendChild(e)}
 function ensureAudio(){if(AUD)return;AUD=1;/* 預錄 AndrewNeural：Marks 池、Minervini、交易者推文；載入後 speech.js 會優先播 mp3，找不到才用瀏覽器語音 */
-  ["daily-audio.js","minervini-audio.js","ackman-audio.js","x-reads-audio.js"].forEach(loadJs)}
+  ["daily-audio.js","minervini-audio.js","ackman-audio.js","annawong-audio.js","x-reads-audio.js"].forEach(loadJs)}
 function nm(s){return String(s).replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/^\s*\d+\.\s*/,"").replace(/\s+/g," ").trim().toLowerCase()}
 function stripSupNum(s){return String(s==null?"":s).replace(/(^|[^A-Za-z0-9])\d{1,2}(?=[A-Za-z]{3,})/g,"$1")}
 function nodePlain(el){if(!el)return"";var c=el.cloneNode(true),ns=c.querySelectorAll("sup,.kw-n"),i;for(i=0;i<ns.length;i++)ns[i].remove();return stripSupNum((c.textContent||"").replace(/\s+/g," ").trim())}
@@ -208,10 +208,11 @@ function pageVocab(){var W=window.WEEK,pl=(document.title||"").split("｜")[0],p
   function fromPosts(d,page){var seen={},a=[];(d.posts||[]).forEach(function(q){(q.vocab||[]).forEach(function(v){if(!seen[nkey(v.w)]){seen[nkey(v.w)]=1;a.push(mkW({w:v.w,zh:v.zh,pos:v.pos,s:v.ex,szh:v.ex_zh},pl,page||p))}})});return a}
   if(/minervini\.html$/.test(p)){return jget("data/minervini.json").then(function(d){return fromPosts(d,"minervini.html")}).catch(function(){return[]})}
   if(/ackman\.html$/.test(p)){return jget("data/ackman.json").then(function(d){return fromPosts(d,"x-investors.html?who=ackman")}).catch(function(){return[]})}
+  if(/annawong\.html$/.test(p)){return jget("data/annawong.json").then(function(d){return fromPosts(d,"x-investors.html?who=annawong")}).catch(function(){return[]})}
   if(/x-investors\.html$/.test(p)||/x-reads\.html$/.test(p)){
     if(/x-reads/.test(p))return jget("data/x-reads.json").then(fromPosts).catch(function(){return[]});
     var wh=(/who=([^&]+)/.exec(location.search)||[])[1];
-    var files=wh==="minervini"?[["data/minervini.json","minervini.html"]]:wh==="ackman"?[["data/ackman.json","x-investors.html?who=ackman"]]:[["data/minervini.json","minervini.html"],["data/ackman.json","x-investors.html?who=ackman"]];
+    var files=wh==="minervini"?[["data/minervini.json","minervini.html"]]:wh==="ackman"?[["data/ackman.json","x-investors.html?who=ackman"]]:wh==="annawong"?[["data/annawong.json","x-investors.html?who=annawong"]]:[["data/minervini.json","minervini.html"],["data/ackman.json","x-investors.html?who=ackman"],["data/annawong.json","x-investors.html?who=annawong"]];
     return Promise.all(files.map(function(f){return jget(f[0]).then(function(d){return fromPosts(d,f[1])}).catch(function(){return[]})})).then(function(arr){var seen={},a=[];arr.forEach(function(list){list.forEach(function(x){if(!seen[nkey(x.en)]){seen[nkey(x.en)]=1;a.push(x)}})});return a})
   }
   return Promise.resolve([])}
@@ -311,7 +312,7 @@ function menu(){overlay("🎯 練習",function(sh){
   var r2=el("div","pr-row");[["🔄 反向單字卡",deckView],["✍️ 今日造句",hwView]].forEach(function(x){var b=el("button","pr-b",x[0]);b.type="button";b.onclick=function(){document.querySelector(".pr-ov").remove();document.body.style.overflow="";x[1]()};r2.appendChild(b)});
   var l1=el("a","pr-b","📅 每日功課");l1.href="daily.html";l1.style.textDecoration="none";var l2=el("a","pr-b","🔁 今日複習（"+dueList().length+"）");l2.href="review.html";l2.style.textDecoration="none";r2.appendChild(l1);r2.appendChild(l2);sh.appendChild(r2);
   var sb=el("div");sh.appendChild(sb);statsBox(sb)})}
-function init(){try{var pg=location.pathname.split('/').pop()||'index.html';if(/^(lesson\d+|sea-change|race-to-the-bottom|memo-ai|bubble-watch|minervini|ackman|x-investors|x-reads)\.html$/.test(pg))markRead(pg)}catch(e){}
+function init(){try{var pg=location.pathname.split('/').pop()||'index.html';if(/^(lesson\d+|sea-change|race-to-the-bottom|memo-ai|bubble-watch|minervini|ackman|annawong|x-investors|x-reads)\.html$/.test(pg))markRead(pg)}catch(e){}
   try{var m0=/[?&]hl=([^&]+)/.exec(location.search);if(m0)hlText(decodeURIComponent(m0[1]))}catch(e){}
   if(window.PR_NOPILL)return;
   pill=el("button","pr-pill");pill.type="button";pill.setAttribute("aria-label","練習功能");pill.onclick=menu;document.body.appendChild(pill);refreshPill();
