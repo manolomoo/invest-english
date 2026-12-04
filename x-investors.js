@@ -212,8 +212,8 @@ function vocabList(p){
     var meta=el("div","vw-meta");
     var ipa=ipaOf(v);if(ipa)meta.appendChild(el("span","vw-ipa",ipa));
     if(v.pos)meta.appendChild(el("span","vw-pos",v.pos));
+    if(v.zh)meta.appendChild(el("span","vw-zh",v.zh));
     if(meta.childNodes.length)row.appendChild(meta);
-    if(v.zh)row.appendChild(el("span","vw-zh",v.zh));
     row.setAttribute("role","button");row.tabIndex=0;
     row.onclick=function(){showPop(v,row)};
     d.appendChild(row);
