@@ -17,7 +17,7 @@ js_path=f"{src}-audio.js"
 if not os.path.exists(data_path):
     sys.exit(f"missing {data_path}")
 D=json.load(open(data_path,encoding="utf-8"));VOICE="en-US-AndrewNeural";RATE="-5%"
-SAY={"P/Es":"P E's","P/E":"P E","tecnicals":"technicals","MinerviniMarkets360":"Minervini Markets 360","(MPA)":"(M P A)"," 🤑":"","...":","}
+SAY={"P/Es":"P E's","P/E":"P E","tecnicals":"technicals","MinerviniMarkets360":"Minervini Markets 360","(MPA)":"(M P A)"," 🤑":"","...":",","FORESEEABLE FUTURE":"foreseeable future","FORESEEABLE":"foreseeable","Oct strength":"October strength"}
 texts=[]
 def add(t):
     if t and t not in texts:texts.append(t)
