@@ -19,6 +19,7 @@
         {
           "w": "consolation prize",
           "pos": "n.",
+          "ipa": "/ˌkɑnsəˈleʃən praɪz/",
           "zh": "安慰獎",
           "note": "比賽沒拿下主要名次時給的安慰獎。這裡用來強調：在他心中排第二，一點也不委屈。",
           "ex": "coming in second here is not the consolation prize",
@@ -27,6 +28,7 @@
         {
           "w": "shareholder returns",
           "pos": "n.",
+          "ipa": "/ˈʃɛrˌholdɚ rɪˈtɝnz/",
           "zh": "股東報酬",
           "note": "股東從公司得到的回報，通常包含股價上漲和股息。投資英文裡常和 shareholder value（股東價值）一起出現。",
           "ex": "He enriched many millions with his wisdom and shareholder returns",
@@ -35,6 +37,7 @@
         {
           "w": "procrastinate",
           "pos": "v.",
+          "ipa": "/proˈkræstəˌnet/",
           "zh": "拖延",
           "note": "把該做的事往後推。cause someone to procrastinate = 導致某人拖延。",
           "ex": "caused me to procrastinate",
@@ -43,6 +46,7 @@
         {
           "w": "pivotal",
           "pos": "adj.",
+          "ipa": "/ˈpɪvətəl/",
           "zh": "關鍵的、舉足輕重的",
           "note": "像樞紐（pivot）一樣，少了這個點，整件事就轉不起來。a pivotal person / a pivotal role。",
           "ex": "an incredibly pivotal person in my life",
@@ -51,6 +55,7 @@
         {
           "w": "investment acumen",
           "pos": "n.",
+          "ipa": "/əˈkjumən/",
           "zh": "投資眼力、投資判斷力",
           "note": "acumen 是敏銳的判斷力。investment acumen 指看公司、看市場、做決策的那份識見，不只是運氣。",
           "ex": "known as much for your teachings as for your investment acumen",
@@ -59,6 +64,7 @@
         {
           "w": "capital allocation",
           "pos": "n.",
+          "ipa": "/ˈkæpətəl ˌæləˈkeʃən/",
           "zh": "資本配置",
           "note": "把資金投到哪裡、留多少現金、要不要回購或併購，都是 capital allocation。巴菲特談的核心課題之一。",
           "ex": "guidance you have shared on capital allocation, accounting, compensation design, partnership, and business management",
@@ -69,62 +75,254 @@
         {
           "title": "V-ing 當主詞，as 表示「因為」",
           "quote": "And coming in second here is not the consolation prize, as man number one was responsible for my very existence.",
-          "note": "coming in second 是動名詞當主詞，後面動詞用單數 is。這裡的 as 不是「當……的時候」，而是「因為」。consolation prize 前面的 the 是特指那種「第二名的安慰獎」。",
-          "examples": [
+          "spoken": "這裡的第二名可不是安慰獎，因為第一名是讓我來到這世上的人。",
+          "align": [
             {
-              "en": "Buying at a low price is not enough, as you still have to wait for the market to agree.",
-              "zh": "便宜買進還不夠，因為你仍得等到市場認同。"
+              "zh": "拿到第二名（動名詞當主詞）",
+              "en": "coming in second here"
             },
             {
-              "en": "Coming in first is not the point, as surviving the drawdown matters more.",
-              "zh": "拿第一不是重點，因為熬過回撤更重要。"
+              "zh": "不是安慰獎",
+              "en": "is not the consolation prize"
+            },
+            {
+              "zh": "因為",
+              "en": "as"
+            },
+            {
+              "zh": "第一名是讓我存在的人",
+              "en": "man number one was responsible for my very existence"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【V-ing 片語】 is 【補語】, as 【原因】.",
+              "examples": [
+                {
+                  "en": "Coming in second here is not the consolation prize, as man number one was responsible for my very existence.",
+                  "zh": "這裡的第二名可不是安慰獎，因為第一名是讓我來到這世上的人。",
+                  "fills": [
+                    "Coming in second here",
+                    "not the consolation prize",
+                    "man number one was responsible for my very existence"
+                  ]
+                },
+                {
+                  "en": "Buying at a low price is not enough, as you still have to wait for the market to agree.",
+                  "zh": "便宜買進還不夠，因為你仍得等到市場認同。",
+                  "fills": [
+                    "Buying at a low price",
+                    "not enough",
+                    "you still have to wait for the market to agree"
+                  ]
+                },
+                {
+                  "en": "Coming in first is not the point, as surviving the drawdown matters more.",
+                  "zh": "拿第一不是重點，因為熬過回撤更重要。",
+                  "fills": [
+                    "Coming in first",
+                    "not the point",
+                    "surviving the drawdown matters more"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "coming in second 是動名詞當主詞，動詞用單數 is。這裡的 as 不是「當……的時候」，而是「因為」。",
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "因為",
+              "text": "man number one was responsible for my very existence"
+            },
+            "arrow": "as（因為）",
+            "to": {
+              "label": "所以這樣看",
+              "text": "coming in second is not the consolation prize"
+            }
+          }
         },
         {
           "title": "the import of + V-ing；cause someone to do",
           "quote": "the import of doing so and getting it right caused me to procrastinate",
-          "note": "import 在此是名詞，等於 importance。the import of doing so and getting it right 是一件事的兩面，當主詞。cause + 人 + to + 原形動詞：導致某人去做某事。",
-          "examples": [
+          "spoken": "這件事太重要、又一定要做對，反而讓我一直拖延。",
+          "align": [
             {
-              "en": "The import of sizing the position correctly caused her to wait one more day.",
-              "zh": "部位該多大這件事太重要，讓她又多等了一天。"
+              "zh": "這件事的重要性",
+              "en": "the import of doing so and getting it right"
             },
             {
-              "en": "The fear of looking wrong caused him to procrastinate.",
-              "zh": "害怕看起來是錯的，讓他一直拖延。"
+              "zh": "使我（導致某人去做）",
+              "en": "caused me to"
+            },
+            {
+              "zh": "一直拖延",
+              "en": "procrastinate"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【原因】 caused 【人】 to 【動作】.",
+              "examples": [
+                {
+                  "en": "The import of doing so and getting it right caused me to procrastinate.",
+                  "zh": "這件事太重要、又一定要做對，反而讓我一直拖延。",
+                  "fills": [
+                    "The import of doing so and getting it right",
+                    "me",
+                    "procrastinate"
+                  ]
+                },
+                {
+                  "en": "The import of sizing the position correctly caused her to wait one more day.",
+                  "zh": "部位該多大這件事太重要，讓她又多等了一天。",
+                  "fills": [
+                    "The import of sizing the position correctly",
+                    "her",
+                    "wait one more day"
+                  ]
+                },
+                {
+                  "en": "The fear of looking wrong caused him to procrastinate.",
+                  "zh": "害怕看起來是錯的，讓他一直拖延。",
+                  "fills": [
+                    "The fear of looking wrong",
+                    "him",
+                    "procrastinate"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "import 在這裡是名詞，等於 importance。cause + 人 + to + 原形動詞，表示導致某人去做某事。",
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "原因",
+              "text": "the import of doing so and getting it right"
+            },
+            "arrow": "caused me to",
+            "to": {
+              "label": "結果",
+              "text": "procrastinate"
+            }
+          }
         },
         {
           "title": "介系詞後面用 whom：to whom / with whom",
           "quote": "Neri Oxman, to whom I have been married for six years and with whom I have a beautiful child",
-          "note": "在介系詞後面，人稱關係代名詞用 whom，不用 who。to whom I have been married = I have been married to her；with whom I have a child = I have a child with her。口語常改成 who I have been married to，但信件裡用較正式的寫法。",
-          "examples": [
+          "spoken": "Neri Oxman，我已經和她結婚六年，也和她有一個漂亮的孩子。",
+          "align": [
             {
-              "en": "He is a mentor to whom I still write once a year.",
-              "zh": "他是我現在一年仍會寫一次信的導師。"
+              "zh": "我已經和她結婚六年",
+              "en": "to whom I have been married for six years"
             },
             {
-              "en": "She is a partner with whom I have worked for a decade.",
-              "zh": "她是和我共事十年的合夥人。"
+              "zh": "也和她有一個孩子",
+              "en": "with whom I have a beautiful child"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【人】 【介系詞】 whom I 【子句】.",
+              "examples": [
+                {
+                  "en": "He is a mentor to whom I still write once a year.",
+                  "zh": "他是我現在一年仍會寫一次信的導師。",
+                  "fills": [
+                    "He is a mentor",
+                    "to",
+                    "still write once a year"
+                  ]
+                },
+                {
+                  "en": "She is a partner with whom I have worked for a decade.",
+                  "zh": "她是和我共事十年的合夥人。",
+                  "fills": [
+                    "She is a partner",
+                    "with",
+                    "have worked for a decade"
+                  ]
+                },
+                {
+                  "en": "She is a colleague with whom I share an office.",
+                  "zh": "她是和我共用一間辦公室的同事。",
+                  "fills": [
+                    "She is a colleague",
+                    "with",
+                    "share an office"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "介系詞後面用人稱關係代名詞時，用 whom 不用 who。口語常改成 who I have been married to，信件裡較常用正式寫法。"
         },
         {
           "title": "as much for A as for B：兩件事同等重要",
           "quote": "you will be known as much for your teachings as for your investment acumen",
-          "note": "as much for A as for B 表示「因為 A 而被記得，程度不亞於因為 B」。A 和 B 前面都加 for，結構要對稱。也可以說 known as much for her patience as for her skill。",
-          "examples": [
+          "spoken": "你為人記得的，不會只是投資眼力，你的教導同樣重要。",
+          "align": [
             {
-              "en": "This investor is known as much for his risk control as for his returns.",
-              "zh": "這位投資人為人記得的，不只是報酬，風險控制同樣有名。"
+              "zh": "因為教導而被記得",
+              "en": "as much for your teachings"
             },
             {
-              "en": "The memo is useful as much for its tone as for its facts.",
-              "zh": "這份備忘錄有用，不只因為事實，語氣同樣重要。"
+              "zh": "程度不亞於",
+              "en": "as"
+            },
+            {
+              "zh": "因為投資眼力而被記得",
+              "en": "for your investment acumen"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【前半】 as much for 【A】 as for 【B】.",
+              "examples": [
+                {
+                  "en": "You will be known as much for your teachings as for your investment acumen.",
+                  "zh": "你為人記得的，不會只是投資眼力，你的教導同樣重要。",
+                  "fills": [
+                    "You will be known",
+                    "your teachings",
+                    "your investment acumen"
+                  ]
+                },
+                {
+                  "en": "This investor is known as much for his risk control as for his returns.",
+                  "zh": "這位投資人為人記得的，不只是報酬，風險控制同樣有名。",
+                  "fills": [
+                    "This investor is known",
+                    "his risk control",
+                    "his returns"
+                  ]
+                },
+                {
+                  "en": "The memo is useful as much for its tone as for its facts.",
+                  "zh": "這份備忘錄有用，不只因為事實，語氣同樣重要。",
+                  "fills": [
+                    "The memo is useful",
+                    "its tone",
+                    "its facts"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "as much for A as for B 表示「因為 A 而被記得，程度不亞於因為 B」。A 和 B 前面都加 for，結構要對稱。",
+          "flow": {
+            "kind": "equal",
+            "from": {
+              "label": "一樣重要",
+              "text": "your teachings"
+            },
+            "arrow": "as much for A as for B",
+            "to": {
+              "label": "一樣重要",
+              "text": "your investment acumen"
+            }
+          }
         }
       ],
       "notes": {

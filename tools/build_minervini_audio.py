@@ -41,6 +41,8 @@ for p in posts:
         add(v.get("w"));add(v.get("ex"));add(v.get("form"))
     for g in p.get("grammar") or []:
         for ex in g.get("examples") or []:add(ex.get("en"))
+        for dr in g.get("drills") or []:
+            for ex in dr.get("examples") or []:add(ex.get("en"))
 os.makedirs(audio_dir,exist_ok=True)
 def fn(t):return audio_dir+"/en_"+hashlib.sha1((VOICE+"|"+t).encode()).hexdigest()[:16]+".mp3"
 def spoken(t):

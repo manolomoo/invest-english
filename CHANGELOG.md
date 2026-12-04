@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-04 — v41：文法改成 B+C+E，單字放大並加上 KK 音標
+- 原因：使用者覺得 X 投資名人的文法說明偏難、希望更生動；看過六種風格後選擇 B、C、E。單字清單的字也要大一點，並附上台灣學生熟悉的 KK 音標。
+- 每個文法點先用一句生活化中文對照英文各塊（B），再套固定公式換字：2–3 句只換空格，換的字高亮，點句子可播音（C）。適合講因果、先後、條件、對比時才加小流程圖（E），不適合的不硬加。說明維持 1–2 句白話。不再用色塊拆句當主體。
+- Minervini、Ackman、Anna Wong 現有全部文法點都補上新欄位；新例句以 edge-tts en-US-AndrewNeural 產音檔。比較頁已移除（風格已選定）。
+- 「本篇單字」的英文單字明顯放大，中文意思也稍大；三位名人全部單字補上 KK 音標（欄位 `ipa`，片語只標主要單字），單字小卡也會顯示。音標依 Cambridge / Merriam-Webster 美式發音再轉成 KK（如 elaborate on 作 /ɪˈlæbəˌret/）。
+
+
 ## 2026-12-04 — v40：X 投資名人新增 Anna Wong
 - 原因：使用者追蹤 Bloomberg 美國首席經濟學家 Anna Wong（@AnnaEconomist）的文章，希望也加入「X 投資名人」精讀。
 - 新增作者篩選與別名頁 `annawong.html`（預設 who=annawong），資料 `data/annawong.json`，音檔 `annawong-audio/`（en-US-AndrewNeural）。

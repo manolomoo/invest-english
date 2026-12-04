@@ -50,6 +50,7 @@
         {
           "w": "Bertrand competition",
           "pos": "n.",
+          "ipa": "/ˈbɝtrənd ˌkɑmpəˈtɪʃən/",
           "zh": "柏川競爭",
           "note": "經濟學名詞：寡占廠商主要比價格，理論上均衡價格會被壓到接近邊際成本，多餘的好處多半落到消費者手上。",
           "ex": "the market structure this news letter is describing is Bertrand competition",
@@ -58,6 +59,7 @@
         {
           "w": "oligopolistic",
           "pos": "adj.",
+          "ipa": "/ˌɑlɪɡɑpəˈlɪstɪk/",
           "zh": "寡占的",
           "note": "oligopoly 是寡占（少數幾家大廠掌控市場）；oligopolistic competition 就是這種市場裡的競爭。",
           "ex": "the oligopolistic competition drives prices to marginal costs",
@@ -66,6 +68,7 @@
         {
           "w": "rents",
           "pos": "n.",
+          "ipa": "/rɛnts/",
           "zh": "租值、超額利潤",
           "note": "這裡不是房租，而是 economic rents：靠市場力量或獨特優勢拿到、超過正常報酬的那部分利潤。captures most of the rents = 把大部分超額利潤拿走。",
           "ex": "ANT captures most of the rents",
@@ -74,6 +77,7 @@
         {
           "w": "cannibalize",
           "pos": "v.",
+          "ipa": "/ˈkænəbəˌlaɪz/",
           "zh": "吞掉、搶走（既有生意）",
           "note": "原意是「同類相食」。商業上常指新產品搶走舊產品的銷售，或更強的業者把別人的生意吃掉。",
           "ex": "in-house models in the labs cannibalize or subsumes other proven businesses",
@@ -83,6 +87,7 @@
           "w": "subsume",
           "form": "subsumes",
           "pos": "v.",
+          "ipa": "/səbˈsum/",
           "zh": "併入、涵蓋進來",
           "note": "把較小的事物收進一個更大的範疇。原文 cannibalize or subsumes 動詞單複數不一致（主詞 models 是複數，前面用原形 cannibalize，後面卻用 subsumes），寫作時兩邊都用原形較妥。",
           "ex": "cannibalize or subsumes other proven businesses that have moat",
@@ -91,6 +96,7 @@
         {
           "w": "incumbent",
           "pos": "adj.",
+          "ipa": "/ɪnˈkʌmbənt/",
           "zh": "現任的、既有的（業者）",
           "note": "incumbent moats 指已經在位的公司所擁有的護城河。也可當名詞，指現任者、現有廠商。",
           "ex": "Some incumbent moats may prove durable",
@@ -101,47 +107,196 @@
         {
           "title": "Where I’m less convinced is…：用 where 子句當主詞",
           "quote": "Where I’m less convinced is in the jump from technical superiority to economic dominance.",
-          "note": "Where I’m less convinced 等於 the point I’m less convinced about，整段當主詞，後面用單數動詞 is。這種寫法很適合用來對比「前面同意的部分」和「這裡比較保留的部分」。",
-          "examples": [
+          "spoken": "我比較沒被說服的，是從「技術領先」直接跳到「經濟主導」這一步。",
+          "align": [
             {
-              "en": "Where I’m less convinced is in the jump from a strong earnings report to a much higher valuation.",
-              "zh": "我比較沒被說服的，是從一份強勁財報直接跳到高很多的估值。"
+              "zh": "我比較沒被說服的地方",
+              "en": "Where I’m less convinced"
             },
             {
-              "en": "Where the risk lies is not in the idea, but in the timing.",
-              "zh": "風險不在想法本身，而在時機。"
+              "zh": "是",
+              "en": "is"
+            },
+            {
+              "zh": "從技術領先跳到經濟主導",
+              "en": "in the jump from technical superiority to economic dominance"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "Where 【看法】 is 【保留之處】.",
+              "examples": [
+                {
+                  "en": "Where I’m less convinced is in the jump from technical superiority to economic dominance.",
+                  "zh": "我比較沒被說服的，是從技術領先直接跳到經濟主導。",
+                  "fills": [
+                    "I’m less convinced",
+                    "in the jump from technical superiority to economic dominance"
+                  ]
+                },
+                {
+                  "en": "Where I’m less convinced is in the jump from a strong earnings report to a much higher valuation.",
+                  "zh": "我比較沒被說服的，是從一份強勁財報直接跳到高很多的估值。",
+                  "fills": [
+                    "I’m less convinced",
+                    "in the jump from a strong earnings report to a much higher valuation"
+                  ]
+                },
+                {
+                  "en": "Where the risk lies is not in the idea, but in the timing.",
+                  "zh": "風險不在想法本身，而在時機。",
+                  "fills": [
+                    "the risk lies",
+                    "not in the idea, but in the timing"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "Where I’m less convinced 整段當主詞，後面用單數動詞 is。這種寫法適合對比「前面同意的」和「這裡比較保留的」。",
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "比較沒被說服",
+              "text": "the jump to economic dominance"
+            },
+            "arrow": "Where I’m less convinced is",
+            "to": {
+              "label": "不能直接畫等號",
+              "text": "technical superiority ≠ economic dominance"
+            }
+          }
         },
         {
           "title": "cannibalize or subsumes：並列動詞的單複數要一致",
           "quote": "the superior in-house models in the labs cannibalize or subsumes other proven businesses that have moat",
-          "note": "兩個動詞用 or 連在一起、共用同一個主詞時，詞形要一致。主詞 models 是複數，所以兩邊都該用原形：cannibalize or subsume。原文前面對了、後面写成 subsumes，是常見的筆誤。另外，more of monopolistic one 一般會寫成 more of a monopolistic one，少了冠詞 a。",
-          "examples": [
+          "spoken": "實驗室裡較強的自家模型，可能會吞掉或併掉那些本來有護城河的生意。",
+          "align": [
             {
-              "en": "New products can cannibalize or subsume a firm’s older lines.",
-              "zh": "新產品可能會吞掉或併掉公司原有的產品線。"
+              "zh": "較強的自家模型",
+              "en": "the superior in-house models"
             },
             {
-              "en": "The structure he describes is more of a monopolistic one.",
-              "zh": "他描述的結構，比較像是獨占的那一種。"
+              "zh": "會吞掉或併掉（兩邊都要用原形）",
+              "en": "cannibalize or subsume"
+            },
+            {
+              "zh": "已有護城河的生意",
+              "en": "other proven businesses that have moat"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 can cannibalize or subsume 【受詞】.",
+              "examples": [
+                {
+                  "en": "New products can cannibalize or subsume a firm’s older lines.",
+                  "zh": "新產品可能會吞掉或併掉公司原有的產品線。",
+                  "fills": [
+                    "New products",
+                    "a firm’s older lines"
+                  ]
+                },
+                {
+                  "en": "In-house models can cannibalize or subsume other proven businesses.",
+                  "zh": "自家模型可能會吞掉或併掉其他已站穩的生意。",
+                  "fills": [
+                    "In-house models",
+                    "other proven businesses"
+                  ]
+                },
+                {
+                  "en": "New services can cannibalize or subsume a firm’s older lines.",
+                  "zh": "新服務可能會吞掉或併掉公司原有的產品線。",
+                  "fills": [
+                    "New services",
+                    "a firm’s older lines"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "兩個動詞用 or 連、共用一個主詞時，詞形要一致。主詞若是複數，兩邊都用原形：cannibalize or subsume。原文写成 subsumes，是常見筆誤。"
         },
         {
           "title": "even when… / precisely because…：讓步與強調原因",
           "quote": "even when they’re entirely rational for the people involved. Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
-          "note": "even when 表示「即使在這種情況下仍然……」，用來讓步。precisely because 是「恰恰因為、正是因為」，用來強調原因，不是隨口的 because。兩個都常見於議論文。",
-          "examples": [
+          "spoken": "就算當事人的做法完全合理，有些既有護城河反而可能更耐久——恰恰因為它們就是為了應付這種局面而建的。",
+          "align": [
             {
-              "en": "A sell-off may look irrational, even when holders are raising cash for sensible reasons.",
-              "zh": "一波賣壓看起來可能不理性，即使持股人是為了合理的理由在籌現金。"
+              "zh": "即使在這種情況下",
+              "en": "even when they’re entirely rational"
             },
             {
-              "en": "The brand may prove durable precisely because customers trust it in a crisis.",
-              "zh": "這個品牌之所以可能耐久，恰恰是因為客戶在危機時仍信任它。"
+              "zh": "護城河仍可能耐久",
+              "en": "moats may prove durable"
+            },
+            {
+              "zh": "恰恰因為",
+              "en": "precisely because"
+            },
+            {
+              "zh": "它們就是為了應付這種局面而建的",
+              "en": "they’re built around navigating those dynamics"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【主句】, even when 【情況】.",
+              "examples": [
+                {
+                  "en": "A sell-off may look irrational, even when holders are raising cash for sensible reasons.",
+                  "zh": "一波賣壓看起來可能不理性，即使持股人是為了合理的理由在籌現金。",
+                  "fills": [
+                    "A sell-off may look irrational",
+                    "holders are raising cash for sensible reasons"
+                  ]
+                },
+                {
+                  "en": "A moat may still hold, even when the people involved are acting rationally.",
+                  "zh": "即使當事人的做法都合理，護城河仍可能站得住。",
+                  "fills": [
+                    "A moat may still hold",
+                    "the people involved are acting rationally"
+                  ]
+                }
+              ]
+            },
+            {
+              "pattern": "【主句】 precisely because 【原因】.",
+              "examples": [
+                {
+                  "en": "The brand may prove durable precisely because customers trust it in a crisis.",
+                  "zh": "這個品牌之所以可能耐久，恰恰是因為客戶在危機時仍信任它。",
+                  "fills": [
+                    "The brand may prove durable",
+                    "customers trust it in a crisis"
+                  ]
+                },
+                {
+                  "en": "Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
+                  "zh": "有些既有護城河之所以可能耐久，恰恰是因為它們就是為了應付那種局面而建的。",
+                  "fills": [
+                    "Some incumbent moats may prove durable",
+                    "they’re built around navigating those dynamics"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "even when 是讓步：「即使如此，仍然……」。precisely because 是「恰恰因為」，用來強調原因，不是隨口的 because。",
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "恰恰因為",
+              "text": "they’re built around navigating those dynamics"
+            },
+            "arrow": "precisely because",
+            "to": {
+              "label": "結果",
+              "text": "some incumbent moats may prove durable"
+            }
+          }
         }
       ],
       "notes": {
@@ -211,6 +366,7 @@
         {
           "w": "in layman’s terms",
           "pos": "phr.",
+          "ipa": "/ˈlemənz tɝmz/",
           "zh": "用白話來說、用外行人聽得懂的話",
           "note": "layman 是外行、非專業人士。寫分析時常用來把專業論點翻成一般人能懂的說法。",
           "ex": "What Elon is saying here, in layman’s terms, is that there will be boom and bust cycles",
@@ -219,6 +375,7 @@
         {
           "w": "boom and bust cycles",
           "pos": "n.",
+          "ipa": "/bum bʌst ˈsaɪkəlz/",
           "zh": "繁榮與崩跌的週期、景氣循環",
           "note": "boom 是快速繁榮，bust 是急跌或泡沫破裂。投資寫作裡常用來提醒：大趨勢對，中間仍可能大起大落。",
           "ex": "there will be boom and bust cycles in the “AI trade”",
@@ -227,6 +384,7 @@
         {
           "w": "destination",
           "pos": "n.",
+          "ipa": "/ˌdɛstəˈneʃən/",
           "zh": "終點、目的地",
           "note": "這裡不是旅遊景點，而是長期結局、最終會到達的狀態。being right about the destination = 長期方向看對了。",
           "ex": "Being right about the destination does not mean good returns",
@@ -235,6 +393,7 @@
         {
           "w": "get caught",
           "pos": "v. phr.",
+          "ipa": "/kɔt/",
           "zh": "被困住、剛好碰上（不利的一邊）",
           "note": "get caught on the wrong side 是投資常用說法：站錯邊、卡在錯誤的方向。不一定是被逮到做壞事。",
           "ex": "if you get caught on the wrong side of the cycles",
@@ -243,6 +402,7 @@
         {
           "w": "the wrong side",
           "pos": "n. phr.",
+          "ipa": "/rɔŋ saɪd/",
           "zh": "錯誤的一邊、站錯邊",
           "note": "the wrong side of the cycles / of a trade 都是說方向反了。對立說法是 the right side。",
           "ex": "caught on the wrong side of the cycles",
@@ -253,47 +413,190 @@
         {
           "title": "What X is saying is that…：用名詞子句轉述重點",
           "quote": "What Elon is saying here, in layman’s terms, is that there will be boom and bust cycles in the “AI trade”",
-          "note": "What Elon is saying 是名詞子句當主詞，後面用 is that 接他真正要表達的內容。中間插入 in layman’s terms，是補語，用來說明「用白話講」。這種句型很適合改寫別人的複雜論點。",
-          "examples": [
+          "spoken": "用白話講，Elon 的意思是：就算長期方向對了，「AI 題材」一樣會有起起落落。",
+          "align": [
             {
-              "en": "What the data is saying, in layman’s terms, is that demand is slowing.",
-              "zh": "用白話來說，數據的意思是需求正在放緩。"
+              "zh": "他真正在說的是",
+              "en": "What Elon is saying"
             },
             {
-              "en": "What she is saying is that the risk is in the timing, not the idea.",
-              "zh": "她的意思是，風險在時機，不在想法本身。"
+              "zh": "用白話來說",
+              "en": "in layman’s terms"
+            },
+            {
+              "zh": "會有榮枯週期",
+              "en": "there will be boom and bust cycles"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "What 【誰／什麼】 is saying, in layman’s terms, is that 【重點】.",
+              "examples": [
+                {
+                  "en": "What Elon is saying, in layman’s terms, is that there will be boom and bust cycles in the “AI trade.”",
+                  "zh": "用白話講，Elon 的意思是「AI 題材」也會有榮枯週期。",
+                  "fills": [
+                    "Elon",
+                    "there will be boom and bust cycles in the “AI trade.”"
+                  ]
+                },
+                {
+                  "en": "What the data is saying, in layman’s terms, is that demand is slowing.",
+                  "zh": "用白話來說，數據的意思是需求正在放緩。",
+                  "fills": [
+                    "the data",
+                    "demand is slowing"
+                  ]
+                },
+                {
+                  "en": "What she is saying, in layman’s terms, is that the risk is in the timing, not the idea.",
+                  "zh": "用白話來說，她的意思是風險在時機，不在想法本身。",
+                  "fills": [
+                    "she",
+                    "the risk is in the timing, not the idea"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "What Elon is saying 是名詞子句當主詞，後面用 is that 接重點。中間插入 in layman’s terms，就是「用白話講」。",
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "原話",
+              "text": "What Elon is saying"
+            },
+            "arrow": "is that",
+            "to": {
+              "label": "重點",
+              "text": "boom and bust cycles in the “AI trade”"
+            }
+          }
         },
         {
           "title": "even if：即使長期是對的，中間仍可能出錯",
           "quote": "even if Leopold’s vision of AI is true in the long term",
-          "note": "even if 引導讓步子句，意思是「就算……也一樣」。這裡強調：即使長期願景成立，也不排除中間會有 boom and bust。和 even when（即使在某個情況下）很像，但 even if 更常用於假設。",
-          "examples": [
+          "spoken": "就算 Leopold 對 AI 的長期想像是對的，中間一樣可能有大起大落。",
+          "align": [
             {
-              "en": "I would still size the position carefully, even if the long-term thesis is intact.",
-              "zh": "就算長期論點還在，我還是會把部位規模拿捏謹慎。"
+              "zh": "就算長期願景是對的",
+              "en": "even if Leopold’s vision of AI is true in the long term"
             },
             {
-              "en": "Volatility can hurt you, even if you are right about the outcome.",
-              "zh": "即使結局你看對了，波動仍可能傷到你。"
+              "zh": "中間仍可能有榮枯週期",
+              "en": "there will be boom and bust cycles"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【主句】, even if 【假設】.",
+              "examples": [
+                {
+                  "en": "There will still be boom and bust cycles, even if Leopold’s vision of AI is true in the long term.",
+                  "zh": "就算 Leopold 對 AI 的長期想像是對的，中間一樣會有榮枯週期。",
+                  "fills": [
+                    "There will still be boom and bust cycles",
+                    "Leopold’s vision of AI is true in the long term"
+                  ]
+                },
+                {
+                  "en": "I would still size the position carefully, even if the long-term thesis is intact.",
+                  "zh": "就算長期論點還在，我還是會把部位規模拿捏謹慎。",
+                  "fills": [
+                    "I would still size the position carefully",
+                    "the long-term thesis is intact"
+                  ]
+                },
+                {
+                  "en": "Volatility can hurt you, even if you are right about the outcome.",
+                  "zh": "即使結局你看對了，波動仍可能傷到你。",
+                  "fills": [
+                    "Volatility can hurt you",
+                    "you are right about the outcome"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "even if 是「就算……也一樣」，比較常用在假設。和 even when（即使在某個情況下）很像，但 even if 更偏「先假設」。",
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "就算長期是對的",
+              "text": "even if the long-term vision is true"
+            },
+            "arrow": "even if",
+            "to": {
+              "label": "中間仍可能受傷",
+              "text": "boom and bust cycles can still hurt you"
+            }
+          }
         },
         {
           "title": "Being right… does not mean… if…：動名詞當主詞，再加條件",
           "quote": "Being right about the destination does not mean good returns if you get caught on the wrong side of the cycles.",
-          "note": "Being right about the destination 是動名詞片語當主詞，動詞用單數 does not mean。後面再加 if 子句，補上「在什麼條件下這個結論不成立」。這是很常用的投資寫作句型：先承認「對了」，再提醒「還不夠」。",
-          "examples": [
+          "spoken": "終點看對了，也不等於報酬會好，前提是你沒站在週期錯誤的那一邊。",
+          "align": [
             {
-              "en": "Being early does not mean you are wrong if you can stay in the trade.",
-              "zh": "進場早並不代表你錯，前提是你撐得住這筆交易。"
+              "zh": "終點看對了",
+              "en": "Being right about the destination"
             },
             {
-              "en": "Being right about the company does not mean good returns if you overpay.",
-              "zh": "公司看對了也不代表會有好報酬，如果你買貴了。"
+              "zh": "不代表會有好報酬",
+              "en": "does not mean good returns"
+            },
+            {
+              "zh": "如果你站錯週期的邊",
+              "en": "if you get caught on the wrong side of the cycles"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "Being 【判斷】 does not mean 【結果】 if 【條件】.",
+              "examples": [
+                {
+                  "en": "Being right about the destination does not mean good returns if you get caught on the wrong side of the cycles.",
+                  "zh": "終點看對了，也不等於會有好報酬，如果你站在週期錯誤的那一邊。",
+                  "fills": [
+                    "right about the destination",
+                    "good returns",
+                    "you get caught on the wrong side of the cycles"
+                  ]
+                },
+                {
+                  "en": "Being early does not mean you are wrong if you can stay in the trade.",
+                  "zh": "進場早並不代表你錯，前提是你撐得住這筆交易。",
+                  "fills": [
+                    "early",
+                    "you are wrong",
+                    "you can stay in the trade"
+                  ]
+                },
+                {
+                  "en": "Being right about the company does not mean good returns if you overpay.",
+                  "zh": "公司看對了也不代表會有好報酬，如果你買貴了。",
+                  "fills": [
+                    "right about the company",
+                    "good returns",
+                    "you overpay"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "Being right about the destination 是動名詞當主詞，動詞用單數 does not mean。後面再加 if，補上「在什麼條件下這個結論不成立」。",
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "終點看對了",
+              "text": "Being right about the destination"
+            },
+            "arrow": "does not mean good returns if",
+            "to": {
+              "label": "站錯邊就沒了",
+              "text": "you get caught on the wrong side of the cycles"
+            }
+          }
         }
       ],
       "notes": {
@@ -343,6 +646,7 @@
         {
           "w": "elaborate on",
           "pos": "v. phr.",
+          "ipa": "/ɪˈlæbəˌret/",
           "zh": "進一步說明、補充說明",
           "note": "elaborate on something 是針對先前已經提過的點再講清楚。比 explain 更強調「展開、加細節」。",
           "ex": "To elaborate on that comment to @robin_j_brooks’s post before",
@@ -351,6 +655,7 @@
         {
           "w": "rhetoric",
           "pos": "n.",
+          "ipa": "/ˈrɛtərɪk/",
           "zh": "對外說法、修辭、論調",
           "note": "在總經評論裡常指官員公開講話的語氣與立場，不一定等於已經做出的政策行動。The Fed’s rhetoric = 聯準會的對外說法。",
           "ex": "The Fed’s rhetoric suggests it is seeing the data as hawkishly as 2022.",
@@ -359,6 +664,7 @@
         {
           "w": "hawkishly",
           "pos": "adv.",
+          "ipa": "/ˈhɔkɪʃli/",
           "zh": "鷹派地、偏緊縮地",
           "note": "hawkish 形容央行偏重抗通膨、傾向把政策維持得較緊；dovish 則偏重成長與就業、較寬鬆。as hawkishly as 2022 = 鷹派程度不亞於 2022 年。",
           "ex": "seeing the data as hawkishly as 2022",
@@ -367,6 +673,7 @@
         {
           "w": "frictions",
           "pos": "n.",
+          "ipa": "/ˈfrɪkʃənz/",
           "zh": "摩擦、不順暢之處",
           "note": "不一定是人吵架，也可以指決策流程、溝通或制度上的卡關，讓反應變慢。",
           "ex": "some as-yet not well understood frictions with the Warsh FOMC",
@@ -376,6 +683,7 @@
           "w": "impede",
           "form": "impeding",
           "pos": "v.",
+          "ipa": "/ɪmˈpid/",
           "zh": "妨礙、阻擋、拖慢",
           "note": "比 stop 弱一點，強調讓事情進行不順或變慢。impeding a reaction = 正在妨礙（它做出）反應。",
           "ex": "impeding a risk-neutral reaction to recent market developments",
@@ -384,6 +692,7 @@
         {
           "w": "risk-neutral",
           "pos": "adj.",
+          "ipa": "/rɪsk ˈnutrəl/",
           "zh": "風險中性的",
           "note": "風險中性不是「沒風險」，而是決策時不額外偏向前怕或偏愛風險，按機率與報酬本身來反應。這裡指聯準會若保持風險中性，應對市場變化時不該被其他摩擦拖住。",
           "ex": "a risk-neutral reaction to recent market developments",
@@ -394,47 +703,182 @@
         {
           "title": "the key reason why… is…：用 why 子句點出主因",
           "quote": "the key reason why I think this is not the bottom is the Fed",
-          "note": "the reason why + 子句 + is + 原因，用來清楚標出「為什麼我這樣看」。why 有時可省略（the key reason I think… is…），但留著也很自然。this is not the bottom 裡的 the bottom 是市場底部。",
-          "examples": [
+          "spoken": "我覺得現在還不是底部，最主要的原因是聯準會。",
+          "align": [
             {
-              "en": "The key reason why I remain cautious is the Fed.",
-              "zh": "我仍保持謹慎，最關鍵的原因是聯準會。"
+              "zh": "我覺得還不是底部",
+              "en": "the key reason why I think this is not the bottom"
             },
             {
-              "en": "The reason why this rally may fade is that the data have not really improved.",
-              "zh": "這波反彈可能消退的原因是，數據其實還沒真正好轉。"
+              "zh": "就是",
+              "en": "is"
+            },
+            {
+              "zh": "聯準會",
+              "en": "the Fed"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "The key reason why 【判斷】 is 【原因】.",
+              "examples": [
+                {
+                  "en": "The key reason why I think this is not the bottom is the Fed.",
+                  "zh": "我覺得還不是底部，最關鍵的原因是聯準會。",
+                  "fills": [
+                    "I think this is not the bottom",
+                    "the Fed"
+                  ]
+                },
+                {
+                  "en": "The key reason why I remain cautious is the Fed.",
+                  "zh": "我仍保持謹慎，最關鍵的原因是聯準會。",
+                  "fills": [
+                    "I remain cautious",
+                    "the Fed"
+                  ]
+                },
+                {
+                  "en": "The key reason why this rally may fade is that the data have not really improved.",
+                  "zh": "這波反彈可能消退的最關鍵原因是，數據其實還沒真正好轉。",
+                  "fills": [
+                    "this rally may fade",
+                    "that the data have not really improved"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "用 the reason why… is… 把「為什麼我這樣看」講清楚。why 有時可省略；the bottom 是市場底部。",
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "看法",
+              "text": "I think this is not the bottom"
+            },
+            "arrow": "the key reason why … is",
+            "to": {
+              "label": "原因",
+              "text": "the Fed"
+            }
+          }
         },
         {
           "title": "as hawkishly as 2022：副詞原級比較",
           "quote": "it is seeing the data as hawkishly as 2022",
-          "note": "as + 副詞 + as 表示「達到同樣的程度」。hawkishly 修飾 seeing，不是 as hawkish as（那是形容詞）。後面的 2022 是簡略說法，完整可以想成 as hawkishly as it did in 2022。",
-          "examples": [
+          "spoken": "它現在看數據的鷹派程度，跟 2022 年差不多。",
+          "align": [
             {
-              "en": "The committee is talking as hawkishly as it did last year.",
-              "zh": "這個委員會現在的說法，鷹派程度跟去年差不多。"
+              "zh": "它現在看數據",
+              "en": "it is seeing the data"
             },
             {
-              "en": "They are treating the inflation data as seriously as 2022.",
-              "zh": "他們看待通膨數據的認真程度，跟 2022 年差不多。"
+              "zh": "鷹派的程度一樣",
+              "en": "as hawkishly as"
+            },
+            {
+              "zh": "2022 年",
+              "en": "2022"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞＋動詞】 as 【副詞】 as 【比較對象】.",
+              "examples": [
+                {
+                  "en": "It is seeing the data as hawkishly as 2022.",
+                  "zh": "它現在看數據的鷹派程度，跟 2022 年差不多。",
+                  "fills": [
+                    "It is seeing the data",
+                    "hawkishly",
+                    "2022"
+                  ]
+                },
+                {
+                  "en": "The committee is talking as hawkishly as it did last year.",
+                  "zh": "這個委員會現在的說法，鷹派程度跟去年差不多。",
+                  "fills": [
+                    "The committee is talking",
+                    "hawkishly",
+                    "it did last year"
+                  ]
+                },
+                {
+                  "en": "They are treating the inflation data as seriously as 2022.",
+                  "zh": "他們看待通膨數據的認真程度，跟 2022 年差不多。",
+                  "fills": [
+                    "They are treating the inflation data",
+                    "seriously",
+                    "2022"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "as + 副詞 + as 表示「程度一樣」。hawkishly 修飾動詞，不是 as hawkish as（那是形容詞）；2022 是簡略，完整可想成 as it did in 2022。",
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "現在",
+              "text": "seeing the data hawkishly"
+            },
+            "arrow": "as … as",
+            "to": {
+              "label": "對照",
+              "text": "2022"
+            }
+          }
         },
         {
           "title": "frictions … that seems／disfunctions：主詞動詞一致與拼字",
           "quote": "some as-yet not well understood frictions with the Warsh FOMC that seems to be impeding a risk-neutral reaction to recent market developments. And that heightens the risk of a slow reaction from the Fed from market disfunctions.",
-          "note": "frictions 是複數，後面的關係子句動詞一般要用 seem，不是 seems。原文用 seems，可能把整件事當成一個情況來看，但寫作時用 seem 較穩。另外 disfunctions 是少見拼法，標準寫法是 dysfunctions（功能障礙）。as-yet not well understood 是放在名詞前的複合修飾語，意思是「目前還不十分清楚的」。文末 Will be writing 省略了主詞 I，口語、貼文裡常見。",
-          "examples": [
+          "spoken": "有些目前還不太清楚的摩擦，似乎拖慢了市場該有的反應。",
+          "align": [
             {
-              "en": "There appear to be some frictions that seem to be slowing the policy response.",
-              "zh": "似乎有一些摩擦，正在拖慢政策反應。"
+              "zh": "一些還不太清楚的摩擦（複數）",
+              "en": "some as-yet not well understood frictions"
             },
             {
-              "en": "Market dysfunctions can escalate if the central bank reacts slowly.",
-              "zh": "如果央行反應太慢，市場功能障礙可能會擴大。"
+              "zh": "似乎正在妨礙（複數該用 seem）",
+              "en": "that seem to be impeding a risk-neutral reaction"
+            },
+            {
+              "zh": "標準拼法是 dysfunctions",
+              "en": "market dysfunctions"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "There are 【複數名詞】 that seem to be 【動作】.",
+              "examples": [
+                {
+                  "en": "There are some frictions that seem to be slowing the policy response.",
+                  "zh": "有一些摩擦，似乎正在拖慢政策反應。",
+                  "fills": [
+                    "some frictions",
+                    "slowing the policy response"
+                  ]
+                },
+                {
+                  "en": "There are some frictions that seem to be impeding a risk-neutral reaction.",
+                  "zh": "有一些摩擦，似乎正在妨礙風險中性的反應。",
+                  "fills": [
+                    "some frictions",
+                    "impeding a risk-neutral reaction"
+                  ]
+                },
+                {
+                  "en": "There are market dysfunctions that seem to be escalating.",
+                  "zh": "市場出現一些功能障礙，似乎正在擴大。",
+                  "fills": [
+                    "market dysfunctions",
+                    "escalating"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "frictions 是複數，關係子句動詞用 seem 比較穩。disfunctions 標準拼法是 dysfunctions；文末 Will be writing 省略了主詞 I，貼文裡常見。"
         }
       ],
       "notes": {

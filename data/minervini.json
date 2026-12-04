@@ -17,6 +17,7 @@
         {
           "w": "bad actors",
           "pos": "n.",
+          "ipa": "/bæd ˈæktɚz/",
           "zh": "不法分子、惡意人士",
           "note": "資安和政策新聞常用語，指駭客、詐騙集團等有惡意的人或組織。",
           "ex": "AI has empowered bad actors with unprecedented tools",
@@ -25,6 +26,7 @@
         {
           "w": "exploit vulnerabilities",
           "pos": "v. phr.",
+          "ipa": "/ɪkˈsplɔɪt ˌvʌlnərəˈbɪlətiz/",
           "zh": "利用（系統的）漏洞",
           "note": "exploit 當動詞是「利用（弱點）」，帶負面意思；vulnerability 是「漏洞、弱點」。資安新聞固定搭配。",
           "ex": "to exploit vulnerabilities across virtually every aspect of our digital lives",
@@ -34,6 +36,7 @@
           "w": "store of wealth",
           "form": "stores of wealth",
           "pos": "n.",
+          "ipa": "/stɔr wɛlθ/",
           "zh": "財富儲存工具（保值資產）",
           "note": "經濟用語，指能長期保存價值的東西，例如黃金。也常說 store of value。",
           "ex": "purely digital stores of wealth, such as Bitcoin",
@@ -42,6 +45,7 @@
         {
           "w": "custody",
           "pos": "n.",
+          "ipa": "/ˈkʌstədi/",
           "zh": "託管、保管（資產）",
           "note": "金融上指由誰保管你的資產，例如券商、銀行或交易所。custody arrangements = 託管安排；secure custody = 安全託管。",
           "ex": "particularly when custody arrangements lack adequate safeguards",
@@ -50,6 +54,7 @@
         {
           "w": "tangible assets",
           "pos": "n.",
+          "ipa": "/ˈtændʒəbəl ˈæsɛts/",
           "zh": "有形資產",
           "note": "看得到、摸得到的資產，例如不動產、黃金、設備；相對的是 intangible／digital assets。",
           "ex": "the importance of tangible assets, secure custody, and multiple layers of protection",
@@ -58,6 +63,7 @@
         {
           "w": "wealth preservation",
           "pos": "n.",
+          "ipa": "/wɛlθ ˌprɛzɚˈveʃən/",
           "zh": "財富保全、保住財富",
           "note": "重點在「守住」既有的財富，而不是追求增值（wealth creation）。",
           "ex": "The conversation about wealth preservation is no longer just about what you own",
@@ -68,62 +74,241 @@
         {
           "title": "現在完成式：剛發生、影響到現在",
           "quote": "Almost overnight, the cybersecurity game has changed.",
-          "note": "has changed、has (finally) caught up with、has empowered 都是現在完成式，表示變化已經發生，而且影響延續到現在。和過去式 changed 比，更強調「現在的狀態已經不同」。",
-          "examples": [
+          "spoken": "幾乎一夜之間，資安這場遊戲已經變了，而且現在還繼續受影響。",
+          "align": [
             {
-              "en": "The trend has changed, so I've cut my exposure.",
-              "zh": "趨勢變了，所以我已經降低曝險。"
+              "zh": "幾乎一夜之間",
+              "en": "Almost overnight"
             },
             {
-              "en": "Sentiment has finally caught up with the price action.",
-              "zh": "市場情緒終於追上了價格走勢。"
+              "zh": "資安這場遊戲已經變了",
+              "en": "the cybersecurity game has changed"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 has 【完成的動作】.",
+              "examples": [
+                {
+                  "en": "The cybersecurity game has changed.",
+                  "zh": "資安這場遊戲已經變了。",
+                  "fills": [
+                    "The cybersecurity game",
+                    "changed"
+                  ]
+                },
+                {
+                  "en": "The trend has changed, so I've cut my exposure.",
+                  "zh": "趨勢變了，所以我已經降低曝險。",
+                  "fills": [
+                    "The trend",
+                    "changed, so I've cut my exposure"
+                  ]
+                },
+                {
+                  "en": "Sentiment has finally caught up with the price action.",
+                  "zh": "市場情緒終於追上了價格走勢。",
+                  "fills": [
+                    "Sentiment",
+                    "finally caught up with the price action"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "has changed、has caught up、has empowered 都是現在完成式：變化已經發生，而且影響延續到現在。比過去式 changed 更強調「現在已經不一樣」。",
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "已經發生",
+              "text": "the cybersecurity game has changed"
+            },
+            "arrow": "影響延續到現在",
+            "to": {
+              "label": "現在的狀態不同",
+              "text": "what you own has to be held more securely"
+            }
+          }
         },
         {
           "title": "what 子句當主詞 + 被動：What once required … can now be accomplished",
-          "quote": "What once required sophisticated expertise, significant resources, and considerable time can now be accomplished",
-          "note": "What once required … time 整段是主詞（以前需要……的事），動詞是 can now be accomplished（現在可以被完成）。once（從前）和 now 前後對照。主詞很長時，先找到主要動詞再回頭讀。",
-          "examples": [
+          "quote": "What once required sophisticated expertise, significant resources, and considerable time can now be accomplished with alarming speed and scale.",
+          "spoken": "以前要專業、資源和時間才能做的事，現在快得嚇人，規模也大得嚇人。",
+          "align": [
             {
-              "en": "What once took hours of chart work can now be done in minutes.",
-              "zh": "以前要花好幾個小時看圖的工作，現在幾分鐘就能做完。"
+              "zh": "以前需要專業、資源和時間的事",
+              "en": "What once required sophisticated expertise, significant resources, and considerable time"
             },
             {
-              "en": "What looks cheap can still get cheaper.",
-              "zh": "看起來便宜的東西，還是可能更便宜。"
+              "zh": "現在可以被完成",
+              "en": "can now be accomplished"
+            },
+            {
+              "zh": "速度快、規模大得驚人",
+              "en": "with alarming speed and scale"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "What once 【以前】 can now 【現在】.",
+              "examples": [
+                {
+                  "en": "What once required sophisticated expertise, significant resources, and considerable time can now be accomplished with alarming speed and scale.",
+                  "zh": "以前要專業、資源和時間才能做的事，現在能以驚人的速度和規模完成。",
+                  "fills": [
+                    "required sophisticated expertise, significant resources, and considerable time",
+                    "be accomplished with alarming speed and scale"
+                  ]
+                },
+                {
+                  "en": "What once took hours of chart work can now be done in minutes.",
+                  "zh": "以前要花好幾個小時看圖的工作，現在幾分鐘就能做完。",
+                  "fills": [
+                    "took hours of chart work",
+                    "be done in minutes"
+                  ]
+                },
+                {
+                  "en": "What once required a research team can now be started by one person.",
+                  "zh": "以前要一組研究團隊才做得到的事，現在一個人就能開始做。",
+                  "fills": [
+                    "required a research team",
+                    "be started by one person"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "What once required… 整段是主詞，動詞是 can now be accomplished。once 和 now 前後對照；主詞很長時，先找主要動詞再回頭讀。",
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "從前",
+              "text": "required expertise, resources, and time"
+            },
+            "arrow": "What once … can now",
+            "to": {
+              "label": "現在",
+              "text": "be accomplished with alarming speed and scale"
+            }
+          }
         },
         {
           "title": "虛主詞 It + be + 形容詞 + that 子句",
-          "quote": "It's also becoming increasingly apparent that purely digital stores of wealth",
-          "note": "真正的主詞是後面的 that 子句，太長所以用 It 先佔位。becoming increasingly apparent = 越來越明顯（進行式 + increasingly 表示程度持續增加）。",
-          "examples": [
+          "quote": "It's also becoming increasingly apparent that purely digital stores of wealth, such as Bitcoin, carry unique risks, particularly when custody arrangements lack adequate safeguards, redundancy, and insurance.",
+          "spoken": "越來越明顯的是，像比特幣這類純數位的財富存放方式，如果保管沒做好，風險會很不一樣。",
+          "align": [
             {
-              "en": "It's becoming clear that leadership is narrowing.",
-              "zh": "越來越明顯的是，領漲的股票越來越少。"
+              "zh": "越來越明顯的是（It 先佔位）",
+              "en": "It's also becoming increasingly apparent that"
             },
             {
-              "en": "It's important that you know your exit before you enter.",
-              "zh": "進場前先知道出場點，這很重要。"
+              "zh": "純數位的財富存放方式有獨特風險",
+              "en": "purely digital stores of wealth carry unique risks"
+            },
+            {
+              "zh": "尤其是保管沒有足夠保障時",
+              "en": "when custody arrangements lack adequate safeguards"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "It's 【評述】 that 【真正內容】.",
+              "examples": [
+                {
+                  "en": "It's becoming clear that leadership is narrowing.",
+                  "zh": "越來越明顯的是，領漲的股票越來越少。",
+                  "fills": [
+                    "becoming clear",
+                    "leadership is narrowing"
+                  ]
+                },
+                {
+                  "en": "It's important that you know your exit before you enter.",
+                  "zh": "進場前先知道出場點，這很重要。",
+                  "fills": [
+                    "important",
+                    "you know your exit before you enter"
+                  ]
+                },
+                {
+                  "en": "It's becoming increasingly apparent that digital stores of wealth carry unique risks.",
+                  "zh": "越來越明顯的是，數位的財富存放方式有其獨特風險。",
+                  "fills": [
+                    "becoming increasingly apparent",
+                    "digital stores of wealth carry unique risks"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "真正的主詞是後面的 that 子句，太長所以用 It 先佔位。becoming increasingly apparent 是「越來越明顯」。"
         },
         {
           "title": "no longer just about A, but B：不再只是 A，而是 B",
           "quote": "is no longer just about what you own, but how securely you own it",
-          "note": "no longer = 不再；just about A, but (about) B 前後對照，第二個 about 省略了。A、B 都是疑問詞開頭的名詞子句（what you own／how securely you own it）。",
-          "examples": [
+          "spoken": "現在重點不再只是「你擁有什麼」，而是「你擁有得有多安全」。",
+          "align": [
             {
-              "en": "Investing is no longer just about picking stocks, but about managing risk.",
-              "zh": "投資不再只是選股，還包括管理風險。"
+              "zh": "不再只是",
+              "en": "is no longer just about"
             },
             {
-              "en": "Success is no longer just about being right, but about how much you lose when you're wrong.",
-              "zh": "成功不再只看你對不對，還要看你錯的時候虧多少。"
+              "zh": "你擁有什麼",
+              "en": "what you own"
+            },
+            {
+              "zh": "而是你擁有得有多安全",
+              "en": "but how securely you own it"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 is no longer just about 【A】, but 【B】.",
+              "examples": [
+                {
+                  "en": "It is no longer just about what you own, but how securely you own it.",
+                  "zh": "重點不再只是你擁有什麼，而是你擁有得有多安全。",
+                  "fills": [
+                    "It",
+                    "what you own",
+                    "how securely you own it"
+                  ]
+                },
+                {
+                  "en": "Investing is no longer just about picking stocks, but about managing risk.",
+                  "zh": "投資不再只是選股，還包括管理風險。",
+                  "fills": [
+                    "Investing",
+                    "picking stocks",
+                    "about managing risk"
+                  ]
+                },
+                {
+                  "en": "Success is no longer just about being right, but about how much you lose when you're wrong.",
+                  "zh": "成功不再只看你對不對，還要看你錯的時候虧多少。",
+                  "fills": [
+                    "Success",
+                    "being right",
+                    "about how much you lose when you're wrong"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "no longer 是「不再」；just about A, but B 前後對照，第二個 about 常省略。A、B 可以都是疑問詞開頭的名詞子句。",
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "不再只是",
+              "text": "what you own"
+            },
+            "arrow": "no longer just about A, but B",
+            "to": {
+              "label": "而是",
+              "text": "how securely you own it"
+            }
+          }
         }
       ],
       "notes": {
@@ -181,6 +366,7 @@
         {
           "w": "open mind",
           "pos": "n. phr.",
+          "ipa": "/ˈopən maɪnd/",
           "zh": "開放的心態",
           "note": "keep an open mind = 不預設立場。交易上指不要死抱自己對行情的看法，讓市場告訴你答案。",
           "ex": "Keep an open mind",
@@ -189,6 +375,7 @@
         {
           "w": "eventually",
           "pos": "adv.",
+          "ipa": "/ɪˈvɛntʃuəli/",
           "zh": "最後、終究",
           "note": "強調要經過一段時間才會發生。交易功力也是慢慢累積，不是一夕之間。",
           "ex": "you may eventually see things differently",
@@ -197,6 +384,7 @@
         {
           "w": "stare at",
           "pos": "v. phr.",
+          "ipa": "/stɛr/",
           "zh": "盯著看、凝視",
           "note": "比 look at 更久、更專注。比喻你盯著眼前的東西，以為那就是全貌，像只盯著一根 K 棒或一檔股票。",
           "ex": "you’re staring at your neighbor’s fence",
@@ -205,6 +393,7 @@
         {
           "w": "perception",
           "pos": "n.",
+          "ipa": "/pɚˈsɛpʃən/",
           "zh": "認知、看法、眼界",
           "note": "你怎麼解讀看到的東西。同樣的走勢，認知不同，判斷就不同。動詞是 perceive。",
           "ex": "perception changes",
@@ -215,62 +404,245 @@
         {
           "title": "祈使句 + and + 結果：做了這個，就會怎樣",
           "quote": "Keep an open mind, and you may eventually see things differently and more clearly.",
-          "note": "祈使句（動詞原形開頭）後面接 and，表示「只要你這樣做，就會有這個結果」。類似句型：Study hard, and you will pass.",
-          "examples": [
+          "spoken": "保持開放心態，你或許最後會把事情看得不一樣，也更清楚。",
+          "align": [
             {
-              "en": "Cut your losses quickly, and you may keep a small mistake from turning into a big one.",
-              "zh": "迅速停損，你或許就能避免小錯變大錯。"
+              "zh": "保持開放心態（祈使句）",
+              "en": "Keep an open mind"
             },
             {
-              "en": "Stick with your process, and your results will become more consistent over time.",
-              "zh": "堅持你的流程，久了之後成果會比較穩定。"
+              "zh": "那麼結果是",
+              "en": "and"
+            },
+            {
+              "zh": "你或許會看得更清楚",
+              "en": "you may eventually see things differently and more clearly"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【祈使句】, and 【結果】.",
+              "examples": [
+                {
+                  "en": "Keep an open mind, and you may eventually see things differently and more clearly.",
+                  "zh": "保持開放心態，你或許最後會把事情看得不一樣，也更清楚。",
+                  "fills": [
+                    "Keep an open mind",
+                    "you may eventually see things differently and more clearly"
+                  ]
+                },
+                {
+                  "en": "Cut your losses quickly, and you may keep a small mistake from turning into a big one.",
+                  "zh": "迅速停損，你或許就能避免小錯變大錯。",
+                  "fills": [
+                    "Cut your losses quickly",
+                    "you may keep a small mistake from turning into a big one"
+                  ]
+                },
+                {
+                  "en": "Stick with your process, and your results will become more consistent over time.",
+                  "zh": "堅持你的流程，久了之後成果會比較穩定。",
+                  "fills": [
+                    "Stick with your process",
+                    "your results will become more consistent over time"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "祈使句後面加 and，表示「只要你這樣做，就會有這個結果」。類似：Cut your losses quickly, and you may stay in the game.",
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "先做",
+              "text": "Keep an open mind"
+            },
+            "arrow": "and（就會）",
+            "to": {
+              "label": "結果",
+              "text": "see things differently and more clearly"
+            }
+          }
         },
         {
           "title": "you may think…, when in fact…：你以為…其實…",
           "quote": "you may think you’re sitting beside a lake, when in fact, you’re staring at your neighbor’s fence",
-          "note": "when in fact 用來對比「以為的」和「真實的」狀況，這裡的 when 不是「當…時」，而是「然而實際上」。",
-          "examples": [
+          "spoken": "你可能以為自己坐在湖邊，其實你只是在盯著鄰居的籬笆。",
+          "align": [
             {
-              "en": "You may think the stock has broken out, when in fact it is only a short squeeze.",
-              "zh": "你可能以為這檔股票已經突破，其實那只是軋空。"
+              "zh": "你以為",
+              "en": "you may think you’re sitting beside a lake"
             },
             {
-              "en": "You may think you are diversified, when in fact most of your holdings move together.",
-              "zh": "你可能以為自己有分散投資，其實大部分持股走勢都差不多。"
+              "zh": "其實",
+              "en": "when in fact"
+            },
+            {
+              "zh": "你在盯著鄰居的籬笆",
+              "en": "you’re staring at your neighbor’s fence"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "You may think 【以為的】, when in fact 【其實】.",
+              "examples": [
+                {
+                  "en": "You may think you’re sitting beside a lake, when in fact you’re staring at your neighbor’s fence.",
+                  "zh": "你可能以為自己坐在湖邊，其實你只是在盯著鄰居的籬笆。",
+                  "fills": [
+                    "you’re sitting beside a lake",
+                    "you’re staring at your neighbor’s fence"
+                  ]
+                },
+                {
+                  "en": "You may think the stock has broken out, when in fact it is only a short squeeze.",
+                  "zh": "你可能以為這檔股票已經突破，其實那只是軋空。",
+                  "fills": [
+                    "the stock has broken out",
+                    "it is only a short squeeze"
+                  ]
+                },
+                {
+                  "en": "You may think you are diversified, when in fact most of your holdings move together.",
+                  "zh": "你可能以為自己有分散投資，其實大部分持股走勢都差不多。",
+                  "fills": [
+                    "you are diversified",
+                    "most of your holdings move together"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "when in fact 用來對比「以為的」和「真實的」；這裡的 when 不是「當…時」，而是「然而實際上」。",
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "以為",
+              "text": "you’re sitting beside a lake"
+            },
+            "arrow": "when in fact",
+            "to": {
+              "label": "其實",
+              "text": "you’re staring at your neighbor’s fence"
+            }
+          }
         },
         {
           "title": "主詞動詞一致：experience and skill grows（原文不一致）",
           "quote": "While experience and skill grows, perception changes.",
-          "note": "兩個名詞用 and 連起來當主詞，通常視為複數，動詞要用 grow。原文寫 grows，文法上不一致（可能是把「經驗和技巧」當成一個整體來看，但一般還是寫 grow）。我們保留原文，自己寫的時候用：While experience and skill grow, perception changes.",
-          "examples": [
+          "spoken": "經驗和技巧增加的同時，眼界也會改變。（兩個名詞用 and 連起來，動詞通常用複數 grow。）",
+          "align": [
             {
-              "en": "Risk and reward go together in every trade.",
-              "zh": "每一筆交易裡，風險和報酬是一起出現的。"
+              "zh": "經驗和技巧（複數主詞）",
+              "en": "experience and skill"
             },
             {
-              "en": "Experience and discipline help you stay in the game longer.",
-              "zh": "經驗和紀律能幫你在市場裡待得更久。"
+              "zh": "會增加（該用 grow）",
+              "en": "grow"
+            },
+            {
+              "zh": "眼界也會改變",
+              "en": "perception changes"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【複數主詞】 【複數動詞】 【其餘】.",
+              "examples": [
+                {
+                  "en": "Experience and skill grow over time.",
+                  "zh": "經驗和技巧會隨時間增加。",
+                  "fills": [
+                    "Experience and skill",
+                    "grow",
+                    "over time"
+                  ]
+                },
+                {
+                  "en": "Risk and reward go together in every trade.",
+                  "zh": "每一筆交易裡，風險和報酬是一起出現的。",
+                  "fills": [
+                    "Risk and reward",
+                    "go",
+                    "together in every trade"
+                  ]
+                },
+                {
+                  "en": "Experience and discipline help you stay in the game longer.",
+                  "zh": "經驗和紀律能幫你在市場裡待得更久。",
+                  "fills": [
+                    "Experience and discipline",
+                    "help",
+                    "you stay in the game longer"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "兩個名詞用 and 連起來當主詞，通常視為複數，動詞要用 grow。原文寫 grows，我們自己寫時用 grow。"
         },
         {
           "title": "while 表示「隨著／在…的同時」",
           "quote": "While experience and skill grows, perception changes.",
-          "note": "這裡的 while 是「在…的同時、隨著」，表示兩件事一起發生；和上一則「表示對比」的 while 不同，要看上下文判斷。也可以改寫成 As experience and skill grow, perception changes.",
-          "examples": [
+          "spoken": "隨著經驗和技巧增加，眼界也會跟著變。",
+          "align": [
             {
-              "en": "While the market is trending higher, I trail my stop to protect gains.",
-              "zh": "當市場往上走的同時，我會把停損往上移來保護獲利。"
+              "zh": "隨著／在…的同時",
+              "en": "While"
             },
             {
-              "en": "While you add to a position, keep your risk per trade under control.",
-              "zh": "在加碼部位的同時，把每筆交易的風險控制好。"
+              "zh": "經驗和技巧增加",
+              "en": "experience and skill grow"
+            },
+            {
+              "zh": "眼界也會改變",
+              "en": "perception changes"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "While 【同時發生的事】, 【另一件事】.",
+              "examples": [
+                {
+                  "en": "While experience and skill grow, perception changes.",
+                  "zh": "隨著經驗和技巧增加，眼界也會改變。",
+                  "fills": [
+                    "experience and skill grow",
+                    "perception changes"
+                  ]
+                },
+                {
+                  "en": "While the market is trending higher, I trail my stop to protect gains.",
+                  "zh": "當市場往上走的同時，我會把停損往上移來保護獲利。",
+                  "fills": [
+                    "the market is trending higher",
+                    "I trail my stop to protect gains"
+                  ]
+                },
+                {
+                  "en": "While you add to a position, keep your risk per trade under control.",
+                  "zh": "在加碼部位的同時，把每筆交易的風險控制好。",
+                  "fills": [
+                    "you add to a position",
+                    "keep your risk per trade under control"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "這裡的 while 是「在…的同時、隨著」，表示兩件事一起發生。和表示對比的 while 不同，要看上下文。也可改寫成 As experience and skill grow…",
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "同時",
+              "text": "experience and skill grow"
+            },
+            "arrow": "While（隨著）",
+            "to": {
+              "label": "也發生",
+              "text": "perception changes"
+            }
+          }
         }
       ],
       "notes": {
@@ -320,6 +692,7 @@
         {
           "w": "position",
           "pos": "n.",
+          "ipa": "/pəˈzɪʃən/",
           "zh": "部位、持倉",
           "note": "交易裡指你手上持有的多單或空單。",
           "ex": "I change my positions",
@@ -328,6 +701,7 @@
         {
           "w": "neutral",
           "pos": "adj.",
+          "ipa": "/ˈnutrəl/",
           "zh": "中立的",
           "note": "沒有預設立場，不偏多也不偏空。",
           "ex": "My mind stays neutral",
@@ -336,6 +710,7 @@
         {
           "w": "process",
           "pos": "n.",
+          "ipa": "/ˈprɑsɛs/",
           "zh": "流程、做法",
           "note": "交易人常說 trust the process，指一套固定的買賣流程。",
           "ex": "my process is dynamic",
@@ -344,6 +719,7 @@
         {
           "w": "dynamic",
           "pos": "adj.",
+          "ipa": "/daɪˈnæmɪk/",
           "zh": "動態的、會隨情況調整的",
           "note": "反義詞 static（固定的）。",
           "ex": "my process is dynamic",
@@ -354,62 +730,226 @@
         {
           "title": "A, not B：對比強調",
           "quote": "The goal is to follow rules, not opinion.",
-          "note": "用 not 接在後面，直接把要排除的東西說出來，語氣很乾脆。常見句型：It’s the process, not the outcome.",
-          "examples": [
+          "spoken": "目標是跟著規則走，不是跟著看法走。",
+          "align": [
             {
-              "en": "I trade the chart, not the headline.",
-              "zh": "我交易的是線圖，不是新聞標題。"
+              "zh": "要的是規則",
+              "en": "follow rules"
             },
             {
-              "en": "The job is to manage risk, not to predict every move.",
-              "zh": "工作是管理風險，不是預測每一個波動。"
+              "zh": "不是",
+              "en": "not"
+            },
+            {
+              "zh": "看法",
+              "en": "opinion"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【要的是 A】, not 【不是 B】.",
+              "examples": [
+                {
+                  "en": "The goal is to follow rules, not opinion.",
+                  "zh": "目標是跟著規則走，不是跟著看法走。",
+                  "fills": [
+                    "The goal is to follow rules",
+                    "opinion"
+                  ]
+                },
+                {
+                  "en": "I trade the chart, not the headline.",
+                  "zh": "我交易的是線圖，不是新聞標題。",
+                  "fills": [
+                    "I trade the chart",
+                    "the headline"
+                  ]
+                },
+                {
+                  "en": "The job is to manage risk, not to predict every move.",
+                  "zh": "工作是管理風險，不是預測每一個波動。",
+                  "fills": [
+                    "The job is to manage risk",
+                    "to predict every move"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "用 not 接在後面，直接把要排除的東西說出來，語氣很乾脆。常見：It’s the process, not the outcome.",
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "要的是",
+              "text": "follow rules"
+            },
+            "arrow": "not",
+            "to": {
+              "label": "不是",
+              "text": "opinion"
+            }
+          }
         },
         {
           "title": "逗號連接兩個完整句（逗號拼接）",
           "quote": "I don't change my mind, I change my positions.",
-          "note": "嚴格文法上兩個完整句不能只用逗號接，應改成分號或加 but。這在推文與口語很常見，用逗號製造停頓與對比的節奏。",
-          "examples": [
+          "spoken": "我不改看法，我改部位。",
+          "align": [
             {
-              "en": "I don't chase the move, I wait for a setup.",
-              "zh": "我不追價，我等一個進場型態。（教學句，同樣用逗號連接兩個完整句，寫正式文章時可改成分號或加 but。）"
+              "zh": "我不改看法",
+              "en": "I don't change my mind"
             },
             {
-              "en": "The thesis can stay the same, the position size can change.",
-              "zh": "看法可以不變，部位大小可以改變。"
+              "zh": "（逗號停頓）",
+              "en": ","
+            },
+            {
+              "zh": "我改部位",
+              "en": "I change my positions"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【完整句】, 【完整句】.",
+              "examples": [
+                {
+                  "en": "I don't change my mind, I change my positions.",
+                  "zh": "我不改看法，我改部位。",
+                  "fills": [
+                    "I don't change my mind",
+                    "I change my positions"
+                  ]
+                },
+                {
+                  "en": "I don't chase the move, I wait for a setup.",
+                  "zh": "我不追價，我等一個進場型態。",
+                  "fills": [
+                    "I don't chase the move",
+                    "I wait for a setup"
+                  ]
+                },
+                {
+                  "en": "The thesis can stay the same, the position size can change.",
+                  "zh": "看法可以不變，部位大小可以改變。",
+                  "fills": [
+                    "The thesis can stay the same",
+                    "the position size can change"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "嚴格來說兩個完整句不能只用逗號接，應改成分號或加 but。推文與口語很常見，用逗號做出停頓和對比的節奏。"
         },
         {
           "title": "while 表示對比",
           "quote": "My mind stays neutral while my process is dynamic.",
-          "note": "while 不只是「當…時」，也可以表示「然而／相對地」，連接兩個對比的內容，等於 whereas。",
-          "examples": [
+          "spoken": "我的心態保持中立，但我的做法會隨情況調整。",
+          "align": [
             {
-              "en": "I keep my bias light while my stops stay tight.",
-              "zh": "我的偏向很輕，而我的停損則設得緊。"
+              "zh": "心態保持中立",
+              "en": "My mind stays neutral"
             },
             {
-              "en": "Price can look strong while volume is fading.",
-              "zh": "價格看起來可能很強，成交量卻在萎縮。"
+              "zh": "然而／相對地",
+              "en": "while"
+            },
+            {
+              "zh": "做法是動態的",
+              "en": "my process is dynamic"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【句子 A】 while 【句子 B】.",
+              "examples": [
+                {
+                  "en": "My mind stays neutral while my process is dynamic.",
+                  "zh": "我的心態保持中立，但我的做法會隨情況調整。",
+                  "fills": [
+                    "My mind stays neutral",
+                    "my process is dynamic"
+                  ]
+                },
+                {
+                  "en": "I keep my bias light while my stops stay tight.",
+                  "zh": "我的偏向很輕，而我的停損則設得緊。",
+                  "fills": [
+                    "I keep my bias light",
+                    "my stops stay tight"
+                  ]
+                },
+                {
+                  "en": "Price can look strong while volume is fading.",
+                  "zh": "價格看起來可能很強，成交量卻在萎縮。",
+                  "fills": [
+                    "Price can look strong",
+                    "volume is fading"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "while 不只是「當…時」，也可以表示「然而／相對地」，連接兩個對比的內容，等於 whereas。",
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "一方面",
+              "text": "My mind stays neutral"
+            },
+            "arrow": "while（然而）",
+            "to": {
+              "label": "另一方面",
+              "text": "my process is dynamic"
+            }
+          }
         },
         {
           "title": "be + to 不定詞：說明目標內容",
           "quote": "The goal is to follow rules",
-          "note": "The goal is + to + 動詞原形：用不定詞說明目標的內容。類似句型：My plan is to wait.",
-          "examples": [
+          "spoken": "目標就是去遵守規則。",
+          "align": [
             {
-              "en": "My plan is to wait for a pullback before I buy.",
-              "zh": "我的計畫是先等回檔再買。"
+              "zh": "目標是",
+              "en": "The goal is"
             },
             {
-              "en": "The first job is to protect the downside.",
-              "zh": "第一件事是先保護下跌的風險。"
+              "zh": "去遵守規則",
+              "en": "to follow rules"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 is to 【原形動詞片語】.",
+              "examples": [
+                {
+                  "en": "The goal is to follow rules.",
+                  "zh": "目標就是去遵守規則。",
+                  "fills": [
+                    "The goal",
+                    "follow rules"
+                  ]
+                },
+                {
+                  "en": "My plan is to wait for a pullback before I buy.",
+                  "zh": "我的計畫是先等回檔再買。",
+                  "fills": [
+                    "My plan",
+                    "wait for a pullback before I buy"
+                  ]
+                },
+                {
+                  "en": "The first job is to protect the downside.",
+                  "zh": "第一件事是先保護下跌的風險。",
+                  "fills": [
+                    "The first job",
+                    "protect the downside"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "The goal is + to + 動詞原形，用不定詞說明目標的內容。類似：My plan is to wait."
         }
       ],
       "notes": {
@@ -469,6 +1009,7 @@
         {
           "w": "correction",
           "pos": "n.",
+          "ipa": "/kəˈrɛkʃən/",
           "zh": "（股市）修正、回檔",
           "note": "一般指從高點下跌約 10% 以上的回檔，比熊市輕。",
           "ex": "my initial entries after a correction",
@@ -477,6 +1018,7 @@
         {
           "w": "test trade",
           "pos": "n.",
+          "ipa": "/tɛst tred/",
           "zh": "試單",
           "note": "用小部位先試市場反應，對了再加碼。",
           "ex": "my initial entries after a correction are test trades by design",
@@ -485,6 +1027,7 @@
         {
           "w": "gain traction",
           "pos": "phr.",
+          "ipa": "/ˈtrækʃən/",
           "zh": "站穩腳步、有了動能",
           "note": "traction 原指輪胎抓地力；行情「抓到地」才會往前走。",
           "ex": "If - and only if - we gain traction",
@@ -493,6 +1036,7 @@
         {
           "w": "position sizing",
           "pos": "n.",
+          "ipa": "/pəˈzɪʃən ˈsaɪzɪŋ/",
           "zh": "部位大小的決定",
           "note": "每次買多少，是風控的核心。",
           "ex": "more aggressive in terms of position sizing",
@@ -501,6 +1045,7 @@
         {
           "w": "exposure",
           "pos": "n.",
+          "ipa": "/ɪkˈspoʒɚ/",
           "zh": "曝險（持股水位）",
           "note": "整體資金暴露在市場風險下的程度。",
           "ex": "overall exposure",
@@ -509,6 +1054,7 @@
         {
           "w": "out of the woods",
           "pos": "idiom",
+          "ipa": "/aʊt əv ðə wʊdz/",
           "zh": "脫離險境",
           "note": "not out of the woods = 還沒安全，危險還在。",
           "ex": "We are not completely out of the woods.",
@@ -519,62 +1065,226 @@
         {
           "title": "If - and only if - … will I …：否定／限定副詞片語造成的倒裝",
           "quote": "If - and only if - we gain traction will I become more aggressive",
-          "note": "only if 這類限定詞放句首，後面的主句要倒裝（will I，而不是 I will）。平常說 I will become aggressive only if we gain traction；把條件搬到前面，是為了強調「只有這個條件」。",
-          "examples": [
+          "spoken": "只有在真的站穩腳步時，我才會變得更積極。",
+          "align": [
             {
-              "en": "Only if the breakout holds will I add to the position.",
-              "zh": "只有在突破站穩的情況下，我才會加碼。"
+              "zh": "只有在這個條件下",
+              "en": "If — and only if — we gain traction"
             },
             {
-              "en": "Only after the market confirms the move will I raise my exposure.",
-              "zh": "只有在市場確認這波走勢之後，我才會提高曝險。"
+              "zh": "我才會（倒裝 will I）",
+              "en": "will I become more aggressive"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "Only 【條件】 will I 【動作】.",
+              "examples": [
+                {
+                  "en": "Only if we gain traction will I become more aggressive.",
+                  "zh": "只有在站穩腳步的情況下，我才會變得更積極。",
+                  "fills": [
+                    "if we gain traction",
+                    "become more aggressive"
+                  ]
+                },
+                {
+                  "en": "Only if the breakout holds will I add to the position.",
+                  "zh": "只有在突破站穩的情況下，我才會加碼。",
+                  "fills": [
+                    "if the breakout holds",
+                    "add to the position"
+                  ]
+                },
+                {
+                  "en": "Only after the market confirms the move will I raise my exposure.",
+                  "zh": "只有在市場確認這波走勢之後，我才會提高曝險。",
+                  "fills": [
+                    "after the market confirms the move",
+                    "raise my exposure"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "only if 這類限定詞放前面，後面主句要倒裝（will I，不是 I will）。把條件搬到句首，是為了強調「只有這個條件」。",
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "只有這個條件",
+              "text": "we gain traction"
+            },
+            "arrow": "Only if … will I",
+            "to": {
+              "label": "才做",
+              "text": "become more aggressive"
+            }
+          }
         },
         {
           "title": "before + V-ing：在…之前",
           "quote": "before shoving my chips in aggressively",
-          "note": "before 後面可以直接接動名詞，主詞和主要子句相同（都是 I）時很常省略主詞。等於 before I shove my chips in。",
-          "examples": [
+          "spoken": "在把籌碼大筆推上去之前，我先要看到跟進。",
+          "align": [
             {
-              "en": "I always check the risk before entering a trade.",
-              "zh": "進場之前，我會先檢查風險。"
+              "zh": "在…之前",
+              "en": "before"
             },
             {
-              "en": "Review your thesis before adding to a loser.",
-              "zh": "加碼虧損部位之前，先重新檢視你的想法。"
+              "zh": "把籌碼大筆推上去",
+              "en": "shoving my chips in aggressively"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【主句】 before 【V-ing】.",
+              "examples": [
+                {
+                  "en": "I always check the risk before entering a trade.",
+                  "zh": "進場之前，我會先檢查風險。",
+                  "fills": [
+                    "I always check the risk",
+                    "entering a trade"
+                  ]
+                },
+                {
+                  "en": "Review your thesis before adding to a loser.",
+                  "zh": "加碼虧損部位之前，先重新檢視你的想法。",
+                  "fills": [
+                    "Review your thesis",
+                    "adding to a loser"
+                  ]
+                },
+                {
+                  "en": "I want to see follow-through before shoving my chips in aggressively.",
+                  "zh": "在把籌碼大筆推上去之前，我先要看到跟進。",
+                  "fills": [
+                    "I want to see follow-through",
+                    "shoving my chips in aggressively"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "before 後面可以直接接動名詞；主詞和主要子句相同時，常省略主詞。等於 before I shove my chips in。",
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "先",
+              "text": "see follow-through"
+            },
+            "arrow": "before",
+            "to": {
+              "label": "再",
+              "text": "shoving my chips in aggressively"
+            }
+          }
         },
         {
           "title": "with + 名詞 + 分詞：伴隨狀況",
           "quote": "with a handful of stocks meeting my buy criteria",
-          "note": "with + 名詞 + V-ing，表示「因為／在…的情況下」，口語很常用。這裡是「有幾檔股票符合條件」的背景，下面接結論 I’m willing to…",
-          "examples": [
+          "spoken": "在有幾檔股票符合買進條件的情況下，我才願意先做試單。",
+          "align": [
             {
-              "en": "With several setups lining up, I am ready to take a starter position.",
-              "zh": "有好幾個型態都對上了，我準備先下一筆試單。"
+              "zh": "在這種情況下",
+              "en": "With"
             },
             {
-              "en": "With volatility picking up, I cut my position size.",
-              "zh": "波動變大的情況下，我會縮小部位。"
+              "zh": "有幾檔股票符合買進條件",
+              "en": "a handful of stocks meeting my buy criteria"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "With 【名詞＋分詞】, 【主句】.",
+              "examples": [
+                {
+                  "en": "With a handful of stocks meeting my buy criteria, I am willing to put on a test trade.",
+                  "zh": "有幾檔股票符合買進條件，我願意先做一筆試單。",
+                  "fills": [
+                    "a handful of stocks meeting my buy criteria",
+                    "I am willing to put on a test trade"
+                  ]
+                },
+                {
+                  "en": "With several setups lining up, I am ready to take a starter position.",
+                  "zh": "有好幾個型態都對上了，我準備先下一筆試單。",
+                  "fills": [
+                    "several setups lining up",
+                    "I am ready to take a starter position"
+                  ]
+                },
+                {
+                  "en": "With volatility picking up, I cut my position size.",
+                  "zh": "波動變大的情況下，我會縮小部位。",
+                  "fills": [
+                    "volatility picking up",
+                    "I cut my position size"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "with + 名詞 + V-ing，表示「因為／在…的情況下」，口語很常用。先講背景，再接結論。",
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "背景",
+              "text": "a handful of stocks meeting my buy criteria"
+            },
+            "arrow": "With … ,",
+            "to": {
+              "label": "我才這樣做",
+              "text": "put on a test trade"
+            }
+          }
         },
         {
           "title": "to be + 過去分詞：待被…的（被動不定詞）",
           "quote": "These are advantages to be used.",
-          "note": "名詞 + to be + p.p. = 該被…的東西。例如 a lesson to be learned（該記取的教訓）。",
-          "examples": [
+          "spoken": "這些優勢是該被拿來用的，不是擺著看的。",
+          "align": [
             {
-              "en": "These are warning signs to be respected.",
-              "zh": "這些是該被重視的警訊。"
+              "zh": "這些優勢",
+              "en": "These are advantages"
             },
             {
-              "en": "A stop-loss is a tool to be used, not a suggestion to be ignored.",
-              "zh": "停損是該拿來用的工具，不是可以忽略的建議。"
+              "zh": "是該被使用的",
+              "en": "to be used"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【前半】 to be 【過去分詞】.",
+              "examples": [
+                {
+                  "en": "These are advantages to be used.",
+                  "zh": "這些是該被拿來用的優勢。",
+                  "fills": [
+                    "These are advantages",
+                    "used"
+                  ]
+                },
+                {
+                  "en": "These are warning signs to be respected.",
+                  "zh": "這些是該被重視的警訊。",
+                  "fills": [
+                    "These are warning signs",
+                    "respected"
+                  ]
+                },
+                {
+                  "en": "A stop-loss is a tool to be used.",
+                  "zh": "停損是該拿來用的工具。",
+                  "fills": [
+                    "A stop-loss is a tool",
+                    "used"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "名詞 + to be + 過去分詞，表示「該被…的東西」。例如 a lesson to be learned（該記取的教訓）。"
         }
       ],
       "notes": {
@@ -664,6 +1374,7 @@
         {
           "w": "forward P/E",
           "pos": "n.",
+          "ipa": "/ˈfɔrwɚd pi i/",
           "zh": "預估本益比",
           "note": "用「預估獲利」算出的本益比，不是已經發生的數字。",
           "ex": "When stocks top, forward P/Es become deceptive liars.",
@@ -672,6 +1383,7 @@
         {
           "w": "PEG ratio",
           "pos": "n.",
+          "ipa": "/pɛɡ ˈreʃɪˌo/",
           "zh": "本益成長比",
           "note": "本益比除以預估獲利成長率，常被拿來判斷成長股貴不貴，也靠預估。",
           "ex": "PEG ratios are based on estimates.",
@@ -680,6 +1392,7 @@
         {
           "w": "estimate revision",
           "pos": "n.",
+          "ipa": "/ˈɛstəmət rɪˈvɪʒən/",
           "zh": "預估修正（分析師上修／下修預估）",
           "note": "upward revision 是上修，downward revision 是下修，是基本面派常看的訊號。",
           "ex": "It’s estimate revisions that move stocks.",
@@ -688,6 +1401,7 @@
         {
           "w": "lag",
           "pos": "v.",
+          "ipa": "/læg/",
           "zh": "落後、滯後",
           "note": "lag price 就是「落後股價」，不加 behind。名詞也是 lag（時間差）。",
           "ex": "Downward revisions can severely lag price.",
@@ -696,6 +1410,7 @@
         {
           "w": "fundamentals",
           "pos": "n. (pl.)",
+          "ipa": "/ˌfʌndəˈmɛntəlz/",
           "zh": "基本面（獲利、營收、財務體質）",
           "note": "show up 在這裡指「數據上看得出來」，也就是財報或預估跟著轉差。",
           "ex": "Don’t wait for fundamentals to show up.",
@@ -704,6 +1419,7 @@
         {
           "w": "technicals",
           "pos": "n. (pl.)",
+          "ipa": "/ˈtɛknɪkəlz/",
           "zh": "技術面（價格、成交量、趨勢等）",
           "note": "常用複數，與 fundamentals（基本面）相對。technical analysis 是技術分析。",
           "ex": "Stocks top on technicals.",
@@ -715,62 +1431,226 @@
         {
           "title": "It’s … that …：強調句（分裂句）",
           "quote": "It’s estimate revisions that move stocks.",
-          "note": "把要強調的部分放在 It’s 和 that 中間。平常會說 Estimate revisions move stocks，加上強調後語氣變成「真正推動股價的，是預估修正」。",
-          "examples": [
+          "spoken": "真正推動股價的，是預估修正，不是估值本身。",
+          "align": [
             {
-              "en": "It's the selling pressure that ends a rally, not a high valuation alone.",
-              "zh": "真正結束一波漲勢的是賣壓，而不只是高估值。"
+              "zh": "真正…的是",
+              "en": "It’s … that …"
             },
             {
-              "en": "It's risk control that keeps you in the game.",
-              "zh": "讓你繼續留在市場的，是風險控管。"
+              "zh": "預估修正",
+              "en": "estimate revisions"
+            },
+            {
+              "zh": "在推動股價",
+              "en": "move stocks"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "It's 【強調的部分】 that 【其餘】.",
+              "examples": [
+                {
+                  "en": "It's estimate revisions that move stocks.",
+                  "zh": "真正推動股價的，是預估修正。",
+                  "fills": [
+                    "estimate revisions",
+                    "move stocks"
+                  ]
+                },
+                {
+                  "en": "It's the selling pressure that ends a rally, not a high valuation alone.",
+                  "zh": "真正結束一波漲勢的是賣壓，而不只是高估值。",
+                  "fills": [
+                    "the selling pressure",
+                    "ends a rally, not a high valuation alone"
+                  ]
+                },
+                {
+                  "en": "It's risk control that keeps you in the game.",
+                  "zh": "讓你繼續留在市場的，是風險控管。",
+                  "fills": [
+                    "risk control",
+                    "keeps you in the game"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "把要強調的部分放在 It’s 和 that 中間。平常會說 Estimate revisions move stocks，加上強調後變成「真正推動股價的，是預估修正」。"
         },
         {
           "title": "When + 現在簡單式：講通則",
-          "quote": "When stocks top, … become deceptive liars.",
-          "note": "when 子句和主句都用現在簡單式，表示「只要發生 A，通常就是 B」，是在講規律，不是某一次的事。",
-          "examples": [
+          "quote": "When stocks top, forward P/Es, PEG ratios and the like become deceptive liars.",
+          "spoken": "股票見頂時，預估本益比、本益成長比這類數字常常會騙人。",
+          "align": [
             {
-              "en": "When a breakout fails, volume often dries up on the next bounce.",
-              "zh": "當突破失敗時，下一次反彈的成交量常常會縮掉。"
+              "zh": "當股票見頂時",
+              "en": "When stocks top"
             },
             {
-              "en": "When fear takes over, good stocks can be sold with the rest.",
-              "zh": "當恐懼主導市場時，好股票也可能跟著被賣出。"
+              "zh": "那些預估指標就會變成會騙人的數字",
+              "en": "forward P/Es, PEG ratios and the like become deceptive liars"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "When 【情況】, 【通常會怎樣】.",
+              "examples": [
+                {
+                  "en": "When stocks top, forward P/Es, PEG ratios and the like become deceptive liars.",
+                  "zh": "股票見頂時，預估本益比、本益成長比這類數字常常會騙人。",
+                  "fills": [
+                    "stocks top",
+                    "forward P/Es, PEG ratios and the like become deceptive liars"
+                  ]
+                },
+                {
+                  "en": "When a breakout fails, volume often dries up on the next bounce.",
+                  "zh": "當突破失敗時，下一次反彈的成交量常常會縮掉。",
+                  "fills": [
+                    "a breakout fails",
+                    "volume often dries up on the next bounce"
+                  ]
+                },
+                {
+                  "en": "When fear takes over, good stocks can be sold with the rest.",
+                  "zh": "當恐懼主導市場時，好股票也可能跟著被賣出。",
+                  "fills": [
+                    "fear takes over",
+                    "good stocks can be sold with the rest"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "when 子句和主句都用現在簡單式，表示「只要發生 A，通常就是 B」，是在講規律，不是某一次的事。",
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "只要這樣",
+              "text": "When stocks top"
+            },
+            "arrow": "通常就會",
+            "to": {
+              "label": "通則",
+              "text": "those estimate metrics become deceptive liars"
+            }
+          }
         },
         {
           "title": "動名詞當主詞 ＋ a good way to + 原形",
           "quote": "waiting for fundamentals to show up is a good way to give back a huge portion of your profits",
-          "note": "waiting 是動名詞，整串當主詞，後面用單數動詞 is。a good way to + 原形動詞 = 「做…的好方法」，這裡是反諷，其實是在說「這很容易讓你虧」。",
-          "examples": [
+          "spoken": "等基本面出來才行動，很容易就把一大段獲利吐回去。",
+          "align": [
             {
-              "en": "Chasing an extended move is a good way to buy the top.",
-              "zh": "追已經漲一大段的行情，很容易買在高點。"
+              "zh": "等基本面出現（動名詞當主詞）",
+              "en": "waiting for fundamentals to show up"
             },
             {
-              "en": "Ignoring your stop is a good way to turn a small loss into a large one.",
-              "zh": "忽略停損，很容易把小虧變成大虧。"
+              "zh": "很容易就會",
+              "en": "is a good way to"
+            },
+            {
+              "zh": "把一大段獲利吐回去",
+              "en": "give back a huge portion of your profits"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "【動名詞片語】 is a good way to 【原形動詞片語】.",
+              "examples": [
+                {
+                  "en": "Waiting for fundamentals to show up is a good way to give back a huge portion of your profits.",
+                  "zh": "等基本面出來才行動，很容易就把一大段獲利吐回去。",
+                  "fills": [
+                    "Waiting for fundamentals to show up",
+                    "give back a huge portion of your profits"
+                  ]
+                },
+                {
+                  "en": "Chasing an extended move is a good way to buy the top.",
+                  "zh": "追已經漲一大段的行情，很容易買在高點。",
+                  "fills": [
+                    "Chasing an extended move",
+                    "buy the top"
+                  ]
+                },
+                {
+                  "en": "Ignoring your stop is a good way to turn a small loss into a large one.",
+                  "zh": "忽略停損，很容易把小虧變成大虧。",
+                  "fills": [
+                    "Ignoring your stop",
+                    "turn a small loss into a large one"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "waiting 整串當主詞，後面用單數動詞 is。a good way to + 原形動詞，這裡是反諷，其實是在說「這很容易讓你虧」。",
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "若這樣做",
+              "text": "waiting for fundamentals to show up"
+            },
+            "arrow": "is a good way to（反諷）",
+            "to": {
+              "label": "後果",
+              "text": "give back a huge portion of your profits"
+            }
+          }
         },
         {
           "title": "worth 後置修飾 ＋ Any + 單數名詞",
-          "quote": "Any trader worth his weight in toilet paper knows…",
-          "note": "worth … 放在名詞後面修飾它，等於 any trader who is worth …。Any + 單數名詞，意思是「任何一個…」，所以動詞 knows 要加 s。",
-          "examples": [
+          "quote": "Any trader worth his weight in toilet paper knows stocks top on tecnicals.",
+          "spoken": "只要稍微像樣一點的交易人，都知道股票是在技術面上見頂的。",
+          "align": [
             {
-              "en": "Any setup worth taking should have a clear exit.",
-              "zh": "任何值得做的型態，都該有清楚的出場點。"
+              "zh": "任何一個交易人",
+              "en": "Any trader"
             },
             {
-              "en": "Any investor worth their salt reviews risk before reward.",
-              "zh": "稍微夠格的投資人，都會先看風險再看報酬。"
+              "zh": "哪怕只值那種程度（後置修飾）",
+              "en": "worth his weight in toilet paper"
+            },
+            {
+              "zh": "都知道（動詞加 s）",
+              "en": "knows stocks top on technicals"
             }
-          ]
+          ],
+          "drills": [
+            {
+              "pattern": "Any 【名詞片語】 【動詞片語】.",
+              "examples": [
+                {
+                  "en": "Any trader worth his weight in toilet paper knows stocks top on technicals.",
+                  "zh": "只要稍微像樣一點的交易人，都知道股票是在技術面上見頂的。",
+                  "fills": [
+                    "trader worth his weight in toilet paper",
+                    "knows stocks top on technicals"
+                  ]
+                },
+                {
+                  "en": "Any setup worth taking should have a clear exit.",
+                  "zh": "任何值得做的型態，都該有清楚的出場點。",
+                  "fills": [
+                    "setup worth taking",
+                    "should have a clear exit"
+                  ]
+                },
+                {
+                  "en": "Any investor worth their salt reviews risk before reward.",
+                  "zh": "稍微夠格的投資人，都會先看風險再看報酬。",
+                  "fills": [
+                    "investor worth their salt",
+                    "reviews risk before reward"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "worth … 放在名詞後面修飾它。Any + 單數名詞，意思是「任何一個…」，所以動詞 knows 要加 s。原文 tecnicals 是拼字筆誤，標準是 technicals。"
         }
       ],
       "notes": {
