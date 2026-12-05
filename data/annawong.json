@@ -9,6 +9,431 @@
   },
   "posts": [
     {
+      "id": "2129093169673646088",
+      "url": "https://x.com/AnnaEconomist/status/2129093169673646088",
+      "created_at": "2026-12-05T05:59:02Z",
+      "title": "AI 寫程式支出降 9 成、產出 4 倍多：她轉貼 Bending Spoons 數字說「這看起來很重要」",
+      "kind": "quote tweet（引用貼文；課文主體為被引用的 @fedesimio 全文）",
+      "text": "This seems important\n\nBending Spoons: AI coding spend is down 90%.\n\nIn the meantime, we increased PRs per SWE more than 4x.\n\nOur SWE team is 400+ people.\n\nInference costs per pull request rose 7x in the first half of 2026, then fell over 90% in about two months.\n\nFrom our Q3 report:\n\n«During Q3, we continued improving our proprietary AI harness. It automatically selects the appropriate AI model for each task, balancing effectiveness and cost.»\n\n«Available models include a range of self-hosted, open-weight models, which we use for most tasks. For the most complex or highest-stakes tasks—and to supervise less advanced models—we use more expensive, closed-weight models.»\n\n«Our model-agnostic harness keeps us independent of any single third-party vendor.»\n\n«Since the beginning of 2026, we have increased the number of pull requests per Spooner software engineer more than fourfold while reducing inference cost per pull request by roughly half, and by over 90% from mid-year peak levels.»",
+      "zh": "這看起來很重要。\n\nBending Spoons：AI 寫程式的支出降了 90%。\n\n同一段時間，我們讓每位軟體工程師（SWE）的 PR（pull request，程式合併請求）數量增加到 4 倍以上。\n\n我們的軟體工程團隊有 400 多人。\n\n每個 pull request 的推論成本，在 2026 年上半年漲了 7 倍，接著在大約兩個月內跌了 90% 以上。\n\n以下摘自我們的第三季報告：\n\n「第三季期間，我們持續改進自家專有的 AI harness（調度框架）。它會自動替每項任務挑選合適的 AI 模型，在效果和成本之間取得平衡。」\n\n「可用的模型包括一系列自己架設的開放權重模型，大多數任務都用它們。最複雜或風險最高的任務──以及用來監督較不先進的模型──我們則用比較貴的封閉權重模型。」\n\n「我們這套不綁定特定模型的 harness，讓我們不必依賴任何單一的第三方供應商。」\n\n「從 2026 年初到現在，我們讓每位 Spooner（Bending Spoons 員工的自稱）軟體工程師的 pull request 數量增加到 4 倍以上，同時把每個 pull request 的推論成本降了大約一半，和年中高峰相比則降了 90% 以上。」",
+      "paras": [
+        {
+          "en": "This seems important",
+          "zh": "這看起來很重要。"
+        },
+        {
+          "en": "Bending Spoons: AI coding spend is down 90%.",
+          "zh": "Bending Spoons：AI 寫程式的支出降了 90%。"
+        },
+        {
+          "en": "In the meantime, we increased PRs per SWE more than 4x.",
+          "zh": "同一段時間，我們讓每位軟體工程師（SWE）的 PR（pull request，程式合併請求）數量增加到 4 倍以上。"
+        },
+        {
+          "en": "Our SWE team is 400+ people.",
+          "zh": "我們的軟體工程團隊有 400 多人。"
+        },
+        {
+          "en": "Inference costs per pull request rose 7x in the first half of 2026, then fell over 90% in about two months.",
+          "zh": "每個 pull request 的推論成本，在 2026 年上半年漲了 7 倍，接著在大約兩個月內跌了 90% 以上。"
+        },
+        {
+          "en": "From our Q3 report:",
+          "zh": "以下摘自我們的第三季報告："
+        },
+        {
+          "en": "«During Q3, we continued improving our proprietary AI harness. It automatically selects the appropriate AI model for each task, balancing effectiveness and cost.»",
+          "zh": "「第三季期間，我們持續改進自家專有的 AI harness（調度框架）。它會自動替每項任務挑選合適的 AI 模型，在效果和成本之間取得平衡。」"
+        },
+        {
+          "en": "«Available models include a range of self-hosted, open-weight models, which we use for most tasks. For the most complex or highest-stakes tasks—and to supervise less advanced models—we use more expensive, closed-weight models.»",
+          "zh": "「可用的模型包括一系列自己架設的開放權重模型，大多數任務都用它們。最複雜或風險最高的任務──以及用來監督較不先進的模型──我們則用比較貴的封閉權重模型。」"
+        },
+        {
+          "en": "«Our model-agnostic harness keeps us independent of any single third-party vendor.»",
+          "zh": "「我們這套不綁定特定模型的 harness，讓我們不必依賴任何單一的第三方供應商。」"
+        },
+        {
+          "en": "«Since the beginning of 2026, we have increased the number of pull requests per Spooner software engineer more than fourfold while reducing inference cost per pull request by roughly half, and by over 90% from mid-year peak levels.»",
+          "zh": "「從 2026 年初到現在，我們讓每位 Spooner（Bending Spoons 員工的自稱）軟體工程師的 pull request 數量增加到 4 倍以上，同時把每個 pull request 的推論成本降了大約一半，和年中高峰相比則降了 90% 以上。」"
+        }
+      ],
+      "quote": {
+        "label": "她引用的推文（課文主體，第 2 段起）",
+        "by": "@fedesimio（Federico Simionato／Bending Spoons）",
+        "url": "https://x.com/fedesimio/status/2128535157896622356",
+        "text": "Bending Spoons: AI coding spend is down 90%.\n\nIn the meantime, we increased PRs per SWE more than 4x.\n\nOur SWE team is 400+ people.\n\nInference costs per pull request rose 7x in the first half of 2026, then fell over 90% in about two months.\n\nFrom our Q3 report: «During Q3, we continued improving our proprietary AI harness…»（引用，節錄）",
+        "summary": "Federico Simionato 以 Bending Spoons 的立場說：AI 寫程式支出降了 90%，每位工程師的 PR 數卻增加到 4 倍以上；每個 PR 的推論成本上半年先漲 7 倍，之後約兩個月跌掉九成多。他也引用公司 Q3 報告：自家 AI harness 自動選模型，多數任務用自架開放權重模型，難題才用較貴的封閉權重模型。這些都是公司自己公布的數字。",
+        "note": "第 2 段以後是 @fedesimio／Bending Spoons 說的，不是 Anna Wong 本人；她只說了第一句「This seems important」。"
+      },
+      "vocab": [
+        {
+          "w": "inference",
+          "pos": "n.",
+          "ipa": "/ˈɪnfərəns/",
+          "zh": "推論（AI 模型實際運算、產生回答）",
+          "note": "一般意思是「推論、推斷」。在 AI 領域，training 是訓練模型，inference 是用訓練好的模型去跑任務、產生結果；inference cost 就是每次叫模型做事要付的運算成本。",
+          "ex": "Inference costs per pull request rose 7x in the first half of 2026",
+          "ex_zh": "每個 pull request 的推論成本在 2026 年上半年漲了 7 倍"
+        },
+        {
+          "w": "harness",
+          "pos": "n.",
+          "ipa": "/ˈhɑrnɪs/",
+          "zh": "（AI）調度框架、外掛工具層",
+          "note": "原意是馬具、安全吊帶；也當動詞「駕馭、利用」（harness the power of AI）。在 AI 寫程式的語境，harness 指包在模型外面、負責派任務、選模型、串工具的那一層系統。",
+          "ex": "we continued improving our proprietary AI harness",
+          "ex_zh": "我們持續改進自家專有的 AI 調度框架"
+        },
+        {
+          "w": "open-weight",
+          "pos": "adj.",
+          "ipa": "/ˈopənˌwet/",
+          "zh": "開放權重的（模型）",
+          "note": "模型的權重（weights，訓練出來的參數）公開讓人下載，可以自己架在自己的機器上跑。相反詞是 closed-weight（封閉權重，只能透過廠商的 API 使用）。",
+          "ex": "a range of self-hosted, open-weight models",
+          "ex_zh": "一系列自己架設的開放權重模型"
+        },
+        {
+          "w": "supervise",
+          "pos": "v.",
+          "ipa": "/ˈsupɚˌvaɪz/",
+          "zh": "監督、督導",
+          "note": "名詞 supervisor（主管、督導者）、supervision（監督）。這裡指用較強的模型去檢查、帶領較弱的模型。",
+          "ex": "to supervise less advanced models",
+          "ex_zh": "用來監督較不先進的模型"
+        },
+        {
+          "w": "model-agnostic",
+          "pos": "adj.",
+          "ipa": "/ˈmɑdḷ æɡˈnɑstɪk/",
+          "zh": "不綁定特定模型的、可換用任何模型的",
+          "note": "agnostic 原意是「不可知論的」；科技業常用 X-agnostic 表示「不挑 X、跟 X 無關」，例如 platform-agnostic（不挑平台）、vendor-agnostic（不綁供應商）。",
+          "ex": "Our model-agnostic harness keeps us independent of any single third-party vendor",
+          "ex_zh": "我們不綁定特定模型的調度框架，讓我們不必依賴任何單一第三方供應商"
+        },
+        {
+          "w": "fourfold",
+          "pos": "adv.",
+          "ipa": "/ˈforˌfold/",
+          "zh": "四倍地",
+          "note": "-fold 接在數字後面表示「幾倍」：twofold（兩倍）、tenfold（十倍）。increase fourfold = 增加到原本的四倍。也可當形容詞：a fourfold increase。",
+          "ex": "we have increased the number of pull requests per Spooner software engineer more than fourfold",
+          "ex_zh": "我們讓每位 Spooner 軟體工程師的 pull request 數量增加到四倍以上"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "rose …, then fell …：先漲後跌，用 then 接第二個動作",
+          "quote": "rose 7x in the first half of 2026, then fell over 90% in about two months",
+          "spoken": "推論成本先在上半年漲了 7 倍，接著兩個月左右又跌掉九成多。",
+          "align": [
+            {
+              "zh": "每個 PR 的推論成本",
+              "en": "Inference costs per pull request"
+            },
+            {
+              "zh": "上半年漲了 7 倍",
+              "en": "rose 7x in the first half of 2026"
+            },
+            {
+              "zh": "接著大約兩個月內跌了九成多",
+              "en": "then fell over 90% in about two months"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 rose 【幅度】 in 【期間】, then fell 【幅度】 in 【期間】.",
+              "examples": [
+                {
+                  "en": "Inference costs per pull request rose 7x in the first half of 2026, then fell over 90% in about two months.",
+                  "zh": "每個 pull request 的推論成本在 2026 年上半年漲了 7 倍，接著在大約兩個月內跌了九成多。",
+                  "fills": [
+                    "Inference costs per pull request",
+                    "7x",
+                    "the first half of 2026",
+                    "over 90%",
+                    "about two months"
+                  ]
+                },
+                {
+                  "en": "My phone bill rose sharply in the spring, then fell a lot in the summer.",
+                  "zh": "我的手機帳單春天大漲，到了夏天又跌了很多。",
+                  "fills": [
+                    "My phone bill",
+                    "sharply",
+                    "the spring",
+                    "a lot",
+                    "the summer"
+                  ]
+                },
+                {
+                  "en": "Coffee prices rose quickly in the first quarter, then fell slowly in the next two months.",
+                  "zh": "咖啡價格第一季漲得很快，接下來兩個月慢慢跌。",
+                  "fills": [
+                    "Coffee prices",
+                    "quickly",
+                    "the first quarter",
+                    "slowly",
+                    "the next two months"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "2026 上半年",
+              "text": "rose 7x"
+            },
+            "arrow": "then",
+            "to": {
+              "label": "之後約兩個月",
+              "text": "fell over 90%"
+            }
+          },
+          "note": "同一個主詞做兩個先後動作時，第二個動作前面用逗號加 then，不必再寫一次主詞。rose／fell 是 rise／fall 的過去式；漲跌幅直接接在動詞後面（rose 7x、fell over 90%）。"
+        },
+        {
+          "title": "increased … while reducing …：一邊增加、一邊減少",
+          "quote": "while reducing",
+          "spoken": "產出變成四倍多，同時每個 PR 的成本還砍掉一半左右。",
+          "align": [
+            {
+              "zh": "我們把每位工程師的 PR 數",
+              "en": "we have increased the number of pull requests per Spooner software engineer"
+            },
+            {
+              "zh": "增加到四倍以上",
+              "en": "more than fourfold"
+            },
+            {
+              "zh": "同時把每個 PR 的推論成本",
+              "en": "while reducing inference cost per pull request"
+            },
+            {
+              "zh": "降了大約一半",
+              "en": "by roughly half"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 increased 【A】 while reducing 【B】.",
+              "examples": [
+                {
+                  "en": "The team increased its output while reducing its costs.",
+                  "zh": "這個團隊提高了產出，同時降低了成本。",
+                  "fills": [
+                    "The team",
+                    "its output",
+                    "its costs"
+                  ]
+                },
+                {
+                  "en": "The shop increased its sales while reducing its waste.",
+                  "zh": "這家店提高了銷售額，同時減少了浪費。",
+                  "fills": [
+                    "The shop",
+                    "its sales",
+                    "its waste"
+                  ]
+                },
+                {
+                  "en": "The school increased class time while reducing homework.",
+                  "zh": "這所學校增加了上課時間，同時減少了作業。",
+                  "fills": [
+                    "The school",
+                    "class time",
+                    "homework"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "產出",
+              "text": "PRs per engineer more than fourfold ↑"
+            },
+            "arrow": "while",
+            "to": {
+              "label": "成本",
+              "text": "inference cost per PR roughly half ↓"
+            }
+          },
+          "note": "while + V-ing 表示「在做前一件事的同時」，主詞和前面相同所以省略。by roughly half、by over 90% 的 by 表示「差了多少」。"
+        },
+        {
+          "title": "…, balancing A and B：句尾 V-ing 補充「同時怎麼做」",
+          "quote": "balancing effectiveness and cost",
+          "spoken": "它會自己幫每個任務挑模型，順便在效果跟成本之間抓平衡。",
+          "align": [
+            {
+              "zh": "它會自動",
+              "en": "It automatically"
+            },
+            {
+              "zh": "替每項任務挑合適的 AI 模型",
+              "en": "selects the appropriate AI model for each task"
+            },
+            {
+              "zh": "（同時）在效果和成本之間取得平衡",
+              "en": ", balancing effectiveness and cost"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 【做什麼】, balancing 【A】 and 【B】.",
+              "examples": [
+                {
+                  "en": "It automatically selects the appropriate AI model for each task, balancing effectiveness and cost.",
+                  "zh": "它會自動替每項任務挑選合適的 AI 模型，在效果和成本之間取得平衡。",
+                  "fills": [
+                    "It",
+                    "automatically selects the appropriate AI model for each task",
+                    "effectiveness",
+                    "cost"
+                  ]
+                },
+                {
+                  "en": "She plans her week carefully, balancing work and rest.",
+                  "zh": "她仔細安排一週的行程，在工作和休息之間取得平衡。",
+                  "fills": [
+                    "She",
+                    "plans her week carefully",
+                    "work",
+                    "rest"
+                  ]
+                },
+                {
+                  "en": "The fund spreads its money across many stocks, balancing risk and return.",
+                  "zh": "這檔基金把錢分散到很多檔股票，在風險和報酬之間取得平衡。",
+                  "fills": [
+                    "The fund",
+                    "spreads its money across many stocks",
+                    "risk",
+                    "return"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "逗號後面的 V-ing 片語（分詞構句）補充主要動作「同時在做什麼」或「帶來什麼效果」，主詞跟前面一樣。比另外寫 and it balances… 更精簡。"
+        },
+        {
+          "title": "keeps us independent of …：keep + 人 + 形容詞",
+          "quote": "keeps us independent of any single third-party vendor",
+          "spoken": "這套不挑模型的系統，讓我們不會被哪一家供應商綁住。",
+          "align": [
+            {
+              "zh": "我們不綁定模型的 harness",
+              "en": "Our model-agnostic harness"
+            },
+            {
+              "zh": "讓我們保持",
+              "en": "keeps us"
+            },
+            {
+              "zh": "不依賴任何單一第三方供應商",
+              "en": "independent of any single third-party vendor"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 keeps us independent of 【對象】.",
+              "examples": [
+                {
+                  "en": "Our model-agnostic harness keeps us independent of any single third-party vendor.",
+                  "zh": "我們不綁定特定模型的 harness，讓我們不必依賴任何單一的第三方供應商。",
+                  "fills": [
+                    "Our model-agnostic harness",
+                    "any single third-party vendor"
+                  ]
+                },
+                {
+                  "en": "Having two suppliers keeps us independent of any one factory.",
+                  "zh": "有兩家供應商，讓我們不必依賴任何一家工廠。",
+                  "fills": [
+                    "Having two suppliers",
+                    "any one factory"
+                  ]
+                },
+                {
+                  "en": "A cash reserve keeps us independent of the bank.",
+                  "zh": "手上有一筆現金準備，讓我們不必看銀行臉色。",
+                  "fills": [
+                    "A cash reserve",
+                    "the bank"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "keep + 受詞 + 形容詞 = 讓某人一直保持某種狀態。independent of（不依賴…）的介系詞用 of；相反是 dependent on。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg Economics 美國首席經濟學家）這則發在 2026-12-05 05:59 UTC（台北 13:59），她自己只寫了「This seems important」。課文其餘內容是她引用的 Federico Simionato（@fedesimio）貼文（2026-12-03 17:01 UTC，台北 12-04 01:01），他以 Bending Spoons 的立場（文中用 we／our）說：AI 寫程式支出降了 90%；同期每位軟體工程師的 PR 數增加到 4 倍以上；工程團隊 400 多人；每個 PR 的推論成本在 2026 上半年漲了 7 倍，之後約兩個月內跌了 90% 以上。他引用的 Q3 報告段落說：自家 AI harness 會自動替每項任務選模型；大多數任務用自架的開放權重模型，最複雜、風險最高的任務和監督較弱模型時才用較貴的封閉權重模型；從 2026 年初起，每位工程師 PR 數增加到四倍以上，每個 PR 推論成本約減半，比年中高峰則低了 90% 以上（所以「降 90%」是跟年中高峰比，跟年初比大約是一半）。附圖是「Inference cost per pull request」（2026 年，以第 1 週＝1 為指數）：W1 到 W29 左右是虛線「Estimated（估計）」，一路漲到約 7.5；W32 起是實線「Actual（實際）」，從約 7.7 快速掉到最後約 0.6；圖下標示前段「Extensive use of closed-weights models via API」、後段「Heavier reliance on open-weights, self-hosted models」。以上數字都是 Bending Spoons 自己公布的，並非獨立查核；上半年那段還是估計值。",
+        "opinion": "Anna 的觀點只有一句：她認為這件事「看起來很重要」，但沒有說明原因或結論。常見的一種解讀（這是我們的整理，不是她說的）是：若把多數任務改用自架的開放權重模型、只把難題交給昂貴模型，AI 寫程式的成本可能大降、產出卻上升，對生產力和 AI 業者的定價都有意涵。引用文中「AI harness 讓我們不被單一供應商綁住」則是 Bending Spoons 自己的說法。",
+        "risk": "這是單一公司自己公布、未經獨立查核的數字，前半段還是估計值，未必能套用到其他公司；PR 數量也不等於產出品質或營收。AI 推論成本下降對不同 AI 相關股的影響可能好壞都有：用量變大可能帶動算力與雲端需求，但封閉模型或 API 供應商的單價、毛利可能受壓，開放模型與自架硬體的需求則可能上升，實際結果仍不確定。這是英文學習用，不構成投資建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "This seems important",
+          "zh": "這看起來很重要。",
+          "heading": "Anna Wong 的短評"
+        },
+        {
+          "en": "Bending Spoons: AI coding spend is down 90%.",
+          "zh": "Bending Spoons：AI 寫程式的支出降了 90%。",
+          "heading": "她引用的貼文：@fedesimio（Federico Simionato，談 Bending Spoons）──以下不是 Anna Wong 說的"
+        },
+        {
+          "en": "In the meantime, we increased PRs per SWE more than 4x.",
+          "zh": "同一段時間，我們讓每位軟體工程師（SWE）的 PR（pull request，程式合併請求）數量增加到 4 倍以上。"
+        },
+        {
+          "en": "Our SWE team is 400+ people.",
+          "zh": "我們的軟體工程團隊有 400 多人。"
+        },
+        {
+          "en": "Inference costs per pull request rose 7x in the first half of 2026, then fell over 90% in about two months.",
+          "zh": "每個 pull request 的推論成本，在 2026 年上半年漲了 7 倍，接著在大約兩個月內跌了 90% 以上。"
+        },
+        {
+          "en": "From our Q3 report:",
+          "zh": "以下摘自我們的第三季報告："
+        },
+        {
+          "en": "«During Q3, we continued improving our proprietary AI harness.",
+          "zh": "「第三季期間，我們持續改進自家專有的 AI harness（調度框架）。"
+        },
+        {
+          "en": "It automatically selects the appropriate AI model for each task, balancing effectiveness and cost.»",
+          "zh": "它會自動替每項任務挑選合適的 AI 模型，在效果和成本之間取得平衡。」"
+        },
+        {
+          "en": "«Available models include a range of self-hosted, open-weight models, which we use for most tasks.",
+          "zh": "「可用的模型包括一系列自己架設的開放權重模型，大多數任務都用它們。"
+        },
+        {
+          "en": "For the most complex or highest-stakes tasks—and to supervise less advanced models—we use more expensive, closed-weight models.»",
+          "zh": "最複雜或風險最高的任務──以及用來監督較不先進的模型──我們則用比較貴的封閉權重模型。」"
+        },
+        {
+          "en": "«Our model-agnostic harness keeps us independent of any single third-party vendor.»",
+          "zh": "「我們這套不綁定特定模型的 harness，讓我們不必依賴任何單一的第三方供應商。」"
+        },
+        {
+          "en": "«Since the beginning of 2026, we have increased the number of pull requests per Spooner software engineer more than fourfold while reducing inference cost per pull request by roughly half, and by over 90% from mid-year peak levels.»",
+          "zh": "「從 2026 年初到現在，我們讓每位 Spooner（Bending Spoons 員工的自稱）軟體工程師的 pull request 數量增加到 4 倍以上，同時把每個 pull request 的推論成本降了大約一半，和年中高峰相比則降了 90% 以上。」"
+        }
+      ],
+      "audio": "annawong-audio/en_3bcb1b4c61ea499d.mp3"
+    },
+    {
       "id": "2128861062980153461",
       "url": "https://x.com/AnnaEconomist/status/2128861062980153461",
       "created_at": "2026-12-04T14:36:44Z",
