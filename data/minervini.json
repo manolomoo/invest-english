@@ -6,6 +6,386 @@
   },
   "posts": [
     {
+      "id": "2128988612247101456",
+      "url": "https://x.com/markminervini/status/2128988612247101456",
+      "created_at": "2026-12-04T23:03:34Z",
+      "title": "「你怎麼會賺錢？」──股票從買價漲上來了：他的分批加碼時間表",
+      "kind": "quote post（引用網友提問）",
+      "text": "My stocks have gone up from my purchase prices... that's how! Yes, I \"posted\" a few days ago; that doesn't mean that's when I bought every stock. Sorry, but my members get the first call. I've been adding longs incrementally on: 11/13 (1) - 11/24 (2) - 11/25 (1) - 12/1 (2) - 12/2 (1) - 12/4 (1). Currently own 8 stocks long. No shorts. My first long was entered while I was still short. If you have been following me here on X, you will remember, I closed the shorts completely on 11/19. Have a great weekend. 😇🙏",
+      "zh": "我的股票都從我的買進價漲上來了……就是這樣賺的！對，我是幾天前「發文」說的；但那不代表我每一檔都是那時候才買的。抱歉，但我的會員會先拿到通知。我一直在分批加碼多單，日期是：11/13（1）－11/24（2）－11/25（1）－12/1（2）－12/2（1）－12/4（1）。目前持有 8 檔多單。沒有空單。我的第一筆多單，是在我還持有空單的時候就進場了。如果你一直有在 X 上追蹤我，你會記得，我在 11/19 就把空單全部回補了。祝週末愉快。😇🙏",
+      "quote": {
+        "label": "他引用的網友提問",
+        "by": "@sunnys219111（網友）",
+        "url": "https://x.com/sunnys219111/status/2128924115822330220",
+        "text": "@markminervini How are you profitable? You literally added longs a few days back.",
+        "summary": "網友質疑：「你怎麼會賺錢？你明明幾天前才加多單。」",
+        "note": "這是網友的提問，不是 Minervini 說的。他這則就是在回答：發文的時間不等於買進的時間。"
+      },
+      "paras": [
+        {
+          "en": "My stocks have gone up from my purchase prices... that's how! Yes, I \"posted\" a few days ago; that doesn't mean that's when I bought every stock.",
+          "zh": "我的股票都從我的買進價漲上來了……就是這樣賺的！對，我是幾天前「發文」說的；但那不代表我每一檔都是那時候才買的。"
+        },
+        {
+          "en": "Sorry, but my members get the first call. I've been adding longs incrementally on: 11/13 (1) - 11/24 (2) - 11/25 (1) - 12/1 (2) - 12/2 (1) - 12/4 (1).",
+          "zh": "抱歉，但我的會員會先拿到通知。我一直在分批加碼多單，日期是：11/13（1）－11/24（2）－11/25（1）－12/1（2）－12/2（1）－12/4（1）。"
+        },
+        {
+          "en": "Currently own 8 stocks long. No shorts. My first long was entered while I was still short.",
+          "zh": "目前持有 8 檔多單。沒有空單。我的第一筆多單，是在我還持有空單的時候就進場了。"
+        },
+        {
+          "en": "If you have been following me here on X, you will remember, I closed the shorts completely on 11/19. Have a great weekend. 😇🙏",
+          "zh": "如果你一直有在 X 上追蹤我，你會記得，我在 11/19 就把空單全部回補了。祝週末愉快。😇🙏"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "purchase price",
+          "form": "purchase prices",
+          "pos": "n.",
+          "ipa": "/ˈpɝtʃəs praɪs/",
+          "zh": "買進價、進場成本",
+          "note": "你當初買進的價格。漲上去了叫 up from my purchase price；也常說 cost basis（持股成本）。",
+          "ex": "My stocks have gone up from my purchase prices",
+          "ex_zh": "我的股票都從我的買進價漲上來了"
+        },
+        {
+          "w": "get the first call",
+          "pos": "phr.",
+          "ipa": "/kɔl/",
+          "zh": "最先得到消息、優先被通知",
+          "note": "first call 是「第一個被通知、優先權」。這裡指付費會員比 X 上的追蹤者先知道他的買賣動作。",
+          "ex": "Sorry, but my members get the first call.",
+          "ex_zh": "抱歉，但我的會員會先拿到通知。"
+        },
+        {
+          "w": "long",
+          "pos": "n./adv.",
+          "ipa": "/lɔŋ/",
+          "zh": "多單、做多（買進看漲）",
+          "note": "交易用語：add longs = 加碼多單；own 8 stocks long = 做多持有 8 檔。相反是 short（空單）。",
+          "ex": "Currently own 8 stocks long.",
+          "ex_zh": "目前持有 8 檔多單。"
+        },
+        {
+          "w": "incrementally",
+          "pos": "adv.",
+          "ipa": "/ˌɪŋkrəˈmɛntəli/",
+          "zh": "逐步地、一點一點地",
+          "note": "increment 是「增量」。分批加碼、不一次全押，就是 add incrementally。",
+          "ex": "I've been adding longs incrementally on: 11/13 (1)",
+          "ex_zh": "我一直在分批加碼多單，日期是：11/13（1）"
+        },
+        {
+          "w": "short",
+          "form": "shorts",
+          "pos": "n./adj.",
+          "ipa": "/ʃɔrt/",
+          "zh": "空單；做空的（看跌）",
+          "note": "shorts 是「空單」；be still short = 還有空單在手上、還在做空。No shorts. = 沒有空單。",
+          "ex": "My first long was entered while I was still short.",
+          "ex_zh": "我的第一筆多單，是在我還持有空單的時候就進場了。"
+        },
+        {
+          "w": "close",
+          "form": "closed",
+          "pos": "v.",
+          "ipa": "/kloz/",
+          "zh": "平倉、了結（部位）",
+          "note": "close a position = 把部位了結。空單平倉就是「回補」（buy to cover），close the shorts completely = 空單全部回補。這裡念 /kloz/，不是形容詞 close /klos/。",
+          "ex": "I closed the shorts completely on 11/19.",
+          "ex_zh": "我在 11/19 就把空單全部回補了。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "…; that doesn't mean …：「那不代表…」",
+          "quote": "Yes, I \"posted\" a few days ago; that doesn't mean that's when I bought every stock.",
+          "spoken": "我是幾天前發文沒錯，但那不代表我是那天才買的。",
+          "align": [
+            {
+              "zh": "我是幾天前發文的",
+              "en": "I \"posted\" a few days ago"
+            },
+            {
+              "zh": "那不代表",
+              "en": "that doesn't mean"
+            },
+            {
+              "zh": "我是那時候才買每一檔",
+              "en": "that's when I bought every stock"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【事實】; that doesn't mean 【誤會】.",
+              "examples": [
+                {
+                  "en": "I posted a few days ago; that doesn't mean that's when I bought every stock.",
+                  "zh": "我是幾天前發文的；那不代表我每一檔都是那時候才買的。",
+                  "fills": [
+                    "I posted a few days ago",
+                    "that's when I bought every stock"
+                  ]
+                },
+                {
+                  "en": "The stock dipped today; that doesn't mean the trend is over.",
+                  "zh": "這檔股票今天跌了一下；那不代表趨勢結束了。",
+                  "fills": [
+                    "The stock dipped today",
+                    "the trend is over"
+                  ]
+                },
+                {
+                  "en": "I'm being careful; that doesn't mean I'm bearish.",
+                  "zh": "我很謹慎；那不代表我看空。",
+                  "fills": [
+                    "I'm being careful",
+                    "I'm bearish"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "看到的事實",
+              "text": "I \"posted\" a few days ago"
+            },
+            "arrow": "≠",
+            "to": {
+              "label": "不能推論成",
+              "text": "that's when I bought every stock"
+            }
+          },
+          "note": "前面先承認一件事，後面用 that doesn't mean 擋掉別人的錯誤推論。反駁時很好用，語氣不衝。"
+        },
+        {
+          "title": "現在完成進行式 I've been + V-ing：一直持續在做",
+          "quote": "I've been adding longs incrementally on: 11/13 (1) - 11/24 (2) - 11/25 (1) - 12/1 (2) - 12/2 (1) - 12/4 (1).",
+          "spoken": "我這陣子一直在一點一點地加多單。",
+          "align": [
+            {
+              "zh": "我一直在",
+              "en": "I've been"
+            },
+            {
+              "zh": "加碼多單",
+              "en": "adding longs"
+            },
+            {
+              "zh": "一點一點地",
+              "en": "incrementally"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "I've been 【在做的事】 【怎麼做】.",
+              "examples": [
+                {
+                  "en": "I've been adding longs incrementally.",
+                  "zh": "我一直在分批加碼多單。",
+                  "fills": [
+                    "adding longs",
+                    "incrementally"
+                  ]
+                },
+                {
+                  "en": "I've been cutting losses quickly.",
+                  "zh": "我一直都很快就停損。",
+                  "fills": [
+                    "cutting losses",
+                    "quickly"
+                  ]
+                },
+                {
+                  "en": "I've been raising cash slowly.",
+                  "zh": "我一直在慢慢提高現金部位。",
+                  "fills": [
+                    "raising cash",
+                    "slowly"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "從 11/13 開始",
+              "text": "11/13 (1) - 11/24 (2) - 11/25 (1)"
+            },
+            "arrow": "一路持續到現在",
+            "to": {
+              "label": "到 12/4",
+              "text": "12/1 (2) - 12/2 (1) - 12/4 (1)"
+            }
+          },
+          "note": "have been + V-ing 表示從過去某時開始、到現在還在持續的動作。後面列的日期正好說明「不是一天買完」。"
+        },
+        {
+          "title": "被動＋while：「還在…的時候，就已經…」",
+          "quote": "My first long was entered while I was still short.",
+          "spoken": "我還有空單在手上的時候，第一筆多單就已經進場了。",
+          "align": [
+            {
+              "zh": "我的第一筆多單",
+              "en": "My first long"
+            },
+            {
+              "zh": "被建立（進場）了",
+              "en": "was entered"
+            },
+            {
+              "zh": "那時我還在做空",
+              "en": "while I was still short"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【做了什麼】 while I was still 【當時的狀態】.",
+              "examples": [
+                {
+                  "en": "My first long was entered while I was still short.",
+                  "zh": "我還在做空的時候，就買進了第一筆多單。",
+                  "fills": [
+                    "My first long was entered",
+                    "short"
+                  ]
+                },
+                {
+                  "en": "I started buying while I was still nervous.",
+                  "zh": "我還很緊張的時候，就開始買了。",
+                  "fills": [
+                    "I started buying",
+                    "nervous"
+                  ]
+                },
+                {
+                  "en": "I took some profits while I was still ahead.",
+                  "zh": "我還賺著的時候，先獲利了結一部分。",
+                  "fills": [
+                    "I took some profits",
+                    "ahead"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "while 連接兩件同時存在的事；still 強調「當時還沒結束」。was entered 是被動，主角是那筆多單，不是他本人。"
+        },
+        {
+          "title": "If you have been V-ing, you will …：條件句",
+          "quote": "If you have been following me here on X, you will remember, I closed the shorts completely on 11/19.",
+          "spoken": "如果你一直有在 X 上追蹤我，你就會記得。",
+          "align": [
+            {
+              "zh": "如果你一直有在追蹤我",
+              "en": "If you have been following me"
+            },
+            {
+              "zh": "在 X 上",
+              "en": "here on X"
+            },
+            {
+              "zh": "你就會記得",
+              "en": "you will remember"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "If you have been 【一直在做的事】, you will 【結果】.",
+              "examples": [
+                {
+                  "en": "If you have been following me here on X, you will remember.",
+                  "zh": "如果你一直有在 X 上追蹤我，你就會記得。",
+                  "fills": [
+                    "following me here on X",
+                    "remember"
+                  ]
+                },
+                {
+                  "en": "If you have been watching the leaders, you will see the change.",
+                  "zh": "如果你一直有在看領漲股，你就會看到變化。",
+                  "fills": [
+                    "watching the leaders",
+                    "see the change"
+                  ]
+                },
+                {
+                  "en": "If you have been keeping a trading journal, you will spot your mistakes.",
+                  "zh": "如果你一直有寫交易日誌，你就會發現自己的錯誤。",
+                  "fills": [
+                    "keeping a trading journal",
+                    "spot your mistakes"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "如果",
+              "text": "you have been following me here on X"
+            },
+            "arrow": "就會",
+            "to": {
+              "label": "結果",
+              "text": "you will remember"
+            }
+          },
+          "note": "If 子句用現在完成進行式（一直有在做），主句用 will 說會有的結果。這句也有一點「你沒在看才會誤會」的語氣。"
+        }
+      ],
+      "notes": {
+        "fact": "發文時間 2026-12-04 23:03 UTC（台北 12/5 07:03），引用網友 @sunnys219111 的提問「你怎麼會賺錢？你明明幾天前才加多單」。以下都是他本人自述、未經查證：加碼日期 11/13（1）、11/24（2）、11/25（1）、12/1（2）、12/2（1）、12/4（1），括號數字加總正好 8，看起來是當天買進的檔數（他沒明說）；目前持有 8 檔多單、沒有空單；第一筆多單是在還有空單時進場；11/19 已把空單全部回補。他沒有說是哪些股票、買進價或報酬率。",
+        "opinion": "他的說法：股票都已從買進價上漲，所以賺錢；「發文」的時間不等於他實際買進的時間；付費會員會比 X 上的追蹤者先得到通知。",
+        "risk": "持股名稱、買價和績效都沒公開，自述的獲利無法驗證。「members get the first call」帶有替付費會員服務宣傳的意味。看到他發文才跟進，買點可能和他不同，結果也可能不同。這是他自己的操作紀錄，不是買賣建議，也不保證獲利，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "My stocks have gone up from my purchase prices... that's how!",
+          "zh": "我的股票都從我的買進價漲上來了……就是這樣賺的！"
+        },
+        {
+          "en": "Yes, I \"posted\" a few days ago; that doesn't mean that's when I bought every stock.",
+          "zh": "對，我是幾天前「發文」說的；但那不代表我每一檔都是那時候才買的。"
+        },
+        {
+          "en": "Sorry, but my members get the first call.",
+          "zh": "抱歉，但我的會員會先拿到通知。"
+        },
+        {
+          "en": "I've been adding longs incrementally on: 11/13 (1) - 11/24 (2) - 11/25 (1) - 12/1 (2) - 12/2 (1) - 12/4 (1).",
+          "zh": "我一直在分批加碼多單，日期是：11/13（1）－11/24（2）－11/25（1）－12/1（2）－12/2（1）－12/4（1）。"
+        },
+        {
+          "en": "Currently own 8 stocks long.",
+          "zh": "目前持有 8 檔多單。"
+        },
+        {
+          "en": "No shorts.",
+          "zh": "沒有空單。"
+        },
+        {
+          "en": "My first long was entered while I was still short.",
+          "zh": "我的第一筆多單，是在我還持有空單的時候就進場了。"
+        },
+        {
+          "en": "If you have been following me here on X, you will remember, I closed the shorts completely on 11/19.",
+          "zh": "如果你一直有在 X 上追蹤我，你會記得，我在 11/19 就把空單全部回補了。"
+        },
+        {
+          "en": "Have a great weekend. 😇🙏",
+          "zh": "祝週末愉快。😇🙏"
+        }
+      ],
+      "audio": "minervini-audio/en_c319bf85d43fd432.mp3"
+    },
+    {
       "id": "2128870149663203699",
       "url": "https://x.com/markminervini/status/2128870149663203699",
       "created_at": "2026-12-04T15:12:50Z",
