@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 — v45：X 投資名人新增 Anna Wong 12/5 引用貼文（Bending Spoons AI 寫程式成本）
+- 原因：新增 Anna Wong 2026-12-05 引用貼文課文（台北 13:59）。她只寫「This seems important」，引用 @fedesimio（Federico Simionato）談 Bending Spoons：AI 寫程式支出降 90%、每位工程師 PR 數 4 倍以上、每個 PR 推論成本上半年漲 7 倍後約兩個月跌逾 90%，並摘錄其 Q3 報告。依規則把被引用全文一起當課文，並清楚標出第 2 段起是 @fedesimio／Bending Spoons 說的、不是 Anna 本人。
+- 課文約兩句一段、中譯在各段下面；單字 6 個（含 KK 音標）、文法 4 點（B+C+E），事實／觀點／風險分開（數字皆為 Bending Spoons 自己公布，未經獨立查核）。語音以 edge-tts en-US-AndrewNeural 產生。內容只供學習，不構成投資建議。
+
 ## 2026-12-05 — v44：X 投資名人新增 Minervini 12/4 貼文
 - 原因：新增 Minervini 2026-12-04 貼文課文（台北 12/5 07:03）。他引用網友「你怎麼會賺錢、你幾天前才加多單」的提問，回答股票已從買進價上漲，並列出 11/13 起分批加碼多單的日期、目前 8 檔多單、無空單、11/19 已全數回補空單（皆為他本人自述）。
 - 課文約兩句一段、中譯在各段下面；單字 6 個（含 KK 音標）、文法 4 點（B+C+E），事實／觀點／風險分開。語音以 edge-tts en-US-AndrewNeural 產生（日期念成 November 13th 等）。內容只供學習，不構成投資建議。
