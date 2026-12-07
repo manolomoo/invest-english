@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — v48：X 投資名人新增 Minervini 12/6、Ackman 12/6 貼文
+- 原因：例行「X 投資名人新貼文精讀」收錄 2 則新原創貼文。Minervini 2026-12-06（台北 23:18）：找股票是最不重要的，部位管理、紀律和答案不明顯時的判斷才是優勢。Ackman 2026-12-06（台北 12/7 01:01）：Pershing Square 法務從 Harvey 改用 Legora，並在 10 月那一輪投資 Legora 2,000 萬美元（皆為他本人自述）。
+- 課文約兩句一段、中譯在各段下面；單字各 6 個（含 KK 音標）、文法 Minervini 4 點／Ackman 3 點（B+C+E），事實／觀點／風險分開；Ackman 這則註明他是為自己投資的公司背書、有利益關係。語音以 edge-tts en-US-AndrewNeural 產生（音檔腳本加上 @帳號、high-ROI 等念法）。
+- 每人只留最新 3 則：Minervini 刪除最舊的 12/3「AI 讓資安局勢一夜改變」及其專用音檔；Ackman 加入後正好 3 則，未刪。內容只供學習，不構成投資建議。
+
 ## 2026-12-05 — v47：X 投資名人新增 Ackman 12/5 引用貼文（巴菲特門徒 Jonathan Dash 的懷念文）
 - 原因：新增 Bill Ackman 2026-12-05 引用貼文課文（台北 20:47）。他只寫「A great Warren Buffett story told by an acolyte.」，引用 Jonathan Dash（@JonathanDa73288）12/3 的長文：11 歲在報上看到波克夏股價、13 歲買第一股、近三十年每年在 Gorat's 幫巴菲特付晚餐、2004 年創業，以及巴菲特做人與經營原則。依規則把被引用全文一起當課文，第一段是 Ackman 的短評，第 2 段起清楚標出是 Dash 寫的。
 - 課文約兩句一段、中譯在各段下面；單字 6 個（含 KK 音標）、文法 4 點（B+C+E），事實／觀點／風險分開（事實皆標明為 Dash 文中所述）。語音以 edge-tts en-US-AndrewNeural 產生。Ackman 目前 2 則，未超過每人 3 則。內容只供學習，不構成投資建議。

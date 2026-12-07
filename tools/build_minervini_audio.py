@@ -17,7 +17,7 @@ js_path=f"{src}-audio.js"
 if not os.path.exists(data_path):
     sys.exit(f"missing {data_path}")
 D=json.load(open(data_path,encoding="utf-8"));VOICE="en-US-AndrewNeural";RATE="-5%"
-SAY={"P/Es":"P E's","P/E":"P E","tecnicals":"technicals","MinerviniMarkets360":"Minervini Markets 360","(MPA)":"(M P A)"," 🤑":"","...":",","FORESEEABLE FUTURE":"foreseeable future","FORESEEABLE":"foreseeable","Oct strength":"October strength"," 😇🙏":"","11/13 (1)":"November 13th, one,","11/24 (2)":"November 24th, two,","11/25 (1)":"November 25th, one,","12/1 (2)":"December 1st, two,","12/2 (1)":"December 2nd, one,","12/4 (1)":"December 4th, one","on 11/19":"on November 19th"}
+SAY={"P/Es":"P E's","P/E":"P E","tecnicals":"technicals","MinerviniMarkets360":"Minervini Markets 360","(MPA)":"(M P A)"," 🤑":"","...":",","FORESEEABLE FUTURE":"foreseeable future","FORESEEABLE":"foreseeable","Oct strength":"October strength"," 😇🙏":"","11/13 (1)":"November 13th, one,","11/24 (2)":"November 24th, two,","11/25 (1)":"November 25th, one,","12/1 (2)":"December 1st, two,","12/2 (1)":"December 2nd, one,","12/4 (1)":"December 4th, one","on 11/19":"on November 19th","@WeAreLegora Legora":"Legora","@MaxJunestrand":"Max Junestrand","@GavinSBaker":"Gavin Baker","high-ROI":"high R O I","and/or":"and or"}
 texts=[]
 def add(t):
     if t and t not in texts:texts.append(t)
