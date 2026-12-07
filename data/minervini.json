@@ -6,6 +6,376 @@
   },
   "posts": [
     {
+      "id": "2129596305869504997",
+      "url": "https://x.com/markminervini/status/2129596305869504997",
+      "created_at": "2026-12-06T15:18:19Z",
+      "title": "「找股票是最不重要的」──部位管理和紀律，才是冠軍和別人的差別",
+      "kind": "original post",
+      "text": "I see all these platforms and sites giving you prompts and ways to come up with the perfect screen. \nFinding the stocks is the least important part. We’re all looking at the same names.\nWhat matters is how you manage the position—how you control risk, maximize reward, and decide where your money is best used. It’s knowing when to act, when to wait, and what not to do. That’s where discipline separates the champions from everyone else.\nTrading isn’t just science. If it were, everything could go into a spreadsheet and computers would do it all. And if trading were that simple, the market would eventually price everything perfectly. The real edge comes from how you think and act when the answer isn’t obvious.",
+      "zh": "我看到一堆平台和網站，給你各種提示詞和方法，教你做出完美的選股條件。\n找到股票是最不重要的部分。我們大家看的其實都是同一批股票。\n重要的是你怎麼管理部位——怎麼控制風險、把報酬放到最大，以及決定你的錢放在哪裡最值得。重點在於知道什麼時候該出手、什麼時候該等，還有什麼事不要做。冠軍和其他人的差別，就在這裡由紀律分出來。\n交易不只是科學。如果它是，所有東西都能丟進試算表，電腦就能全部搞定。而且如果交易那麼簡單，市場最後就會把所有東西都定價得完美無缺。真正的優勢，來自答案不明顯的時候，你怎麼想、怎麼做。",
+      "paras": [
+        {
+          "en": "I see all these platforms and sites giving you prompts and ways to come up with the perfect screen.",
+          "zh": "我看到一堆平台和網站，給你各種提示詞和方法，教你做出完美的選股條件。"
+        },
+        {
+          "en": "Finding the stocks is the least important part. We’re all looking at the same names.",
+          "zh": "找到股票是最不重要的部分。我們大家看的其實都是同一批股票。"
+        },
+        {
+          "en": "What matters is how you manage the position—how you control risk, maximize reward, and decide where your money is best used. It’s knowing when to act, when to wait, and what not to do.",
+          "zh": "重要的是你怎麼管理部位——怎麼控制風險、把報酬放到最大，以及決定你的錢放在哪裡最值得。重點在於知道什麼時候該出手、什麼時候該等，還有什麼事不要做。"
+        },
+        {
+          "en": "That’s where discipline separates the champions from everyone else.",
+          "zh": "冠軍和其他人的差別，就在這裡由紀律分出來。"
+        },
+        {
+          "en": "Trading isn’t just science. If it were, everything could go into a spreadsheet and computers would do it all.",
+          "zh": "交易不只是科學。如果它是，所有東西都能丟進試算表，電腦就能全部搞定。"
+        },
+        {
+          "en": "And if trading were that simple, the market would eventually price everything perfectly. The real edge comes from how you think and act when the answer isn’t obvious.",
+          "zh": "而且如果交易那麼簡單，市場最後就會把所有東西都定價得完美無缺。真正的優勢，來自答案不明顯的時候，你怎麼想、怎麼做。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "screen",
+          "pos": "n.",
+          "ipa": "/skrin/",
+          "zh": "選股條件、篩選器",
+          "note": "投資用語：用條件（例如營收成長、股價強勢）從整個市場篩出候選股，叫 a stock screen；動詞 screen for stocks = 篩選股票。",
+          "ex": "ways to come up with the perfect screen",
+          "ex_zh": "做出完美選股條件的方法"
+        },
+        {
+          "w": "position",
+          "pos": "n.",
+          "ipa": "/pəˈzɪʃən/",
+          "zh": "部位、持倉",
+          "note": "你在某檔股票上持有的倉位。manage the position = 管理部位：買多少、何時加碼、何時停損或獲利了結。",
+          "ex": "What matters is how you manage the position",
+          "ex_zh": "重要的是你怎麼管理部位"
+        },
+        {
+          "w": "maximize",
+          "pos": "v.",
+          "ipa": "/ˈmæksəˌmaɪz/",
+          "zh": "使最大化",
+          "note": "control risk, maximize reward 是常見的一組：風險壓低、報酬拉高。相反詞 minimize（降到最低）。",
+          "ex": "how you control risk, maximize reward",
+          "ex_zh": "怎麼控制風險、把報酬放到最大"
+        },
+        {
+          "w": "discipline",
+          "pos": "n.",
+          "ipa": "/ˈdɪsəplɪn/",
+          "zh": "紀律、自制",
+          "note": "交易裡指照規則做事、不被情緒牽著走，例如該停損就停損。",
+          "ex": "That’s where discipline separates the champions from everyone else.",
+          "ex_zh": "冠軍和其他人的差別，就在這裡由紀律分出來。"
+        },
+        {
+          "w": "price",
+          "pos": "v.",
+          "ipa": "/praɪs/",
+          "zh": "（市場）定價、反映在價格上",
+          "note": "這裡是動詞：price something perfectly = 把某樣東西定價得剛剛好。常見說法 priced in（已反映在股價裡）。",
+          "ex": "the market would eventually price everything perfectly",
+          "ex_zh": "市場最後就會把所有東西都定價得完美無缺"
+        },
+        {
+          "w": "edge",
+          "pos": "n.",
+          "ipa": "/ɛdʒ/",
+          "zh": "優勢、勝算",
+          "note": "投資圈常說 have an edge = 比別人多一點勝算。real edge = 真正的優勢。",
+          "ex": "The real edge comes from how you think and act when the answer isn’t obvious.",
+          "ex_zh": "真正的優勢，來自答案不明顯的時候，你怎麼想、怎麼做。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "What matters is how …：「重要的是你怎麼…」",
+          "quote": "What matters is how you manage the position—how you control risk, maximize reward, and decide where your money is best used.",
+          "spoken": "重要的不是找到哪檔股票，而是你怎麼管理部位。",
+          "align": [
+            {
+              "zh": "重要的是",
+              "en": "What matters is"
+            },
+            {
+              "zh": "你怎麼",
+              "en": "how you"
+            },
+            {
+              "zh": "管理部位",
+              "en": "manage the position"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "What matters is how you 【做什麼】.",
+              "examples": [
+                {
+                  "en": "What matters is how you manage the position.",
+                  "zh": "重要的是你怎麼管理部位。",
+                  "fills": [
+                    "manage the position"
+                  ]
+                },
+                {
+                  "en": "What matters is how you handle a loss.",
+                  "zh": "重要的是你怎麼處理虧損。",
+                  "fills": [
+                    "handle a loss"
+                  ]
+                },
+                {
+                  "en": "What matters is how you react to bad news.",
+                  "zh": "重要的是你面對壞消息時怎麼反應。",
+                  "fills": [
+                    "react to bad news"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "最不重要",
+              "text": "Finding the stocks"
+            },
+            "arrow": "vs.",
+            "to": {
+              "label": "真正重要",
+              "text": "how you manage the position"
+            }
+          },
+          "note": "What matters（重要的事）整串當主詞，後面 is how… 說出重點。想強調「真正的關鍵是…」時很好用。"
+        },
+        {
+          "title": "knowing when to V／what not to V：疑問詞＋不定詞",
+          "quote": "It’s knowing when to act, when to wait, and what not to do.",
+          "spoken": "重點是知道什麼時候該出手、什麼時候該等。",
+          "align": [
+            {
+              "zh": "重點是知道",
+              "en": "It’s knowing"
+            },
+            {
+              "zh": "什麼時候該出手",
+              "en": "when to act"
+            },
+            {
+              "zh": "什麼時候該等",
+              "en": "when to wait"
+            },
+            {
+              "zh": "什麼事不要做",
+              "en": "what not to do"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "It’s knowing when to 【A】 and when to 【B】.",
+              "examples": [
+                {
+                  "en": "It’s knowing when to act and when to wait.",
+                  "zh": "重點是知道什麼時候該出手、什麼時候該等。",
+                  "fills": [
+                    "act",
+                    "wait"
+                  ]
+                },
+                {
+                  "en": "It’s knowing when to buy and when to sell.",
+                  "zh": "重點是知道什麼時候買、什麼時候賣。",
+                  "fills": [
+                    "buy",
+                    "sell"
+                  ]
+                },
+                {
+                  "en": "It’s knowing when to talk and when to listen.",
+                  "zh": "重點是知道什麼時候該說、什麼時候該聽。",
+                  "fills": [
+                    "talk",
+                    "listen"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "when to／what to＋原形動詞＝「什麼時候該…／該做什麼」。否定要把 not 放在 to 前面：what not to do。"
+        },
+        {
+          "title": "與現在事實相反的假設：If it were …, … would／could …",
+          "quote": "Trading isn’t just science. If it were, everything could go into a spreadsheet and computers would do it all.",
+          "spoken": "如果交易真的只是科學，丟進試算表讓電腦做就好了（但事實不是）。",
+          "align": [
+            {
+              "zh": "如果它是（只是科學）",
+              "en": "If it were"
+            },
+            {
+              "zh": "所有東西都能丟進試算表",
+              "en": "everything could go into a spreadsheet"
+            },
+            {
+              "zh": "電腦就會全部搞定",
+              "en": "computers would do it all"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "If trading were that 【形容詞】, 【結果】.",
+              "examples": [
+                {
+                  "en": "If trading were that simple, computers would do it all.",
+                  "zh": "如果交易那麼簡單，電腦就會全部搞定。",
+                  "fills": [
+                    "simple",
+                    "computers would do it all"
+                  ]
+                },
+                {
+                  "en": "If trading were that easy, everyone would be rich.",
+                  "zh": "如果交易那麼容易，每個人都會發財。",
+                  "fills": [
+                    "easy",
+                    "everyone would be rich"
+                  ]
+                },
+                {
+                  "en": "If trading were that predictable, nobody would need a stop loss.",
+                  "zh": "如果交易那麼好預測，就沒人需要停損了。",
+                  "fills": [
+                    "predictable",
+                    "nobody would need a stop loss"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "假設（其實不是）",
+              "text": "if trading were that simple"
+            },
+            "arrow": "→ 就會",
+            "to": {
+              "label": "想像的結果",
+              "text": "the market would eventually price everything perfectly"
+            }
+          },
+          "note": "if 子句用過去式 were（不論主詞）、主句用 would／could，表示「跟現在事實相反」。他用這招反過來證明：交易不可能只靠公式。"
+        },
+        {
+          "title": "separate A from B：「把 A 和 B 區分開來」",
+          "quote": "That’s where discipline separates the champions from everyone else.",
+          "spoken": "冠軍跟其他人差在哪？就差在紀律。",
+          "align": [
+            {
+              "zh": "就在這裡",
+              "en": "That’s where"
+            },
+            {
+              "zh": "紀律",
+              "en": "discipline"
+            },
+            {
+              "zh": "把冠軍和其他人分開",
+              "en": "separates the champions from everyone else"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "That’s where 【關鍵】 separates 【A】 from everyone else.",
+              "examples": [
+                {
+                  "en": "That’s where discipline separates the champions from everyone else.",
+                  "zh": "冠軍和其他人的差別，就在這裡由紀律分出來。",
+                  "fills": [
+                    "discipline",
+                    "the champions"
+                  ]
+                },
+                {
+                  "en": "That’s where patience separates good investors from everyone else.",
+                  "zh": "好的投資人和其他人的差別，就在耐心。",
+                  "fills": [
+                    "patience",
+                    "good investors"
+                  ]
+                },
+                {
+                  "en": "That’s where practice separates fluent speakers from everyone else.",
+                  "zh": "說得流利的人和其他人的差別，就在練習。",
+                  "fills": [
+                    "practice",
+                    "fluent speakers"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "separate A from B 是「把 A 跟 B 分開／區隔」。That’s where… 指「關鍵就在這一點」，where 不一定是地點。"
+        }
+      ],
+      "notes": {
+        "fact": "發文時間 2026-12-06 15:18 UTC（台北 12/6 23:18），Minervini 自己的原創貼文，沒有引用、沒有圖片。內容是交易觀念，沒有提到任何個股、價位、報酬或其他數字。",
+        "opinion": "他的看法：各種平台教你做「完美選股條件」，但找到股票是最不重要的，大家看的都是同一批股票；重要的是部位管理——控制風險、放大報酬、決定資金放哪，以及知道何時出手、何時等待、什麼不要做，紀律是冠軍和別人的差別；交易不只是科學，若能全靠試算表和電腦，市場早就把一切定價完美；真正的優勢在答案不明顯時怎麼想、怎麼做。",
+        "risk": "這是他個人的交易觀念，沒有具體方法或數據可以驗證。部位管理和紀律能控制風險，但不保證獲利；照他的原則做，仍可能連續停損或虧損。不要把「選股不重要」理解成隨便買都可以。本頁只供學英文，不構成買賣建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "I see all these platforms and sites giving you prompts and ways to come up with the perfect screen.",
+          "zh": "我看到一堆平台和網站，給你各種提示詞和方法，教你做出完美的選股條件。"
+        },
+        {
+          "en": "Finding the stocks is the least important part.",
+          "zh": "找到股票是最不重要的部分。"
+        },
+        {
+          "en": "We’re all looking at the same names.",
+          "zh": "我們大家看的其實都是同一批股票。"
+        },
+        {
+          "en": "What matters is how you manage the position—how you control risk, maximize reward, and decide where your money is best used.",
+          "zh": "重要的是你怎麼管理部位——怎麼控制風險、把報酬放到最大，以及決定你的錢放在哪裡最值得。"
+        },
+        {
+          "en": "It’s knowing when to act, when to wait, and what not to do.",
+          "zh": "重點在於知道什麼時候該出手、什麼時候該等，還有什麼事不要做。"
+        },
+        {
+          "en": "That’s where discipline separates the champions from everyone else.",
+          "zh": "冠軍和其他人的差別，就在這裡由紀律分出來。"
+        },
+        {
+          "en": "Trading isn’t just science.",
+          "zh": "交易不只是科學。"
+        },
+        {
+          "en": "If it were, everything could go into a spreadsheet and computers would do it all.",
+          "zh": "如果它是，所有東西都能丟進試算表，電腦就能全部搞定。"
+        },
+        {
+          "en": "And if trading were that simple, the market would eventually price everything perfectly.",
+          "zh": "而且如果交易那麼簡單，市場最後就會把所有東西都定價得完美無缺。"
+        },
+        {
+          "en": "The real edge comes from how you think and act when the answer isn’t obvious.",
+          "zh": "真正的優勢，來自答案不明顯的時候，你怎麼想、怎麼做。"
+        }
+      ],
+      "audio": "minervini-audio/en_7ec49119f7797d93.mp3"
+    },
+    {
       "id": "2128988612247101456",
       "url": "https://x.com/markminervini/status/2128988612247101456",
       "created_at": "2026-12-04T23:03:34Z",
@@ -653,355 +1023,6 @@
         }
       ],
       "audio": "minervini-audio/en_c780a66c5c119cfd.mp3"
-    },
-    {
-      "id": "2128508033198149636",
-      "url": "https://x.com/markminervini/status/2128508033198149636",
-      "created_at": "2026-12-03T15:13:55Z",
-      "title": "AI 讓資安局勢一夜改變：重點變成「你擁有得多安全」",
-      "kind": "original post",
-      "text": "Almost overnight, the cybersecurity game has changed. Or perhaps our perception of the threat has finally caught up with reality.\nAI has empowered bad actors with unprecedented tools to exploit vulnerabilities across virtually every aspect of our digital lives. What once required sophisticated expertise, significant resources, and considerable time can now be accomplished with alarming speed and scale.\nIt's also becoming increasingly apparent that purely digital stores of wealth, such as Bitcoin, carry unique risks, particularly when custody arrangements lack adequate safeguards, redundancy, and insurance.\nIn an increasingly digital world, the importance of tangible assets, secure custody, and multiple layers of protection should not be underestimated.\nThe conversation about wealth preservation is no longer just about what you own, but how securely you own it.",
-      "zh": "幾乎一夜之間，資安這場遊戲就變了。又或者，是我們對威脅的認知終於追上了現實。\nAI 讓不法分子拿到前所未有的工具，可以利用我們數位生活中幾乎每個面向的漏洞。以前需要高深專業、大量資源和相當多時間才能做到的事，現在能以驚人的速度和規模完成。\n也越來越明顯的是，純數位的財富儲存形式，像比特幣，帶有獨特的風險，特別是當託管安排缺乏足夠的防護、備援和保險時。\n在越來越數位化的世界裡，有形資產、安全託管和多層保護的重要性，不該被低估。\n談財富保全，已經不只是你擁有什麼，而是你擁有得有多安全。",
-      "vocab": [
-        {
-          "w": "bad actors",
-          "pos": "n.",
-          "ipa": "/bæd ˈæktɚz/",
-          "zh": "不法分子、惡意人士",
-          "note": "資安和政策新聞常用語，指駭客、詐騙集團等有惡意的人或組織。",
-          "ex": "AI has empowered bad actors with unprecedented tools",
-          "ex_zh": "AI 讓不法分子拿到前所未有的工具"
-        },
-        {
-          "w": "exploit vulnerabilities",
-          "pos": "v. phr.",
-          "ipa": "/ɪkˈsplɔɪt ˌvʌlnərəˈbɪlətiz/",
-          "zh": "利用（系統的）漏洞",
-          "note": "exploit 當動詞是「利用（弱點）」，帶負面意思；vulnerability 是「漏洞、弱點」。資安新聞固定搭配。",
-          "ex": "to exploit vulnerabilities across virtually every aspect of our digital lives",
-          "ex_zh": "利用我們數位生活中幾乎每個面向的漏洞"
-        },
-        {
-          "w": "store of wealth",
-          "form": "stores of wealth",
-          "pos": "n.",
-          "ipa": "/stɔr wɛlθ/",
-          "zh": "財富儲存工具（保值資產）",
-          "note": "經濟用語，指能長期保存價值的東西，例如黃金。也常說 store of value。",
-          "ex": "purely digital stores of wealth, such as Bitcoin",
-          "ex_zh": "純數位的財富儲存形式，像比特幣"
-        },
-        {
-          "w": "custody",
-          "pos": "n.",
-          "ipa": "/ˈkʌstədi/",
-          "zh": "託管、保管（資產）",
-          "note": "金融上指由誰保管你的資產，例如券商、銀行或交易所。custody arrangements = 託管安排；secure custody = 安全託管。",
-          "ex": "particularly when custody arrangements lack adequate safeguards",
-          "ex_zh": "特別是當託管安排缺乏足夠防護時"
-        },
-        {
-          "w": "tangible assets",
-          "pos": "n.",
-          "ipa": "/ˈtændʒəbəl ˈæsɛts/",
-          "zh": "有形資產",
-          "note": "看得到、摸得到的資產，例如不動產、黃金、設備；相對的是 intangible／digital assets。",
-          "ex": "the importance of tangible assets, secure custody, and multiple layers of protection",
-          "ex_zh": "有形資產、安全託管和多層保護的重要性"
-        },
-        {
-          "w": "wealth preservation",
-          "pos": "n.",
-          "ipa": "/wɛlθ ˌprɛzɚˈveʃən/",
-          "zh": "財富保全、保住財富",
-          "note": "重點在「守住」既有的財富，而不是追求增值（wealth creation）。",
-          "ex": "The conversation about wealth preservation is no longer just about what you own",
-          "ex_zh": "談財富保全，已經不只是你擁有什麼"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "現在完成式：剛發生、影響到現在",
-          "quote": "Almost overnight, the cybersecurity game has changed.",
-          "spoken": "幾乎一夜之間，資安這場遊戲已經變了，而且現在還繼續受影響。",
-          "align": [
-            {
-              "zh": "幾乎一夜之間",
-              "en": "Almost overnight"
-            },
-            {
-              "zh": "資安這場遊戲已經變了",
-              "en": "the cybersecurity game has changed"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【主詞】 has 【完成的動作】.",
-              "examples": [
-                {
-                  "en": "The cybersecurity game has changed.",
-                  "zh": "資安這場遊戲已經變了。",
-                  "fills": [
-                    "The cybersecurity game",
-                    "changed"
-                  ]
-                },
-                {
-                  "en": "The trend has changed, so I've cut my exposure.",
-                  "zh": "趨勢變了，所以我已經降低曝險。",
-                  "fills": [
-                    "The trend",
-                    "changed, so I've cut my exposure"
-                  ]
-                },
-                {
-                  "en": "Sentiment has finally caught up with the price action.",
-                  "zh": "市場情緒終於追上了價格走勢。",
-                  "fills": [
-                    "Sentiment",
-                    "finally caught up with the price action"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "has changed、has caught up、has empowered 都是現在完成式：變化已經發生，而且影響延續到現在。比過去式 changed 更強調「現在已經不一樣」。",
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "已經發生",
-              "text": "the cybersecurity game has changed"
-            },
-            "arrow": "影響延續到現在",
-            "to": {
-              "label": "現在的狀態不同",
-              "text": "what you own has to be held more securely"
-            }
-          }
-        },
-        {
-          "title": "what 子句當主詞 + 被動：What once required … can now be accomplished",
-          "quote": "What once required sophisticated expertise, significant resources, and considerable time can now be accomplished with alarming speed and scale.",
-          "spoken": "以前要專業、資源和時間才能做的事，現在快得嚇人，規模也大得嚇人。",
-          "align": [
-            {
-              "zh": "以前需要專業、資源和時間的事",
-              "en": "What once required sophisticated expertise, significant resources, and considerable time"
-            },
-            {
-              "zh": "現在可以被完成",
-              "en": "can now be accomplished"
-            },
-            {
-              "zh": "速度快、規模大得驚人",
-              "en": "with alarming speed and scale"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "What once 【以前】 can now 【現在】.",
-              "examples": [
-                {
-                  "en": "What once required sophisticated expertise, significant resources, and considerable time can now be accomplished with alarming speed and scale.",
-                  "zh": "以前要專業、資源和時間才能做的事，現在能以驚人的速度和規模完成。",
-                  "fills": [
-                    "required sophisticated expertise, significant resources, and considerable time",
-                    "be accomplished with alarming speed and scale"
-                  ]
-                },
-                {
-                  "en": "What once took hours of chart work can now be done in minutes.",
-                  "zh": "以前要花好幾個小時看圖的工作，現在幾分鐘就能做完。",
-                  "fills": [
-                    "took hours of chart work",
-                    "be done in minutes"
-                  ]
-                },
-                {
-                  "en": "What once required a research team can now be started by one person.",
-                  "zh": "以前要一組研究團隊才做得到的事，現在一個人就能開始做。",
-                  "fills": [
-                    "required a research team",
-                    "be started by one person"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "What once required… 整段是主詞，動詞是 can now be accomplished。once 和 now 前後對照；主詞很長時，先找主要動詞再回頭讀。",
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "從前",
-              "text": "required expertise, resources, and time"
-            },
-            "arrow": "What once … can now",
-            "to": {
-              "label": "現在",
-              "text": "be accomplished with alarming speed and scale"
-            }
-          }
-        },
-        {
-          "title": "虛主詞 It + be + 形容詞 + that 子句",
-          "quote": "It's also becoming increasingly apparent that purely digital stores of wealth, such as Bitcoin, carry unique risks, particularly when custody arrangements lack adequate safeguards, redundancy, and insurance.",
-          "spoken": "越來越明顯的是，像比特幣這類純數位的財富存放方式，如果保管沒做好，風險會很不一樣。",
-          "align": [
-            {
-              "zh": "越來越明顯的是（It 先佔位）",
-              "en": "It's also becoming increasingly apparent that"
-            },
-            {
-              "zh": "純數位的財富存放方式有獨特風險",
-              "en": "purely digital stores of wealth carry unique risks"
-            },
-            {
-              "zh": "尤其是保管沒有足夠保障時",
-              "en": "when custody arrangements lack adequate safeguards"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "It's 【評述】 that 【真正內容】.",
-              "examples": [
-                {
-                  "en": "It's becoming clear that leadership is narrowing.",
-                  "zh": "越來越明顯的是，領漲的股票越來越少。",
-                  "fills": [
-                    "becoming clear",
-                    "leadership is narrowing"
-                  ]
-                },
-                {
-                  "en": "It's important that you know your exit before you enter.",
-                  "zh": "進場前先知道出場點，這很重要。",
-                  "fills": [
-                    "important",
-                    "you know your exit before you enter"
-                  ]
-                },
-                {
-                  "en": "It's becoming increasingly apparent that digital stores of wealth carry unique risks.",
-                  "zh": "越來越明顯的是，數位的財富存放方式有其獨特風險。",
-                  "fills": [
-                    "becoming increasingly apparent",
-                    "digital stores of wealth carry unique risks"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "真正的主詞是後面的 that 子句，太長所以用 It 先佔位。becoming increasingly apparent 是「越來越明顯」。"
-        },
-        {
-          "title": "no longer just about A, but B：不再只是 A，而是 B",
-          "quote": "is no longer just about what you own, but how securely you own it",
-          "spoken": "現在重點不再只是「你擁有什麼」，而是「你擁有得有多安全」。",
-          "align": [
-            {
-              "zh": "不再只是",
-              "en": "is no longer just about"
-            },
-            {
-              "zh": "你擁有什麼",
-              "en": "what you own"
-            },
-            {
-              "zh": "而是你擁有得有多安全",
-              "en": "but how securely you own it"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【主詞】 is no longer just about 【A】, but 【B】.",
-              "examples": [
-                {
-                  "en": "It is no longer just about what you own, but how securely you own it.",
-                  "zh": "重點不再只是你擁有什麼，而是你擁有得有多安全。",
-                  "fills": [
-                    "It",
-                    "what you own",
-                    "how securely you own it"
-                  ]
-                },
-                {
-                  "en": "Investing is no longer just about picking stocks, but about managing risk.",
-                  "zh": "投資不再只是選股，還包括管理風險。",
-                  "fills": [
-                    "Investing",
-                    "picking stocks",
-                    "about managing risk"
-                  ]
-                },
-                {
-                  "en": "Success is no longer just about being right, but about how much you lose when you're wrong.",
-                  "zh": "成功不再只看你對不對，還要看你錯的時候虧多少。",
-                  "fills": [
-                    "Success",
-                    "being right",
-                    "about how much you lose when you're wrong"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "no longer 是「不再」；just about A, but B 前後對照，第二個 about 常省略。A、B 可以都是疑問詞開頭的名詞子句。",
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "不再只是",
-              "text": "what you own"
-            },
-            "arrow": "no longer just about A, but B",
-            "to": {
-              "label": "而是",
-              "text": "how securely you own it"
-            }
-          }
-        }
-      ],
-      "notes": {
-        "fact": "發文時間 2026-12-03 15:13 UTC（台北 23:13）。全文是看法，沒有提到具體的資安事件、公司、個股或任何數字；用比特幣當作純數位財富的例子。同一天稍早（14:35 UTC）他另發一則引用文，說市場看到了他在資安族群看到的東西。",
-        "opinion": "他認為 AI 讓網路攻擊變得更快、規模更大，資安的重要性大增（或說大家終於意識到威脅）；像比特幣這種純數位資產，如果託管缺乏防護、備援和保險，有獨特風險；他強調有形資產、安全託管和多層保護，財富保全要看「擁有得多安全」。",
-        "risk": "沒有引用具體事件或數據，屬於個人觀點。資安題材熱門不代表每檔資安股都會漲，題材股波動大；對比特幣的看法也只是一家之言。持有任何資產都要了解託管方式和風險。這不是買賣建議，投資有風險。"
-      },
-      "units": [
-        {
-          "en": "Almost overnight, the cybersecurity game has changed.",
-          "zh": "幾乎一夜之間，資安這場遊戲就變了。"
-        },
-        {
-          "en": "Or perhaps our perception of the threat has finally caught up with reality.",
-          "zh": "又或者，是我們對威脅的認知終於追上了現實。"
-        },
-        {
-          "en": "The conversation about wealth preservation is no longer just about what you own, but how securely you own it.",
-          "zh": "談財富保全，已經不只是你擁有什麼，而是你擁有得有多安全。"
-        }
-      ],
-      "audio": "minervini-audio/en_8683cd95b33bc52c.mp3",
-      "paras": [
-        {
-          "en": "Almost overnight, the cybersecurity game has changed. Or perhaps our perception of the threat has finally caught up with reality.",
-          "zh": "幾乎一夜之間，資安這場遊戲就變了。又或者，是我們對威脅的認知終於追上了現實。"
-        },
-        {
-          "en": "AI has empowered bad actors with unprecedented tools to exploit vulnerabilities across virtually every aspect of our digital lives. What once required sophisticated expertise, significant resources, and considerable time can now be accomplished with alarming speed and scale.",
-          "zh": "AI 讓不法分子拿到前所未有的工具，可以利用我們數位生活中幾乎每個面向的漏洞。以前需要高深專業、大量資源和相當多時間才能做到的事，現在能以驚人的速度和規模完成。"
-        },
-        {
-          "en": "It's also becoming increasingly apparent that purely digital stores of wealth, such as Bitcoin, carry unique risks, particularly when custody arrangements lack adequate safeguards, redundancy, and insurance.",
-          "zh": "也越來越明顯的是，純數位的財富儲存形式，像比特幣，帶有獨特的風險，特別是當託管安排缺乏足夠的防護、備援和保險時。"
-        },
-        {
-          "en": "In an increasingly digital world, the importance of tangible assets, secure custody, and multiple layers of protection should not be underestimated.",
-          "zh": "在越來越數位化的世界裡，有形資產、安全託管和多層保護的重要性，不該被低估。"
-        },
-        {
-          "en": "The conversation about wealth preservation is no longer just about what you own, but how securely you own it.",
-          "zh": "談財富保全，已經不只是你擁有什麼，而是你擁有得有多安全。"
-        }
-      ]
     }
   ]
 }
