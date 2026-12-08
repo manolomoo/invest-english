@@ -6,6 +6,599 @@
   },
   "posts": [
     {
+      "id": "2129966635914015155",
+      "url": "https://x.com/markminervini/status/2129966635914015155",
+      "created_at": "2026-12-07T15:49:53Z",
+      "title": "突破只是故事的一部分：要看守不守得住、有沒有跟進；不必預測，只要看清已經和正在發生的事",
+      "kind": "quote post（引用自己 12/7 的貼文）",
+      "text": "Breakouts tell you only part of the story. The important clues come from what happens next: \n- Can they hold?\n- Do they follow through and recover strongly from pullbacks?\n- Do more waves of setups develop and breakout?\nTrading is not and on/off business. You move incrementally and adjust as the landscape changes. Those who understand the landscape the best, adjust the best, and perform the best.  \nYou don't have to know what is going to happen. You just need to know what has happened, what is currently happening, and what should be happening.",
+      "zh": "突破只告訴你故事的一部分。重要的線索來自接下來發生的事：\n- 它們守得住嗎？\n- 有沒有後續跟進，回檔後能不能強勁收復？\n- 有沒有更多一波波的型態成形並突破？\n交易不是一個「全開或全關」的生意（原文 and 應為 an）。你是一步一步慢慢來，隨著局勢變化而調整。最懂局勢的人，調整得最好，績效也最好。\n你不必知道將會發生什麼。你只需要知道已經發生了什麼、現在正在發生什麼，以及照理應該發生什麼。",
+      "paras": [
+        {
+          "en": "Breakouts tell you only part of the story. The important clues come from what happens next:",
+          "zh": "突破只告訴你故事的一部分。重要的線索來自接下來發生的事："
+        },
+        {
+          "en": "- Can they hold?",
+          "zh": "- 它們守得住嗎？"
+        },
+        {
+          "en": "- Do they follow through and recover strongly from pullbacks?",
+          "zh": "- 有沒有後續跟進，回檔後能不能強勁收復？"
+        },
+        {
+          "en": "- Do more waves of setups develop and breakout?",
+          "zh": "- 有沒有更多一波波的型態成形並突破？"
+        },
+        {
+          "en": "Trading is not and on/off business. You move incrementally and adjust as the landscape changes.",
+          "zh": "交易不是一個「全開或全關」的生意（原文 and 應為 an）。你是一步一步慢慢來，隨著局勢變化而調整。"
+        },
+        {
+          "en": "Those who understand the landscape the best, adjust the best, and perform the best.",
+          "zh": "最懂局勢的人，調整得最好，績效也最好。"
+        },
+        {
+          "en": "You don't have to know what is going to happen. You just need to know what has happened, what is currently happening, and what should be happening.",
+          "zh": "你不必知道將會發生什麼。你只需要知道已經發生了什麼、現在正在發生什麼，以及照理應該發生什麼。"
+        }
+      ],
+      "quote": {
+        "label": "他引用自己的前一則",
+        "by": "@markminervini（他自己）",
+        "url": "https://x.com/markminervini/status/2129960553388937673",
+        "summary": "他引用自己 12/7 稍早的貼文：突破有效、資金不夠用代表交易環境好；一直被停損就該抱現金；手氣冷時絕不加大膽子。",
+        "note": "被引用的就是本頁另一課（12/7「判斷交易環境」）的全文，這裡不重複。這則是補充：光看突破不夠，要看突破之後守不守得住、有沒有跟進。"
+      },
+      "vocab": [
+        {
+          "w": "follow through",
+          "pos": "phr. v.",
+          "ipa": "/ˈfɑlo ˌθru/",
+          "zh": "（行情）後續跟進",
+          "note": "交易用語：突破後還有買盤接續推升，而不是衝一下就沒力。名詞 follow-through。",
+          "ex": "Do they follow through and recover strongly from pullbacks?",
+          "ex_zh": "有沒有後續跟進，回檔後能不能強勁收復？"
+        },
+        {
+          "w": "pullback",
+          "pos": "n.",
+          "ipa": "/ˈpʊlˌbæk/",
+          "zh": "回檔、拉回",
+          "note": "上漲途中暫時往下修正。recover from pullbacks = 回檔後漲回來。",
+          "ex": "recover strongly from pullbacks",
+          "ex_zh": "回檔後強勁收復",
+          "form": "pullbacks"
+        },
+        {
+          "w": "setup",
+          "pos": "n.",
+          "ipa": "/ˈsɛtˌʌp/",
+          "zh": "（技術面的）買點型態",
+          "note": "交易用語：股價整理出可以進場的型態，例如盤整後準備突破。waves of setups = 一波波的型態陸續出現。",
+          "ex": "Do more waves of setups develop and breakout?",
+          "ex_zh": "有沒有更多一波波的型態成形並突破？",
+          "form": "setups"
+        },
+        {
+          "w": "incrementally",
+          "pos": "adv.",
+          "ipa": "/ˌɪnkrəˈmɛntḷɪ/",
+          "zh": "逐步地、一點一點地",
+          "note": "形容詞 incremental（漸進的）。move incrementally = 部位慢慢加、慢慢減，不一次全進全出。",
+          "ex": "You move incrementally and adjust as the landscape changes.",
+          "ex_zh": "你是一步一步慢慢來，隨著局勢變化而調整。"
+        },
+        {
+          "w": "landscape",
+          "pos": "n.",
+          "ipa": "/ˈlændˌskep/",
+          "zh": "局勢、整體環境",
+          "note": "原意是「風景、地形」，引申為某領域的整體狀況，如 the market landscape（市場局勢）。",
+          "ex": "adjust as the landscape changes",
+          "ex_zh": "隨著局勢變化而調整"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "as＋子句：「隨著…」",
+          "quote": "You move incrementally and adjust as the landscape changes.",
+          "spoken": "局勢變了，你就跟著調整。",
+          "align": [
+            {
+              "zh": "你一步一步來",
+              "en": "You move incrementally"
+            },
+            {
+              "zh": "並且調整",
+              "en": "and adjust"
+            },
+            {
+              "zh": "隨著局勢變化",
+              "en": "as the landscape changes"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "You adjust as 【什麼】 changes.",
+              "examples": [
+                {
+                  "en": "You adjust as the landscape changes.",
+                  "zh": "你隨著局勢變化而調整。",
+                  "fills": [
+                    "the landscape"
+                  ]
+                },
+                {
+                  "en": "You adjust as the market changes.",
+                  "zh": "你隨著市場變化而調整。",
+                  "fills": [
+                    "the market"
+                  ]
+                },
+                {
+                  "en": "You adjust as the weather changes.",
+                  "zh": "你隨著天氣變化而調整。",
+                  "fills": [
+                    "the weather"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "先",
+              "text": "the landscape changes"
+            },
+            "arrow": "→ 跟著",
+            "to": {
+              "label": "再",
+              "text": "you adjust"
+            }
+          },
+          "note": "as 後面接完整句子時，常表示「隨著…（同時變化）」。和 when 很像，但更有「一邊變、一邊跟著動」的感覺。"
+        },
+        {
+          "title": "Those who …：「…的人」",
+          "quote": "Those who understand the landscape the best, adjust the best, and perform the best.",
+          "spoken": "最懂局勢的人，績效最好。",
+          "align": [
+            {
+              "zh": "那些…的人",
+              "en": "Those who"
+            },
+            {
+              "zh": "最懂局勢",
+              "en": "understand the landscape the best"
+            },
+            {
+              "zh": "績效最好",
+              "en": "perform the best"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Those who 【做什麼】 perform the best.",
+              "examples": [
+                {
+                  "en": "Those who understand the landscape perform the best.",
+                  "zh": "懂局勢的人，績效最好。",
+                  "fills": [
+                    "understand the landscape"
+                  ]
+                },
+                {
+                  "en": "Those who control risk perform the best.",
+                  "zh": "會控制風險的人，績效最好。",
+                  "fills": [
+                    "control risk"
+                  ]
+                },
+                {
+                  "en": "Those who practice every day perform the best.",
+                  "zh": "每天練習的人，表現最好。",
+                  "fills": [
+                    "practice every day"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "Those who＋動詞＝「做…的那些人」，整串當主詞，動詞用複數。原文逗號較多，是口語強調的寫法。"
+        },
+        {
+          "title": "don't have to vs. just need to：「不必…，只需要…」",
+          "quote": "You don't have to know what is going to happen.",
+          "spoken": "你不用猜未來，只要看清楚現在。",
+          "align": [
+            {
+              "zh": "你不必知道",
+              "en": "You don't have to know"
+            },
+            {
+              "zh": "將會發生什麼",
+              "en": "what is going to happen"
+            },
+            {
+              "zh": "你只需要知道",
+              "en": "You just need to know"
+            },
+            {
+              "zh": "已經發生了什麼",
+              "en": "what has happened"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "You just need to know what 【時態】.",
+              "examples": [
+                {
+                  "en": "You just need to know what has happened.",
+                  "zh": "你只需要知道已經發生了什麼。",
+                  "fills": [
+                    "has happened"
+                  ]
+                },
+                {
+                  "en": "You just need to know what is currently happening.",
+                  "zh": "你只需要知道現在正在發生什麼。",
+                  "fills": [
+                    "is currently happening"
+                  ]
+                },
+                {
+                  "en": "You just need to know what should be happening.",
+                  "zh": "你只需要知道照理應該發生什麼。",
+                  "fills": [
+                    "should be happening"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "不必",
+              "text": "what is going to happen"
+            },
+            "arrow": "vs.",
+            "to": {
+              "label": "只需要",
+              "text": "what has happened / is happening"
+            }
+          },
+          "note": "don't have to＝不必（不是「不可以」）。後面三個 what 子句分別用現在完成式、現在進行式、should be V-ing，正好是「過去、現在、應該」。"
+        }
+      ],
+      "notes": {
+        "fact": "發文時間 2026-12-07 15:49 UTC（台北 12/7 23:49），Minervini 引用自己約 24 分鐘前的貼文（12/7 15:25 UTC）。沒有圖片，也沒有提到個股、價位或數字。原文「not and on/off business」的 and 應是 an 的筆誤。",
+        "opinion": "他的看法：突破只是故事的一部分，重要的是接下來──守不守得住、有沒有後續跟進、回檔後能否強勁收復、有沒有更多型態陸續成形並突破。交易不是全進全出，而是隨局勢逐步調整；最懂局勢的人調整得最好、績效也最好。你不必預測未來，只要知道已發生、正在發生、和照理應該發生的事。",
+        "risk": "「守得住、有跟進」都要事後一段時間才看得出來，判斷常有落差；逐步調整也不保證避開虧損。這是他個人的交易觀念，不保證獲利。本頁只供學英文，不構成買賣建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "Breakouts tell you only part of the story.",
+          "zh": "突破只告訴你故事的一部分。"
+        },
+        {
+          "en": "The important clues come from what happens next:",
+          "zh": "重要的線索來自接下來發生的事："
+        },
+        {
+          "en": "Can they hold?",
+          "zh": "它們守得住嗎？"
+        },
+        {
+          "en": "Do they follow through and recover strongly from pullbacks?",
+          "zh": "有沒有後續跟進，回檔後能不能強勁收復？"
+        },
+        {
+          "en": "Do more waves of setups develop and breakout?",
+          "zh": "有沒有更多一波波的型態成形並突破？"
+        },
+        {
+          "en": "You move incrementally and adjust as the landscape changes.",
+          "zh": "你是一步一步慢慢來，隨著局勢變化而調整。"
+        },
+        {
+          "en": "Those who understand the landscape the best, adjust the best, and perform the best.",
+          "zh": "最懂局勢的人，調整得最好，績效也最好。"
+        },
+        {
+          "en": "You don't have to know what is going to happen.",
+          "zh": "你不必知道將會發生什麼。"
+        },
+        {
+          "en": "You just need to know what has happened, what is currently happening, and what should be happening.",
+          "zh": "你只需要知道已經發生了什麼、現在正在發生什麼，以及照理應該發生什麼。"
+        }
+      ],
+      "audio": "minervini-audio/en_6e4a955a32c72091.mp3"
+    },
+    {
+      "id": "2129960553388937673",
+      "url": "https://x.com/markminervini/status/2129960553388937673",
+      "created_at": "2026-12-07T15:25:43Z",
+      "title": "突破有效、資金不夠用＝環境好；一直被停損＝抱現金：手氣冷時絕不加大膽子",
+      "kind": "original post",
+      "text": "There’s a simple way to gauge the health of the trading environment:\nWhen breakouts are working and you’re running out of capital to deploy, and still there are more opportunities you wish you were participating in, the trading environment is good.\nWhen your positions are getting stopped and you're feeling lots of pressure with few ideas working and setting up, cash is the place to be. \nThat’s been a tried-and-true message and a reliable indicator throughout my entire career. To avoid the volatile periods and the big drawdowns, you must learn to gauge when the reward to aggravation ratio is simply too low. This is the essence of one of my major trading disciplines: never get bold when running cold.",
+      "zh": "判斷交易環境好不好，有個簡單的方法：\n當突破都有效、你的資金快要不夠用，卻還有更多你希望能參與的機會時，交易環境就是好的。\n當你的部位一直被停損出場、壓力很大、能成功和正在成形的標的很少時，現金就是最好的去處。\n這在我整個職業生涯裡，一直是屢試不爽的訊息，也是可靠的指標。想避開劇烈震盪的時期和大幅回撤，你就必須學會判斷什麼時候「報酬對比折騰」的比例實在太低。這就是我主要交易紀律之一的精髓：手氣冷的時候，絕不要變大膽。",
+      "paras": [
+        {
+          "en": "There’s a simple way to gauge the health of the trading environment:",
+          "zh": "判斷交易環境好不好，有個簡單的方法："
+        },
+        {
+          "en": "When breakouts are working and you’re running out of capital to deploy, and still there are more opportunities you wish you were participating in, the trading environment is good.",
+          "zh": "當突破都有效、你的資金快要不夠用，卻還有更多你希望能參與的機會時，交易環境就是好的。"
+        },
+        {
+          "en": "When your positions are getting stopped and you're feeling lots of pressure with few ideas working and setting up, cash is the place to be.",
+          "zh": "當你的部位一直被停損出場、壓力很大、能成功和正在成形的標的很少時，現金就是最好的去處。"
+        },
+        {
+          "en": "That’s been a tried-and-true message and a reliable indicator throughout my entire career. To avoid the volatile periods and the big drawdowns, you must learn to gauge when the reward to aggravation ratio is simply too low.",
+          "zh": "這在我整個職業生涯裡，一直是屢試不爽的訊息，也是可靠的指標。想避開劇烈震盪的時期和大幅回撤，你就必須學會判斷什麼時候「報酬對比折騰」的比例實在太低。"
+        },
+        {
+          "en": "This is the essence of one of my major trading disciplines: never get bold when running cold.",
+          "zh": "這就是我主要交易紀律之一的精髓：手氣冷的時候，絕不要變大膽。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "gauge",
+          "pos": "v.",
+          "ipa": "/gedʒ/",
+          "zh": "判斷、估量",
+          "note": "原意是「用儀表測量」，引申為憑跡象判斷情況。gauge the health of… = 評估…的健康程度。名詞 gauge 是儀表（如 fuel gauge 油表）。",
+          "ex": "There’s a simple way to gauge the health of the trading environment",
+          "ex_zh": "判斷交易環境好不好，有個簡單的方法"
+        },
+        {
+          "w": "breakout",
+          "pos": "n.",
+          "ipa": "/ˈbrekˌaʊt/",
+          "zh": "突破（股價衝過壓力區）",
+          "note": "技術分析用語：股價突破整理區間或前高。breakouts are working = 突破後真的繼續漲，而不是馬上跌回來（失敗突破 failed breakout）。",
+          "ex": "When breakouts are working",
+          "ex_zh": "當突破都有效",
+          "form": "breakouts"
+        },
+        {
+          "w": "deploy",
+          "pos": "v.",
+          "ipa": "/dɪˈplɔɪ/",
+          "zh": "投入、動用（資金）",
+          "note": "原意是「部署（兵力）」。投資圈說 deploy capital = 把資金投入市場。running out of capital to deploy = 可以投入的錢快用完了。",
+          "ex": "you’re running out of capital to deploy",
+          "ex_zh": "你的資金快要不夠用"
+        },
+        {
+          "w": "drawdown",
+          "pos": "n.",
+          "ipa": "/ˈdrɔˌdaʊn/",
+          "zh": "回撤（帳戶從高點下跌的幅度）",
+          "note": "投資用語：資產淨值從最高點往下掉的幅度，例如從 100 萬跌到 80 萬就是 20% 的回撤。big drawdowns = 大幅回撤。",
+          "ex": "To avoid the volatile periods and the big drawdowns",
+          "ex_zh": "想避開劇烈震盪的時期和大幅回撤",
+          "form": "drawdowns"
+        },
+        {
+          "w": "aggravation",
+          "pos": "n.",
+          "ipa": "/ˌægrəˈveʃən/",
+          "zh": "惱火、折騰",
+          "note": "reward to aggravation ratio 是他的說法：賺到的報酬，對比你承受的煩惱和壓力。比例太低＝很折騰卻賺不到，不如先休息。",
+          "ex": "the reward to aggravation ratio is simply too low",
+          "ex_zh": "「報酬對比折騰」的比例實在太低"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "When …, …：「當…的時候，就…」描述條件與結果",
+          "quote": "When your positions are getting stopped and you're feeling lots of pressure with few ideas working and setting up, cash is the place to be.",
+          "spoken": "一直被停損、壓力很大的時候，抱現金最好。",
+          "align": [
+            {
+              "zh": "當你的部位一直被停損",
+              "en": "When your positions are getting stopped"
+            },
+            {
+              "zh": "現金",
+              "en": "cash"
+            },
+            {
+              "zh": "就是最好的去處",
+              "en": "is the place to be"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "When 【情況】, cash is the place to be.",
+              "examples": [
+                {
+                  "en": "When your positions are getting stopped, cash is the place to be.",
+                  "zh": "部位一直被停損的時候，現金就是最好的去處。",
+                  "fills": [
+                    "your positions are getting stopped"
+                  ]
+                },
+                {
+                  "en": "When nothing is working, cash is the place to be.",
+                  "zh": "什麼都不靈的時候，現金就是最好的去處。",
+                  "fills": [
+                    "nothing is working"
+                  ]
+                },
+                {
+                  "en": "When you feel lots of pressure, cash is the place to be.",
+                  "zh": "壓力很大的時候，現金就是最好的去處。",
+                  "fills": [
+                    "you feel lots of pressure"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "情況",
+              "text": "positions are getting stopped"
+            },
+            "arrow": "→ 就",
+            "to": {
+              "label": "做法",
+              "text": "cash is the place to be"
+            }
+          },
+          "note": "When 子句放前面講情況，逗號後面講該怎麼做。the place to be 是口語「最該待的地方」。"
+        },
+        {
+          "title": "To V…, you must …：句首不定詞表「為了…」",
+          "quote": "To avoid the volatile periods and the big drawdowns, you must learn to gauge when the reward to aggravation ratio is simply too low.",
+          "spoken": "想避開大跌，你就得學會看時機。",
+          "align": [
+            {
+              "zh": "想避開",
+              "en": "To avoid"
+            },
+            {
+              "zh": "大幅回撤",
+              "en": "the big drawdowns"
+            },
+            {
+              "zh": "你就必須學會",
+              "en": "you must learn to"
+            },
+            {
+              "zh": "判斷時機",
+              "en": "gauge when…"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "To 【目的】, you must 【做法】.",
+              "examples": [
+                {
+                  "en": "To avoid big drawdowns, you must learn to wait.",
+                  "zh": "想避開大幅回撤，你就必須學會等待。",
+                  "fills": [
+                    "avoid big drawdowns",
+                    "learn to wait"
+                  ]
+                },
+                {
+                  "en": "To protect your capital, you must cut losses quickly.",
+                  "zh": "想保護本金，你就必須快速停損。",
+                  "fills": [
+                    "protect your capital",
+                    "cut losses quickly"
+                  ]
+                },
+                {
+                  "en": "To speak fluently, you must practice every day.",
+                  "zh": "想說得流利，你就必須每天練習。",
+                  "fills": [
+                    "speak fluently",
+                    "practice every day"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "To＋原形動詞放句首，意思是「為了…／想要…」，逗號後面才是主要的句子。"
+        },
+        {
+          "title": "never V when V-ing：「…的時候絕不要…」（省略主詞的 when 子句）",
+          "quote": "never get bold when running cold",
+          "spoken": "手氣不順的時候，千萬別變大膽。",
+          "align": [
+            {
+              "zh": "絕不要",
+              "en": "never"
+            },
+            {
+              "zh": "變大膽",
+              "en": "get bold"
+            },
+            {
+              "zh": "手氣冷的時候",
+              "en": "when running cold"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Never 【做什麼】 when 【V-ing】.",
+              "examples": [
+                {
+                  "en": "Never get bold when running cold.",
+                  "zh": "手氣冷的時候，絕不要變大膽。",
+                  "fills": [
+                    "get bold",
+                    "running cold"
+                  ]
+                },
+                {
+                  "en": "Never add size when losing money.",
+                  "zh": "正在賠錢的時候，絕不要加大部位。",
+                  "fills": [
+                    "add size",
+                    "losing money"
+                  ]
+                },
+                {
+                  "en": "Never make big decisions when feeling angry.",
+                  "zh": "生氣的時候，絕不要做重大決定。",
+                  "fills": [
+                    "make big decisions",
+                    "feeling angry"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "when running cold 是 when you are running cold 省略了 you are。bold／cold 押韻，好記；run cold 指手氣、表現變冷。"
+        }
+      ],
+      "notes": {
+        "fact": "發文時間 2026-12-07 15:25 UTC（台北 12/7 23:25），Minervini 自己的原創貼文，沒有引用、沒有圖片。內容是交易觀念，沒有提到個股、價位、報酬或其他數字。",
+        "opinion": "他的看法：判斷交易環境很簡單──突破有效、資金不夠用、機會多到參與不完，代表環境好；部位一直被停損、壓力大、少有標的成功或成形，就該抱現金。他說這是他整個職業生涯都可靠的指標；要避開震盪和大幅回撤，得學會判斷「報酬對比折騰」太低的時候，也就是他的紀律：手氣冷時絕不加大膽子。",
+        "risk": "這是他的經驗法則，不是可以量化驗證的指標；「突破有效」或「一直停損」都是事後才比較清楚，抱現金也可能錯過反彈。照他的方法做不保證獲利，仍可能虧損。本頁只供學英文，不構成買賣建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "There’s a simple way to gauge the health of the trading environment:",
+          "zh": "判斷交易環境好不好，有個簡單的方法："
+        },
+        {
+          "en": "When breakouts are working and you’re running out of capital to deploy, and still there are more opportunities you wish you were participating in, the trading environment is good.",
+          "zh": "當突破都有效、你的資金快要不夠用，卻還有更多你希望能參與的機會時，交易環境就是好的。"
+        },
+        {
+          "en": "When your positions are getting stopped and you're feeling lots of pressure with few ideas working and setting up, cash is the place to be.",
+          "zh": "當你的部位一直被停損出場、壓力很大、能成功和正在成形的標的很少時，現金就是最好的去處。"
+        },
+        {
+          "en": "That’s been a tried-and-true message and a reliable indicator throughout my entire career.",
+          "zh": "這在我整個職業生涯裡，一直是屢試不爽的訊息，也是可靠的指標。"
+        },
+        {
+          "en": "To avoid the volatile periods and the big drawdowns, you must learn to gauge when the reward to aggravation ratio is simply too low.",
+          "zh": "想避開劇烈震盪的時期和大幅回撤，你就必須學會判斷什麼時候「報酬對比折騰」的比例實在太低。"
+        },
+        {
+          "en": "This is the essence of one of my major trading disciplines: never get bold when running cold.",
+          "zh": "這就是我主要交易紀律之一的精髓：手氣冷的時候，絕不要變大膽。"
+        }
+      ],
+      "audio": "minervini-audio/en_359a2e1bd8ee09e9.mp3"
+    },
+    {
       "id": "2129596305869504997",
       "url": "https://x.com/markminervini/status/2129596305869504997",
       "created_at": "2026-12-06T15:18:19Z",
@@ -374,655 +967,6 @@
         }
       ],
       "audio": "minervini-audio/en_7ec49119f7797d93.mp3"
-    },
-    {
-      "id": "2128988612247101456",
-      "url": "https://x.com/markminervini/status/2128988612247101456",
-      "created_at": "2026-12-04T23:03:34Z",
-      "title": "「你怎麼會賺錢？」──股票從買價漲上來了：他的分批加碼時間表",
-      "kind": "quote post（引用網友提問）",
-      "text": "My stocks have gone up from my purchase prices... that's how! Yes, I \"posted\" a few days ago; that doesn't mean that's when I bought every stock. Sorry, but my members get the first call. I've been adding longs incrementally on: 11/13 (1) - 11/24 (2) - 11/25 (1) - 12/1 (2) - 12/2 (1) - 12/4 (1). Currently own 8 stocks long. No shorts. My first long was entered while I was still short. If you have been following me here on X, you will remember, I closed the shorts completely on 11/19. Have a great weekend. 😇🙏",
-      "zh": "我的股票都從我的買進價漲上來了……就是這樣賺的！對，我是幾天前「發文」說的；但那不代表我每一檔都是那時候才買的。抱歉，但我的會員會先拿到通知。我一直在分批加碼多單，日期是：11/13（1）－11/24（2）－11/25（1）－12/1（2）－12/2（1）－12/4（1）。目前持有 8 檔多單。沒有空單。我的第一筆多單，是在我還持有空單的時候就進場了。如果你一直有在 X 上追蹤我，你會記得，我在 11/19 就把空單全部回補了。祝週末愉快。😇🙏",
-      "quote": {
-        "label": "他引用的網友提問",
-        "by": "@sunnys219111（網友）",
-        "url": "https://x.com/sunnys219111/status/2128924115822330220",
-        "text": "@markminervini How are you profitable? You literally added longs a few days back.",
-        "summary": "網友質疑：「你怎麼會賺錢？你明明幾天前才加多單。」",
-        "note": "這是網友的提問，不是 Minervini 說的。他這則就是在回答：發文的時間不等於買進的時間。"
-      },
-      "paras": [
-        {
-          "en": "My stocks have gone up from my purchase prices... that's how! Yes, I \"posted\" a few days ago; that doesn't mean that's when I bought every stock.",
-          "zh": "我的股票都從我的買進價漲上來了……就是這樣賺的！對，我是幾天前「發文」說的；但那不代表我每一檔都是那時候才買的。"
-        },
-        {
-          "en": "Sorry, but my members get the first call. I've been adding longs incrementally on: 11/13 (1) - 11/24 (2) - 11/25 (1) - 12/1 (2) - 12/2 (1) - 12/4 (1).",
-          "zh": "抱歉，但我的會員會先拿到通知。我一直在分批加碼多單，日期是：11/13（1）－11/24（2）－11/25（1）－12/1（2）－12/2（1）－12/4（1）。"
-        },
-        {
-          "en": "Currently own 8 stocks long. No shorts. My first long was entered while I was still short.",
-          "zh": "目前持有 8 檔多單。沒有空單。我的第一筆多單，是在我還持有空單的時候就進場了。"
-        },
-        {
-          "en": "If you have been following me here on X, you will remember, I closed the shorts completely on 11/19. Have a great weekend. 😇🙏",
-          "zh": "如果你一直有在 X 上追蹤我，你會記得，我在 11/19 就把空單全部回補了。祝週末愉快。😇🙏"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "purchase price",
-          "form": "purchase prices",
-          "pos": "n.",
-          "ipa": "/ˈpɝtʃəs praɪs/",
-          "zh": "買進價、進場成本",
-          "note": "你當初買進的價格。漲上去了叫 up from my purchase price；也常說 cost basis（持股成本）。",
-          "ex": "My stocks have gone up from my purchase prices",
-          "ex_zh": "我的股票都從我的買進價漲上來了"
-        },
-        {
-          "w": "get the first call",
-          "pos": "phr.",
-          "ipa": "/kɔl/",
-          "zh": "最先得到消息、優先被通知",
-          "note": "first call 是「第一個被通知、優先權」。這裡指付費會員比 X 上的追蹤者先知道他的買賣動作。",
-          "ex": "Sorry, but my members get the first call.",
-          "ex_zh": "抱歉，但我的會員會先拿到通知。"
-        },
-        {
-          "w": "long",
-          "pos": "n./adv.",
-          "ipa": "/lɔŋ/",
-          "zh": "多單、做多（買進看漲）",
-          "note": "交易用語：add longs = 加碼多單；own 8 stocks long = 做多持有 8 檔。相反是 short（空單）。",
-          "ex": "Currently own 8 stocks long.",
-          "ex_zh": "目前持有 8 檔多單。"
-        },
-        {
-          "w": "incrementally",
-          "pos": "adv.",
-          "ipa": "/ˌɪŋkrəˈmɛntəli/",
-          "zh": "逐步地、一點一點地",
-          "note": "increment 是「增量」。分批加碼、不一次全押，就是 add incrementally。",
-          "ex": "I've been adding longs incrementally on: 11/13 (1)",
-          "ex_zh": "我一直在分批加碼多單，日期是：11/13（1）"
-        },
-        {
-          "w": "short",
-          "form": "shorts",
-          "pos": "n./adj.",
-          "ipa": "/ʃɔrt/",
-          "zh": "空單；做空的（看跌）",
-          "note": "shorts 是「空單」；be still short = 還有空單在手上、還在做空。No shorts. = 沒有空單。",
-          "ex": "My first long was entered while I was still short.",
-          "ex_zh": "我的第一筆多單，是在我還持有空單的時候就進場了。"
-        },
-        {
-          "w": "close",
-          "form": "closed",
-          "pos": "v.",
-          "ipa": "/kloz/",
-          "zh": "平倉、了結（部位）",
-          "note": "close a position = 把部位了結。空單平倉就是「回補」（buy to cover），close the shorts completely = 空單全部回補。這裡念 /kloz/，不是形容詞 close /klos/。",
-          "ex": "I closed the shorts completely on 11/19.",
-          "ex_zh": "我在 11/19 就把空單全部回補了。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "…; that doesn't mean …：「那不代表…」",
-          "quote": "Yes, I \"posted\" a few days ago; that doesn't mean that's when I bought every stock.",
-          "spoken": "我是幾天前發文沒錯，但那不代表我是那天才買的。",
-          "align": [
-            {
-              "zh": "我是幾天前發文的",
-              "en": "I \"posted\" a few days ago"
-            },
-            {
-              "zh": "那不代表",
-              "en": "that doesn't mean"
-            },
-            {
-              "zh": "我是那時候才買每一檔",
-              "en": "that's when I bought every stock"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【事實】; that doesn't mean 【誤會】.",
-              "examples": [
-                {
-                  "en": "I posted a few days ago; that doesn't mean that's when I bought every stock.",
-                  "zh": "我是幾天前發文的；那不代表我每一檔都是那時候才買的。",
-                  "fills": [
-                    "I posted a few days ago",
-                    "that's when I bought every stock"
-                  ]
-                },
-                {
-                  "en": "The stock dipped today; that doesn't mean the trend is over.",
-                  "zh": "這檔股票今天跌了一下；那不代表趨勢結束了。",
-                  "fills": [
-                    "The stock dipped today",
-                    "the trend is over"
-                  ]
-                },
-                {
-                  "en": "I'm being careful; that doesn't mean I'm bearish.",
-                  "zh": "我很謹慎；那不代表我看空。",
-                  "fills": [
-                    "I'm being careful",
-                    "I'm bearish"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "看到的事實",
-              "text": "I \"posted\" a few days ago"
-            },
-            "arrow": "≠",
-            "to": {
-              "label": "不能推論成",
-              "text": "that's when I bought every stock"
-            }
-          },
-          "note": "前面先承認一件事，後面用 that doesn't mean 擋掉別人的錯誤推論。反駁時很好用，語氣不衝。"
-        },
-        {
-          "title": "現在完成進行式 I've been + V-ing：一直持續在做",
-          "quote": "I've been adding longs incrementally on: 11/13 (1) - 11/24 (2) - 11/25 (1) - 12/1 (2) - 12/2 (1) - 12/4 (1).",
-          "spoken": "我這陣子一直在一點一點地加多單。",
-          "align": [
-            {
-              "zh": "我一直在",
-              "en": "I've been"
-            },
-            {
-              "zh": "加碼多單",
-              "en": "adding longs"
-            },
-            {
-              "zh": "一點一點地",
-              "en": "incrementally"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "I've been 【在做的事】 【怎麼做】.",
-              "examples": [
-                {
-                  "en": "I've been adding longs incrementally.",
-                  "zh": "我一直在分批加碼多單。",
-                  "fills": [
-                    "adding longs",
-                    "incrementally"
-                  ]
-                },
-                {
-                  "en": "I've been cutting losses quickly.",
-                  "zh": "我一直都很快就停損。",
-                  "fills": [
-                    "cutting losses",
-                    "quickly"
-                  ]
-                },
-                {
-                  "en": "I've been raising cash slowly.",
-                  "zh": "我一直在慢慢提高現金部位。",
-                  "fills": [
-                    "raising cash",
-                    "slowly"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "sequence",
-            "from": {
-              "label": "從 11/13 開始",
-              "text": "11/13 (1) - 11/24 (2) - 11/25 (1)"
-            },
-            "arrow": "一路持續到現在",
-            "to": {
-              "label": "到 12/4",
-              "text": "12/1 (2) - 12/2 (1) - 12/4 (1)"
-            }
-          },
-          "note": "have been + V-ing 表示從過去某時開始、到現在還在持續的動作。後面列的日期正好說明「不是一天買完」。"
-        },
-        {
-          "title": "被動＋while：「還在…的時候，就已經…」",
-          "quote": "My first long was entered while I was still short.",
-          "spoken": "我還有空單在手上的時候，第一筆多單就已經進場了。",
-          "align": [
-            {
-              "zh": "我的第一筆多單",
-              "en": "My first long"
-            },
-            {
-              "zh": "被建立（進場）了",
-              "en": "was entered"
-            },
-            {
-              "zh": "那時我還在做空",
-              "en": "while I was still short"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【做了什麼】 while I was still 【當時的狀態】.",
-              "examples": [
-                {
-                  "en": "My first long was entered while I was still short.",
-                  "zh": "我還在做空的時候，就買進了第一筆多單。",
-                  "fills": [
-                    "My first long was entered",
-                    "short"
-                  ]
-                },
-                {
-                  "en": "I started buying while I was still nervous.",
-                  "zh": "我還很緊張的時候，就開始買了。",
-                  "fills": [
-                    "I started buying",
-                    "nervous"
-                  ]
-                },
-                {
-                  "en": "I took some profits while I was still ahead.",
-                  "zh": "我還賺著的時候，先獲利了結一部分。",
-                  "fills": [
-                    "I took some profits",
-                    "ahead"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "while 連接兩件同時存在的事；still 強調「當時還沒結束」。was entered 是被動，主角是那筆多單，不是他本人。"
-        },
-        {
-          "title": "If you have been V-ing, you will …：條件句",
-          "quote": "If you have been following me here on X, you will remember, I closed the shorts completely on 11/19.",
-          "spoken": "如果你一直有在 X 上追蹤我，你就會記得。",
-          "align": [
-            {
-              "zh": "如果你一直有在追蹤我",
-              "en": "If you have been following me"
-            },
-            {
-              "zh": "在 X 上",
-              "en": "here on X"
-            },
-            {
-              "zh": "你就會記得",
-              "en": "you will remember"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "If you have been 【一直在做的事】, you will 【結果】.",
-              "examples": [
-                {
-                  "en": "If you have been following me here on X, you will remember.",
-                  "zh": "如果你一直有在 X 上追蹤我，你就會記得。",
-                  "fills": [
-                    "following me here on X",
-                    "remember"
-                  ]
-                },
-                {
-                  "en": "If you have been watching the leaders, you will see the change.",
-                  "zh": "如果你一直有在看領漲股，你就會看到變化。",
-                  "fills": [
-                    "watching the leaders",
-                    "see the change"
-                  ]
-                },
-                {
-                  "en": "If you have been keeping a trading journal, you will spot your mistakes.",
-                  "zh": "如果你一直有寫交易日誌，你就會發現自己的錯誤。",
-                  "fills": [
-                    "keeping a trading journal",
-                    "spot your mistakes"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "condition",
-            "from": {
-              "label": "如果",
-              "text": "you have been following me here on X"
-            },
-            "arrow": "就會",
-            "to": {
-              "label": "結果",
-              "text": "you will remember"
-            }
-          },
-          "note": "If 子句用現在完成進行式（一直有在做），主句用 will 說會有的結果。這句也有一點「你沒在看才會誤會」的語氣。"
-        }
-      ],
-      "notes": {
-        "fact": "發文時間 2026-12-04 23:03 UTC（台北 12/5 07:03），引用網友 @sunnys219111 的提問「你怎麼會賺錢？你明明幾天前才加多單」。以下都是他本人自述、未經查證：加碼日期 11/13（1）、11/24（2）、11/25（1）、12/1（2）、12/2（1）、12/4（1），括號數字加總正好 8，看起來是當天買進的檔數（他沒明說）；目前持有 8 檔多單、沒有空單；第一筆多單是在還有空單時進場；11/19 已把空單全部回補。他沒有說是哪些股票、買進價或報酬率。",
-        "opinion": "他的說法：股票都已從買進價上漲，所以賺錢；「發文」的時間不等於他實際買進的時間；付費會員會比 X 上的追蹤者先得到通知。",
-        "risk": "持股名稱、買價和績效都沒公開，自述的獲利無法驗證。「members get the first call」帶有替付費會員服務宣傳的意味。看到他發文才跟進，買點可能和他不同，結果也可能不同。這是他自己的操作紀錄，不是買賣建議，也不保證獲利，投資有風險。"
-      },
-      "units": [
-        {
-          "en": "My stocks have gone up from my purchase prices... that's how!",
-          "zh": "我的股票都從我的買進價漲上來了……就是這樣賺的！"
-        },
-        {
-          "en": "Yes, I \"posted\" a few days ago; that doesn't mean that's when I bought every stock.",
-          "zh": "對，我是幾天前「發文」說的；但那不代表我每一檔都是那時候才買的。"
-        },
-        {
-          "en": "Sorry, but my members get the first call.",
-          "zh": "抱歉，但我的會員會先拿到通知。"
-        },
-        {
-          "en": "I've been adding longs incrementally on: 11/13 (1) - 11/24 (2) - 11/25 (1) - 12/1 (2) - 12/2 (1) - 12/4 (1).",
-          "zh": "我一直在分批加碼多單，日期是：11/13（1）－11/24（2）－11/25（1）－12/1（2）－12/2（1）－12/4（1）。"
-        },
-        {
-          "en": "Currently own 8 stocks long.",
-          "zh": "目前持有 8 檔多單。"
-        },
-        {
-          "en": "No shorts.",
-          "zh": "沒有空單。"
-        },
-        {
-          "en": "My first long was entered while I was still short.",
-          "zh": "我的第一筆多單，是在我還持有空單的時候就進場了。"
-        },
-        {
-          "en": "If you have been following me here on X, you will remember, I closed the shorts completely on 11/19.",
-          "zh": "如果你一直有在 X 上追蹤我，你會記得，我在 11/19 就把空單全部回補了。"
-        },
-        {
-          "en": "Have a great weekend. 😇🙏",
-          "zh": "祝週末愉快。😇🙏"
-        }
-      ],
-      "audio": "minervini-audio/en_c319bf85d43fd432.mp3"
-    },
-    {
-      "id": "2128870149663203699",
-      "url": "https://x.com/markminervini/status/2128870149663203699",
-      "created_at": "2026-12-04T15:12:50Z",
-      "title": "指數照劇本回檔：真正的考驗是市場能不能避開出貨",
-      "kind": "quote post（引用自己 12/1 的貼文）",
-      "text": "Indexes are pulling back right on schedule. Our longs are holding up relatively well - profitable on balance -  so I'm encouraged. Now comes the real test: can the market avoid distribution? Do stock setups and recent breakouts hold up?",
-      "zh": "指數正照著預期的時間表回檔。我們的多單撐得相對不錯──整體算起來是賺錢的──所以我覺得受到鼓舞。現在真正的考驗來了：市場能不能避開「出貨」？個股的進場型態和最近的突破，撐不撐得住？",
-      "quote": {
-        "label": "他引用自己的前一則",
-        "by": "@markminervini（他自己）",
-        "url": "https://x.com/markminervini/status/2127801731266314586",
-        "summary": "他引用自己 12/1 的貼文：修正後先用小部位試單，要看到行情跟進才加碼；市場還沒完全脫離險境，他對資安和生技有興趣。",
-        "note": "被引用的是 Minervini 自己 12/1 的貼文（修正後先用試單，看到跟進才加碼），這裡不重複全文。這則是在回報：試單進場後，指數回檔時多單表現如何。"
-      },
-      "paras": [
-        {
-          "en": "Indexes are pulling back right on schedule. Our longs are holding up relatively well - profitable on balance - so I'm encouraged.",
-          "zh": "指數正照著預期的時間表回檔。我們的多單撐得相對不錯──整體算起來是賺錢的──所以我覺得受到鼓舞。"
-        },
-        {
-          "en": "Now comes the real test: can the market avoid distribution? Do stock setups and recent breakouts hold up?",
-          "zh": "現在真正的考驗來了：市場能不能避開「出貨」？個股的進場型態和最近的突破，撐不撐得住？"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "pull back",
-          "form": "pulling back",
-          "pos": "phr. v.",
-          "ipa": "/pʊl bæk/",
-          "zh": "（股價、指數）回檔、拉回",
-          "note": "漲一段之後往下修一點叫 pull back；名詞是 pullback（回檔）。比 correction（修正）的跌幅小。",
-          "ex": "Indexes are pulling back right on schedule.",
-          "ex_zh": "指數正照著預期的時間表回檔。"
-        },
-        {
-          "w": "on schedule",
-          "pos": "phr.",
-          "ipa": "/ˈskɛdʒʊl/",
-          "zh": "按照預定時間、如預期",
-          "note": "right on schedule = 剛好照時程來。他用這句表示回檔是意料中的事，不是意外。",
-          "ex": "pulling back right on schedule",
-          "ex_zh": "正照著預期的時間表回檔"
-        },
-        {
-          "w": "hold up",
-          "form": "holding up",
-          "pos": "phr. v.",
-          "ipa": "/hold ʌp/",
-          "zh": "撐住、表現不錯（沒有被拖垮）",
-          "note": "大盤跌、個股沒跟著崩，就叫 holding up well。句尾的 Do … breakouts hold up? 也是同一個片語。",
-          "ex": "Our longs are holding up relatively well",
-          "ex_zh": "我們的多單撐得相對不錯"
-        },
-        {
-          "w": "on balance",
-          "pos": "phr.",
-          "ipa": "/ˈbæləns/",
-          "zh": "整體來說、加總起來",
-          "note": "有賺有賠，但合起來是正的，就說 profitable on balance。",
-          "ex": "profitable on balance",
-          "ex_zh": "整體算起來是賺錢的"
-        },
-        {
-          "w": "distribution",
-          "pos": "n.",
-          "ipa": "/ˌdɪstrəˈbjuʃən/",
-          "zh": "出貨（大戶在高檔分批賣出）",
-          "note": "技術分析用語：指數或股票帶量下跌、大資金悄悄賣出，叫 distribution；相反的「吸籌、進貨」是 accumulation。",
-          "ex": "can the market avoid distribution?",
-          "ex_zh": "市場能不能避開出貨？"
-        },
-        {
-          "w": "breakout",
-          "form": "breakouts",
-          "pos": "n.",
-          "ipa": "/ˈbrekˌaʊt/",
-          "zh": "突破（股價衝出整理區間）",
-          "note": "stock setups 是「進場型態」，breakout 是股價從型態往上突破。突破後能不能站穩（hold up），是 Minervini 判斷行情健康與否的重點。",
-          "ex": "Do stock setups and recent breakouts hold up?",
-          "ex_zh": "個股的進場型態和最近的突破，撐不撐得住？"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "Now comes + 主詞：副詞放句首的倒裝",
-          "quote": "Now comes the real test",
-          "spoken": "現在，真正的考驗來了。",
-          "align": [
-            {
-              "zh": "現在",
-              "en": "Now"
-            },
-            {
-              "zh": "來了",
-              "en": "comes"
-            },
-            {
-              "zh": "真正的考驗",
-              "en": "the real test"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Now comes 【主詞】.",
-              "examples": [
-                {
-                  "en": "Now comes the real test.",
-                  "zh": "現在真正的考驗來了。",
-                  "fills": [
-                    "the real test"
-                  ]
-                },
-                {
-                  "en": "Now comes the hard part.",
-                  "zh": "現在難的部分來了。",
-                  "fills": [
-                    "the hard part"
-                  ]
-                },
-                {
-                  "en": "Now comes the moment of truth.",
-                  "zh": "現在是見真章的時候了。",
-                  "fills": [
-                    "the moment of truth"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "正常語序是 The real test comes now.；把 Now 放前面、動詞搬到主詞前，讀起來更有「戲要開演了」的感覺。口語很常用 Here comes…、Now comes…。"
-        },
-        {
-          "title": "…, so …：前因後果",
-          "quote": "Our longs are holding up relatively well - profitable on balance - so I'm encouraged.",
-          "spoken": "多單撐得不錯，所以我覺得有信心。",
-          "align": [
-            {
-              "zh": "多單撐得相對不錯",
-              "en": "Our longs are holding up relatively well"
-            },
-            {
-              "zh": "所以我受到鼓舞",
-              "en": "so I'm encouraged"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【原因】, so 【結果】.",
-              "examples": [
-                {
-                  "en": "Our longs are holding up relatively well, so I'm encouraged.",
-                  "zh": "我們的多單撐得相對不錯，所以我受到鼓舞。",
-                  "fills": [
-                    "Our longs are holding up relatively well",
-                    "I'm encouraged"
-                  ]
-                },
-                {
-                  "en": "The breakout held, so I added a little.",
-                  "zh": "突破站穩了，所以我加碼了一點。",
-                  "fills": [
-                    "The breakout held",
-                    "I added a little"
-                  ]
-                },
-                {
-                  "en": "My stops were hit, so I cut my exposure.",
-                  "zh": "停損被打到，所以我降低了曝險。",
-                  "fills": [
-                    "My stops were hit",
-                    "I cut my exposure"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "原因",
-              "text": "Our longs are holding up relatively well"
-            },
-            "arrow": "so",
-            "to": {
-              "label": "結果",
-              "text": "I'm encouraged"
-            }
-          },
-          "note": "so 連接兩個完整句子，前面是原因、後面是結果。原文中間用破折號插了一句補充（profitable on balance），讀的時候可以先跳過。"
-        },
-        {
-          "title": "Can／Do + 主詞 + 原形動詞？：把考驗寫成問句",
-          "quote": "can the market avoid distribution? Do stock setups and recent breakouts hold up?",
-          "spoken": "市場能不能避開出貨？突破撐不撐得住？",
-          "align": [
-            {
-              "zh": "能不能",
-              "en": "can"
-            },
-            {
-              "zh": "市場",
-              "en": "the market"
-            },
-            {
-              "zh": "避開出貨",
-              "en": "avoid distribution"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Can 【主詞】 【動作】?",
-              "examples": [
-                {
-                  "en": "Can the market avoid distribution?",
-                  "zh": "市場能不能避開出貨？",
-                  "fills": [
-                    "the market",
-                    "avoid distribution"
-                  ]
-                },
-                {
-                  "en": "Can the leaders hold their gains?",
-                  "zh": "領漲股守得住漲幅嗎？",
-                  "fills": [
-                    "the leaders",
-                    "hold their gains"
-                  ]
-                },
-                {
-                  "en": "Can recent breakouts hold up?",
-                  "zh": "最近的突破撐得住嗎？",
-                  "fills": [
-                    "recent breakouts",
-                    "hold up"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "冒號後面用問句列出「接下來要看什麼」，是一種很好用的寫法。can 和 do 後面的動詞都用原形（avoid、hold up）。"
-        }
-      ],
-      "notes": {
-        "fact": "發文時間 2026-12-04 15:12 UTC（台北 23:12）。引用他自己 2026-12-01 16:27 UTC（台北 12/2 00:27）的貼文；那則說修正後的第一批多單是試單、看到跟進才加碼。這則沒有提任何指數點位、跌幅、個股或報酬數字，只說多單「整體是賺錢的」。",
-        "opinion": "他認為這次指數回檔在預期之中，多單撐得相對好，所以感到鼓舞。他把接下來的關鍵定為兩件事：市場能不能避免出貨（distribution），以及個股型態和最近的突破能不能站穩。",
-        "risk": "「整體賺錢」沒有附數字，無法驗證。回檔可能只是暫時，也可能演變成更大的下跌；突破失敗時試單也會停損。這是他依自己規則的操作紀錄，不是買賣建議，投資有風險。"
-      },
-      "units": [
-        {
-          "en": "Indexes are pulling back right on schedule.",
-          "zh": "指數正照著預期的時間表回檔。"
-        },
-        {
-          "en": "Our longs are holding up relatively well - profitable on balance - so I'm encouraged.",
-          "zh": "我們的多單撐得相對不錯──整體算起來是賺錢的──所以我覺得受到鼓舞。"
-        },
-        {
-          "en": "Now comes the real test: can the market avoid distribution?",
-          "zh": "現在真正的考驗來了：市場能不能避開「出貨」？"
-        },
-        {
-          "en": "Do stock setups and recent breakouts hold up?",
-          "zh": "個股的進場型態和最近的突破，撐不撐得住？"
-        }
-      ],
-      "audio": "minervini-audio/en_c780a66c5c119cfd.mp3"
     }
   ]
 }

@@ -9,6 +9,312 @@
   },
   "posts": [
     {
+      "id": "2130089312880414812",
+      "url": "https://x.com/AnnaEconomist/status/2130089312880414812",
+      "created_at": "2026-12-07T23:57:21Z",
+      "title": "她問自己的「Warsh 機器人」：被夾在 FOMC 鷹派與討好市場之間，Warsh 會怎麼選？（bot 模擬：約 80% 偏鷹）",
+      "kind": "original post",
+      "text": "I asked my Warsh-bot:\n\n“If Warsh were to be squeezed between an open revolt without FOMC if he sounds dovish at the presser (ie acknowledge tightening financial conditions) vs going dovish to please markets and Trump, what would he choose?”\n\nAnswer: \n\nHe sides with the Committee on tone and refuses the dovish read. He would describe tighter financial conditions as evidence that policy is working, not as a reason to ease, and attach a hawkish rider so markets cannot price a pivot. Rough odds: about 80% hawkish-framed acknowledgment that keeps the hawks in the tent; about 15% a balanced line that markets read as mildly dovish anyway; under 5% an overt dovish turn aimed at markets or the President.",
+      "zh": "我問了我的 Warsh 機器人：\n\n「如果 Warsh 被夾在兩難之間：一邊是他在記者會上聽起來偏鴿（也就是承認金融環境正在收緊），FOMC 內部可能公開反彈；另一邊是轉鴿去討好市場和川普──他會怎麼選？」\n\n回答：\n\n他在語氣上會站在委員會那邊，拒絕被解讀成偏鴿。他會把金融環境變緊，說成是政策正在發揮效果的證據，而不是該降息的理由，並附上一句偏鷹的但書，讓市場沒辦法押注政策轉向。粗略機率：大約 80% 是用偏鷹的框架承認（金融環境變緊），讓鷹派留在同一陣線；大約 15% 是一個平衡的說法，但市場還是會解讀成略微偏鴿；不到 5% 是明顯轉鴿，目的是討好市場或總統。",
+      "paras": [
+        {
+          "en": "I asked my Warsh-bot:",
+          "zh": "我問了我的 Warsh 機器人："
+        },
+        {
+          "en": "“If Warsh were to be squeezed between an open revolt without FOMC if he sounds dovish at the presser (ie acknowledge tightening financial conditions) vs going dovish to please markets and Trump, what would he choose?”",
+          "zh": "「如果 Warsh 被夾在兩難之間：一邊是他在記者會上聽起來偏鴿（也就是承認金融環境正在收緊），FOMC 內部可能公開反彈（原文 without 應是 within）；另一邊是轉鴿去討好市場和川普──他會怎麼選？」"
+        },
+        {
+          "en": "Answer:",
+          "zh": "回答："
+        },
+        {
+          "en": "He sides with the Committee on tone and refuses the dovish read. He would describe tighter financial conditions as evidence that policy is working, not as a reason to ease, and attach a hawkish rider so markets cannot price a pivot.",
+          "zh": "他在語氣上會站在委員會那邊，拒絕被解讀成偏鴿。他會把金融環境變緊，說成是政策正在發揮效果的證據，而不是該降息的理由，並附上一句偏鷹的但書，讓市場沒辦法押注政策轉向。"
+        },
+        {
+          "en": "Rough odds: about 80% hawkish-framed acknowledgment that keeps the hawks in the tent; about 15% a balanced line that markets read as mildly dovish anyway; under 5% an overt dovish turn aimed at markets or the President.",
+          "zh": "粗略機率：大約 80% 是用偏鷹的框架承認（金融環境變緊），讓鷹派留在同一陣線；大約 15% 是一個平衡的說法，但市場還是會解讀成略微偏鴿；不到 5% 是明顯轉鴿，目的是討好市場或總統。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "squeeze",
+          "pos": "v.",
+          "ipa": "/skwiz/",
+          "zh": "擠壓；（被）夾在中間",
+          "note": "be squeezed between A and B = 被夾在 A 和 B 之間、左右為難。財經也常說 margin squeeze（利潤被壓縮）。",
+          "ex": "If Warsh were to be squeezed between an open revolt",
+          "ex_zh": "如果 Warsh 被夾在公開反彈和…之間",
+          "form": "squeezed"
+        },
+        {
+          "w": "revolt",
+          "pos": "n.",
+          "ipa": "/rɪˈvolt/",
+          "zh": "反抗、造反",
+          "note": "an open revolt = 公開唱反調。這裡指 FOMC 委員可能公開反對主席的說法（例如投反對票）。",
+          "ex": "an open revolt without FOMC",
+          "ex_zh": "FOMC 內部的公開反彈"
+        },
+        {
+          "w": "dovish",
+          "pos": "adj.",
+          "ipa": "/ˈdʌvɪʃ/",
+          "zh": "偏鴿派的（傾向寬鬆、降息）",
+          "note": "央行用語：dove 鴿子＝偏寬鬆；相反是 hawkish（/ˈhɔkɪʃ/，偏鷹派，傾向緊縮、不急著降息）。go dovish = 轉鴿。",
+          "ex": "if he sounds dovish at the presser",
+          "ex_zh": "如果他在記者會上聽起來偏鴿"
+        },
+        {
+          "w": "presser",
+          "pos": "n.",
+          "ipa": "/ˈprɛsɚ/",
+          "zh": "記者會（口語）",
+          "note": "press conference 的口語縮寫，財經新聞常用，例如 Fed 主席在 FOMC 會後的記者會。",
+          "ex": "if he sounds dovish at the presser",
+          "ex_zh": "如果他在記者會上聽起來偏鴿"
+        },
+        {
+          "w": "rider",
+          "pos": "n.",
+          "ipa": "/ˈraɪdɚ/",
+          "zh": "附帶條款、但書",
+          "note": "原意是騎士；在法律或保險是「附加條款」。attach a hawkish rider = 講完之後加一句偏鷹的但書。",
+          "ex": "attach a hawkish rider so markets cannot price a pivot",
+          "ex_zh": "附上一句偏鷹的但書，讓市場沒辦法押注政策轉向"
+        },
+        {
+          "w": "pivot",
+          "pos": "n.",
+          "ipa": "/ˈpɪvət/",
+          "zh": "（政策）轉向",
+          "note": "財經用語：央行從升息／按兵不動轉向降息，常叫 a Fed pivot。price a pivot = 市場價格開始反映轉向的預期。",
+          "ex": "so markets cannot price a pivot",
+          "ex_zh": "讓市場沒辦法押注政策轉向"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "If S were to V…, what would…?：「萬一…，會怎樣？」假設情境",
+          "quote": "what would he choose?",
+          "spoken": "萬一他被夾在中間，他會怎麼選？",
+          "align": [
+            {
+              "zh": "萬一 Warsh",
+              "en": "If Warsh"
+            },
+            {
+              "zh": "被夾在中間",
+              "en": "were to be squeezed"
+            },
+            {
+              "zh": "他會怎麼選？",
+              "en": "what would he choose?"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "If 【人】 were to 【情況】, what would he choose?",
+              "examples": [
+                {
+                  "en": "If Warsh were to be squeezed, what would he choose?",
+                  "zh": "萬一 Warsh 被夾在中間，他會怎麼選？",
+                  "fills": [
+                    "Warsh",
+                    "be squeezed"
+                  ]
+                },
+                {
+                  "en": "If the boss were to lose the vote, what would he choose?",
+                  "zh": "萬一老闆投票輸了，他會怎麼選？",
+                  "fills": [
+                    "the boss",
+                    "lose the vote"
+                  ]
+                },
+                {
+                  "en": "If my friend were to get two job offers, what would he choose?",
+                  "zh": "萬一我朋友拿到兩個工作機會，他會怎麼選？",
+                  "fills": [
+                    "my friend",
+                    "get two job offers"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "假設情境",
+              "text": "If Warsh were to be squeezed"
+            },
+            "arrow": "→ 會",
+            "to": {
+              "label": "推測選擇",
+              "text": "what would he choose?"
+            }
+          },
+          "note": "were to＋原形動詞是比較正式的假設，表示「萬一真的發生…」，主句用 would。"
+        },
+        {
+          "title": "describe A as B, not as C：「把 A 說成 B，而不是 C」",
+          "quote": "He would describe tighter financial conditions as evidence that policy is working, not as a reason to ease",
+          "spoken": "他會說這是政策有效的證據，不是降息的理由。",
+          "align": [
+            {
+              "zh": "他會把",
+              "en": "He would describe"
+            },
+            {
+              "zh": "金融環境變緊",
+              "en": "tighter financial conditions"
+            },
+            {
+              "zh": "說成政策有效的證據",
+              "en": "as evidence that policy is working"
+            },
+            {
+              "zh": "而不是降息的理由",
+              "en": "not as a reason to ease"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "She would describe 【A】 as 【B】, not as 【C】.",
+              "examples": [
+                {
+                  "en": "She would describe the drop as a correction, not as a crash.",
+                  "zh": "她會把這次下跌說成修正，而不是崩盤。",
+                  "fills": [
+                    "the drop",
+                    "a correction",
+                    "a crash"
+                  ]
+                },
+                {
+                  "en": "She would describe the delay as a pause, not as a failure.",
+                  "zh": "她會把這次延後說成暫停，而不是失敗。",
+                  "fills": [
+                    "the delay",
+                    "a pause",
+                    "a failure"
+                  ]
+                },
+                {
+                  "en": "She would describe the change as an upgrade, not as a risk.",
+                  "zh": "她會把這次改變說成升級，而不是風險。",
+                  "fills": [
+                    "the change",
+                    "an upgrade",
+                    "a risk"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "他的說法",
+              "text": "evidence that policy is working"
+            },
+            "arrow": "vs.",
+            "to": {
+              "label": "不是",
+              "text": "a reason to ease"
+            }
+          },
+          "note": "describe A as B＝把 A 形容／定調成 B。加上 not as C，就能同時否定另一種解讀，央行說話很常用這招。"
+        },
+        {
+          "title": "…so (that) S cannot V：「好讓…沒辦法…」表目的",
+          "quote": "attach a hawkish rider so markets cannot price a pivot",
+          "spoken": "多補一句鷹派的話，讓市場沒法押降息。",
+          "align": [
+            {
+              "zh": "附上一句偏鷹的但書",
+              "en": "attach a hawkish rider"
+            },
+            {
+              "zh": "好讓市場",
+              "en": "so markets"
+            },
+            {
+              "zh": "沒辦法押注轉向",
+              "en": "cannot price a pivot"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "He added 【做法】 so markets cannot 【結果】.",
+              "examples": [
+                {
+                  "en": "He added a hawkish rider so markets cannot price a pivot.",
+                  "zh": "他加了一句偏鷹的但書，讓市場沒辦法押注轉向。",
+                  "fills": [
+                    "a hawkish rider",
+                    "price a pivot"
+                  ]
+                },
+                {
+                  "en": "He added a clear warning so markets cannot ignore the risk.",
+                  "zh": "他加了一句明確的警告，讓市場沒辦法忽視風險。",
+                  "fills": [
+                    "a clear warning",
+                    "ignore the risk"
+                  ]
+                },
+                {
+                  "en": "He added more details so markets cannot misread the plan.",
+                  "zh": "他補充了更多細節，讓市場沒辦法誤讀計畫。",
+                  "fills": [
+                    "more details",
+                    "misread the plan"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "做法",
+              "text": "attach a hawkish rider"
+            },
+            "arrow": "→ 為了",
+            "to": {
+              "label": "目的",
+              "text": "markets cannot price a pivot"
+            }
+          },
+          "note": "so 後面接完整句子（常省略 that）可以表示目的「好讓…」。這裡是 so (that) markets cannot…。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg LP 美國首席經濟學家）這則原創貼文發在 2026-12-07 23:57 UTC（台北 12/8 07:57），沒有圖片或引用。內容是她問自己做的「Warsh-bot」（模擬 Kevin Warsh 想法的 AI 機器人）一個假設問題，以及機器人的回答。貼文情境是 Warsh 在 FOMC 會後記者會上的取捨。文中 80%／15%／不到 5% 是她的機器人給的「粗略機率」，原文 without FOMC 應是 within FOMC 的筆誤。",
+        "opinion": "以下都是她的 bot 的模擬推測，不是 Warsh 本人說的，也不是 Fed 的決定或市場定價：bot 認為 Warsh 在語氣上會站在委員會那邊、不讓市場解讀成偏鴿；會把金融環境變緊說成政策有效的證據而非降息理由，並加上偏鷹但書讓市場無法押注轉向。bot 給的粗略機率：約 80% 偏鷹框架的承認（讓鷹派留在同一陣線）、約 15% 平衡但市場仍讀成略偏鴿、不到 5% 明顯轉鴿討好市場或總統。Anna 本人在這則沒有另外加評論。",
+        "risk": "這是 AI 機器人對一個人物的模擬推測，機率是 bot 給的主觀數字，不是統計或事實，實際記者會說法可能完全不同。據此押注利率、債券或股市方向有風險，不保證獲利。本頁只供學英文，不構成投資建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "I asked my Warsh-bot:",
+          "zh": "我問了我的 Warsh 機器人："
+        },
+        {
+          "en": "He sides with the Committee on tone and refuses the dovish read.",
+          "zh": "他在語氣上會站在委員會那邊，拒絕被解讀成偏鴿。"
+        },
+        {
+          "en": "He would describe tighter financial conditions as evidence that policy is working, not as a reason to ease, and attach a hawkish rider so markets cannot price a pivot.",
+          "zh": "他會把金融環境變緊，說成是政策正在發揮效果的證據，而不是該降息的理由，並附上一句偏鷹的但書，讓市場沒辦法押注政策轉向。"
+        }
+      ],
+      "audio": "annawong-audio/en_aad50bacde30f0b8.mp3"
+    },
+    {
       "id": "2129093169673646088",
       "url": "https://x.com/AnnaEconomist/status/2129093169673646088",
       "created_at": "2026-12-05T05:59:02Z",
@@ -817,334 +1123,6 @@
         }
       ],
       "audio": "annawong-audio/en_0df9fc470142b3e2.mp3"
-    },
-    {
-      "id": "2126936551481385145",
-      "url": "https://x.com/AnnaEconomist/status/2126936551481385145",
-      "created_at": "2026-11-29T07:09:25Z",
-      "title": "技術優勢不代表經濟主導：護城河可能藏在組織政治裡",
-      "kind": "quote tweet（引用貼文）",
-      "text": "The kind of market structure this news letter is describing is Bertrand competition, where the equilibrium outcome is that consumers capture the surplus and the oligopolistic competition drives prices to marginal costs.\n\nThe kind of market structure that Leopold’s newsletter describes is more of monopolistic one where ANT captures most of the rents as the superior in-house models in the labs cannibalize or subsumes other proven businesses that have moat.\n\nWhere I’m less convinced is in the jump from technical superiority to economic dominance. If AI is made in the image of the people building it in Silicon Valley, it may inherit some of their blind spots about politics and organizational behavior. A model can identify the most efficient decision and still misjudge who has the power to block it, who feels threatened by it, and what they’ll do to protect their position. Those reactions may look irrational from the standpoint of the organization as a whole, even when they’re entirely rational for the people involved. Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
-      "zh": "這份電子報在講的市場結構，是柏川競爭（Bertrand competition）：均衡的結果是消費者拿走剩餘，寡占競爭把價格壓到邊際成本。\n\nLeopold 電子報講的市場結構，比較像獨占：ANT（在 AI 實驗室語境通常指 Anthropic）拿走大部分租值，因為實驗室裡較強的自有模型，會吞掉或併掉其他已經有護城河的成熟生意。（註：原文寫 more of monopolistic one，一般會加冠詞 a；cannibalize or subsumes 的動詞單複數也不一致，這裡保留原文。）\n\n我比較沒被說服的，是從技術優勢直接跳到經濟主導這一步。如果 AI 是照著矽谷打造它的人的樣子做出來的，它可能也會繼承這些人在政治和組織行為上的盲點。一個模型可以找出最有效率的決策，卻仍然誤判：誰有權力擋下來、誰會覺得被威脅，以及他們會怎麼保護自己的位置。這些反應從整個組織的角度看可能顯得不理性，但對當事人來說卻完全理性。有些現任者的護城河之所以耐久，恰恰是因為它們是圍繞著如何應付這種動態而建立的。",
-      "paras": [
-        {
-          "en": "The kind of market structure this news letter is describing is Bertrand competition, where the equilibrium outcome is that consumers capture the surplus and the oligopolistic competition drives prices to marginal costs.",
-          "zh": "這份電子報在講的市場結構，是柏川競爭（Bertrand competition）：均衡的結果是消費者拿走剩餘，寡占競爭把價格壓到邊際成本。"
-        },
-        {
-          "en": "The kind of market structure that Leopold’s newsletter describes is more of monopolistic one where ANT captures most of the rents as the superior in-house models in the labs cannibalize or subsumes other proven businesses that have moat.",
-          "zh": "Leopold 電子報講的市場結構，比較像獨占：ANT（在 AI 實驗室語境通常指 Anthropic）拿走大部分租值，因為實驗室裡較強的自有模型，會吞掉或併掉其他已經有護城河的成熟生意。（註：原文寫 more of monopolistic one，一般會加冠詞 a；cannibalize or subsumes 的動詞單複數也不一致，這裡保留原文。）"
-        },
-        {
-          "en": "Where I’m less convinced is in the jump from technical superiority to economic dominance. If AI is made in the image of the people building it in Silicon Valley, it may inherit some of their blind spots about politics and organizational behavior.",
-          "zh": "我比較沒被說服的，是從技術優勢直接跳到經濟主導這一步。如果 AI 是照著矽谷打造它的人的樣子做出來的，它可能也會繼承這些人在政治和組織行為上的盲點。"
-        },
-        {
-          "en": "A model can identify the most efficient decision and still misjudge who has the power to block it, who feels threatened by it, and what they’ll do to protect their position.",
-          "zh": "一個模型可以找出最有效率的決策，卻仍然誤判：誰有權力擋下來、誰會覺得被威脅，以及他們會怎麼保護自己的位置。"
-        },
-        {
-          "en": "Those reactions may look irrational from the standpoint of the organization as a whole, even when they’re entirely rational for the people involved. Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
-          "zh": "這些反應從整個組織的角度看可能顯得不理性，但對當事人來說卻完全理性。有些現任者的護城河之所以耐久，恰恰是因為它們是圍繞著如何應付這種動態而建立的。"
-        }
-      ],
-      "quote": {
-        "label": "她引用的推文（背景）",
-        "by": "@InvestSpecial",
-        "url": "https://x.com/InvestSpecial/status/2126752995430088925",
-        "text": "There's been a lot of talk about AI in this quarter's hedge fund letters.\n\nGreenlight's take stood out: no hype, no bold predictions. Just a straightforward look at the $30 trillion AI TAM and who actually stands to benefit.\n\nGreat read👇",
-        "summary": "這則提到本季避險基金信很常討論 AI，並特別點出 Greenlight 的看法比較平實：直接談 30 兆美元的 AI TAM（總可尋址市場），以及誰真正受惠。這個數字是該則貼文對 Greenlight 的轉述，不是 Anna Wong 本人提出的。",
-        "note": "這段是別人說的，不是 Anna 本人。她這則是在評論該電子報所描述的市場結構。"
-      },
-      "vocab": [
-        {
-          "w": "Bertrand competition",
-          "pos": "n.",
-          "ipa": "/ˈbɝtrənd ˌkɑmpəˈtɪʃən/",
-          "zh": "柏川競爭",
-          "note": "經濟學名詞：寡占廠商主要比價格，理論上均衡價格會被壓到接近邊際成本，多餘的好處多半落到消費者手上。",
-          "ex": "the market structure this news letter is describing is Bertrand competition",
-          "ex_zh": "這份電子報在講的市場結構，是柏川競爭"
-        },
-        {
-          "w": "oligopolistic",
-          "pos": "adj.",
-          "ipa": "/ˌɑlɪɡɑpəˈlɪstɪk/",
-          "zh": "寡占的",
-          "note": "oligopoly 是寡占（少數幾家大廠掌控市場）；oligopolistic competition 就是這種市場裡的競爭。",
-          "ex": "the oligopolistic competition drives prices to marginal costs",
-          "ex_zh": "寡占競爭把價格壓到邊際成本"
-        },
-        {
-          "w": "rents",
-          "pos": "n.",
-          "ipa": "/rɛnts/",
-          "zh": "租值、超額利潤",
-          "note": "這裡不是房租，而是 economic rents：靠市場力量或獨特優勢拿到、超過正常報酬的那部分利潤。captures most of the rents = 把大部分超額利潤拿走。",
-          "ex": "ANT captures most of the rents",
-          "ex_zh": "ANT 拿走大部分租值"
-        },
-        {
-          "w": "cannibalize",
-          "pos": "v.",
-          "ipa": "/ˈkænəbəˌlaɪz/",
-          "zh": "吞掉、搶走（既有生意）",
-          "note": "原意是「同類相食」。商業上常指新產品搶走舊產品的銷售，或更強的業者把別人的生意吃掉。",
-          "ex": "in-house models in the labs cannibalize or subsumes other proven businesses",
-          "ex_zh": "實驗室裡的自有模型會吞掉或併掉其他已站穩的生意"
-        },
-        {
-          "w": "subsume",
-          "form": "subsumes",
-          "pos": "v.",
-          "ipa": "/səbˈsum/",
-          "zh": "併入、涵蓋進來",
-          "note": "把較小的事物收進一個更大的範疇。原文 cannibalize or subsumes 動詞單複數不一致（主詞 models 是複數，前面用原形 cannibalize，後面卻用 subsumes），寫作時兩邊都用原形較妥。",
-          "ex": "cannibalize or subsumes other proven businesses that have moat",
-          "ex_zh": "吞掉或併掉其他已經有護城河的成熟生意"
-        },
-        {
-          "w": "incumbent",
-          "pos": "adj.",
-          "ipa": "/ɪnˈkʌmbənt/",
-          "zh": "現任的、既有的（業者）",
-          "note": "incumbent moats 指已經在位的公司所擁有的護城河。也可當名詞，指現任者、現有廠商。",
-          "ex": "Some incumbent moats may prove durable",
-          "ex_zh": "有些現任者的護城河可能會被證明很耐久"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "Where I’m less convinced is…：用 where 子句當主詞",
-          "quote": "Where I’m less convinced is in the jump from technical superiority to economic dominance.",
-          "spoken": "我比較沒被說服的，是從「技術領先」直接跳到「經濟主導」這一步。",
-          "align": [
-            {
-              "zh": "我比較沒被說服的地方",
-              "en": "Where I’m less convinced"
-            },
-            {
-              "zh": "是",
-              "en": "is"
-            },
-            {
-              "zh": "從技術領先跳到經濟主導",
-              "en": "in the jump from technical superiority to economic dominance"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Where 【看法】 is 【保留之處】.",
-              "examples": [
-                {
-                  "en": "Where I’m less convinced is in the jump from technical superiority to economic dominance.",
-                  "zh": "我比較沒被說服的，是從技術領先直接跳到經濟主導。",
-                  "fills": [
-                    "I’m less convinced",
-                    "in the jump from technical superiority to economic dominance"
-                  ]
-                },
-                {
-                  "en": "Where I’m less convinced is in the jump from a strong earnings report to a much higher valuation.",
-                  "zh": "我比較沒被說服的，是從一份強勁財報直接跳到高很多的估值。",
-                  "fills": [
-                    "I’m less convinced",
-                    "in the jump from a strong earnings report to a much higher valuation"
-                  ]
-                },
-                {
-                  "en": "Where the risk lies is not in the idea, but in the timing.",
-                  "zh": "風險不在想法本身，而在時機。",
-                  "fills": [
-                    "the risk lies",
-                    "not in the idea, but in the timing"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "Where I’m less convinced 整段當主詞，後面用單數動詞 is。這種寫法適合對比「前面同意的」和「這裡比較保留的」。",
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "比較沒被說服",
-              "text": "the jump to economic dominance"
-            },
-            "arrow": "Where I’m less convinced is",
-            "to": {
-              "label": "不能直接畫等號",
-              "text": "technical superiority ≠ economic dominance"
-            }
-          }
-        },
-        {
-          "title": "cannibalize or subsumes：並列動詞的單複數要一致",
-          "quote": "the superior in-house models in the labs cannibalize or subsumes other proven businesses that have moat",
-          "spoken": "實驗室裡較強的自家模型，可能會吞掉或併掉那些本來有護城河的生意。",
-          "align": [
-            {
-              "zh": "較強的自家模型",
-              "en": "the superior in-house models"
-            },
-            {
-              "zh": "會吞掉或併掉（兩邊都要用原形）",
-              "en": "cannibalize or subsume"
-            },
-            {
-              "zh": "已有護城河的生意",
-              "en": "other proven businesses that have moat"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【主詞】 can cannibalize or subsume 【受詞】.",
-              "examples": [
-                {
-                  "en": "New products can cannibalize or subsume a firm’s older lines.",
-                  "zh": "新產品可能會吞掉或併掉公司原有的產品線。",
-                  "fills": [
-                    "New products",
-                    "a firm’s older lines"
-                  ]
-                },
-                {
-                  "en": "In-house models can cannibalize or subsume other proven businesses.",
-                  "zh": "自家模型可能會吞掉或併掉其他已站穩的生意。",
-                  "fills": [
-                    "In-house models",
-                    "other proven businesses"
-                  ]
-                },
-                {
-                  "en": "New services can cannibalize or subsume a firm’s older lines.",
-                  "zh": "新服務可能會吞掉或併掉公司原有的產品線。",
-                  "fills": [
-                    "New services",
-                    "a firm’s older lines"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "兩個動詞用 or 連、共用一個主詞時，詞形要一致。主詞若是複數，兩邊都用原形：cannibalize or subsume。原文写成 subsumes，是常見筆誤。"
-        },
-        {
-          "title": "even when… / precisely because…：讓步與強調原因",
-          "quote": "even when they’re entirely rational for the people involved. Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
-          "spoken": "就算當事人的做法完全合理，有些既有護城河反而可能更耐久——恰恰因為它們就是為了應付這種局面而建的。",
-          "align": [
-            {
-              "zh": "即使在這種情況下",
-              "en": "even when they’re entirely rational"
-            },
-            {
-              "zh": "護城河仍可能耐久",
-              "en": "moats may prove durable"
-            },
-            {
-              "zh": "恰恰因為",
-              "en": "precisely because"
-            },
-            {
-              "zh": "它們就是為了應付這種局面而建的",
-              "en": "they’re built around navigating those dynamics"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【主句】, even when 【情況】.",
-              "examples": [
-                {
-                  "en": "A sell-off may look irrational, even when holders are raising cash for sensible reasons.",
-                  "zh": "一波賣壓看起來可能不理性，即使持股人是為了合理的理由在籌現金。",
-                  "fills": [
-                    "A sell-off may look irrational",
-                    "holders are raising cash for sensible reasons"
-                  ]
-                },
-                {
-                  "en": "A moat may still hold, even when the people involved are acting rationally.",
-                  "zh": "即使當事人的做法都合理，護城河仍可能站得住。",
-                  "fills": [
-                    "A moat may still hold",
-                    "the people involved are acting rationally"
-                  ]
-                }
-              ]
-            },
-            {
-              "pattern": "【主句】 precisely because 【原因】.",
-              "examples": [
-                {
-                  "en": "The brand may prove durable precisely because customers trust it in a crisis.",
-                  "zh": "這個品牌之所以可能耐久，恰恰是因為客戶在危機時仍信任它。",
-                  "fills": [
-                    "The brand may prove durable",
-                    "customers trust it in a crisis"
-                  ]
-                },
-                {
-                  "en": "Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
-                  "zh": "有些既有護城河之所以可能耐久，恰恰是因為它們就是為了應付那種局面而建的。",
-                  "fills": [
-                    "Some incumbent moats may prove durable",
-                    "they’re built around navigating those dynamics"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "even when 是讓步：「即使如此，仍然……」。precisely because 是「恰恰因為」，用來強調原因，不是隨口的 because。",
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "恰恰因為",
-              "text": "they’re built around navigating those dynamics"
-            },
-            "arrow": "precisely because",
-            "to": {
-              "label": "結果",
-              "text": "some incumbent moats may prove durable"
-            }
-          }
-        }
-      ],
-      "notes": {
-        "fact": "這則發文時間是 2026-11-29 07:09 UTC（台北 15:09）。Anna Wong 引用 @InvestSpecial 一則談到本季避險基金信與 Greenlight 對 AI TAM 看法的貼文，並對比兩種市場結構：一種接近柏川競爭（好處多落在消費者），一種較接近獨占（ANT 拿走大部分租值）。文中的 30 兆美元 AI TAM 來自被引用貼文對 Greenlight 的轉述，不是她本人提出的數字。文中的 ANT 在 AI 實驗室語境通常指 Anthropic；Leopold 指 Leopold Aschenbrenner 的電子報討論。",
-        "opinion": "她比較沒被說服的是「技術優勢會自動變成經濟主導」。她認為，若 AI 帶有矽谷打造者在政治和組織行為上的盲點，模型可能算得出最有效率的決策，卻誤判誰會擋、誰會反彈；因此有些既有業者的護城河，可能正因為擅長處理這些組織動態而更耐久。這是她的分析觀點，不是對特定公司的買賣建議。",
-        "risk": "市場結構和護城河的判斷都可能錯；技術領先的公司後來不一定贏家，看起來穩固的護城河也可能被打破。這篇文章是英文學習用，不構成投資建議，投資有風險。"
-      },
-      "units": [
-        {
-          "en": "The kind of market structure this news letter is describing is Bertrand competition, where the equilibrium outcome is that consumers capture the surplus and the oligopolistic competition drives prices to marginal costs.",
-          "zh": "這份電子報在講的市場結構，是柏川競爭：均衡的結果是消費者拿走剩餘，寡占競爭把價格壓到邊際成本。"
-        },
-        {
-          "en": "The kind of market structure that Leopold’s newsletter describes is more of monopolistic one where ANT captures most of the rents as the superior in-house models in the labs cannibalize or subsumes other proven businesses that have moat.",
-          "zh": "Leopold 電子報講的市場結構，比較像獨占：ANT 拿走大部分租值，因為實驗室裡較強的自有模型，會吞掉或併掉其他已經有護城河的成熟生意。"
-        },
-        {
-          "en": "Where I’m less convinced is in the jump from technical superiority to economic dominance.",
-          "zh": "我比較沒被說服的，是從技術優勢直接跳到經濟主導這一步。"
-        },
-        {
-          "en": "If AI is made in the image of the people building it in Silicon Valley, it may inherit some of their blind spots about politics and organizational behavior.",
-          "zh": "如果 AI 是照著矽谷打造它的人的樣子做出來的，它可能也會繼承這些人在政治和組織行為上的盲點。"
-        },
-        {
-          "en": "A model can identify the most efficient decision and still misjudge who has the power to block it, who feels threatened by it, and what they’ll do to protect their position.",
-          "zh": "一個模型可以找出最有效率的決策，卻仍然誤判：誰有權力擋下來、誰會覺得被威脅，以及他們會怎麼保護自己的位置。"
-        },
-        {
-          "en": "Those reactions may look irrational from the standpoint of the organization as a whole, even when they’re entirely rational for the people involved.",
-          "zh": "這些反應從整個組織的角度看可能顯得不理性，但對當事人來說卻完全理性。"
-        },
-        {
-          "en": "Some incumbent moats may prove durable precisely because they’re built around navigating those dynamics.",
-          "zh": "有些現任者的護城河之所以耐久，恰恰是因為它們是圍繞著如何應付這種動態而建立的。"
-        }
-      ],
-      "audio": "annawong-audio/en_96ebf7a74b07bd3b.mp3"
     }
   ]
 }
