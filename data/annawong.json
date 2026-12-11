@@ -9,6 +9,340 @@
   },
   "posts": [
     {
+      "id": "2131381315396059276",
+      "url": "https://x.com/AnnaEconomist/status/2131381315396059276",
+      "created_at": "2026-12-11T13:31:19Z",
+      "title": "2027 年最難預測的是 AI 自動化來得多快：她認為會先從「初階與退休的缺不補人」開始，退休這塊會很大",
+      "kind": "original post",
+      "text": "Most unpredictable part of 2027 is how fast things like this — inevitable, and clearly in motion across many firms (see NI ORANGEBOOK <go> for the many earnings anecdotes of examples like this)— will happen.\n\nMy sense is that the automation will come as reduced backfills for the entry level and the retiring first, the latter will be substantial.",
+      "zh": "2027 年最難預測的，是像這樣的事會發生得多快──這件事無法避免，而且很明顯已經在許多公司展開（可以看 Bloomberg 終端機的 NI ORANGEBOOK <go>，裡面有很多財報中提到的類似例子）。\n\n我的感覺是，自動化會先以「少補人」的形式出現：先從初階職位和退休人員離開後不再補滿開始，而後者（退休這塊）的規模會相當大。",
+      "paras": [
+        {
+          "en": "Most unpredictable part of 2027 is how fast things like this — inevitable, and clearly in motion across many firms (see NI ORANGEBOOK <go> for the many earnings anecdotes of examples like this)— will happen.",
+          "zh": "2027 年最難預測的，是像這樣的事會發生得多快──這件事無法避免，而且很明顯已經在許多公司展開（可以看 Bloomberg 終端機的 NI ORANGEBOOK <go>，裡面有很多財報中提到的類似例子）。"
+        },
+        {
+          "en": "My sense is that the automation will come as reduced backfills for the entry level and the retiring first, the latter will be substantial.",
+          "zh": "我的感覺是，自動化會先以「少補人」的形式出現：先從初階職位和退休人員離開後不再補滿開始，而後者（退休這塊）的規模會相當大。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "unpredictable",
+          "pos": "adj.",
+          "ipa": "/ˌʌnprɪˈdɪktəbḷ/",
+          "zh": "無法預測的、難以預料的",
+          "note": "un-（不）+ predict（預測）+ -able（可以）。the most unpredictable part = 最難預測的部分。",
+          "ex": "Most unpredictable part of 2027 is how fast things like this will happen.",
+          "ex_zh": "2027 年最難預測的，是這類事情會發生得多快。"
+        },
+        {
+          "w": "inevitable",
+          "pos": "adj.",
+          "ipa": "/ɪnˈɛvətəbḷ/",
+          "zh": "不可避免的、必然會發生的",
+          "note": "重音在第二音節 -ev-。常見說法 It's inevitable that… = …是遲早的事。",
+          "ex": "things like this — inevitable, and clearly in motion across many firms",
+          "ex_zh": "像這樣的事──無法避免，而且很明顯已在許多公司展開"
+        },
+        {
+          "w": "in motion",
+          "pos": "phr.",
+          "ipa": "/ˈmoʃən/",
+          "zh": "已經在進行中、已經啟動",
+          "note": "motion 是「運動、移動」；in motion 指事情已經動起來了。set something in motion = 讓某事啟動。",
+          "ex": "clearly in motion across many firms",
+          "ex_zh": "很明顯已經在許多公司展開"
+        },
+        {
+          "w": "anecdote",
+          "pos": "n.",
+          "ipa": "/ˈænɪkˌdot/",
+          "zh": "（個別的）實例、小故事、軼事",
+          "form": "anecdotes",
+          "note": "財經圈的 earnings anecdotes 指公司在財報或法說會上提到的個別例子，不是完整統計數據。",
+          "ex": "the many earnings anecdotes of examples like this",
+          "ex_zh": "財報中提到的許多類似例子"
+        },
+        {
+          "w": "backfill",
+          "pos": "n./v.",
+          "ipa": "/ˈbækˌfɪl/",
+          "zh": "（有人離職後）補人、遞補職缺",
+          "form": "backfills",
+          "note": "職場用語：有人離開後找人補上這個位置。reduced backfills = 離職的缺不再全部補滿。",
+          "ex": "the automation will come as reduced backfills for the entry level and the retiring first",
+          "ex_zh": "自動化會先以初階職位和退休人員「少補人」的形式出現"
+        },
+        {
+          "w": "substantial",
+          "pos": "adj.",
+          "ipa": "/səbˈstænʃəl/",
+          "zh": "相當大的、可觀的",
+          "note": "比 big 正式，常用在金額、數量、影響：a substantial increase = 大幅增加。",
+          "ex": "the latter will be substantial",
+          "ex_zh": "後者的規模會相當大"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "The most + 形容詞 + part of A is + how/what 子句：「A 最…的部分，是…」",
+          "quote": "Most unpredictable part of 2027 is how fast things like this … will happen.",
+          "spoken": "明年最難猜的，是這些事會來得多快。",
+          "align": [
+            {
+              "zh": "最難預測的部分",
+              "en": "(The) most unpredictable part"
+            },
+            {
+              "zh": "2027 年的",
+              "en": "of 2027"
+            },
+            {
+              "zh": "是…多快",
+              "en": "is how fast"
+            },
+            {
+              "zh": "這類事情會發生",
+              "en": "things like this will happen"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "The most 【怎樣的】 part of 【某件事】 is 【how/what 子句】.",
+              "examples": [
+                {
+                  "en": "The most unpredictable part of 2027 is how fast things will happen.",
+                  "zh": "2027 年最難預測的，是事情會發生得多快。",
+                  "fills": [
+                    "unpredictable",
+                    "2027",
+                    "how fast things will happen"
+                  ]
+                },
+                {
+                  "en": "The most difficult part of investing is how long you have to wait.",
+                  "zh": "投資最難的部分，是你得等多久。",
+                  "fills": [
+                    "difficult",
+                    "investing",
+                    "how long you have to wait"
+                  ]
+                },
+                {
+                  "en": "The most interesting part of the report is what the companies said.",
+                  "zh": "這份報告最有趣的部分，是那些公司說了什麼。",
+                  "fills": [
+                    "interesting",
+                    "the report",
+                    "what the companies said"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "is 後面的 how fast… 是名詞子句，要用直述語序（things will happen），不是問句語序。原文省略了開頭的 The，是推文口語寫法。"
+        },
+        {
+          "title": "My sense is that + 子句：委婉地說「我的感覺／判斷是…」",
+          "quote": "My sense is that the automation will come as reduced backfills …",
+          "spoken": "我的感覺是，自動化會先從少補人開始。",
+          "align": [
+            {
+              "zh": "我的感覺是",
+              "en": "My sense is that"
+            },
+            {
+              "zh": "自動化會",
+              "en": "the automation will"
+            },
+            {
+              "zh": "以少補人的形式出現",
+              "en": "come as reduced backfills"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "My sense is that 【我的判斷】.",
+              "examples": [
+                {
+                  "en": "My sense is that the automation will come slowly.",
+                  "zh": "我的感覺是，自動化會慢慢來。",
+                  "fills": [
+                    "the automation will come slowly"
+                  ]
+                },
+                {
+                  "en": "My sense is that the market is too optimistic.",
+                  "zh": "我的感覺是，市場太樂觀了。",
+                  "fills": [
+                    "the market is too optimistic"
+                  ]
+                },
+                {
+                  "en": "My sense is that he will say yes.",
+                  "zh": "我的感覺是，他會答應。",
+                  "fills": [
+                    "he will say yes"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "My sense is that… 比 I think… 更像專業人士給判斷：有把握但不說死。that 後面接完整句子。"
+        },
+        {
+          "title": "A will come as B first：「A 會先以 B 的形式出現」",
+          "quote": "the automation will come as reduced backfills for the entry level and the retiring first",
+          "spoken": "自動化不會一下子裁員，會先變成「有人走了不補」。",
+          "align": [
+            {
+              "zh": "自動化",
+              "en": "the automation"
+            },
+            {
+              "zh": "會以…的形式出現",
+              "en": "will come as"
+            },
+            {
+              "zh": "少補人",
+              "en": "reduced backfills"
+            },
+            {
+              "zh": "先",
+              "en": "first"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "The 【變化】 will come as 【什麼形式】 first.",
+              "examples": [
+                {
+                  "en": "The automation will come as reduced backfills first.",
+                  "zh": "自動化會先以少補人的形式出現。",
+                  "fills": [
+                    "automation",
+                    "reduced backfills"
+                  ]
+                },
+                {
+                  "en": "The slowdown will come as fewer new orders first.",
+                  "zh": "景氣放緩會先以新訂單變少的形式出現。",
+                  "fills": [
+                    "slowdown",
+                    "fewer new orders"
+                  ]
+                },
+                {
+                  "en": "The change will come as smaller bonuses first.",
+                  "zh": "這個變化會先以獎金變少的形式出現。",
+                  "fills": [
+                    "change",
+                    "smaller bonuses"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "先",
+              "text": "reduced backfills（少補人）"
+            },
+            "arrow": "→ 之後",
+            "to": {
+              "label": "再",
+              "text": "其他形式（原文只說 first，沒有細說）"
+            }
+          },
+          "note": "come as… 是「以…的形式到來」；句尾的 first 點出先後順序：先出現的是這種形式。"
+        },
+        {
+          "title": "the former / the latter：「前者／後者」",
+          "quote": "reduced backfills for the entry level and the retiring first, the latter will be substantial",
+          "spoken": "初階和退休這兩塊都會少補人，其中退休那塊會很大。",
+          "align": [
+            {
+              "zh": "初階職位",
+              "en": "the entry level"
+            },
+            {
+              "zh": "和退休人員",
+              "en": "and the retiring"
+            },
+            {
+              "zh": "後者會相當大",
+              "en": "the latter will be substantial"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "There are 【A】 and 【B】, and the latter 【說明】.",
+              "examples": [
+                {
+                  "en": "There are entry-level jobs and retiring workers, and the latter will be substantial.",
+                  "zh": "有初階職位和退休人員兩塊，後者的規模會相當大。",
+                  "fills": [
+                    "entry-level jobs",
+                    "retiring workers",
+                    "will be substantial"
+                  ]
+                },
+                {
+                  "en": "There are stocks and bonds, and the latter is safer.",
+                  "zh": "有股票和債券，後者比較安全。",
+                  "fills": [
+                    "stocks",
+                    "bonds",
+                    "is safer"
+                  ]
+                },
+                {
+                  "en": "There are cats and dogs, and the latter needs more walks.",
+                  "zh": "有貓和狗，後者需要多散步。",
+                  "fills": [
+                    "cats",
+                    "dogs",
+                    "needs more walks"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "equal",
+            "from": {
+              "label": "後者",
+              "text": "the latter"
+            },
+            "arrow": "＝",
+            "to": {
+              "label": "指的是",
+              "text": "the retiring（退休人員）"
+            }
+          },
+          "note": "the latter 指前面兩樣中的第二樣，the former 指第一樣，用來避免重複名詞。the retiring = 正在退休的人（the + 形容詞／分詞 = 一群人）。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）這則原創貼文發在 2026-12-11 13:31 UTC（台北 12/11 21:31），附一張她貼的 Bloomberg 新聞截圖（作者 Todd Gillespie、Sridhar Natarajan，12/11/2026 12:45:06 [BN]）。標題：「Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold」。截圖中的 Bloomberg AI 摘要寫：高盛（Goldman Sachs）正考慮因 AI 帶來的生產力提升，大幅減少年輕銀行員的招募；高層討論把投資銀行部門每年的初階招募減少至少 10%，做法是減少從其他公司挖角，以及 2028 年暑期實習的名額；這些討論起因於銀行在面對客戶的職位上，看到發給員工的 AI 工具帶來的生產力提升。她文中的「NI ORANGEBOOK <go>」是 Bloomberg 終端機的新聞類別指令，她說裡面有很多財報中提到的類似例子（本頁沒有那些內容）。",
+        "opinion": "以下是她的看法：這類自動化是無法避免的，且很明顯已在許多公司展開；2027 年最難預測的是它會發生得多快；她的感覺是，自動化會先以「少補人」的形式出現──初階職位與退休人員離開後不再補滿，而退休這塊的規模會相當大。",
+        "risk": "這是她的個人判斷，不是統計預測；高盛的部分是報導中的「討論」，不代表已定案。AI 自動化對就業、企業獲利與股市的影響速度與方向都不確定，據此押注任何產業或個股都有風險，不保證獲利。本頁只供學英文，不構成投資建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "Most unpredictable part of 2027 is how fast things like this — inevitable, and clearly in motion across many firms (see NI ORANGEBOOK <go> for the many earnings anecdotes of examples like this)— will happen.",
+          "zh": "2027 年最難預測的，是像這樣的事會發生得多快──這件事無法避免，而且很明顯已經在許多公司展開（可以看 Bloomberg 終端機的 NI ORANGEBOOK <go>，裡面有很多財報中提到的類似例子）。"
+        },
+        {
+          "en": "My sense is that the automation will come as reduced backfills for the entry level and the retiring first, the latter will be substantial.",
+          "zh": "我的感覺是，自動化會先以「少補人」的形式出現：先從初階職位和退休人員離開後不再補滿開始，而後者（退休這塊）的規模會相當大。"
+        }
+      ],
+      "audio": "annawong-audio/en_72b0570e2e4ff7c4.mp3"
+    },
+    {
       "id": "2130777124072292680",
       "url": "https://x.com/AnnaEconomist/status/2130777124072292680",
       "created_at": "2026-12-09T21:30:28Z",
@@ -772,312 +1106,6 @@
         }
       ],
       "audio": "annawong-audio/en_cb72f552e5b2294f.mp3"
-    },
-    {
-      "id": "2130089312880414812",
-      "url": "https://x.com/AnnaEconomist/status/2130089312880414812",
-      "created_at": "2026-12-07T23:57:21Z",
-      "title": "她問自己的「Warsh 機器人」：被夾在 FOMC 鷹派與討好市場之間，Warsh 會怎麼選？（bot 模擬：約 80% 偏鷹）",
-      "kind": "original post",
-      "text": "I asked my Warsh-bot:\n\n“If Warsh were to be squeezed between an open revolt without FOMC if he sounds dovish at the presser (ie acknowledge tightening financial conditions) vs going dovish to please markets and Trump, what would he choose?”\n\nAnswer: \n\nHe sides with the Committee on tone and refuses the dovish read. He would describe tighter financial conditions as evidence that policy is working, not as a reason to ease, and attach a hawkish rider so markets cannot price a pivot. Rough odds: about 80% hawkish-framed acknowledgment that keeps the hawks in the tent; about 15% a balanced line that markets read as mildly dovish anyway; under 5% an overt dovish turn aimed at markets or the President.",
-      "zh": "我問了我的 Warsh 機器人：\n\n「如果 Warsh 被夾在兩難之間：一邊是他在記者會上聽起來偏鴿（也就是承認金融環境正在收緊），FOMC 內部可能公開反彈；另一邊是轉鴿去討好市場和川普──他會怎麼選？」\n\n回答：\n\n他在語氣上會站在委員會那邊，拒絕被解讀成偏鴿。他會把金融環境變緊，說成是政策正在發揮效果的證據，而不是該降息的理由，並附上一句偏鷹的但書，讓市場沒辦法押注政策轉向。粗略機率：大約 80% 是用偏鷹的框架承認（金融環境變緊），讓鷹派留在同一陣線；大約 15% 是一個平衡的說法，但市場還是會解讀成略微偏鴿；不到 5% 是明顯轉鴿，目的是討好市場或總統。",
-      "paras": [
-        {
-          "en": "I asked my Warsh-bot:",
-          "zh": "我問了我的 Warsh 機器人："
-        },
-        {
-          "en": "“If Warsh were to be squeezed between an open revolt without FOMC if he sounds dovish at the presser (ie acknowledge tightening financial conditions) vs going dovish to please markets and Trump, what would he choose?”",
-          "zh": "「如果 Warsh 被夾在兩難之間：一邊是他在記者會上聽起來偏鴿（也就是承認金融環境正在收緊），FOMC 內部可能公開反彈（原文 without 應是 within）；另一邊是轉鴿去討好市場和川普──他會怎麼選？」"
-        },
-        {
-          "en": "Answer:",
-          "zh": "回答："
-        },
-        {
-          "en": "He sides with the Committee on tone and refuses the dovish read. He would describe tighter financial conditions as evidence that policy is working, not as a reason to ease, and attach a hawkish rider so markets cannot price a pivot.",
-          "zh": "他在語氣上會站在委員會那邊，拒絕被解讀成偏鴿。他會把金融環境變緊，說成是政策正在發揮效果的證據，而不是該降息的理由，並附上一句偏鷹的但書，讓市場沒辦法押注政策轉向。"
-        },
-        {
-          "en": "Rough odds: about 80% hawkish-framed acknowledgment that keeps the hawks in the tent; about 15% a balanced line that markets read as mildly dovish anyway; under 5% an overt dovish turn aimed at markets or the President.",
-          "zh": "粗略機率：大約 80% 是用偏鷹的框架承認（金融環境變緊），讓鷹派留在同一陣線；大約 15% 是一個平衡的說法，但市場還是會解讀成略微偏鴿；不到 5% 是明顯轉鴿，目的是討好市場或總統。"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "squeeze",
-          "pos": "v.",
-          "ipa": "/skwiz/",
-          "zh": "擠壓；（被）夾在中間",
-          "note": "be squeezed between A and B = 被夾在 A 和 B 之間、左右為難。財經也常說 margin squeeze（利潤被壓縮）。",
-          "ex": "If Warsh were to be squeezed between an open revolt",
-          "ex_zh": "如果 Warsh 被夾在公開反彈和…之間",
-          "form": "squeezed"
-        },
-        {
-          "w": "revolt",
-          "pos": "n.",
-          "ipa": "/rɪˈvolt/",
-          "zh": "反抗、造反",
-          "note": "an open revolt = 公開唱反調。這裡指 FOMC 委員可能公開反對主席的說法（例如投反對票）。",
-          "ex": "an open revolt without FOMC",
-          "ex_zh": "FOMC 內部的公開反彈"
-        },
-        {
-          "w": "dovish",
-          "pos": "adj.",
-          "ipa": "/ˈdʌvɪʃ/",
-          "zh": "偏鴿派的（傾向寬鬆、降息）",
-          "note": "央行用語：dove 鴿子＝偏寬鬆；相反是 hawkish（/ˈhɔkɪʃ/，偏鷹派，傾向緊縮、不急著降息）。go dovish = 轉鴿。",
-          "ex": "if he sounds dovish at the presser",
-          "ex_zh": "如果他在記者會上聽起來偏鴿"
-        },
-        {
-          "w": "presser",
-          "pos": "n.",
-          "ipa": "/ˈprɛsɚ/",
-          "zh": "記者會（口語）",
-          "note": "press conference 的口語縮寫，財經新聞常用，例如 Fed 主席在 FOMC 會後的記者會。",
-          "ex": "if he sounds dovish at the presser",
-          "ex_zh": "如果他在記者會上聽起來偏鴿"
-        },
-        {
-          "w": "rider",
-          "pos": "n.",
-          "ipa": "/ˈraɪdɚ/",
-          "zh": "附帶條款、但書",
-          "note": "原意是騎士；在法律或保險是「附加條款」。attach a hawkish rider = 講完之後加一句偏鷹的但書。",
-          "ex": "attach a hawkish rider so markets cannot price a pivot",
-          "ex_zh": "附上一句偏鷹的但書，讓市場沒辦法押注政策轉向"
-        },
-        {
-          "w": "pivot",
-          "pos": "n.",
-          "ipa": "/ˈpɪvət/",
-          "zh": "（政策）轉向",
-          "note": "財經用語：央行從升息／按兵不動轉向降息，常叫 a Fed pivot。price a pivot = 市場價格開始反映轉向的預期。",
-          "ex": "so markets cannot price a pivot",
-          "ex_zh": "讓市場沒辦法押注政策轉向"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "If S were to V…, what would…?：「萬一…，會怎樣？」假設情境",
-          "quote": "what would he choose?",
-          "spoken": "萬一他被夾在中間，他會怎麼選？",
-          "align": [
-            {
-              "zh": "萬一 Warsh",
-              "en": "If Warsh"
-            },
-            {
-              "zh": "被夾在中間",
-              "en": "were to be squeezed"
-            },
-            {
-              "zh": "他會怎麼選？",
-              "en": "what would he choose?"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "If 【人】 were to 【情況】, what would he choose?",
-              "examples": [
-                {
-                  "en": "If Warsh were to be squeezed, what would he choose?",
-                  "zh": "萬一 Warsh 被夾在中間，他會怎麼選？",
-                  "fills": [
-                    "Warsh",
-                    "be squeezed"
-                  ]
-                },
-                {
-                  "en": "If the boss were to lose the vote, what would he choose?",
-                  "zh": "萬一老闆投票輸了，他會怎麼選？",
-                  "fills": [
-                    "the boss",
-                    "lose the vote"
-                  ]
-                },
-                {
-                  "en": "If my friend were to get two job offers, what would he choose?",
-                  "zh": "萬一我朋友拿到兩個工作機會，他會怎麼選？",
-                  "fills": [
-                    "my friend",
-                    "get two job offers"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "condition",
-            "from": {
-              "label": "假設情境",
-              "text": "If Warsh were to be squeezed"
-            },
-            "arrow": "→ 會",
-            "to": {
-              "label": "推測選擇",
-              "text": "what would he choose?"
-            }
-          },
-          "note": "were to＋原形動詞是比較正式的假設，表示「萬一真的發生…」，主句用 would。"
-        },
-        {
-          "title": "describe A as B, not as C：「把 A 說成 B，而不是 C」",
-          "quote": "He would describe tighter financial conditions as evidence that policy is working, not as a reason to ease",
-          "spoken": "他會說這是政策有效的證據，不是降息的理由。",
-          "align": [
-            {
-              "zh": "他會把",
-              "en": "He would describe"
-            },
-            {
-              "zh": "金融環境變緊",
-              "en": "tighter financial conditions"
-            },
-            {
-              "zh": "說成政策有效的證據",
-              "en": "as evidence that policy is working"
-            },
-            {
-              "zh": "而不是降息的理由",
-              "en": "not as a reason to ease"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "She would describe 【A】 as 【B】, not as 【C】.",
-              "examples": [
-                {
-                  "en": "She would describe the drop as a correction, not as a crash.",
-                  "zh": "她會把這次下跌說成修正，而不是崩盤。",
-                  "fills": [
-                    "the drop",
-                    "a correction",
-                    "a crash"
-                  ]
-                },
-                {
-                  "en": "She would describe the delay as a pause, not as a failure.",
-                  "zh": "她會把這次延後說成暫停，而不是失敗。",
-                  "fills": [
-                    "the delay",
-                    "a pause",
-                    "a failure"
-                  ]
-                },
-                {
-                  "en": "She would describe the change as an upgrade, not as a risk.",
-                  "zh": "她會把這次改變說成升級，而不是風險。",
-                  "fills": [
-                    "the change",
-                    "an upgrade",
-                    "a risk"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "他的說法",
-              "text": "evidence that policy is working"
-            },
-            "arrow": "vs.",
-            "to": {
-              "label": "不是",
-              "text": "a reason to ease"
-            }
-          },
-          "note": "describe A as B＝把 A 形容／定調成 B。加上 not as C，就能同時否定另一種解讀，央行說話很常用這招。"
-        },
-        {
-          "title": "…so (that) S cannot V：「好讓…沒辦法…」表目的",
-          "quote": "attach a hawkish rider so markets cannot price a pivot",
-          "spoken": "多補一句鷹派的話，讓市場沒法押降息。",
-          "align": [
-            {
-              "zh": "附上一句偏鷹的但書",
-              "en": "attach a hawkish rider"
-            },
-            {
-              "zh": "好讓市場",
-              "en": "so markets"
-            },
-            {
-              "zh": "沒辦法押注轉向",
-              "en": "cannot price a pivot"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "He added 【做法】 so markets cannot 【結果】.",
-              "examples": [
-                {
-                  "en": "He added a hawkish rider so markets cannot price a pivot.",
-                  "zh": "他加了一句偏鷹的但書，讓市場沒辦法押注轉向。",
-                  "fills": [
-                    "a hawkish rider",
-                    "price a pivot"
-                  ]
-                },
-                {
-                  "en": "He added a clear warning so markets cannot ignore the risk.",
-                  "zh": "他加了一句明確的警告，讓市場沒辦法忽視風險。",
-                  "fills": [
-                    "a clear warning",
-                    "ignore the risk"
-                  ]
-                },
-                {
-                  "en": "He added more details so markets cannot misread the plan.",
-                  "zh": "他補充了更多細節，讓市場沒辦法誤讀計畫。",
-                  "fills": [
-                    "more details",
-                    "misread the plan"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "做法",
-              "text": "attach a hawkish rider"
-            },
-            "arrow": "→ 為了",
-            "to": {
-              "label": "目的",
-              "text": "markets cannot price a pivot"
-            }
-          },
-          "note": "so 後面接完整句子（常省略 that）可以表示目的「好讓…」。這裡是 so (that) markets cannot…。"
-        }
-      ],
-      "notes": {
-        "fact": "Anna Wong（@AnnaEconomist，Bloomberg LP 美國首席經濟學家）這則原創貼文發在 2026-12-07 23:57 UTC（台北 12/8 07:57），沒有圖片或引用。內容是她問自己做的「Warsh-bot」（模擬 Kevin Warsh 想法的 AI 機器人）一個假設問題，以及機器人的回答。貼文情境是 Warsh 在 FOMC 會後記者會上的取捨。文中 80%／15%／不到 5% 是她的機器人給的「粗略機率」，原文 without FOMC 應是 within FOMC 的筆誤。",
-        "opinion": "以下都是她的 bot 的模擬推測，不是 Warsh 本人說的，也不是 Fed 的決定或市場定價：bot 認為 Warsh 在語氣上會站在委員會那邊、不讓市場解讀成偏鴿；會把金融環境變緊說成政策有效的證據而非降息理由，並加上偏鷹但書讓市場無法押注轉向。bot 給的粗略機率：約 80% 偏鷹框架的承認（讓鷹派留在同一陣線）、約 15% 平衡但市場仍讀成略偏鴿、不到 5% 明顯轉鴿討好市場或總統。Anna 本人在這則沒有另外加評論。",
-        "risk": "這是 AI 機器人對一個人物的模擬推測，機率是 bot 給的主觀數字，不是統計或事實，實際記者會說法可能完全不同。據此押注利率、債券或股市方向有風險，不保證獲利。本頁只供學英文，不構成投資建議，投資有風險。"
-      },
-      "units": [
-        {
-          "en": "I asked my Warsh-bot:",
-          "zh": "我問了我的 Warsh 機器人："
-        },
-        {
-          "en": "He sides with the Committee on tone and refuses the dovish read.",
-          "zh": "他在語氣上會站在委員會那邊，拒絕被解讀成偏鴿。"
-        },
-        {
-          "en": "He would describe tighter financial conditions as evidence that policy is working, not as a reason to ease, and attach a hawkish rider so markets cannot price a pivot.",
-          "zh": "他會把金融環境變緊，說成是政策正在發揮效果的證據，而不是該降息的理由，並附上一句偏鷹的但書，讓市場沒辦法押注政策轉向。"
-        }
-      ],
-      "audio": "annawong-audio/en_aad50bacde30f0b8.mp3"
     }
   ]
 }
