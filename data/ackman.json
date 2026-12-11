@@ -8,6 +8,393 @@
   },
   "posts": [
     {
+      "id": "2131126660481393140",
+      "url": "https://x.com/BillAckman/status/2131126660481393140",
+      "created_at": "2026-12-10T20:39:24Z",
+      "title": "「市場認為 Fed 犯了政策錯誤」──Ackman 重提 11 月的警告：2% 通膨目標錯了，3% 才實際",
+      "kind": "quote tweet（引用自己 2026-11-22 的貼文；課文主體為被引用內容）",
+      "text": "The market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession. See below:\n\nI think the Fed is about to make another mistake on December 9th. Financial conditions have tightened massively. For example, @SpaceX, an investment grade company, just raised secured debt financing at an 8.259% interest rate versus below 6% for its unsecured bond offering at the time of its IPO. \n\nThe cost of equity capital has also increased materially with the recent substantial decline in the stock market. \n\nThe Fed’s 2% inflation ambition is misguided. Geopolitical risk and the required investment in global military spending, de globalization and tariffs, and the massive AI infrastructure and related energy investment are features of the world that did not exist when the 2% target was set. 3% inflation is a more realistic ambition in the new world. \n\nThe Fed will put the U.S. and world in recession if it continues to raise rates in a failed attempt to drive inflation to 2%. \n\nTell me why I am wrong.",
+      "zh": "市場認為 Fed（聯準會）已經犯了政策錯誤，而這個錯誤會把美國經濟推進衰退。請看下面：\n\n我認為 Fed 在 12 月 9 日又要犯另一個錯誤了。金融環境已經大幅緊縮。舉例來說，SpaceX（@SpaceX）這家投資等級的公司，最近才以 8.259% 的利率做了有擔保的債務融資；相比之下，它在 IPO 時發行的無擔保債券，利率還不到 6%。\n\n隨著最近股市大幅下跌，股權資金的成本也明顯上升了。\n\nFed 把通膨目標放在 2%，這個方向是錯的。地緣政治風險、全球軍事支出所需要的投資、去全球化和關稅，還有龐大的 AI 基礎建設與相關能源投資，這些都是當初訂下 2% 目標時還不存在的世界樣貌。在新的世界裡，3% 的通膨才是比較實際的目標。\n\n如果 Fed 為了把通膨壓到 2% 而繼續升息，結果只會白費力氣，還會讓美國和全世界陷入衰退。\n\n告訴我，我哪裡錯了。",
+      "paras": [
+        {
+          "en": "The market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession. See below:",
+          "zh": "市場認為 Fed（聯準會）已經犯了政策錯誤，而這個錯誤會把美國經濟推進衰退。請看下面："
+        },
+        {
+          "en": "I think the Fed is about to make another mistake on December 9th. Financial conditions have tightened massively.",
+          "zh": "我認為 Fed 在 12 月 9 日又要犯另一個錯誤了。金融環境已經大幅緊縮。"
+        },
+        {
+          "en": "For example, @SpaceX, an investment grade company, just raised secured debt financing at an 8.259% interest rate versus below 6% for its unsecured bond offering at the time of its IPO.",
+          "zh": "舉例來說，SpaceX（@SpaceX）這家投資等級的公司，最近才以 8.259% 的利率做了有擔保的債務融資；相比之下，它在 IPO 時發行的無擔保債券，利率還不到 6%。"
+        },
+        {
+          "en": "The cost of equity capital has also increased materially with the recent substantial decline in the stock market.",
+          "zh": "隨著最近股市大幅下跌，股權資金的成本也明顯上升了。"
+        },
+        {
+          "en": "The Fed’s 2% inflation ambition is misguided. Geopolitical risk and the required investment in global military spending, de globalization and tariffs, and the massive AI infrastructure and related energy investment are features of the world that did not exist when the 2% target was set.",
+          "zh": "Fed 把通膨目標放在 2%，這個方向是錯的。地緣政治風險、全球軍事支出所需要的投資、去全球化和關稅，還有龐大的 AI 基礎建設與相關能源投資，這些都是當初訂下 2% 目標時還不存在的世界樣貌。"
+        },
+        {
+          "en": "3% inflation is a more realistic ambition in the new world.",
+          "zh": "在新的世界裡，3% 的通膨才是比較實際的目標。"
+        },
+        {
+          "en": "The Fed will put the U.S. and world in recession if it continues to raise rates in a failed attempt to drive inflation to 2%.",
+          "zh": "如果 Fed 為了把通膨壓到 2% 而繼續升息，結果只會白費力氣，還會讓美國和全世界陷入衰退。"
+        },
+        {
+          "en": "Tell me why I am wrong.",
+          "zh": "告訴我，我哪裡錯了。"
+        }
+      ],
+      "quote": {
+        "label": "他引用的自己的貼文（課文主體，第 2 段起）",
+        "by": "@BillAckman（Ackman 本人 2026-11-22）",
+        "url": "https://x.com/BillAckman/status/2124629409105944729",
+        "text": "I think the Fed is about to make another mistake on December 9th. Financial conditions have tightened massively. For example, @SpaceX, an investment grade company, just raised secured debt financing at an 8.259% interest rate versus below 6% for its unsecured bond offering at the time of its IPO. \n\nThe cost of equity capital has also increased materially with the recent substantial decline in…（引用，節錄）",
+        "summary": "Ackman 2026-11-22 的貼文：他認為 Fed 12 月 9 日又要犯錯；金融環境大幅緊縮，舉 SpaceX 有擔保融資利率 8.259%、IPO 時無擔保債券不到 6% 為例；股市下跌也讓股權資金變貴；他認為 2% 通膨目標錯了、3% 更實際，若繼續升息會讓美國與全球陷入衰退，並請大家反駁他。",
+        "note": "第 2 段起是 Ackman 自己 2026-11-22 22:21 UTC（台北 11/23 06:21）的舊貼文；12/10 這則他只加了一句短評。"
+      },
+      "vocab": [
+        {
+          "w": "policy mistake",
+          "pos": "n.",
+          "ipa": "/ˈpɑləsɪ/",
+          "zh": "政策錯誤（央行或政府決策失誤）",
+          "note": "財經新聞常見說法，多指央行升息或降息的時機、幅度判斷錯了。片語只標主要單字 policy。",
+          "ex": "the Fed has made a policy mistake",
+          "ex_zh": "Fed 已經犯了政策錯誤"
+        },
+        {
+          "w": "tip into",
+          "form": "tip",
+          "pos": "v. phr.",
+          "ipa": "/tɪp/",
+          "zh": "把…推入（某種壞狀態）",
+          "note": "tip A into B＝讓 A 傾倒、跌進 B，常見 tip the economy into a recession（把經濟推入衰退）。",
+          "ex": "tip the U.S. economy into a recession",
+          "ex_zh": "把美國經濟推進衰退"
+        },
+        {
+          "w": "financial conditions",
+          "pos": "n.",
+          "ipa": "/faɪˈnænʃəl/",
+          "zh": "金融環境（借錢、籌資的難易與成本）",
+          "note": "tighten＝收緊、變難借錢；loosen / ease＝放寬。片語只標主要單字 financial。",
+          "ex": "Financial conditions have tightened massively.",
+          "ex_zh": "金融環境已經大幅緊縮。"
+        },
+        {
+          "w": "secured",
+          "pos": "adj.",
+          "ipa": "/sɪˈkjʊrd/",
+          "zh": "有擔保的（以資產作抵押）",
+          "note": "secured debt＝有抵押品的債務；反義 unsecured（無擔保）。文中 investment grade＝投資等級（信用評等較高）。",
+          "ex": "just raised secured debt financing at an 8.259% interest rate",
+          "ex_zh": "最近才以 8.259% 的利率做了有擔保的債務融資"
+        },
+        {
+          "w": "cost of equity capital",
+          "pos": "n.",
+          "ipa": "/ˈɛkwətɪ/",
+          "zh": "股權資金成本（公司靠發股票籌錢的代價）",
+          "note": "equity＝股權、股本。股價下跌時，同樣籌一筆錢要賣出更多股份，所以成本變高。片語只標主要單字 equity。",
+          "ex": "The cost of equity capital has also increased materially",
+          "ex_zh": "股權資金的成本也明顯上升了"
+        },
+        {
+          "w": "misguided",
+          "pos": "adj.",
+          "ipa": "/mɪsˈgaɪdɪd/",
+          "zh": "方向錯誤的、判斷失當的",
+          "note": "指出發點或判斷有誤，語氣比 wrong 正式。",
+          "ex": "The Fed’s 2% inflation ambition is misguided.",
+          "ex_zh": "Fed 把通膨目標放在 2%，這個方向是錯的。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "be about to＋動詞：「就快要…了」",
+          "quote": "I think the Fed is about to make another mistake on December 9th.",
+          "spoken": "電影快開始了，手機快沒電了。",
+          "align": [
+            {
+              "zh": "我認為",
+              "en": "I think"
+            },
+            {
+              "zh": "Fed 就快要",
+              "en": "the Fed is about to"
+            },
+            {
+              "zh": "再犯一個錯",
+              "en": "make another mistake"
+            },
+            {
+              "zh": "在 12 月 9 日",
+              "en": "on December 9th"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【誰／什麼】 is about to 【做什麼】.",
+              "examples": [
+                {
+                  "en": "The movie is about to start.",
+                  "zh": "電影快要開始了。",
+                  "fills": [
+                    "The movie",
+                    "start"
+                  ]
+                },
+                {
+                  "en": "My phone is about to die.",
+                  "zh": "我的手機快沒電了。",
+                  "fills": [
+                    "My phone",
+                    "die"
+                  ]
+                },
+                {
+                  "en": "The store is about to close.",
+                  "zh": "店快要關門了。",
+                  "fills": [
+                    "The store",
+                    "close"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "be about to＋原形動詞＝馬上就要發生，比 will 更「近在眼前」。"
+        },
+        {
+          "title": "同位語：「SpaceX，一家投資等級的公司，……」",
+          "quote": "For example, @SpaceX, an investment grade company, just raised secured debt financing",
+          "spoken": "我鄰居，一個退休老師，剛開了一家麵包店。",
+          "align": [
+            {
+              "zh": "SpaceX",
+              "en": "@SpaceX"
+            },
+            {
+              "zh": "一家投資等級的公司（補充說明它是誰）",
+              "en": ", an investment grade company,"
+            },
+            {
+              "zh": "最近才做了有擔保的債務融資",
+              "en": "just raised secured debt financing"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【人／公司】, 【身分說明】, just 【做了什麼】.",
+              "examples": [
+                {
+                  "en": "My neighbor, a retired teacher, just opened a bakery.",
+                  "zh": "我鄰居，一位退休老師，剛開了一家麵包店。",
+                  "fills": [
+                    "My neighbor",
+                    "a retired teacher",
+                    "opened a bakery"
+                  ]
+                },
+                {
+                  "en": "Our landlord, a very busy man, just fixed the roof.",
+                  "zh": "我們房東，一個大忙人，剛把屋頂修好了。",
+                  "fills": [
+                    "Our landlord",
+                    "a very busy man",
+                    "fixed the roof"
+                  ]
+                },
+                {
+                  "en": "My cousin, a new driver, just bought a car.",
+                  "zh": "我表哥，一個新手駕駛，剛買了車。",
+                  "fills": [
+                    "My cousin",
+                    "a new driver",
+                    "bought a car"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "兩個逗號中間夾一個名詞片語，用來補充前面那個人或公司「是誰」，拿掉句子照樣成立。"
+        },
+        {
+          "title": "A will＋結果 if B continues to＋動詞：「如果繼續…就會…」",
+          "quote": "The Fed will put the U.S. and world in recession if it continues to raise rates in a failed attempt to drive inflation to 2%.",
+          "spoken": "你再每個週末都加班，一定會累垮。",
+          "align": [
+            {
+              "zh": "Fed 會讓美國和全世界陷入衰退",
+              "en": "The Fed will put the U.S. and world in recession"
+            },
+            {
+              "zh": "如果它繼續升息",
+              "en": "if it continues to raise rates"
+            },
+            {
+              "zh": "想把通膨壓到 2% 卻白費力氣",
+              "en": "in a failed attempt to drive inflation to 2%"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "You will 【結果】 if you continue to 【做什麼】.",
+              "examples": [
+                {
+                  "en": "You will burn out if you continue to work every weekend.",
+                  "zh": "你再每個週末都加班，會累垮的。",
+                  "fills": [
+                    "burn out",
+                    "work every weekend"
+                  ]
+                },
+                {
+                  "en": "You will lose money if you continue to chase hot tips.",
+                  "zh": "你再一直追明牌，會賠錢的。",
+                  "fills": [
+                    "lose money",
+                    "chase hot tips"
+                  ]
+                },
+                {
+                  "en": "You will miss the bus if you continue to sleep in.",
+                  "zh": "你再一直賴床，會趕不上公車的。",
+                  "fills": [
+                    "miss the bus",
+                    "sleep in"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "條件",
+              "text": "if it continues to raise rates"
+            },
+            "arrow": "→",
+            "to": {
+              "label": "他預測的結果",
+              "text": "put the U.S. and world in recession"
+            }
+          },
+          "note": "if 子句用現在式（continues），主句用 will 講結果；這是他的預測，不是已發生的事。"
+        },
+        {
+          "title": "Tell me why＋直述句：間接問句不倒裝",
+          "quote": "Tell me why I am wrong.",
+          "spoken": "告訴我你為什麼遲到。",
+          "align": [
+            {
+              "zh": "告訴我",
+              "en": "Tell me"
+            },
+            {
+              "zh": "為什麼",
+              "en": "why"
+            },
+            {
+              "zh": "我錯了",
+              "en": "I am wrong"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Tell me why 【誰】 【怎麼了】.",
+              "examples": [
+                {
+                  "en": "Tell me why I am wrong.",
+                  "zh": "告訴我我哪裡錯了。",
+                  "fills": [
+                    "I",
+                    "am wrong"
+                  ]
+                },
+                {
+                  "en": "Tell me why you are late.",
+                  "zh": "告訴我你為什麼遲到。",
+                  "fills": [
+                    "you",
+                    "are late"
+                  ]
+                },
+                {
+                  "en": "Tell me why the plan failed.",
+                  "zh": "告訴我這個計畫為什麼失敗。",
+                  "fills": [
+                    "the plan",
+                    "failed"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "why 放在句子中間當受詞時，後面用一般語序（I am），不是問句的 am I。"
+        }
+      ],
+      "notes": {
+        "fact": "Ackman 這則是引用貼文，發於 2026-12-10 20:39 UTC（台北 12/11 04:39），本人只寫一句：The market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession. See below:；被引用的是他自己 2026-11-22 22:21 UTC（台北 11/23 06:21）的貼文，當時預告的是 Fed 12 月 9 日的決策。舊文中的數字都是 Ackman 寫的：SpaceX 最近有擔保債務融資的利率 8.259%、IPO 時無擔保債券利率低於 6%；2% 是 Fed 的通膨目標，3% 是他提議的目標。本頁未另行查證這些融資數字。兩則都沒有圖片或連結。",
+        "opinion": "以下都是 Ackman 的看法：他認為市場相信 Fed 已犯政策錯誤、會把美國推入衰退（這是他對市場的解讀，不是市場官方說法）；他在 11/22 說 Fed 12/9 會再犯錯；他認為金融環境已大幅緊縮、股市大跌讓股權資金成本明顯上升；他認為 2% 通膨目標方向錯誤，因為地緣政治、軍費投資、去全球化與關稅、AI 基礎建設與能源投資都是訂目標時沒有的；他主張 3% 更實際；他預測 Fed 若繼續升息想壓到 2%，會讓美國和全球陷入衰退；最後他歡迎大家反駁。",
+        "risk": "這是 Ackman 個人對貨幣政策的看法，「Fed 犯錯、經濟會衰退」是預測不是事實，央行決策和景氣走向都可能和他說的不同；他經營的基金也可能有部位，觀點未必中立。不要只因名人預測衰退或升息就買賣股票、債券；本頁不提供任何保證獲利的建議，只供學英文，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "The market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession.",
+          "zh": "市場認為 Fed（聯準會）已經犯了政策錯誤，而這個錯誤會把美國經濟推進衰退。",
+          "heading": "Ackman 本人的短評（台北 12/11）"
+        },
+        {
+          "en": "See below:",
+          "zh": "請看下面："
+        },
+        {
+          "en": "I think the Fed is about to make another mistake on December 9th.",
+          "zh": "我認為 Fed 在 12 月 9 日又要犯另一個錯誤了。",
+          "heading": "他引用的自己舊貼文（2026-11-22 UTC，台北 11/23）──課文主體"
+        },
+        {
+          "en": "Financial conditions have tightened massively.",
+          "zh": "金融環境已經大幅緊縮。"
+        },
+        {
+          "en": "For example, @SpaceX, an investment grade company, just raised secured debt financing at an 8.259% interest rate versus below 6% for its unsecured bond offering at the time of its IPO.",
+          "zh": "舉例來說，SpaceX（@SpaceX）這家投資等級的公司，最近才以 8.259% 的利率做了有擔保的債務融資；相比之下，它在 IPO 時發行的無擔保債券，利率還不到 6%。"
+        },
+        {
+          "en": "The cost of equity capital has also increased materially with the recent substantial decline in the stock market.",
+          "zh": "隨著最近股市大幅下跌，股權資金的成本也明顯上升了。"
+        },
+        {
+          "en": "The Fed’s 2% inflation ambition is misguided.",
+          "zh": "Fed 把通膨目標放在 2%，這個方向是錯的。"
+        },
+        {
+          "en": "Geopolitical risk and the required investment in global military spending, de globalization and tariffs, and the massive AI infrastructure and related energy investment are features of the world that did not exist when the 2% target was set.",
+          "zh": "地緣政治風險、全球軍事支出所需要的投資、去全球化和關稅，還有龐大的 AI 基礎建設與相關能源投資，這些都是當初訂下 2% 目標時還不存在的世界樣貌。"
+        },
+        {
+          "en": "3% inflation is a more realistic ambition in the new world.",
+          "zh": "在新的世界裡，3% 的通膨才是比較實際的目標。"
+        },
+        {
+          "en": "The Fed will put the U.S. and world in recession if it continues to raise rates in a failed attempt to drive inflation to 2%.",
+          "zh": "如果 Fed 為了把通膨壓到 2% 而繼續升息，結果只會白費力氣，還會讓美國和全世界陷入衰退。"
+        },
+        {
+          "en": "Tell me why I am wrong.",
+          "zh": "告訴我，我哪裡錯了。"
+        }
+      ],
+      "audio": "ackman-audio/en_3f7ecaec896a95e5.mp3"
+    },
+    {
       "id": "2129622274537869643",
       "url": "https://x.com/BillAckman/status/2129622274537869643",
       "created_at": "2026-12-06T17:01:31Z",
@@ -1376,693 +1763,6 @@
         }
       ],
       "audio": "ackman-audio/en_bcd4a05c97bf6120.mp3"
-    },
-    {
-      "id": "2127933961632452863",
-      "url": "https://x.com/BillAckman/status/2127933961632452863",
-      "created_at": "2026-12-02T01:12:46Z",
-      "title": "巴菲特是我生命中第二重要的人：一封來不及再寫的感謝信",
-      "kind": "original post（長文／Note，內附 2025-09-21 感謝信全文）",
-      "text": "Warren Buffett was the second most important man in my life. And coming in second here is not the consolation prize, as man number one was responsible for my very existence.\n\nOn September 21st, last year, I sent Warren a thank you note, which can be found below. Very often, we wait too long to say nice things about people who are important to us. The common practice is to get together after someone has died to say the really nice things about them that they should hear while they are living, so I tried to do that in my letter to him.\n\nWarren was a giant of a man in many respects. I am grateful for his words, advice, and the many examples he set, and for the handful or so of opportunities I got to spend real time with him.\n\nHe enriched many millions with his wisdom and shareholder returns, but most significantly, his principles for living and conducting oneself in life, which are continually amplified on social media and will live on forever.\n\nJust this morning in the gym, a Buffett clip appeared on my phone, and I said to myself, I need to write him another note, but I unfortunately didn’t get a chance today.\n\nI did a podcast this evening and I was asked about Warren. After expressing how important he has been to me, I shared my concern about how much longer we will have the benefit of his existence. When I left the studio, my phone was blowing up with the news.\n\nWe need more great humans like Warren. He was and will remain an incredible model human being for me and millions of others. I am grateful for having had the opportunity to be on earth at the same time as him, and for our paths to have crossed periodically.\n\nRest in peace, Mr. Buffett. What a wonderful life you have had and have shared with all of us!\n\n------------------------------------------------------------\n\nSeptember 21, 2025\n\nDear Warren,\n\nI have been intending to write you a thank you note for some time, but the import of doing so and getting it right caused me to procrastinate. A letter of this import should also be written on paper and delivered by hand, but in the interest of time, I am using a more modern method of delivery.\n\nYou have been an incredibly pivotal person in my life despite our only having spent a handful or so of moments together and it was therefore very important to me to get the words right. I can’t promise I will do so here, but I will do my best. In short, I could not be more grateful for what I have learned from you and where this incredible education you have given me has taken me in life.\n\nI became aware of your existence in college when a classmate from Omaha explained who you were. I didn’t do any further research on you until a good friend of my dad’s recommended that I read The Intelligent Investor. I found the book and the subject matter fascinating and I wanted to learn more. You were the natural next step in my education. I read your letters to shareholders and did my best to find transcripts of your speeches, and any of your words in print, on videocassette or otherwise. I met you for the first time when you came to speak at Harvard Business School I believe in 1991. I began attending the Berkshire meetings shortly thereafter.\n\nFrom all of the these opportunities to engage with you, I learned how to be an investor and built an amazing career. As importantly, I learned lifelong values that have enabled me to live a spectacular life having created four wonderful daughters, built and maintained wonderful friendships, and ultimately found the love of my life, Neri Oxman, to whom I have been married for six years and with whom I have a beautiful child.\n\nI have often answered many challenging questions for myself in business and in life by asking:  “What would Warren do?” And the answers have been my North Star. You have been the most important man in my life other than my father who was a great man. Having two great men to guide me has given me a massive competitive advantage in life.\n\nSomeday when they write your epitaph – and I hope that day is many years from now during which you enjoy good health – you will be known as much for your teachings as for your investment acumen. Hundreds of millions and perhaps billions of people around the world have been the beneficiaries of your insights and teachings. The world is a remarkably better place because of your existence.\n\nI greatly admire how you have lived your life and the value you have delivered to mankind. The economic value you have created is incalculable as it is well beyond the shareholder value creation at Berkshire. Your investment principles and the guidance you have shared on capital allocation, accounting, compensation design, partnership, and business management have greatly influenced how businesses are owned, governed, and operated around the globe driving shareholder value, employment, outperformance and ultimately the global economy. While your contribution to business and the global economy is remarkable, your wisdom and teachings on life outside of the board room are easily as significant. You have had a massive beneficent impact on the world and we all could not be more grateful to you for your work on our society’s behalf.\n\nI have always believed that the goal of one’s life should be one of great and enduring positive impact. Is the world a better place by virtue of one’s existence? As measured by this test, you take home the trophy. It is so well-deserved and I expect would be so humbly received.\n\nThank you Warren for everything you have done for me, my family, and for the world. You have been an incredible inspiration for me and millions of others.\n\nThank you! Thank you! Thank you!\n\nSincerely,\n\nBill",
-      "zh": "華倫·巴菲特是我生命中第二重要的人。 而這裡的第二名，可不是安慰獎，因為第一名的那個人，是讓我來到這世上的人（他的父親）。\n\n去年 9 月 21 日，我給華倫寄了一封感謝信，就附在下面。 很多時候，我們對生命中重要的人，總是太晚才把好話說出口。 常見的做法是：人走了以後大家才聚在一起，把那些其實對方活著時就該親耳聽到的好話說出來。所以我試著在這封信裡先這樣做。\n\n華倫在很多方面，都是個巨人。 我感激他的話語、建議，以及他立下的許多榜樣，也感激那屈指可數、能真正和他相處的機會。\n\n他用智慧和股東報酬讓好幾百萬人更富足；但更重要的，是他處世與做人的原則。這些原則在社群媒體上不斷被放大傳開，也會一直流傳下去。\n\n就在今天早上健身時，手機上跳出一段巴菲特的影片，我對自己說：我該再寫一封信給他。可惜今天沒趕上。\n\n今天晚上我錄了一集 podcast，被問到華倫。 我先說了他對我有多重要，接著也談到我的擔憂：我們還能再受惠於他在世多久。 等我離開錄音室，手機就被這則消息洗版了。\n\n我們需要更多像華倫這樣了不起的人。 對我和數百萬人來說，他過去是、以後也會一直是令人敬佩的做人榜樣。 我很感激，能和他活在同一個時代，也感激我們的人生道路偶爾會相交。\n\n安息吧，巴菲特先生。 你度過、也和我們所有人分享了多麼精彩的一生！\n\n2025 年 9 月 21 日\n\n親愛的華倫：\n\n我一直想寫這封感謝信，可是因為這件事太重要、又想寫得妥當，反而拖了很久。 這麼鄭重的信，本來也該寫在紙上、親手送去；可是為了趕時間，我用了比較現代的送達方式。\n\n雖然我們真正相處的時間屈指可數，你卻是我生命中極度關鍵的人，所以我很在意要把話說對。 我不敢保證這封信一定寫到位，但會盡力。 簡單說：我從你身上學到的東西，以及這份教育把我帶到人生的什麼地方，我再感激不過。\n\n我是在大學時才知道有你這個人，當時一位來自奧馬哈的同學跟我解釋你是誰。 後來我父親的一位好友建議我讀《智慧型股票投資人》（The Intelligent Investor），我才開始進一步了解你。 我覺得那本書、那個主題都很迷人，就想再多學一點。 接下來要學的，很自然就是你。 我讀你的致股東信，也盡量找你演講的逐字稿，還有任何印在紙上、錄在錄影帶或其他形式裡的你的話。 我第一次見到你，是你來哈佛商學院演講的時候，我印象中是 1991 年。（這是他的記憶，信裡寫 I believe，不是已核對過的史料。） 不久之後，我就開始參加波克夏的股東會。\n\n就是透過這一切和你接觸的機會，我學會怎麼當投資人，也闖出了一番事業。（註：原文 all of the these，多寫了一個 the，照錄。） 同樣重要的是，我學到了一生受用的價值觀，讓我過上很精彩的生活：有四個很棒的女兒，建立並維持了美好的友誼，最後也遇見一生所愛 Neri Oxman（奈瑞·奧克斯曼）。寫這封信時（2025 年 9 月），他們已結婚六年，並有一個孩子。\n\n在事業和人生裡遇到難題，我常常會問自己：「換成華倫會怎麼做？」 而這些答案，成了我的北極星（指路的原則）。 除了我那位同樣了不起的父親以外，你就是我生命中最重要的男人。 有兩位偉人為我指路，讓我在人生裡得到極大的競爭優勢。\n\n將來有一天，當人們為你寫墓誌銘時——我希望那天還在很多年以後，而且期間你都身體健康——你為人記得的，不會只是投資眼力，教學與身教會同樣有名。 全球可能有數億、甚至數十億人，受惠於你的洞察與教誨。（這是他的估計，不是已核對的人數。） 因為有你，這個世界明顯變得更好。\n\n我非常敬佩你過生活的方式，以及你為人類帶來的價值。 你創造的經濟價值無法計算，因為它遠遠超出波克夏為股東創造的價值。 你分享的投資原則，以及在資本配置、會計、薪酬設計、合夥關係和企業管理上的指引，大幅影響了全球企業被持有、治理與營運的方式，進而帶動股東價值、就業、超額表現，乃至整個全球經濟。 你對商業和全球經濟的貢獻固然出色，但你在董事會外面、關於人生的智慧與教誨，同樣重要。（原文是 board room，兩個字，照錄。） 你為世界帶來了極大的良善影響，我們對你為這個社會所做的一切，再感激不過。\n\n我一直相信，人生的目標，應該是帶來巨大而持久的正面影響。 因為一個人存在過，世界有沒有因此變得更好？ 用這項標準來衡量，獎盃是你的。 這份榮耀你當之無愧，而且我料想，你會非常謙遜地接受。\n\n謝謝你，華倫，謝謝你為我、為我的家人、為這個世界所做的一切。 你一直是我、也是數百萬人極度重要的啟發。\n\n謝謝你！謝謝你！謝謝你！\n\n敬上，\n\nBill（比爾）",
-      "vocab": [
-        {
-          "w": "consolation prize",
-          "pos": "n.",
-          "ipa": "/ˌkɑnsəˈleʃən praɪz/",
-          "zh": "安慰獎",
-          "note": "比賽沒拿下主要名次時給的安慰獎。這裡用來強調：在他心中排第二，一點也不委屈。",
-          "ex": "coming in second here is not the consolation prize",
-          "ex_zh": "這裡的第二名，可不是安慰獎"
-        },
-        {
-          "w": "shareholder returns",
-          "pos": "n.",
-          "ipa": "/ˈʃɛrˌholdɚ rɪˈtɝnz/",
-          "zh": "股東報酬",
-          "note": "股東從公司得到的回報，通常包含股價上漲和股息。投資英文裡常和 shareholder value（股東價值）一起出現。",
-          "ex": "He enriched many millions with his wisdom and shareholder returns",
-          "ex_zh": "他用智慧和股東報酬讓好幾百萬人更富足"
-        },
-        {
-          "w": "procrastinate",
-          "pos": "v.",
-          "ipa": "/proˈkræstəˌnet/",
-          "zh": "拖延",
-          "note": "把該做的事往後推。cause someone to procrastinate = 導致某人拖延。",
-          "ex": "caused me to procrastinate",
-          "ex_zh": "導致我拖延"
-        },
-        {
-          "w": "pivotal",
-          "pos": "adj.",
-          "ipa": "/ˈpɪvətəl/",
-          "zh": "關鍵的、舉足輕重的",
-          "note": "像樞紐（pivot）一樣，少了這個點，整件事就轉不起來。a pivotal person / a pivotal role。",
-          "ex": "an incredibly pivotal person in my life",
-          "ex_zh": "我生命中極度關鍵的一個人"
-        },
-        {
-          "w": "investment acumen",
-          "pos": "n.",
-          "ipa": "/əˈkjumən/",
-          "zh": "投資眼力、投資判斷力",
-          "note": "acumen 是敏銳的判斷力。investment acumen 指看公司、看市場、做決策的那份識見，不只是運氣。",
-          "ex": "known as much for your teachings as for your investment acumen",
-          "ex_zh": "教學與投資眼力同樣為人記得"
-        },
-        {
-          "w": "capital allocation",
-          "pos": "n.",
-          "ipa": "/ˈkæpətəl ˌæləˈkeʃən/",
-          "zh": "資本配置",
-          "note": "把資金投到哪裡、留多少現金、要不要回購或併購，都是 capital allocation。巴菲特談的核心課題之一。",
-          "ex": "guidance you have shared on capital allocation, accounting, compensation design, partnership, and business management",
-          "ex_zh": "你在資本配置、會計、薪酬設計、合夥關係和企業管理上分享的指引"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "V-ing 當主詞，as 表示「因為」",
-          "quote": "And coming in second here is not the consolation prize, as man number one was responsible for my very existence.",
-          "spoken": "這裡的第二名可不是安慰獎，因為第一名是讓我來到這世上的人。",
-          "align": [
-            {
-              "zh": "拿到第二名（動名詞當主詞）",
-              "en": "coming in second here"
-            },
-            {
-              "zh": "不是安慰獎",
-              "en": "is not the consolation prize"
-            },
-            {
-              "zh": "因為",
-              "en": "as"
-            },
-            {
-              "zh": "第一名是讓我存在的人",
-              "en": "man number one was responsible for my very existence"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【V-ing 片語】 is 【補語】, as 【原因】.",
-              "examples": [
-                {
-                  "en": "Coming in second here is not the consolation prize, as man number one was responsible for my very existence.",
-                  "zh": "這裡的第二名可不是安慰獎，因為第一名是讓我來到這世上的人。",
-                  "fills": [
-                    "Coming in second here",
-                    "not the consolation prize",
-                    "man number one was responsible for my very existence"
-                  ]
-                },
-                {
-                  "en": "Buying at a low price is not enough, as you still have to wait for the market to agree.",
-                  "zh": "便宜買進還不夠，因為你仍得等到市場認同。",
-                  "fills": [
-                    "Buying at a low price",
-                    "not enough",
-                    "you still have to wait for the market to agree"
-                  ]
-                },
-                {
-                  "en": "Coming in first is not the point, as surviving the drawdown matters more.",
-                  "zh": "拿第一不是重點，因為熬過回撤更重要。",
-                  "fills": [
-                    "Coming in first",
-                    "not the point",
-                    "surviving the drawdown matters more"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "coming in second 是動名詞當主詞，動詞用單數 is。這裡的 as 不是「當……的時候」，而是「因為」。",
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "因為",
-              "text": "man number one was responsible for my very existence"
-            },
-            "arrow": "as（因為）",
-            "to": {
-              "label": "所以這樣看",
-              "text": "coming in second is not the consolation prize"
-            }
-          }
-        },
-        {
-          "title": "the import of + V-ing；cause someone to do",
-          "quote": "the import of doing so and getting it right caused me to procrastinate",
-          "spoken": "這件事太重要、又一定要做對，反而讓我一直拖延。",
-          "align": [
-            {
-              "zh": "這件事的重要性",
-              "en": "the import of doing so and getting it right"
-            },
-            {
-              "zh": "使我（導致某人去做）",
-              "en": "caused me to"
-            },
-            {
-              "zh": "一直拖延",
-              "en": "procrastinate"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【原因】 caused 【人】 to 【動作】.",
-              "examples": [
-                {
-                  "en": "The import of doing so and getting it right caused me to procrastinate.",
-                  "zh": "這件事太重要、又一定要做對，反而讓我一直拖延。",
-                  "fills": [
-                    "The import of doing so and getting it right",
-                    "me",
-                    "procrastinate"
-                  ]
-                },
-                {
-                  "en": "The import of sizing the position correctly caused her to wait one more day.",
-                  "zh": "部位該多大這件事太重要，讓她又多等了一天。",
-                  "fills": [
-                    "The import of sizing the position correctly",
-                    "her",
-                    "wait one more day"
-                  ]
-                },
-                {
-                  "en": "The fear of looking wrong caused him to procrastinate.",
-                  "zh": "害怕看起來是錯的，讓他一直拖延。",
-                  "fills": [
-                    "The fear of looking wrong",
-                    "him",
-                    "procrastinate"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "import 在這裡是名詞，等於 importance。cause + 人 + to + 原形動詞，表示導致某人去做某事。",
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "原因",
-              "text": "the import of doing so and getting it right"
-            },
-            "arrow": "caused me to",
-            "to": {
-              "label": "結果",
-              "text": "procrastinate"
-            }
-          }
-        },
-        {
-          "title": "介系詞後面用 whom：to whom / with whom",
-          "quote": "Neri Oxman, to whom I have been married for six years and with whom I have a beautiful child",
-          "spoken": "Neri Oxman，我已經和她結婚六年，也和她有一個漂亮的孩子。",
-          "align": [
-            {
-              "zh": "我已經和她結婚六年",
-              "en": "to whom I have been married for six years"
-            },
-            {
-              "zh": "也和她有一個孩子",
-              "en": "with whom I have a beautiful child"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【人】 【介系詞】 whom I 【子句】.",
-              "examples": [
-                {
-                  "en": "He is a mentor to whom I still write once a year.",
-                  "zh": "他是我現在一年仍會寫一次信的導師。",
-                  "fills": [
-                    "He is a mentor",
-                    "to",
-                    "still write once a year"
-                  ]
-                },
-                {
-                  "en": "She is a partner with whom I have worked for a decade.",
-                  "zh": "她是和我共事十年的合夥人。",
-                  "fills": [
-                    "She is a partner",
-                    "with",
-                    "have worked for a decade"
-                  ]
-                },
-                {
-                  "en": "She is a colleague with whom I share an office.",
-                  "zh": "她是和我共用一間辦公室的同事。",
-                  "fills": [
-                    "She is a colleague",
-                    "with",
-                    "share an office"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "介系詞後面用人稱關係代名詞時，用 whom 不用 who。口語常改成 who I have been married to，信件裡較常用正式寫法。"
-        },
-        {
-          "title": "as much for A as for B：兩件事同等重要",
-          "quote": "you will be known as much for your teachings as for your investment acumen",
-          "spoken": "你為人記得的，不會只是投資眼力，你的教導同樣重要。",
-          "align": [
-            {
-              "zh": "因為教導而被記得",
-              "en": "as much for your teachings"
-            },
-            {
-              "zh": "程度不亞於",
-              "en": "as"
-            },
-            {
-              "zh": "因為投資眼力而被記得",
-              "en": "for your investment acumen"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【前半】 as much for 【A】 as for 【B】.",
-              "examples": [
-                {
-                  "en": "You will be known as much for your teachings as for your investment acumen.",
-                  "zh": "你為人記得的，不會只是投資眼力，你的教導同樣重要。",
-                  "fills": [
-                    "You will be known",
-                    "your teachings",
-                    "your investment acumen"
-                  ]
-                },
-                {
-                  "en": "This investor is known as much for his risk control as for his returns.",
-                  "zh": "這位投資人為人記得的，不只是報酬，風險控制同樣有名。",
-                  "fills": [
-                    "This investor is known",
-                    "his risk control",
-                    "his returns"
-                  ]
-                },
-                {
-                  "en": "The memo is useful as much for its tone as for its facts.",
-                  "zh": "這份備忘錄有用，不只因為事實，語氣同樣重要。",
-                  "fills": [
-                    "The memo is useful",
-                    "its tone",
-                    "its facts"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "as much for A as for B 表示「因為 A 而被記得，程度不亞於因為 B」。A 和 B 前面都加 for，結構要對稱。",
-          "flow": {
-            "kind": "equal",
-            "from": {
-              "label": "一樣重要",
-              "text": "your teachings"
-            },
-            "arrow": "as much for A as for B",
-            "to": {
-              "label": "一樣重要",
-              "text": "your investment acumen"
-            }
-          }
-        }
-      ],
-      "notes": {
-        "fact": "這則長文（X 的 Note）發於 2026-12-02 01:12 UTC（台北 12/2 09:12）。全文就寫在貼文裡，感謝信不是另附的圖片。信的日期是 2025 年 9 月 21 日；Ackman 在正文說「去年 9 月 21 日」寄出。文中寫他當晚錄完 podcast、談到巴菲特之後離開錄音室，手機被消息洗版，並寫下 Rest in peace, Mr. Buffett。信裡提到：大學時經由一位奧馬哈同學知道巴菲特；後來因父親好友建議才讀《The Intelligent Investor》；第一次見面是巴菲特到哈佛商學院演講，他寫 I believe in 1991（這是他的記憶）；其後開始參加波克夏股東會；寫信時已與 Neri Oxman 結婚六年，並有四個女兒、以及和她的一個孩子。貼文沒有提到任何股票代號、買賣價或報酬率數字。",
-        "opinion": "這是一則私人悼念與感謝，不是市場評論。他認為巴菲特在智慧、股東報酬、處世原則和人生教導上都影響了很多人；「數億、甚至數十億人受惠」「創造的經濟價值無法計算」都是他的評價與估計，不是已核對的數據。信中「What would Warren do？」被他當成事業與人生的北極星，也是他個人的說法。",
-        "risk": "這不是投資建議，也沒有分析任何標的。不要因為這封悼念信或對巴菲特的敬佩，就去買波克夏或其他股票。文中提到的股東報酬、超額表現都沒有附來源數字；過去的成果也不代表未來。投資有風險，本頁只供學英文。"
-      },
-      "units": [
-        {
-          "en": "Warren Buffett was the second most important man in my life.",
-          "zh": "華倫·巴菲特是我生命中第二重要的人。"
-        },
-        {
-          "en": "And coming in second here is not the consolation prize, as man number one was responsible for my very existence.",
-          "zh": "而這裡的第二名，可不是安慰獎，因為第一名的那個人，是讓我來到這世上的人（他的父親）。"
-        },
-        {
-          "en": "On September 21st, last year, I sent Warren a thank you note, which can be found below.",
-          "zh": "去年 9 月 21 日，我給華倫寄了一封感謝信，就附在下面。"
-        },
-        {
-          "en": "Very often, we wait too long to say nice things about people who are important to us.",
-          "zh": "很多時候，我們對生命中重要的人，總是太晚才把好話說出口。"
-        },
-        {
-          "en": "The common practice is to get together after someone has died to say the really nice things about them that they should hear while they are living, so I tried to do that in my letter to him.",
-          "zh": "常見的做法是：人走了以後大家才聚在一起，把那些其實對方活著時就該親耳聽到的好話說出來。所以我試著在這封信裡先這樣做。"
-        },
-        {
-          "en": "Warren was a giant of a man in many respects.",
-          "zh": "華倫在很多方面，都是個巨人。"
-        },
-        {
-          "en": "I am grateful for his words, advice, and the many examples he set, and for the handful or so of opportunities I got to spend real time with him.",
-          "zh": "我感激他的話語、建議，以及他立下的許多榜樣，也感激那屈指可數、能真正和他相處的機會。"
-        },
-        {
-          "en": "He enriched many millions with his wisdom and shareholder returns, but most significantly, his principles for living and conducting oneself in life, which are continually amplified on social media and will live on forever.",
-          "zh": "他用智慧和股東報酬讓好幾百萬人更富足；但更重要的，是他處世與做人的原則。這些原則在社群媒體上不斷被放大傳開，也會一直流傳下去。"
-        },
-        {
-          "en": "Just this morning in the gym, a Buffett clip appeared on my phone, and I said to myself, I need to write him another note, but I unfortunately didn’t get a chance today.",
-          "zh": "就在今天早上健身時，手機上跳出一段巴菲特的影片，我對自己說：我該再寫一封信給他。可惜今天沒趕上。"
-        },
-        {
-          "en": "I did a podcast this evening and I was asked about Warren.",
-          "zh": "今天晚上我錄了一集 podcast，被問到華倫。"
-        },
-        {
-          "en": "After expressing how important he has been to me, I shared my concern about how much longer we will have the benefit of his existence.",
-          "zh": "我先說了他對我有多重要，接著也談到我的擔憂：我們還能再受惠於他在世多久。"
-        },
-        {
-          "en": "When I left the studio, my phone was blowing up with the news.",
-          "zh": "等我離開錄音室，手機就被這則消息洗版了。"
-        },
-        {
-          "en": "We need more great humans like Warren.",
-          "zh": "我們需要更多像華倫這樣了不起的人。"
-        },
-        {
-          "en": "He was and will remain an incredible model human being for me and millions of others.",
-          "zh": "對我和數百萬人來說，他過去是、以後也會一直是令人敬佩的做人榜樣。"
-        },
-        {
-          "en": "I am grateful for having had the opportunity to be on earth at the same time as him, and for our paths to have crossed periodically.",
-          "zh": "我很感激，能和他活在同一個時代，也感激我們的人生道路偶爾會相交。"
-        },
-        {
-          "en": "Rest in peace, Mr. Buffett.",
-          "zh": "安息吧，巴菲特先生。"
-        },
-        {
-          "en": "What a wonderful life you have had and have shared with all of us!",
-          "zh": "你度過、也和我們所有人分享了多麼精彩的一生！"
-        },
-        {
-          "en": "September 21, 2025",
-          "zh": "2025 年 9 月 21 日",
-          "heading": "2025 年 9 月 21 日感謝信（原文就寫在貼文裡，不是圖片）"
-        },
-        {
-          "en": "Dear Warren,",
-          "zh": "親愛的華倫："
-        },
-        {
-          "en": "I have been intending to write you a thank you note for some time, but the import of doing so and getting it right caused me to procrastinate.",
-          "zh": "我一直想寫這封感謝信，可是因為這件事太重要、又想寫得妥當，反而拖了很久。"
-        },
-        {
-          "en": "A letter of this import should also be written on paper and delivered by hand, but in the interest of time, I am using a more modern method of delivery.",
-          "zh": "這麼鄭重的信，本來也該寫在紙上、親手送去；可是為了趕時間，我用了比較現代的送達方式。"
-        },
-        {
-          "en": "You have been an incredibly pivotal person in my life despite our only having spent a handful or so of moments together and it was therefore very important to me to get the words right.",
-          "zh": "雖然我們真正相處的時間屈指可數，你卻是我生命中極度關鍵的人，所以我很在意要把話說對。"
-        },
-        {
-          "en": "I can’t promise I will do so here, but I will do my best.",
-          "zh": "我不敢保證這封信一定寫到位，但會盡力。"
-        },
-        {
-          "en": "In short, I could not be more grateful for what I have learned from you and where this incredible education you have given me has taken me in life.",
-          "zh": "簡單說：我從你身上學到的東西，以及這份教育把我帶到人生的什麼地方，我再感激不過。"
-        },
-        {
-          "en": "I became aware of your existence in college when a classmate from Omaha explained who you were.",
-          "zh": "我是在大學時才知道有你這個人，當時一位來自奧馬哈的同學跟我解釋你是誰。"
-        },
-        {
-          "en": "I didn’t do any further research on you until a good friend of my dad’s recommended that I read The Intelligent Investor.",
-          "zh": "後來我父親的一位好友建議我讀《智慧型股票投資人》（The Intelligent Investor），我才開始進一步了解你。"
-        },
-        {
-          "en": "I found the book and the subject matter fascinating and I wanted to learn more.",
-          "zh": "我覺得那本書、那個主題都很迷人，就想再多學一點。"
-        },
-        {
-          "en": "You were the natural next step in my education.",
-          "zh": "接下來要學的，很自然就是你。"
-        },
-        {
-          "en": "I read your letters to shareholders and did my best to find transcripts of your speeches, and any of your words in print, on videocassette or otherwise.",
-          "zh": "我讀你的致股東信，也盡量找你演講的逐字稿，還有任何印在紙上、錄在錄影帶或其他形式裡的你的話。"
-        },
-        {
-          "en": "I met you for the first time when you came to speak at Harvard Business School I believe in 1991.",
-          "zh": "我第一次見到你，是你來哈佛商學院演講的時候，我印象中是 1991 年。（這是他的記憶，信裡寫 I believe，不是已核對過的史料。）"
-        },
-        {
-          "en": "I began attending the Berkshire meetings shortly thereafter.",
-          "zh": "不久之後，我就開始參加波克夏的股東會。"
-        },
-        {
-          "en": "From all of the these opportunities to engage with you, I learned how to be an investor and built an amazing career.",
-          "zh": "就是透過這一切和你接觸的機會，我學會怎麼當投資人，也闖出了一番事業。（註：原文 all of the these，多寫了一個 the，照錄。）"
-        },
-        {
-          "en": "As importantly, I learned lifelong values that have enabled me to live a spectacular life having created four wonderful daughters, built and maintained wonderful friendships, and ultimately found the love of my life, Neri Oxman, to whom I have been married for six years and with whom I have a beautiful child.",
-          "zh": "同樣重要的是，我學到了一生受用的價值觀，讓我過上很精彩的生活：有四個很棒的女兒，建立並維持了美好的友誼，最後也遇見一生所愛 Neri Oxman（奈瑞·奧克斯曼）。寫這封信時（2025 年 9 月），他們已結婚六年，並有一個孩子。"
-        },
-        {
-          "en": "I have often answered many challenging questions for myself in business and in life by asking:  “What would Warren do?”",
-          "zh": "在事業和人生裡遇到難題，我常常會問自己：「換成華倫會怎麼做？」"
-        },
-        {
-          "en": "And the answers have been my North Star.",
-          "zh": "而這些答案，成了我的北極星（指路的原則）。"
-        },
-        {
-          "en": "You have been the most important man in my life other than my father who was a great man.",
-          "zh": "除了我那位同樣了不起的父親以外，你就是我生命中最重要的男人。"
-        },
-        {
-          "en": "Having two great men to guide me has given me a massive competitive advantage in life.",
-          "zh": "有兩位偉人為我指路，讓我在人生裡得到極大的競爭優勢。"
-        },
-        {
-          "en": "Someday when they write your epitaph – and I hope that day is many years from now during which you enjoy good health – you will be known as much for your teachings as for your investment acumen.",
-          "zh": "將來有一天，當人們為你寫墓誌銘時——我希望那天還在很多年以後，而且期間你都身體健康——你為人記得的，不會只是投資眼力，教學與身教會同樣有名。"
-        },
-        {
-          "en": "Hundreds of millions and perhaps billions of people around the world have been the beneficiaries of your insights and teachings.",
-          "zh": "全球可能有數億、甚至數十億人，受惠於你的洞察與教誨。（這是他的估計，不是已核對的人數。）"
-        },
-        {
-          "en": "The world is a remarkably better place because of your existence.",
-          "zh": "因為有你，這個世界明顯變得更好。"
-        },
-        {
-          "en": "I greatly admire how you have lived your life and the value you have delivered to mankind.",
-          "zh": "我非常敬佩你過生活的方式，以及你為人類帶來的價值。"
-        },
-        {
-          "en": "The economic value you have created is incalculable as it is well beyond the shareholder value creation at Berkshire.",
-          "zh": "你創造的經濟價值無法計算，因為它遠遠超出波克夏為股東創造的價值。"
-        },
-        {
-          "en": "Your investment principles and the guidance you have shared on capital allocation, accounting, compensation design, partnership, and business management have greatly influenced how businesses are owned, governed, and operated around the globe driving shareholder value, employment, outperformance and ultimately the global economy.",
-          "zh": "你分享的投資原則，以及在資本配置、會計、薪酬設計、合夥關係和企業管理上的指引，大幅影響了全球企業被持有、治理與營運的方式，進而帶動股東價值、就業、超額表現，乃至整個全球經濟。"
-        },
-        {
-          "en": "While your contribution to business and the global economy is remarkable, your wisdom and teachings on life outside of the board room are easily as significant.",
-          "zh": "你對商業和全球經濟的貢獻固然出色，但你在董事會外面、關於人生的智慧與教誨，同樣重要。（原文是 board room，兩個字，照錄。）"
-        },
-        {
-          "en": "You have had a massive beneficent impact on the world and we all could not be more grateful to you for your work on our society’s behalf.",
-          "zh": "你為世界帶來了極大的良善影響，我們對你為這個社會所做的一切，再感激不過。"
-        },
-        {
-          "en": "I have always believed that the goal of one’s life should be one of great and enduring positive impact.",
-          "zh": "我一直相信，人生的目標，應該是帶來巨大而持久的正面影響。"
-        },
-        {
-          "en": "Is the world a better place by virtue of one’s existence?",
-          "zh": "因為一個人存在過，世界有沒有因此變得更好？"
-        },
-        {
-          "en": "As measured by this test, you take home the trophy.",
-          "zh": "用這項標準來衡量，獎盃是你的。"
-        },
-        {
-          "en": "It is so well-deserved and I expect would be so humbly received.",
-          "zh": "這份榮耀你當之無愧，而且我料想，你會非常謙遜地接受。"
-        },
-        {
-          "en": "Thank you Warren for everything you have done for me, my family, and for the world.",
-          "zh": "謝謝你，華倫，謝謝你為我、為我的家人、為這個世界所做的一切。"
-        },
-        {
-          "en": "You have been an incredible inspiration for me and millions of others.",
-          "zh": "你一直是我、也是數百萬人極度重要的啟發。"
-        },
-        {
-          "en": "Thank you! Thank you! Thank you!",
-          "zh": "謝謝你！謝謝你！謝謝你！"
-        },
-        {
-          "en": "Sincerely,",
-          "zh": "敬上，"
-        },
-        {
-          "en": "Bill",
-          "zh": "Bill（比爾）"
-        }
-      ],
-      "audio": "ackman-audio/en_48a3302cb1560233.mp3",
-      "paras": [
-        {
-          "en": "Warren Buffett was the second most important man in my life. And coming in second here is not the consolation prize, as man number one was responsible for my very existence.",
-          "zh": "華倫·巴菲特是我生命中第二重要的人。而這裡的第二名，可不是安慰獎，因為第一名的那個人，是讓我來到這世上的人（他的父親）。"
-        },
-        {
-          "en": "On September 21st, last year, I sent Warren a thank you note, which can be found below. Very often, we wait too long to say nice things about people who are important to us.",
-          "zh": "去年 9 月 21 日，我給華倫寄了一封感謝信，就附在下面。很多時候，我們對生命中重要的人，總是太晚才把好話說出口。"
-        },
-        {
-          "en": "The common practice is to get together after someone has died to say the really nice things about them that they should hear while they are living, so I tried to do that in my letter to him.",
-          "zh": "常見的做法是：人走了以後大家才聚在一起，把那些其實對方活著時就該親耳聽到的好話說出來。所以我試著在這封信裡先這樣做。"
-        },
-        {
-          "en": "Warren was a giant of a man in many respects. I am grateful for his words, advice, and the many examples he set, and for the handful or so of opportunities I got to spend real time with him.",
-          "zh": "華倫在很多方面，都是個巨人。我感激他的話語、建議，以及他立下的許多榜樣，也感激那屈指可數、能真正和他相處的機會。"
-        },
-        {
-          "en": "He enriched many millions with his wisdom and shareholder returns, but most significantly, his principles for living and conducting oneself in life, which are continually amplified on social media and will live on forever.",
-          "zh": "他用智慧和股東報酬讓好幾百萬人更富足；但更重要的，是他處世與做人的原則。這些原則在社群媒體上不斷被放大傳開，也會一直流傳下去。"
-        },
-        {
-          "en": "Just this morning in the gym, a Buffett clip appeared on my phone, and I said to myself, I need to write him another note, but I unfortunately didn’t get a chance today.",
-          "zh": "就在今天早上健身時，手機上跳出一段巴菲特的影片，我對自己說：我該再寫一封信給他。可惜今天沒趕上。"
-        },
-        {
-          "en": "I did a podcast this evening and I was asked about Warren. After expressing how important he has been to me, I shared my concern about how much longer we will have the benefit of his existence.",
-          "zh": "今天晚上我錄了一集 podcast，被問到華倫。我先說了他對我有多重要，接著也談到我的擔憂：我們還能再受惠於他在世多久。"
-        },
-        {
-          "en": "When I left the studio, my phone was blowing up with the news.",
-          "zh": "等我離開錄音室，手機就被這則消息洗版了。"
-        },
-        {
-          "en": "We need more great humans like Warren. He was and will remain an incredible model human being for me and millions of others.",
-          "zh": "我們需要更多像華倫這樣了不起的人。對我和數百萬人來說，他過去是、以後也會一直是令人敬佩的做人榜樣。"
-        },
-        {
-          "en": "I am grateful for having had the opportunity to be on earth at the same time as him, and for our paths to have crossed periodically.",
-          "zh": "我很感激，能和他活在同一個時代，也感激我們的人生道路偶爾會相交。"
-        },
-        {
-          "en": "Rest in peace, Mr. Buffett. What a wonderful life you have had and have shared with all of us!",
-          "zh": "安息吧，巴菲特先生。你度過、也和我們所有人分享了多麼精彩的一生！"
-        },
-        {
-          "en": "------------------------------------------------------------",
-          "zh": "",
-          "kind": "rule"
-        },
-        {
-          "en": "September 21, 2025",
-          "zh": "2025 年 9 月 21 日"
-        },
-        {
-          "en": "Dear Warren,",
-          "zh": "親愛的華倫："
-        },
-        {
-          "en": "I have been intending to write you a thank you note for some time, but the import of doing so and getting it right caused me to procrastinate. A letter of this import should also be written on paper and delivered by hand, but in the interest of time, I am using a more modern method of delivery.",
-          "zh": "我一直想寫這封感謝信，可是因為這件事太重要、又想寫得妥當，反而拖了很久。這麼鄭重的信，本來也該寫在紙上、親手送去；可是為了趕時間，我用了比較現代的送達方式。"
-        },
-        {
-          "en": "You have been an incredibly pivotal person in my life despite our only having spent a handful or so of moments together and it was therefore very important to me to get the words right. I can’t promise I will do so here, but I will do my best.",
-          "zh": "雖然我們真正相處的時間屈指可數，你卻是我生命中極度關鍵的人，所以我很在意要把話說對。我不敢保證這封信一定寫到位，但會盡力。"
-        },
-        {
-          "en": "In short, I could not be more grateful for what I have learned from you and where this incredible education you have given me has taken me in life.",
-          "zh": "簡單說：我從你身上學到的東西，以及這份教育把我帶到人生的什麼地方，我再感激不過。"
-        },
-        {
-          "en": "I became aware of your existence in college when a classmate from Omaha explained who you were. I didn’t do any further research on you until a good friend of my dad’s recommended that I read The Intelligent Investor.",
-          "zh": "我是在大學時才知道有你這個人，當時一位來自奧馬哈的同學跟我解釋你是誰。後來我父親的一位好友建議我讀《智慧型股票投資人》（The Intelligent Investor），我才開始進一步了解你。"
-        },
-        {
-          "en": "I found the book and the subject matter fascinating and I wanted to learn more. You were the natural next step in my education.",
-          "zh": "我覺得那本書、那個主題都很迷人，就想再多學一點。接下來要學的，很自然就是你。"
-        },
-        {
-          "en": "I read your letters to shareholders and did my best to find transcripts of your speeches, and any of your words in print, on videocassette or otherwise. I met you for the first time when you came to speak at Harvard Business School I believe in 1991.",
-          "zh": "我讀你的致股東信，也盡量找你演講的逐字稿，還有任何印在紙上、錄在錄影帶或其他形式裡的你的話。我第一次見到你，是你來哈佛商學院演講的時候，我印象中是 1991 年。（這是他的記憶，信裡寫 I believe，不是已核對過的史料。）"
-        },
-        {
-          "en": "I began attending the Berkshire meetings shortly thereafter.",
-          "zh": "不久之後，我就開始參加波克夏的股東會。"
-        },
-        {
-          "en": "From all of the these opportunities to engage with you, I learned how to be an investor and built an amazing career. As importantly, I learned lifelong values that have enabled me to live a spectacular life having created four wonderful daughters, built and maintained wonderful friendships, and ultimately found the love of my life, Neri Oxman, to whom I have been married for six years and with whom I have a beautiful child.",
-          "zh": "就是透過這一切和你接觸的機會，我學會怎麼當投資人，也闖出了一番事業。（註：原文 all of the these，多寫了一個 the，照錄。） 同樣重要的是，我學到了一生受用的價值觀，讓我過上很精彩的生活：有四個很棒的女兒，建立並維持了美好的友誼，最後也遇見一生所愛 Neri Oxman（奈瑞·奧克斯曼）。寫這封信時（2025 年 9 月），他們已結婚六年，並有一個孩子。"
-        },
-        {
-          "en": "I have often answered many challenging questions for myself in business and in life by asking:  “What would Warren do?” And the answers have been my North Star.",
-          "zh": "在事業和人生裡遇到難題，我常常會問自己：「換成華倫會怎麼做？」而這些答案，成了我的北極星（指路的原則）。"
-        },
-        {
-          "en": "You have been the most important man in my life other than my father who was a great man. Having two great men to guide me has given me a massive competitive advantage in life.",
-          "zh": "除了我那位同樣了不起的父親以外，你就是我生命中最重要的男人。有兩位偉人為我指路，讓我在人生裡得到極大的競爭優勢。"
-        },
-        {
-          "en": "Someday when they write your epitaph – and I hope that day is many years from now during which you enjoy good health – you will be known as much for your teachings as for your investment acumen. Hundreds of millions and perhaps billions of people around the world have been the beneficiaries of your insights and teachings.",
-          "zh": "將來有一天，當人們為你寫墓誌銘時——我希望那天還在很多年以後，而且期間你都身體健康——你為人記得的，不會只是投資眼力，教學與身教會同樣有名。全球可能有數億、甚至數十億人，受惠於你的洞察與教誨。（這是他的估計，不是已核對的人數。）"
-        },
-        {
-          "en": "The world is a remarkably better place because of your existence.",
-          "zh": "因為有你，這個世界明顯變得更好。"
-        },
-        {
-          "en": "I greatly admire how you have lived your life and the value you have delivered to mankind. The economic value you have created is incalculable as it is well beyond the shareholder value creation at Berkshire.",
-          "zh": "我非常敬佩你過生活的方式，以及你為人類帶來的價值。你創造的經濟價值無法計算，因為它遠遠超出波克夏為股東創造的價值。"
-        },
-        {
-          "en": "Your investment principles and the guidance you have shared on capital allocation, accounting, compensation design, partnership, and business management have greatly influenced how businesses are owned, governed, and operated around the globe driving shareholder value, employment, outperformance and ultimately the global economy. While your contribution to business and the global economy is remarkable, your wisdom and teachings on life outside of the board room are easily as significant.",
-          "zh": "你分享的投資原則，以及在資本配置、會計、薪酬設計、合夥關係和企業管理上的指引，大幅影響了全球企業被持有、治理與營運的方式，進而帶動股東價值、就業、超額表現，乃至整個全球經濟。你對商業和全球經濟的貢獻固然出色，但你在董事會外面、關於人生的智慧與教誨，同樣重要。（原文是 board room，兩個字，照錄。）"
-        },
-        {
-          "en": "You have had a massive beneficent impact on the world and we all could not be more grateful to you for your work on our society’s behalf.",
-          "zh": "你為世界帶來了極大的良善影響，我們對你為這個社會所做的一切，再感激不過。"
-        },
-        {
-          "en": "I have always believed that the goal of one’s life should be one of great and enduring positive impact. Is the world a better place by virtue of one’s existence?",
-          "zh": "我一直相信，人生的目標，應該是帶來巨大而持久的正面影響。因為一個人存在過，世界有沒有因此變得更好？"
-        },
-        {
-          "en": "As measured by this test, you take home the trophy. It is so well-deserved and I expect would be so humbly received.",
-          "zh": "用這項標準來衡量，獎盃是你的。這份榮耀你當之無愧，而且我料想，你會非常謙遜地接受。"
-        },
-        {
-          "en": "Thank you Warren for everything you have done for me, my family, and for the world. You have been an incredible inspiration for me and millions of others.",
-          "zh": "謝謝你，華倫，謝謝你為我、為我的家人、為這個世界所做的一切。你一直是我、也是數百萬人極度重要的啟發。"
-        },
-        {
-          "en": "Thank you! Thank you! Thank you!",
-          "zh": "謝謝你！謝謝你！謝謝你！"
-        },
-        {
-          "en": "Sincerely,",
-          "zh": "敬上，"
-        },
-        {
-          "en": "Bill",
-          "zh": "Bill（比爾）"
-        }
-      ]
     }
   ]
 }
