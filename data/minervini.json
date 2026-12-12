@@ -6,6 +6,605 @@
   },
   "posts": [
     {
+      "id": "2131467593965858822",
+      "url": "https://x.com/markminervini/status/2131467593965858822",
+      "created_at": "2026-12-11T19:14:09Z",
+      "title": "銀行可能不為 AI 攻擊造成的損失負責：檢查超過 FDIC 保障的現金，考慮美國國庫券",
+      "kind": "original post（原創貼文，附一張圖）",
+      "text": "Read this important message...\nIf you haven’t already, you’ll soon hear from your bank that it may not be responsible if an AI-powered attack compromises your account. Before long, every bank and financial institution will have disclaimer language addressing this in agreements with customers.\nThat’s a game changer, and it confirms the level of risk we’re currently dealing with.\nWe’re seeing cyber incidents and service disruptions affect major financial companies. Principal Financial detected suspicious activity on Dec. 2 and took systems offline, disrupting access to retirement accounts. IBC Bank disclosed that customer records were accessed and taken; Standard Chartered temporarily suspended online banking in some markets after detecting unusual activity.\nThese incidents don’t prove that encryption has been cracked. But they show how quickly a security event can disrupt access and shake confidence. Meanwhile, experts are warning that advances in AI and quantum computing make it urgent to reassess the encryption that protects sensitive information.\nIf you hold large cash deposits above FDIC coverage limits, review your exposure. FDIC insurance generally covers $250,000 per depositor, per insured bank, per ownership category. Consider whether excess cash belongs in U.S. Treasury bills—direct obligations backed by the full faith and credit of the U.S. government, you can match and ladder maturities to your cash needs.",
+      "zh": "讀一下這則重要訊息……\n如果你還沒聽說，你很快就會從你的銀行那裡聽到：要是你的帳戶被 AI 驅動的攻擊入侵，銀行可能不負責。不久之後，每家銀行和金融機構都會在和客戶的合約裡，加上處理這件事的免責條款。\n這會徹底改變遊戲規則，也證實了我們目前面對的風險有多高。\n我們看到資安事件和服務中斷影響到大型金融公司。Principal Financial 在 12 月 2 日偵測到可疑活動，讓系統下線，導致退休帳戶無法存取。IBC Bank 揭露客戶資料被存取並被取走；渣打銀行（Standard Chartered）偵測到異常活動後，暫停了部分市場的網路銀行服務。\n這些事件並不能證明加密已經被破解。但它們顯示，一次資安事件能多快讓人用不了帳戶、動搖大家的信心。同時，專家警告：AI 和量子運算的進步，讓重新評估保護敏感資訊的加密技術變得很急迫。\n如果你持有超過 FDIC 保障上限的大筆現金存款，檢查一下你的曝險。FDIC 存款保險一般保障每位存款人、在每家受保銀行、每種所有權類別 250,000 美元。想一想多出來的現金是不是該放在美國國庫券（T-bills）──那是由美國政府完全信用擔保的直接債務，你可以依照用錢的需要，配對並階梯式安排到期日。",
+      "paras": [
+        {
+          "en": "Read this important message...",
+          "zh": "讀一下這則重要訊息……"
+        },
+        {
+          "en": "If you haven’t already, you’ll soon hear from your bank that it may not be responsible if an AI-powered attack compromises your account. Before long, every bank and financial institution will have disclaimer language addressing this in agreements with customers.",
+          "zh": "如果你還沒聽說，你很快就會從你的銀行那裡聽到：要是你的帳戶被 AI 驅動的攻擊入侵，銀行可能不負責。不久之後，每家銀行和金融機構都會在和客戶的合約裡，加上處理這件事的免責條款。"
+        },
+        {
+          "en": "That’s a game changer, and it confirms the level of risk we’re currently dealing with.",
+          "zh": "這會徹底改變遊戲規則，也證實了我們目前面對的風險有多高。"
+        },
+        {
+          "en": "We’re seeing cyber incidents and service disruptions affect major financial companies. Principal Financial detected suspicious activity on Dec. 2 and took systems offline, disrupting access to retirement accounts.",
+          "zh": "我們看到資安事件和服務中斷影響到大型金融公司。Principal Financial 在 12 月 2 日偵測到可疑活動，讓系統下線，導致退休帳戶無法存取。"
+        },
+        {
+          "en": "IBC Bank disclosed that customer records were accessed and taken; Standard Chartered temporarily suspended online banking in some markets after detecting unusual activity.",
+          "zh": "IBC Bank 揭露客戶資料被存取並被取走；渣打銀行（Standard Chartered）偵測到異常活動後，暫停了部分市場的網路銀行服務。"
+        },
+        {
+          "en": "These incidents don’t prove that encryption has been cracked. But they show how quickly a security event can disrupt access and shake confidence.",
+          "zh": "這些事件並不能證明加密已經被破解。但它們顯示，一次資安事件能多快讓人用不了帳戶、動搖大家的信心。"
+        },
+        {
+          "en": "Meanwhile, experts are warning that advances in AI and quantum computing make it urgent to reassess the encryption that protects sensitive information.",
+          "zh": "同時，專家警告：AI 和量子運算的進步，讓重新評估保護敏感資訊的加密技術變得很急迫。"
+        },
+        {
+          "en": "If you hold large cash deposits above FDIC coverage limits, review your exposure. FDIC insurance generally covers $250,000 per depositor, per insured bank, per ownership category.",
+          "zh": "如果你持有超過 FDIC 保障上限的大筆現金存款，檢查一下你的曝險。FDIC 存款保險一般保障每位存款人、在每家受保銀行、每種所有權類別 250,000 美元。"
+        },
+        {
+          "en": "Consider whether excess cash belongs in U.S. Treasury bills—direct obligations backed by the full faith and credit of the U.S. government, you can match and ladder maturities to your cash needs.",
+          "zh": "想一想多出來的現金是不是該放在美國國庫券（T-bills）──那是由美國政府完全信用擔保的直接債務，你可以依照用錢的需要，配對並階梯式安排到期日。"
+        }
+      ],
+      "units": [
+        {
+          "en": "Read this important message...",
+          "zh": "讀一下這則重要訊息……"
+        },
+        {
+          "en": "If you haven’t already, you’ll soon hear from your bank that it may not be responsible if an AI-powered attack compromises your account.",
+          "zh": "如果你還沒聽說，你很快就會從你的銀行那裡聽到：要是你的帳戶被 AI 驅動的攻擊入侵，銀行可能不負責。"
+        },
+        {
+          "en": "Before long, every bank and financial institution will have disclaimer language addressing this in agreements with customers.",
+          "zh": "不久之後，每家銀行和金融機構都會在和客戶的合約裡，加上處理這件事的免責條款。"
+        },
+        {
+          "en": "That’s a game changer, and it confirms the level of risk we’re currently dealing with.",
+          "zh": "這會徹底改變遊戲規則，也證實了我們目前面對的風險有多高。"
+        },
+        {
+          "en": "We’re seeing cyber incidents and service disruptions affect major financial companies.",
+          "zh": "我們看到資安事件和服務中斷影響到大型金融公司。"
+        },
+        {
+          "en": "Principal Financial detected suspicious activity on Dec. 2 and took systems offline, disrupting access to retirement accounts.",
+          "zh": "Principal Financial 在 12 月 2 日偵測到可疑活動，讓系統下線，導致退休帳戶無法存取。"
+        },
+        {
+          "en": "IBC Bank disclosed that customer records were accessed and taken; Standard Chartered temporarily suspended online banking in some markets after detecting unusual activity.",
+          "zh": "IBC Bank 揭露客戶資料被存取並被取走；渣打銀行（Standard Chartered）偵測到異常活動後，暫停了部分市場的網路銀行服務。"
+        },
+        {
+          "en": "These incidents don’t prove that encryption has been cracked.",
+          "zh": "這些事件並不能證明加密已經被破解。"
+        },
+        {
+          "en": "But they show how quickly a security event can disrupt access and shake confidence.",
+          "zh": "但它們顯示，一次資安事件能多快讓人用不了帳戶、動搖大家的信心。"
+        },
+        {
+          "en": "Meanwhile, experts are warning that advances in AI and quantum computing make it urgent to reassess the encryption that protects sensitive information.",
+          "zh": "同時，專家警告：AI 和量子運算的進步，讓重新評估保護敏感資訊的加密技術變得很急迫。"
+        },
+        {
+          "en": "If you hold large cash deposits above FDIC coverage limits, review your exposure.",
+          "zh": "如果你持有超過 FDIC 保障上限的大筆現金存款，檢查一下你的曝險。"
+        },
+        {
+          "en": "FDIC insurance generally covers $250,000 per depositor, per insured bank, per ownership category.",
+          "zh": "FDIC 存款保險一般保障每位存款人、在每家受保銀行、每種所有權類別 250,000 美元。"
+        },
+        {
+          "en": "Consider whether excess cash belongs in U.S. Treasury bills—direct obligations backed by the full faith and credit of the U.S. government, you can match and ladder maturities to your cash needs.",
+          "zh": "想一想多出來的現金是不是該放在美國國庫券（T-bills）──那是由美國政府完全信用擔保的直接債務，你可以依照用錢的需要，配對並階梯式安排到期日。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "disclaimer",
+          "pos": "n.",
+          "ipa": "/dɪsˈklemɚ/",
+          "zh": "免責聲明、免責條款",
+          "note": "dis（否定）＋claim（主張）：事先聲明「這部分我不負責」。disclaimer language＝合約裡的免責文字。",
+          "ex": "every bank and financial institution will have disclaimer language addressing this in agreements with customers",
+          "ex_zh": "每家銀行和金融機構都會在和客戶的合約裡，加上處理這件事的免責條款"
+        },
+        {
+          "w": "game changer",
+          "pos": "n.",
+          "ipa": "/ˈtʃendʒɚ/",
+          "zh": "改變遊戲規則的事、徹底改變局面的東西",
+          "note": "讓整個情況從此不一樣的事，好壞都可用。片語只標主要單字 changer。",
+          "ex": "That’s a game changer, and it confirms the level of risk we’re currently dealing with.",
+          "ex_zh": "這會徹底改變遊戲規則，也證實了我們目前面對的風險有多高。"
+        },
+        {
+          "w": "encryption",
+          "pos": "n.",
+          "ipa": "/ɪnˈkrɪpʃən/",
+          "zh": "加密（技術）",
+          "note": "動詞 encrypt＝加密；相反是 decrypt＝解密。encryption has been cracked＝加密被破解了。",
+          "ex": "These incidents don’t prove that encryption has been cracked.",
+          "ex_zh": "這些事件並不能證明加密已經被破解。"
+        },
+        {
+          "w": "FDIC coverage",
+          "pos": "n.",
+          "ipa": "/ˈkʌvərɪdʒ/",
+          "zh": "FDIC 存款保險保障（額度）",
+          "note": "FDIC＝美國聯邦存款保險公司，類似台灣的中央存款保險。coverage＝保險涵蓋的範圍；coverage limit＝保障上限。片語只標主要單字 coverage。",
+          "ex": "If you hold large cash deposits above FDIC coverage limits, review your exposure.",
+          "ex_zh": "如果你持有超過 FDIC 保障上限的大筆現金存款，檢查一下你的曝險。"
+        },
+        {
+          "w": "full faith and credit",
+          "pos": "phr.",
+          "ipa": "/feθ/",
+          "zh": "（政府的）完全信用擔保",
+          "note": "固定說法，指政府用全部信用和課稅能力保證還款，常用來形容美國公債。片語只標主要單字 faith。",
+          "ex": "direct obligations backed by the full faith and credit of the U.S. government",
+          "ex_zh": "由美國政府完全信用擔保的直接債務"
+        },
+        {
+          "w": "ladder maturities",
+          "pos": "phr.",
+          "ipa": "/məˈtʃʊrətɪ/",
+          "zh": "把到期日階梯化（分批錯開到期）",
+          "note": "ladder 當動詞＝像梯子一樣一階一階排開；maturity＝債券、定存的到期日，複數 maturities。例如分成 1、3、6 個月到期，輪流有錢回來。片語只標主要單字 maturity。",
+          "ex": "you can match and ladder maturities to your cash needs",
+          "ex_zh": "你可以依照用錢的需要，配對並階梯式安排到期日"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "If you haven’t already, …：「如果你還沒（做／聽說）的話，…」",
+          "quote": "If you haven’t already, you’ll soon hear from your bank that it may not be responsible …",
+          "spoken": "你要是還沒聽說，很快就會聽到了。",
+          "align": [
+            {
+              "zh": "如果你還沒（聽說）",
+              "en": "If you haven’t already"
+            },
+            {
+              "zh": "你很快就會聽到",
+              "en": "you’ll soon hear"
+            },
+            {
+              "zh": "從你的銀行那裡",
+              "en": "from your bank"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "If you haven’t already, 【做某事】.",
+              "examples": [
+                {
+                  "en": "If you haven’t already, change your password.",
+                  "zh": "如果你還沒改的話，去改一下密碼。",
+                  "fills": [
+                    "change your password"
+                  ]
+                },
+                {
+                  "en": "If you haven’t already, read the new terms.",
+                  "zh": "如果你還沒看的話，去讀一下新條款。",
+                  "fills": [
+                    "read the new terms"
+                  ]
+                },
+                {
+                  "en": "If you haven’t already, check your bank statement.",
+                  "zh": "如果你還沒看的話，查一下你的銀行對帳單。",
+                  "fills": [
+                    "check your bank statement"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "already 後面省略了前面說過或大家都懂的動作（haven’t already heard／done it）。常放句首，口氣像「還沒的話，順便…」。"
+        },
+        {
+          "title": "These don’t prove A. But they show B.：「不能證明 A，但顯示了 B」──對比",
+          "quote": "These incidents don’t prove that encryption has been cracked. But they show how quickly a security event can disrupt access and shake confidence.",
+          "spoken": "這不代表加密被破了，但看得出來，出一次事就能很快讓人慌。",
+          "align": [
+            {
+              "zh": "這些事件並不能證明",
+              "en": "These incidents don’t prove"
+            },
+            {
+              "zh": "加密已經被破解",
+              "en": "that encryption has been cracked"
+            },
+            {
+              "zh": "但它們顯示",
+              "en": "But they show"
+            },
+            {
+              "zh": "一次資安事件能多快",
+              "en": "how quickly a security event can"
+            },
+            {
+              "zh": "讓人用不了帳戶、動搖信心",
+              "en": "disrupt access and shake confidence"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "This doesn’t prove 【A】. But it shows 【B】.",
+              "examples": [
+                {
+                  "en": "This doesn’t prove he is wrong. But it shows he is worried.",
+                  "zh": "這不能證明他錯了。但看得出他很擔心。",
+                  "fills": [
+                    "he is wrong",
+                    "he is worried"
+                  ]
+                },
+                {
+                  "en": "This doesn’t prove the plan will fail. But it shows how risky it is.",
+                  "zh": "這不能證明計畫會失敗。但顯示了它有多冒險。",
+                  "fills": [
+                    "the plan will fail",
+                    "how risky it is"
+                  ]
+                },
+                {
+                  "en": "This doesn’t prove the shop is closing. But it shows business is slow.",
+                  "zh": "這不能證明那家店要關了。但看得出生意很冷清。",
+                  "fills": [
+                    "the shop is closing",
+                    "business is slow"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "不能證明",
+              "text": "encryption has been cracked"
+            },
+            "arrow": "↔",
+            "to": {
+              "label": "但顯示",
+              "text": "how quickly a security event can disrupt access and shake confidence"
+            }
+          },
+          "note": "先說「不代表什麼」，再用 But 說「真正看得出什麼」，避免誇大。how quickly＋句子＝「多快就…」。"
+        },
+        {
+          "title": "If you 【情況】, 【命令句】.：「如果你…，就去…」──條件＋建議",
+          "quote": "If you hold large cash deposits above FDIC coverage limits, review your exposure.",
+          "spoken": "存款超過保險上限的話，就去看看自己暴露了多少風險。",
+          "align": [
+            {
+              "zh": "如果你持有大筆現金存款",
+              "en": "If you hold large cash deposits"
+            },
+            {
+              "zh": "超過 FDIC 保障上限",
+              "en": "above FDIC coverage limits"
+            },
+            {
+              "zh": "檢查一下你的曝險",
+              "en": "review your exposure"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "If you 【情況】, 【該做的事】.",
+              "examples": [
+                {
+                  "en": "If you feel sick, stay home.",
+                  "zh": "如果你覺得不舒服，就待在家。",
+                  "fills": [
+                    "feel sick",
+                    "stay home"
+                  ]
+                },
+                {
+                  "en": "If you get a strange text, call your bank.",
+                  "zh": "如果你收到奇怪的簡訊，打給你的銀行。",
+                  "fills": [
+                    "get a strange text",
+                    "call your bank"
+                  ]
+                },
+                {
+                  "en": "If you need the money soon, keep it in cash.",
+                  "zh": "如果你很快就要用這筆錢，就留現金。",
+                  "fills": [
+                    "need the money soon",
+                    "keep it in cash"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "如果",
+              "text": "you hold large cash deposits above FDIC coverage limits"
+            },
+            "arrow": "→",
+            "to": {
+              "label": "就",
+              "text": "review your exposure"
+            }
+          },
+          "note": "主句直接用原形動詞開頭（命令句），是給建議最直接的說法。above＝超過（某個上限）。"
+        },
+        {
+          "title": "Consider whether A belongs in B：「想一想 A 是不是該放在 B」",
+          "quote": "Consider whether excess cash belongs in U.S. Treasury bills",
+          "spoken": "想想看，多出來的錢是不是該放到國庫券。",
+          "align": [
+            {
+              "zh": "想一想",
+              "en": "Consider"
+            },
+            {
+              "zh": "多出來的現金是不是",
+              "en": "whether excess cash"
+            },
+            {
+              "zh": "該放在美國國庫券",
+              "en": "belongs in U.S. Treasury bills"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Consider whether 【東西】 belongs in 【地方】.",
+              "examples": [
+                {
+                  "en": "Consider whether this photo belongs in the report.",
+                  "zh": "想一想這張照片該不該放進報告。",
+                  "fills": [
+                    "this photo",
+                    "the report"
+                  ]
+                },
+                {
+                  "en": "Consider whether that expense belongs in your budget.",
+                  "zh": "想一想那筆開銷該不該列進你的預算。",
+                  "fills": [
+                    "that expense",
+                    "your budget"
+                  ]
+                },
+                {
+                  "en": "Consider whether the old sofa belongs in the living room.",
+                  "zh": "想一想那張舊沙發還適不適合放在客廳。",
+                  "fills": [
+                    "the old sofa",
+                    "the living room"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "consider whether＋句子＝考慮是不是…；belong in＝屬於、適合放在某處。語氣是提醒你想一想，不是命令。"
+        }
+      ],
+      "notes": {
+        "fact": "發文時間 2026-12-11 19:14 UTC（台北 12/12 03:14），是他的原創貼文，附一張圖：寫著「IMPORTANT MESSAGE」的警告標誌圖，沒有任何數據。文中提到的事件都是 Minervini 說的，本頁沒有另外查證：Principal Financial 在 12 月 2 日偵測到可疑活動並讓系統下線，影響退休帳戶存取；IBC Bank 揭露客戶資料被存取並被取走；渣打銀行偵測到異常活動後暫停部分市場的網銀。FDIC 存款保險一般保障每位存款人、每家受保銀行、每種所有權類別 250,000 美元；美國國庫券是由美國政府完全信用擔保的直接債務。他也明說，這些事件不代表加密已經被破解。",
+        "opinion": "他的看法：銀行很快會告訴客戶，AI 攻擊造成的帳戶損失可能不負責，不久後每家金融機構都會在合約裡加上免責條款，這會「改變遊戲規則」，也證實目前風險很高。他建議存款超過 FDIC 上限的人檢查自己的曝險，並考慮把多出來的現金放進美國國庫券、依用錢需求配對與階梯化到期日。",
+        "risk": "「銀行不負責」是他對未來的預測，實際條款要看你自己銀行的合約；FDIC 保障怎麼算（所有權類別等）以 FDIC 與銀行的正式說明為準。國庫券到期前賣出價格會變動，也要考慮流動性與稅務；台灣讀者的存款保險規定也不同。這不是個人化的理財建議，不保證獲利；本頁只供學英文，不構成投資建議，投資有風險。"
+      },
+      "audio": "minervini-audio/en_cf45cab258d4948b.mp3"
+    },
+    {
+      "id": "2131408959823061260",
+      "url": "https://x.com/markminervini/status/2131408959823061260",
+      "created_at": "2026-12-11T15:21:10Z",
+      "title": "市場現在「全副武裝、很危險」：就算指數不再大跌，短線也幾乎一定大幅震盪",
+      "kind": "quote post（引用自己 12/11 早上的貼文）",
+      "text": "For the time being, this market is considered armed and dangerous. Even if the indexes don't go significantly lower, it's practically a guarantee that we are going to see wide swings and experience volatility in the near term.",
+      "zh": "目前這個市場被視為「全副武裝、很危險」。就算指數沒有再明顯走低，短期內我們幾乎一定會看到大幅震盪、經歷波動。",
+      "paras": [
+        {
+          "en": "For the time being, this market is considered armed and dangerous. Even if the indexes don't go significantly lower, it's practically a guarantee that we are going to see wide swings and experience volatility in the near term.",
+          "zh": "目前這個市場被視為「全副武裝、很危險」。就算指數沒有再明顯走低，短期內我們幾乎一定會看到大幅震盪、經歷波動。"
+        }
+      ],
+      "quote": {
+        "label": "他引用自己 12/11 早上的貼文",
+        "by": "@markminervini（他自己）",
+        "url": "https://x.com/markminervini/status/2131199825546809782",
+        "text": "As the market rallied off the lows, we added light exposure in some of the stronger names. We advised clients to keep overall exposure at roughly 25%—a toe in the water. …（引用，節錄）",
+        "summary": "他 12/11 早上說：建議客戶整體持股約 25%；多數突破失敗、出貨主導盤面，Fed 和盤勢都不利時現金為王，別只因跌很多就猜底。",
+        "note": "被引用的是 Minervini 自己 2026-12-11 01:30 UTC（台北 12/11 09:30）的貼文；因為每人只保留最新 3 則，這則已不在本頁，這裡只附摘要。"
+      },
+      "vocab": [
+        {
+          "w": "armed and dangerous",
+          "pos": "phr.",
+          "ipa": "/ɑrmd/",
+          "zh": "全副武裝、非常危險（警方通緝用語）",
+          "note": "原本是警方形容嫌犯「持有武器、危險」的說法，這裡借來形容市場隨時可能傷人。片語只標主要單字 armed。",
+          "ex": "For the time being, this market is considered armed and dangerous.",
+          "ex_zh": "目前這個市場被視為全副武裝、很危險。"
+        },
+        {
+          "w": "guarantee",
+          "form": "practically a guarantee",
+          "pos": "n.",
+          "ipa": "/ˌɡærənˈti/",
+          "zh": "保證；幾乎可以肯定的事",
+          "note": "it’s practically a guarantee that…＝幾乎可以保證…。practically 這裡是「幾乎」（＝almost），不是「實際地」。",
+          "ex": "it's practically a guarantee that we are going to see wide swings",
+          "ex_zh": "我們幾乎一定會看到大幅震盪"
+        },
+        {
+          "w": "wide swings",
+          "pos": "n.",
+          "ipa": "/swɪŋz/",
+          "zh": "大幅震盪、大起大落",
+          "note": "swing＝擺盪，用在價格就是上下波動；wide＝幅度大。也常說 big swings、wild swings。",
+          "ex": "we are going to see wide swings and experience volatility in the near term",
+          "ex_zh": "短期內我們會看到大幅震盪、經歷波動"
+        },
+        {
+          "w": "volatility",
+          "pos": "n.",
+          "ipa": "/ˌvɑləˈtɪlətɪ/",
+          "zh": "波動（性）",
+          "note": "形容詞 volatile＝波動大的、不穩定的。投資常說 high volatility（高波動）。",
+          "ex": "we are going to see wide swings and experience volatility in the near term",
+          "ex_zh": "我們會看到大幅震盪、經歷波動"
+        },
+        {
+          "w": "in the near term",
+          "pos": "phr.",
+          "ipa": "/tɝm/",
+          "zh": "短期內、近期",
+          "note": "near term＝短期；相對的是 in the long term（長期）。片語只標主要單字 term。",
+          "ex": "we are going to see wide swings and experience volatility in the near term",
+          "ex_zh": "短期內我們會看到大幅震盪、經歷波動"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Even if A, it’s practically a guarantee that B：「就算 A，也幾乎一定 B」",
+          "quote": "Even if the indexes don't go significantly lower, it's practically a guarantee that we are going to see wide swings …",
+          "spoken": "就算指數沒再大跌，接下來還是幾乎一定會上沖下洗。",
+          "align": [
+            {
+              "zh": "就算指數沒有",
+              "en": "Even if the indexes don't"
+            },
+            {
+              "zh": "再明顯走低",
+              "en": "go significantly lower"
+            },
+            {
+              "zh": "幾乎可以保證",
+              "en": "it's practically a guarantee that"
+            },
+            {
+              "zh": "我們會看到大幅震盪",
+              "en": "we are going to see wide swings"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Even if 【A】, it's practically a guarantee that 【B】.",
+              "examples": [
+                {
+                  "en": "Even if it doesn't rain, it's practically a guarantee that the roads will be busy.",
+                  "zh": "就算沒下雨，路上幾乎一定會很塞。",
+                  "fills": [
+                    "it doesn't rain",
+                    "the roads will be busy"
+                  ]
+                },
+                {
+                  "en": "Even if we leave now, it's practically a guarantee that we'll be late.",
+                  "zh": "就算現在出發，我們幾乎一定會遲到。",
+                  "fills": [
+                    "we leave now",
+                    "we'll be late"
+                  ]
+                },
+                {
+                  "en": "Even if prices stop rising, it's practically a guarantee that people will complain.",
+                  "zh": "就算物價不再漲，大家幾乎一定還是會抱怨。",
+                  "fills": [
+                    "prices stop rising",
+                    "people will complain"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "就算",
+              "text": "the indexes don't go significantly lower"
+            },
+            "arrow": "→",
+            "to": {
+              "label": "也幾乎一定",
+              "text": "we are going to see wide swings"
+            }
+          },
+          "note": "even if＝就算（不管這件事有沒有發生，結果都一樣）。和 even though（雖然，事情已經是真的）不同。"
+        },
+        {
+          "title": "For the time being, S is considered + 形容詞：「目前，…被視為…」──被動語態",
+          "quote": "For the time being, this market is considered armed and dangerous.",
+          "spoken": "現在這個盤，大家都當它是危險人物。",
+          "align": [
+            {
+              "zh": "目前",
+              "en": "For the time being"
+            },
+            {
+              "zh": "這個市場",
+              "en": "this market"
+            },
+            {
+              "zh": "被視為",
+              "en": "is considered"
+            },
+            {
+              "zh": "全副武裝、很危險",
+              "en": "armed and dangerous"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "For the time being, 【某事物】 is considered 【怎樣】.",
+              "examples": [
+                {
+                  "en": "For the time being, the bridge is considered unsafe.",
+                  "zh": "目前，這座橋被認為不安全。",
+                  "fills": [
+                    "the bridge",
+                    "unsafe"
+                  ]
+                },
+                {
+                  "en": "For the time being, cash is considered the safer choice.",
+                  "zh": "目前，現金被視為比較安全的選擇。",
+                  "fills": [
+                    "cash",
+                    "the safer choice"
+                  ]
+                },
+                {
+                  "en": "For the time being, the project is considered on hold.",
+                  "zh": "目前，這個案子算是暫停中。",
+                  "fills": [
+                    "the project",
+                    "on hold"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "for the time being＝暫時、目前（之後可能會變）。be considered＋形容詞／名詞＝被看作…，不必說是誰這樣看。"
+        }
+      ],
+      "notes": {
+        "fact": "發文時間 2026-12-11 15:21 UTC（台北 12/11 23:21），是引用貼文，引用他自己 2026-12-11 01:30 UTC（台北 12/11 09:30）的貼文。沒有圖片，本人文字只有兩句，沒有任何數字。",
+        "opinion": "這兩句都是他的判斷：目前市場「全副武裝、很危險」；就算指數不再明顯下跌，短期內幾乎一定會出現大幅震盪和波動。",
+        "risk": "「幾乎可以保證」是他的說法，市場沒有真正的保證；波動可能往上也可能往下。這不是買賣訊號或放空建議，不保證獲利；本頁只供學英文，不構成投資建議，投資有風險。"
+      },
+      "audio": "minervini-audio/en_00c5a8441dc35989.mp3"
+    },
+    {
       "id": "2131373756480155715",
       "url": "https://x.com/markminervini/status/2131373756480155715",
       "created_at": "2026-12-11T13:01:17Z",
@@ -354,776 +953,6 @@
         "risk": "這是心態與自我負責的觀念，不是交易方法、選股訊號或買賣建議；「為結果負責」也不代表用更多部位去拚回虧損。不保證獲利；本頁只供學英文，不構成投資建議，投資有風險。"
       },
       "audio": "minervini-audio/en_326cd030b7efc392.mp3"
-    },
-    {
-      "id": "2131199825546809782",
-      "url": "https://x.com/markminervini/status/2131199825546809782",
-      "created_at": "2026-12-11T01:30:08Z",
-      "title": "別跟 Fed 作對、別跟盤勢作對：持股只留約 25%，現金為王；別因為跌很多就猜底",
-      "kind": "quote post（引用自己 12/8 的貼文）",
-      "text": "As the market rallied off the lows, we added light exposure in some of the stronger names. We advised clients to keep overall exposure at roughly 25%—a toe in the water. \nA few of our positions remain profitable even after today's decline, including $TGTX, $NATL and $ABNB. But most breakouts are failing, distribution is once again dominating the tape, and selling is broadening. The Last of the Mohicans are throwing in the proverbial towel.\nThere’s an old saying: Don’t fight the Fed. Don’t fight the tape. When both are working against you, cash is king.\nAs I’ve said, sitting-out power is a superpower. Learn it. Love it. Live it.\nWith core inflation still stubborn and the labor market holding firm, the Fed’s latest projections point to further rate increases in 2027. We will likely need more bearish sentiment, along with more volatility, before a reliable bottom forms. \nCybersecurity pulled back today, but it still appears to be the market’s leading group, fueled by a sudden realization that AI is rapidly accelerating the potential for a paradigm shift in security, with everything from email passwords to bank encryption.\nTrying to call a bottom in Bitcoin or former market leaders simply because they’ve suffered steep percentage declines is playing with fire. Investors made that mistake after tech stocks topped in 2000—and again with leaders such as Eastman Kodak and Xerox in the 1970s. Xerox took about 24 years to regain its 1973 high; Kodak took 14 years to break even, then another eight to recover that high after the 1987 crash. There are still stocks today whose investors bought what they thought was a 50% discount in 2000 or 2001 and have yet to break even.\nFinally, meltdowns don't occur off the highs; they happen after momentum has picked and the market appears oversold.",
-      "zh": "隨著市場從低點反彈，我們在一些比較強勢的股票上小量加了部位。我們建議客戶把整體持股維持在大約 25%──先把腳趾伸進水裡試試水溫。\n即使經過今天的下跌，我們有幾個部位仍然是賺錢的，包括 $TGTX、$NATL 和 $ABNB。但大多數突破正在失敗，出貨賣壓再次主導盤面，而且賣壓正在擴散。連最後撐著的那批人（Last of the Mohicans，最後的莫希干人）也在丟出那條俗話說的毛巾、認輸了。\n有句老話說：別跟 Fed 作對，別跟盤勢作對。當兩者都對你不利時，現金為王。\n就像我說過的，「能坐著不動」的能力是一種超能力。學會它、愛上它、活出它。\n核心通膨依然頑固、就業市場依然穩健，Fed 最新的預測指向 2027 年還會再升息。在可靠的底部形成之前，我們很可能還需要更多悲觀情緒，加上更多波動。\n資安類股今天拉回，但看起來仍是市場的領漲族群，推動它的是大家突然意識到：AI 正快速加大資安出現典範轉移的可能性，從電子郵件密碼到銀行加密，無一例外。\n只因為比特幣或過去的市場領漲股跌了很大的百分比，就想猜底，等於在玩火。投資人在 2000 年科技股見頂後犯過這個錯──在 1970 年代對伊士曼柯達（Eastman Kodak）和全錄（Xerox）這類領漲股也犯過。全錄花了大約 24 年才回到 1973 年的高點；柯達花了 14 年才回本，之後在 1987 年股災後，又花了 8 年才回到那個高點。直到今天，還有一些股票的投資人在 2000 或 2001 年買進他們以為是「打五折」的股票，到現在都還沒回本。\n最後，崩盤不會發生在高點附近；它們發生在動能已經見頂（原文 picked，應是 peaked）、市場看起來已經超賣之後。",
-      "paras": [
-        {
-          "en": "As the market rallied off the lows, we added light exposure in some of the stronger names. We advised clients to keep overall exposure at roughly 25%—a toe in the water.",
-          "zh": "隨著市場從低點反彈，我們在一些比較強勢的股票上小量加了部位。我們建議客戶把整體持股維持在大約 25%──先把腳趾伸進水裡試試水溫。"
-        },
-        {
-          "en": "A few of our positions remain profitable even after today's decline, including $TGTX, $NATL and $ABNB. But most breakouts are failing, distribution is once again dominating the tape, and selling is broadening.",
-          "zh": "即使經過今天的下跌，我們有幾個部位仍然是賺錢的，包括 $TGTX、$NATL 和 $ABNB。但大多數突破正在失敗，出貨賣壓再次主導盤面，而且賣壓正在擴散。"
-        },
-        {
-          "en": "The Last of the Mohicans are throwing in the proverbial towel.",
-          "zh": "連最後撐著的那批人（Last of the Mohicans，最後的莫希干人）也在丟出那條俗話說的毛巾、認輸了。"
-        },
-        {
-          "en": "There’s an old saying: Don’t fight the Fed. Don’t fight the tape. When both are working against you, cash is king.",
-          "zh": "有句老話說：別跟 Fed 作對，別跟盤勢作對。當兩者都對你不利時，現金為王。"
-        },
-        {
-          "en": "As I’ve said, sitting-out power is a superpower. Learn it. Love it. Live it.",
-          "zh": "就像我說過的，「能坐著不動」的能力是一種超能力。學會它、愛上它、活出它。"
-        },
-        {
-          "en": "With core inflation still stubborn and the labor market holding firm, the Fed’s latest projections point to further rate increases in 2027. We will likely need more bearish sentiment, along with more volatility, before a reliable bottom forms.",
-          "zh": "核心通膨依然頑固、就業市場依然穩健，Fed 最新的預測指向 2027 年還會再升息。在可靠的底部形成之前，我們很可能還需要更多悲觀情緒，加上更多波動。"
-        },
-        {
-          "en": "Cybersecurity pulled back today, but it still appears to be the market’s leading group, fueled by a sudden realization that AI is rapidly accelerating the potential for a paradigm shift in security, with everything from email passwords to bank encryption.",
-          "zh": "資安類股今天拉回，但看起來仍是市場的領漲族群，推動它的是大家突然意識到：AI 正快速加大資安出現典範轉移的可能性，從電子郵件密碼到銀行加密，無一例外。"
-        },
-        {
-          "en": "Trying to call a bottom in Bitcoin or former market leaders simply because they’ve suffered steep percentage declines is playing with fire. Investors made that mistake after tech stocks topped in 2000—and again with leaders such as Eastman Kodak and Xerox in the 1970s.",
-          "zh": "只因為比特幣或過去的市場領漲股跌了很大的百分比，就想猜底，等於在玩火。投資人在 2000 年科技股見頂後犯過這個錯──在 1970 年代對伊士曼柯達（Eastman Kodak）和全錄（Xerox）這類領漲股也犯過。"
-        },
-        {
-          "en": "Xerox took about 24 years to regain its 1973 high; Kodak took 14 years to break even, then another eight to recover that high after the 1987 crash.",
-          "zh": "全錄花了大約 24 年才回到 1973 年的高點；柯達花了 14 年才回本，之後在 1987 年股災後，又花了 8 年才回到那個高點。"
-        },
-        {
-          "en": "There are still stocks today whose investors bought what they thought was a 50% discount in 2000 or 2001 and have yet to break even.",
-          "zh": "直到今天，還有一些股票的投資人在 2000 或 2001 年買進他們以為是「打五折」的股票，到現在都還沒回本。"
-        },
-        {
-          "en": "Finally, meltdowns don't occur off the highs; they happen after momentum has picked and the market appears oversold.",
-          "zh": "最後，崩盤不會發生在高點附近；它們發生在動能已經見頂（原文 picked，應是 peaked）、市場看起來已經超賣之後。"
-        }
-      ],
-      "quote": {
-        "label": "他引用自己 12/8 的貼文",
-        "by": "@markminervini（他自己）",
-        "url": "https://x.com/markminervini/status/2130322042247389659",
-        "text": "Recent breakouts have not yet gained enough traction to warrant getting aggressive. The recent return of distribution gives us pause heading into this week’s Fed meeting and CPI report. …（引用，節錄）",
-        "summary": "他 12/8 說：最近的突破還不夠有力，不值得積極；出貨賣壓回來，加上本週 Fed 會議和 CPI，讓他先保守。",
-        "note": "被引用的是 Minervini 自己 2026-12-08 15:22 UTC（台北 12/8 23:22）的貼文；因為每人只保留最新 3 則，這則已不在本頁，這裡只附摘要。"
-      },
-      "vocab": [
-        {
-          "w": "a toe in the water",
-          "pos": "idiom",
-          "ipa": "/to/",
-          "zh": "先試水溫、小量試探",
-          "note": "把腳趾伸進水裡試溫度，引申為先用小部位、小動作試試看。也常說 dip a toe in the water。片語只標主要單字 toe。",
-          "ex": "We advised clients to keep overall exposure at roughly 25%—a toe in the water.",
-          "ex_zh": "我們建議客戶把整體持股維持在大約 25%──先試試水溫。"
-        },
-        {
-          "w": "distribution",
-          "pos": "n.",
-          "ipa": "/ˌdɪstrəˈbjuʃən/",
-          "zh": "出貨（大戶在盤中持續賣出）",
-          "note": "一般是「分配、分布」；技術分析裡指大資金邊漲邊賣、悄悄出貨，相反詞是 accumulation（吸籌）。dominate the tape＝主導盤面（tape 指報價、盤勢）。",
-          "ex": "distribution is once again dominating the tape",
-          "ex_zh": "出貨賣壓再次主導盤面"
-        },
-        {
-          "w": "throw in the towel",
-          "pos": "idiom",
-          "ipa": "/ˈtaʊəl/",
-          "zh": "認輸、放棄",
-          "note": "拳擊場上教練丟毛巾代表投降。proverbial＝「俗話說的」，提醒這是比喻。原文是 throwing in the proverbial towel。片語只標主要單字 towel。",
-          "form": "throwing in the proverbial towel",
-          "ex": "The Last of the Mohicans are throwing in the proverbial towel.",
-          "ex_zh": "連最後撐著的那批人也在認輸了。"
-        },
-        {
-          "w": "cash is king",
-          "pos": "idiom",
-          "ipa": "/kæʃ/",
-          "zh": "現金為王",
-          "note": "行情不好或不確定時，手上留現金最有彈性、最安全。片語只標主要單字 cash。",
-          "ex": "When both are working against you, cash is king.",
-          "ex_zh": "當兩者都對你不利時，現金為王。"
-        },
-        {
-          "w": "paradigm shift",
-          "pos": "n.",
-          "ipa": "/ˈpærəˌdaɪm/",
-          "zh": "典範轉移、根本性的大轉變",
-          "note": "指整個思考或運作方式被徹底改變。paradigm 的 g 不發音。片語只標主要單字 paradigm。",
-          "ex": "AI is rapidly accelerating the potential for a paradigm shift in security",
-          "ex_zh": "AI 正快速加大資安出現典範轉移的可能性"
-        },
-        {
-          "w": "call a bottom",
-          "pos": "phr.",
-          "ipa": "/ˈbɑtəm/",
-          "zh": "猜底、喊底部",
-          "note": "call＝預測、斷言；call a bottom／top＝斷言已經是底部／頂部。片語只標主要單字 bottom。",
-          "ex": "Trying to call a bottom in Bitcoin or former market leaders",
-          "ex_zh": "想對比特幣或過去的領漲股猜底"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "Trying to … is playing with fire：「動名詞當主詞」──想做某事＝在玩火",
-          "quote": "Trying to call a bottom in Bitcoin or former market leaders simply because they’ve suffered steep percentage declines is playing with fire.",
-          "spoken": "只因為跌很多就想猜底，是在玩火。",
-          "align": [
-            {
-              "zh": "想要猜底",
-              "en": "Trying to call a bottom"
-            },
-            {
-              "zh": "只因為",
-              "en": "simply because"
-            },
-            {
-              "zh": "它們跌了很大的百分比",
-              "en": "they’ve suffered steep percentage declines"
-            },
-            {
-              "zh": "是在玩火",
-              "en": "is playing with fire"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Trying to 【做什麼】 simply because 【理由】 is playing with fire.",
-              "examples": [
-                {
-                  "en": "Trying to call a bottom simply because prices fell is playing with fire.",
-                  "zh": "只因為價格跌了就想猜底，是在玩火。",
-                  "fills": [
-                    "call a bottom",
-                    "prices fell"
-                  ]
-                },
-                {
-                  "en": "Trying to drive fast simply because the road is empty is playing with fire.",
-                  "zh": "只因為路上沒車就想開快車，是在玩火。",
-                  "fills": [
-                    "drive fast",
-                    "the road is empty"
-                  ]
-                },
-                {
-                  "en": "Trying to skip practice simply because you won last week is playing with fire.",
-                  "zh": "只因為上週贏了就想翹掉練習，是在玩火。",
-                  "fills": [
-                    "skip practice",
-                    "you won last week"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "只因為",
-              "text": "steep percentage declines"
-            },
-            "arrow": "→",
-            "to": {
-              "label": "就猜底＝玩火",
-              "text": "playing with fire"
-            }
-          },
-          "note": "Trying to … 整串是主詞，後面接單數動詞 is。play with fire＝玩火，比喻做危險的事。"
-        },
-        {
-          "title": "… took about + 時間 + to V：「花了多久才做到…」",
-          "quote": "Xerox took about 24 years to regain its 1973 high",
-          "spoken": "全錄花了大約 24 年，才回到 1973 年的高點。",
-          "align": [
-            {
-              "zh": "全錄",
-              "en": "Xerox"
-            },
-            {
-              "zh": "花了大約 24 年",
-              "en": "took about 24 years"
-            },
-            {
-              "zh": "才回到 1973 年的高點",
-              "en": "to regain its 1973 high"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【誰／什麼】 took about 【多久】 to 【做到什麼】.",
-              "examples": [
-                {
-                  "en": "My brother took about two years to learn Japanese.",
-                  "zh": "我哥哥花了大約兩年才學會日文。",
-                  "fills": [
-                    "My brother",
-                    "two years",
-                    "learn Japanese"
-                  ]
-                },
-                {
-                  "en": "The old bridge took about five years to rebuild.",
-                  "zh": "那座舊橋花了大約五年才重建好。",
-                  "fills": [
-                    "The old bridge",
-                    "five years",
-                    "rebuild"
-                  ]
-                },
-                {
-                  "en": "Our team took about a month to fix the bug.",
-                  "zh": "我們團隊花了大約一個月才修好那個錯誤。",
-                  "fills": [
-                    "Our team",
-                    "a month",
-                    "fix the bug"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "take＋時間＋to V＝花多少時間做某事，過去式 took。24 年、14 年、8 年都是 Minervini 文中說的；練習句是自己編的生活句。"
-        },
-        {
-          "title": "We will likely need more A before B：「B 發生之前，大概還需要更多 A」",
-          "quote": "We will likely need more bearish sentiment, along with more volatility, before a reliable bottom forms.",
-          "spoken": "要等到更悲觀、更震盪之後，底部才比較可靠。",
-          "align": [
-            {
-              "zh": "我們很可能還需要",
-              "en": "We will likely need"
-            },
-            {
-              "zh": "更多悲觀情緒",
-              "en": "more bearish sentiment"
-            },
-            {
-              "zh": "加上更多波動",
-              "en": "along with more volatility"
-            },
-            {
-              "zh": "在可靠的底部形成之前",
-              "en": "before a reliable bottom forms"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "We will likely need more 【需要什麼】 before 【什麼事發生】.",
-              "examples": [
-                {
-                  "en": "We will likely need more bearish sentiment before a reliable bottom forms.",
-                  "zh": "在可靠的底部形成之前，我們很可能還需要更多悲觀情緒。",
-                  "fills": [
-                    "bearish sentiment",
-                    "a reliable bottom forms"
-                  ]
-                },
-                {
-                  "en": "We will likely need more rain before the rice grows.",
-                  "zh": "稻子長起來之前，我們很可能還需要更多雨。",
-                  "fills": [
-                    "rain",
-                    "the rice grows"
-                  ]
-                },
-                {
-                  "en": "We will likely need more practice before the concert starts.",
-                  "zh": "音樂會開始之前，我們很可能還需要多練習。",
-                  "fills": [
-                    "practice",
-                    "the concert starts"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "sequence",
-            "from": {
-              "label": "先要有",
-              "text": "more bearish sentiment + more volatility"
-            },
-            "arrow": "→",
-            "to": {
-              "label": "然後才",
-              "text": "a reliable bottom forms"
-            }
-          },
-          "note": "before 後面的子句用現在式 forms 表示未來（時間子句不用 will）。will likely＝很可能會，語氣比 will 保留。"
-        }
-      ],
-      "notes": {
-        "fact": "發文時間 2026-12-11 01:30 UTC（台北 12/11 09:30），引用他自己 2026-12-08 15:22 UTC（台北 12/8 23:22）的貼文。沒有圖片。以下數字都是 Minervini 文中說的，本頁沒有另外查證：建議客戶整體持股約 25%；點名今天下跌後仍獲利的部位 $TGTX、$NATL、$ABNB；他說 Fed 最新預測指向 2027 年進一步升息；歷史例子：2000 年科技股見頂、1970 年代的柯達與全錄，全錄約 24 年才回到 1973 年高點，柯達 14 年才回本、1987 年股災後又 8 年才回到高點，以及 2000／2001 年以為買到 5 折、至今未回本的股票。最後一句原文 momentum has picked 應是 peaked（見頂），保留原文。",
-        "opinion": "他的看法：大多數突破失敗、出貨主導盤面、賣壓擴散，最後的多頭也在認輸；Fed 和盤勢都不利時現金為王，「能坐著不動」是超能力。在可靠底部出現前，可能還要更多悲觀情緒和波動。資安仍像是領漲族群，因為 AI 可能讓資安出現典範轉移。不要只因為跌幅深就對比特幣或過去的領漲股猜底；崩盤常發生在動能見頂、市場看似超賣之後。",
-        "risk": "$TGTX、$NATL、$ABNB 是他說自己還賺錢的部位，資安是他看好的族群，都不是推薦，也不是買賣訊號。「突破失敗」「出貨」「底部」都是他的主觀判讀；Fed 升息預估會變，歷史例子不代表未來會重演。這是他個人的交易觀念，不保證獲利；本頁只供學英文，不構成投資建議，投資有風險。"
-      },
-      "audio": "minervini-audio/en_5d1a14393e44574a.mp3"
-    },
-    {
-      "id": "2130349173429965050",
-      "url": "https://x.com/markminervini/status/2130349173429965050",
-      "created_at": "2026-12-08T17:09:57Z",
-      "title": "持續進步不等於換策略：觀察要有彈性，原則和紀律不變──市場變的只有名字",
-      "kind": "quote post（引用 @jackschwager 分享的 Jason Berry 語錄）",
-      "text": "You must continually innovate, as every edge slowly erodes and disappears. Nothing that I traded at the beginning of my career is relevant today.\n\nYes, you must always strive to continually improve. But improving doesn’t mean changing your approach or abandoning your strategy. I’m flexible with my observations, but never with my philosophy or discipline. I adapt to what the market is telling me, but the principles that have guided my trading for decades remain the same. \n\nNothing in the market has changed but the names!\n\nThe people who insist that “markets have changed” are the ones who never learned timeless principles in the first place. They’re the curve-fitters, the backtesters and the one-hit wonders, constantly searching for the next formula because the last one stopped working.\n\nThat’s why so few traders stand the test of time. \n\nI am very skeptical of someone who says everything they did to succeed in the past isn't currently relevant.  To me, that's pretty much the definition of luck, and simply being at the right place at the right time. \n\nThe law of supply and demand does not change. Neither does human nature. Techniques and tactics evolve, and as your skill grows so does the way you approach getting to your goals. \n\nWhat’s missing isn’t some new formula or system. It’s the knowledge and skill required to consistently exploit opportunity while controlling risk within the framework of timeless principles. Without that, a fool and his money eventually part.",
-      "zh": "你必須不斷創新，因為每一種優勢都會慢慢被侵蝕、最後消失。我職業生涯一開始交易的東西，今天沒有一樣還適用。\n\n沒錯，你必須一直努力持續進步。但進步不代表要改變你的方法，或放棄你的策略。我對自己的觀察保持彈性，但對理念和紀律從不妥協。我會順著市場告訴我的訊息調整，但幾十年來指引我交易的原則始終不變。\n\n市場上除了名字，什麼都沒變！\n\n那些堅稱「市場變了」的人，正是一開始就沒學會永恆原則的人。他們是過度擬合曲線的人、只靠回測的人、紅一次就消失的人，因為上一個公式失效了，就不停尋找下一個公式。\n\n這就是為什麼能經得起時間考驗的交易者這麼少。\n\n如果有人說，他過去為了成功所做的一切現在都不適用了，我會非常懷疑。對我來說，那幾乎就是「運氣」的定義，只是剛好在對的時間出現在對的地方。\n\n供需法則不會變。人性也不會。技巧和戰術會演進；隨著你的技術成長，你達成目標的方式也會跟著改變。\n\n缺的不是什麼新公式或新系統。而是在永恆原則的框架內，一邊控制風險、一邊穩定抓住機會所需要的知識與技巧。少了這些，傻瓜和他的錢終究會分開（俗語：傻瓜留不住錢）。",
-      "paras": [
-        {
-          "en": "You must continually innovate, as every edge slowly erodes and disappears. Nothing that I traded at the beginning of my career is relevant today.",
-          "zh": "你必須不斷創新，因為每一種優勢都會慢慢被侵蝕、最後消失。我職業生涯一開始交易的東西，今天沒有一樣還適用。"
-        },
-        {
-          "en": "Yes, you must always strive to continually improve. But improving doesn’t mean changing your approach or abandoning your strategy.",
-          "zh": "沒錯，你必須一直努力持續進步。但進步不代表要改變你的方法，或放棄你的策略。"
-        },
-        {
-          "en": "I’m flexible with my observations, but never with my philosophy or discipline. I adapt to what the market is telling me, but the principles that have guided my trading for decades remain the same.",
-          "zh": "我對自己的觀察保持彈性，但對理念和紀律從不妥協。我會順著市場告訴我的訊息調整，但幾十年來指引我交易的原則始終不變。"
-        },
-        {
-          "en": "Nothing in the market has changed but the names!",
-          "zh": "市場上除了名字，什麼都沒變！"
-        },
-        {
-          "en": "The people who insist that “markets have changed” are the ones who never learned timeless principles in the first place. They’re the curve-fitters, the backtesters and the one-hit wonders, constantly searching for the next formula because the last one stopped working.",
-          "zh": "那些堅稱「市場變了」的人，正是一開始就沒學會永恆原則的人。他們是過度擬合曲線的人、只靠回測的人、紅一次就消失的人，因為上一個公式失效了，就不停尋找下一個公式。"
-        },
-        {
-          "en": "That’s why so few traders stand the test of time.",
-          "zh": "這就是為什麼能經得起時間考驗的交易者這麼少。"
-        },
-        {
-          "en": "I am very skeptical of someone who says everything they did to succeed in the past isn't currently relevant.  To me, that's pretty much the definition of luck, and simply being at the right place at the right time.",
-          "zh": "如果有人說，他過去為了成功所做的一切現在都不適用了，我會非常懷疑。對我來說，那幾乎就是「運氣」的定義，只是剛好在對的時間出現在對的地方。"
-        },
-        {
-          "en": "The law of supply and demand does not change. Neither does human nature.",
-          "zh": "供需法則不會變。人性也不會。"
-        },
-        {
-          "en": "Techniques and tactics evolve, and as your skill grows so does the way you approach getting to your goals.",
-          "zh": "技巧和戰術會演進；隨著你的技術成長，你達成目標的方式也會跟著改變。"
-        },
-        {
-          "en": "What’s missing isn’t some new formula or system. It’s the knowledge and skill required to consistently exploit opportunity while controlling risk within the framework of timeless principles.",
-          "zh": "缺的不是什麼新公式或新系統。而是在永恆原則的框架內，一邊控制風險、一邊穩定抓住機會所需要的知識與技巧。"
-        },
-        {
-          "en": "Without that, a fool and his money eventually part.",
-          "zh": "少了這些，傻瓜和他的錢終究會分開（俗語：傻瓜留不住錢）。"
-        }
-      ],
-      "quote": {
-        "label": "他引用的推文（課文第 1 段）",
-        "by": "@jackschwager（Jack Schwager 分享 Jason Berry 的話）",
-        "url": "https://x.com/jackschwager/status/2130333609621860818",
-        "text": "You must continually innovate, as every edge slowly erodes and disappears. Nothing that I traded at the beginning of my career is relevant today. -Jason Berry @JasonHBerry 182/n",
-        "summary": "Jack Schwager 分享交易者 Jason Berry 的話：必須不斷創新，因為每種優勢都會慢慢消失；他剛入行時交易的東西，今天都不適用了。",
-        "note": "第 1 段是 Jason Berry 說的（Jack Schwager 2026-12-08 16:08 UTC 分享，標 182/n），不是 Minervini；他從第 2 段起回應，看法和 Berry 相反。"
-      },
-      "vocab": [
-        {
-          "w": "erode",
-          "pos": "v.",
-          "ipa": "/ɪˈrod/",
-          "zh": "侵蝕、逐漸削弱",
-          "note": "原指水或風慢慢磨掉岩石，引申為優勢、信心、利潤慢慢流失。名詞 erosion。",
-          "ex": "every edge slowly erodes and disappears",
-          "ex_zh": "每一種優勢都會慢慢被侵蝕、最後消失",
-          "form": "erodes"
-        },
-        {
-          "w": "curve-fitter",
-          "pos": "n.",
-          "ipa": "/ˈkɝvˌfɪtɚ/",
-          "zh": "過度擬合者（把策略調到只符合歷史數據的人）",
-          "note": "交易用語：curve fitting＝把參數調到剛好貼合過去走勢，回測漂亮、實戰常失效。",
-          "ex": "They’re the curve-fitters, the backtesters and the one-hit wonders",
-          "ex_zh": "他們是過度擬合曲線的人、只靠回測的人、紅一次就消失的人",
-          "form": "curve-fitters"
-        },
-        {
-          "w": "one-hit wonder",
-          "pos": "n.",
-          "ipa": "/ˈwʌndɚ/",
-          "zh": "一炮而紅後就消失的人",
-          "note": "原指只紅過一首歌的歌手，引申為只成功一次、無法持續的人。片語只標主要單字 wonder。",
-          "ex": "the backtesters and the one-hit wonders",
-          "ex_zh": "只靠回測的人和紅一次就消失的人",
-          "form": "one-hit wonders"
-        },
-        {
-          "w": "stand the test of time",
-          "pos": "idiom",
-          "ipa": "/tɛst/",
-          "zh": "經得起時間考驗",
-          "note": "指長時間下來依然有效、依然存在。片語只標主要單字 test。",
-          "ex": "That’s why so few traders stand the test of time.",
-          "ex_zh": "這就是為什麼能經得起時間考驗的交易者這麼少。"
-        },
-        {
-          "w": "skeptical",
-          "pos": "adj.",
-          "ipa": "/ˈskɛptɪkḷ/",
-          "zh": "懷疑的、不輕易相信的",
-          "note": "be skeptical of＋人／事＝對…抱持懷疑。名詞 skeptic（懷疑論者）。",
-          "ex": "I am very skeptical of someone who says everything they did to succeed in the past isn't currently relevant.",
-          "ex_zh": "如果有人說他過去為了成功所做的一切現在都不適用，我會非常懷疑。"
-        },
-        {
-          "w": "exploit",
-          "pos": "v.",
-          "ipa": "/ɪkˈsplɔɪt/",
-          "zh": "利用、抓住（機會）",
-          "note": "exploit opportunity＝充分利用機會。用在人身上則有「剝削」的負面意思。",
-          "ex": "consistently exploit opportunity while controlling risk",
-          "ex_zh": "一邊控制風險、一邊穩定抓住機會"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "I'm flexible with A, but never with B：「A 可以彈性，B 絕不讓步」",
-          "quote": "I’m flexible with my observations, but never with my philosophy or discipline.",
-          "spoken": "看法可以變，原則不能變。",
-          "align": [
-            {
-              "zh": "我對…保持彈性",
-              "en": "I’m flexible with"
-            },
-            {
-              "zh": "我的觀察",
-              "en": "my observations"
-            },
-            {
-              "zh": "但絕不對…",
-              "en": "but never with"
-            },
-            {
-              "zh": "我的理念或紀律",
-              "en": "my philosophy or discipline"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "I'm flexible with 【可以變的】, but never with 【不能變的】.",
-              "examples": [
-                {
-                  "en": "I'm flexible with my observations, but never with my philosophy.",
-                  "zh": "我對觀察保持彈性，但對理念絕不讓步。",
-                  "fills": [
-                    "my observations",
-                    "my philosophy"
-                  ]
-                },
-                {
-                  "en": "I'm flexible with my schedule, but never with my deadlines.",
-                  "zh": "我的行程可以彈性，但截止日期絕不讓步。",
-                  "fills": [
-                    "my schedule",
-                    "my deadlines"
-                  ]
-                },
-                {
-                  "en": "I'm flexible with the menu, but never with food safety.",
-                  "zh": "菜單可以彈性調整，但食品安全絕不妥協。",
-                  "fills": [
-                    "the menu",
-                    "food safety"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "可以變",
-              "text": "my observations"
-            },
-            "arrow": "vs.",
-            "to": {
-              "label": "不能變",
-              "text": "my philosophy or discipline"
-            }
-          },
-          "note": "but never with … 省略了重複的 I'm flexible。用 but never 強調「這一點絕不讓步」。"
-        },
-        {
-          "title": "Nothing … but …：「除了…什麼都沒…」",
-          "quote": "Nothing in the market has changed but the names!",
-          "spoken": "除了名字，市場什麼都沒變。",
-          "align": [
-            {
-              "zh": "市場上什麼都沒…",
-              "en": "Nothing in the market"
-            },
-            {
-              "zh": "變",
-              "en": "has changed"
-            },
-            {
-              "zh": "除了名字",
-              "en": "but the names"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Nothing in 【哪裡】 has changed but 【什麼】.",
-              "examples": [
-                {
-                  "en": "Nothing in the market has changed but the names.",
-                  "zh": "市場上除了名字，什麼都沒變。",
-                  "fills": [
-                    "the market",
-                    "the names"
-                  ]
-                },
-                {
-                  "en": "Nothing in this town has changed but the shop signs.",
-                  "zh": "這個小鎮除了招牌，什麼都沒變。",
-                  "fills": [
-                    "this town",
-                    "the shop signs"
-                  ]
-                },
-                {
-                  "en": "Nothing in my routine has changed but the time I wake up.",
-                  "zh": "我的作息除了起床時間，什麼都沒變。",
-                  "fills": [
-                    "my routine",
-                    "the time I wake up"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "這裡的 but＝except（除了）。Nothing … but X＝只有 X 變了，其他都一樣。"
-        },
-        {
-          "title": "Neither does …：「…也不會」",
-          "quote": "The law of supply and demand does not change. Neither does human nature.",
-          "spoken": "供需不會變，人性也不會。",
-          "align": [
-            {
-              "zh": "供需法則",
-              "en": "The law of supply and demand"
-            },
-            {
-              "zh": "不會變",
-              "en": "does not change"
-            },
-            {
-              "zh": "…也不會",
-              "en": "Neither does"
-            },
-            {
-              "zh": "人性",
-              "en": "human nature"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【A】 does not change. Neither does 【B】.",
-              "examples": [
-                {
-                  "en": "The law of supply and demand does not change. Neither does human nature.",
-                  "zh": "供需法則不會變，人性也不會。",
-                  "fills": [
-                    "The law of supply and demand",
-                    "human nature"
-                  ]
-                },
-                {
-                  "en": "The price does not change. Neither does the quality.",
-                  "zh": "價格不變，品質也不變。",
-                  "fills": [
-                    "The price",
-                    "the quality"
-                  ]
-                },
-                {
-                  "en": "My answer does not change. Neither does my plan.",
-                  "zh": "我的答案不變，我的計畫也不變。",
-                  "fills": [
-                    "My answer",
-                    "my plan"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "equal",
-            "from": {
-              "label": "不變",
-              "text": "supply and demand"
-            },
-            "arrow": "＝ 一樣",
-            "to": {
-              "label": "也不變",
-              "text": "human nature"
-            }
-          },
-          "note": "前一句是否定（does not），後面用 Neither does＋主詞，表示「…也不」，要倒裝。"
-        },
-        {
-          "title": "As A grows, so does B：「隨著 A 成長，B 也跟著」",
-          "quote": "as your skill grows so does the way you approach getting to your goals",
-          "spoken": "技術進步，做法也跟著進步。",
-          "align": [
-            {
-              "zh": "隨著你的技術成長",
-              "en": "as your skill grows"
-            },
-            {
-              "zh": "…也跟著（成長）",
-              "en": "so does"
-            },
-            {
-              "zh": "你達成目標的方式",
-              "en": "the way you approach getting to your goals"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "As 【A】 grows, so does 【B】.",
-              "examples": [
-                {
-                  "en": "As your skill grows, so does your confidence.",
-                  "zh": "隨著技術成長，你的信心也跟著成長。",
-                  "fills": [
-                    "your skill",
-                    "your confidence"
-                  ]
-                },
-                {
-                  "en": "As the company grows, so does its risk.",
-                  "zh": "公司變大，風險也跟著變大。",
-                  "fills": [
-                    "the company",
-                    "its risk"
-                  ]
-                },
-                {
-                  "en": "As your account grows, so does your position size.",
-                  "zh": "帳戶變大，部位大小也跟著變大。",
-                  "fills": [
-                    "your account",
-                    "your position size"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "隨著",
-              "text": "your skill grows"
-            },
-            "arrow": "→ 跟著",
-            "to": {
-              "label": "也",
-              "text": "so does the way you approach"
-            }
-          },
-          "note": "肯定句用 so does＋主詞（倒裝）＝「…也一樣」；和上一點的 Neither does（否定）剛好成對。"
-        }
-      ],
-      "notes": {
-        "fact": "發文時間 2026-12-08 17:09 UTC（台北 12/9 01:09），引用 Jack Schwager（@jackschwager）同日 16:08 UTC（台北 12/9 00:08）分享的交易者 Jason Berry（@JasonHBerry）語錄，標為 182/n，附一個連結。沒有圖片，也沒有個股、價位或數字。",
-        "opinion": "他的看法：要持續進步，但進步不等於換方法或放棄策略；他對觀察有彈性，對理念和紀律不妥協。他認為市場除了名字什麼都沒變；堅稱「市場變了」的人是沒學過永恆原則的曲線擬合者、回測派和一炮而紅的人。若有人說過去成功的方法現在全不適用，他認為那多半是運氣。供需法則和人性不變，技巧會演進；真正缺的是在原則框架內控制風險、穩定抓住機會的知識與技巧。被引用的 Jason Berry 則持相反看法：優勢會慢慢消失，必須不斷創新。",
-        "risk": "「原則不變」和「優勢會消失」是兩位交易者的不同觀點，沒有誰被證明一定對；過去有效的方法未來未必有效，回測結果也不代表未來報酬。這是他個人的交易哲學，不保證獲利；本頁只供學英文，不構成買賣建議，投資有風險。"
-      },
-      "units": [
-        {
-          "en": "You must continually innovate, as every edge slowly erodes and disappears.",
-          "zh": "你必須不斷創新，因為每一種優勢都會慢慢被侵蝕、最後消失。",
-          "heading": "他引用的話：Jason Berry（經 @jackschwager 分享）──這段不是 Minervini 說的"
-        },
-        {
-          "en": "Nothing that I traded at the beginning of my career is relevant today.",
-          "zh": "我職業生涯一開始交易的東西，今天沒有一樣還適用。"
-        },
-        {
-          "en": "Yes, you must always strive to continually improve.",
-          "zh": "沒錯，你必須一直努力持續進步。",
-          "heading": "Minervini 的回應"
-        },
-        {
-          "en": "But improving doesn’t mean changing your approach or abandoning your strategy.",
-          "zh": "但進步不代表要改變你的方法，或放棄你的策略。"
-        },
-        {
-          "en": "I’m flexible with my observations, but never with my philosophy or discipline.",
-          "zh": "我對自己的觀察保持彈性，但對理念和紀律從不妥協。"
-        },
-        {
-          "en": "I adapt to what the market is telling me, but the principles that have guided my trading for decades remain the same.",
-          "zh": "我會順著市場告訴我的訊息調整，但幾十年來指引我交易的原則始終不變。"
-        },
-        {
-          "en": "Nothing in the market has changed but the names!",
-          "zh": "市場上除了名字，什麼都沒變！"
-        },
-        {
-          "en": "The people who insist that “markets have changed” are the ones who never learned timeless principles in the first place.",
-          "zh": "那些堅稱「市場變了」的人，正是一開始就沒學會永恆原則的人。"
-        },
-        {
-          "en": "They’re the curve-fitters, the backtesters and the one-hit wonders, constantly searching for the next formula because the last one stopped working.",
-          "zh": "他們是過度擬合曲線的人、只靠回測的人、紅一次就消失的人，因為上一個公式失效了，就不停尋找下一個公式。"
-        },
-        {
-          "en": "That’s why so few traders stand the test of time.",
-          "zh": "這就是為什麼能經得起時間考驗的交易者這麼少。"
-        },
-        {
-          "en": "I am very skeptical of someone who says everything they did to succeed in the past isn't currently relevant.",
-          "zh": "如果有人說，他過去為了成功所做的一切現在都不適用了，我會非常懷疑。"
-        },
-        {
-          "en": "To me, that's pretty much the definition of luck, and simply being at the right place at the right time.",
-          "zh": "對我來說，那幾乎就是「運氣」的定義，只是剛好在對的時間出現在對的地方。"
-        },
-        {
-          "en": "The law of supply and demand does not change.",
-          "zh": "供需法則不會變。"
-        },
-        {
-          "en": "Neither does human nature.",
-          "zh": "人性也不會。"
-        },
-        {
-          "en": "Techniques and tactics evolve, and as your skill grows so does the way you approach getting to your goals.",
-          "zh": "技巧和戰術會演進；隨著你的技術成長，你達成目標的方式也會跟著改變。"
-        },
-        {
-          "en": "What’s missing isn’t some new formula or system.",
-          "zh": "缺的不是什麼新公式或新系統。"
-        },
-        {
-          "en": "It’s the knowledge and skill required to consistently exploit opportunity while controlling risk within the framework of timeless principles.",
-          "zh": "而是在永恆原則的框架內，一邊控制風險、一邊穩定抓住機會所需要的知識與技巧。"
-        },
-        {
-          "en": "Without that, a fool and his money eventually part.",
-          "zh": "少了這些，傻瓜和他的錢終究會分開（俗語：傻瓜留不住錢）。"
-        }
-      ],
-      "audio": "minervini-audio/en_08c4ef89905cd515.mp3"
     }
   ]
 }
