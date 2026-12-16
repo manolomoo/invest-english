@@ -1,0 +1,197 @@
+{
+  "complacent": {
+    "type": "root",
+    "lines": [
+      "com（完全）+ plac（使高興，跟 please 同源）→ 太滿意自己，就鬆懈了。",
+      "易混字：complaisant（順從的、樂於討好的）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/complacent"
+    ]
+  },
+  "conflicting": {
+    "type": "root",
+    "lines": [
+      "con-（一起）+ flict（撞擊，拉丁 fligere）→ 兩股力量撞在一起 → 互相衝突的。",
+      "同字根：afflict（使痛苦）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/conflict",
+      "https://www.etymonline.com/word/afflict"
+    ]
+  },
+  "cyclical": {
+    "type": "root",
+    "lines": [
+      "cycle 來自希臘文 kyklos（圓、輪）+ -al（…的）→ 像輪子一樣轉一圈又回來 → 週期性的。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/cyclical"
+    ]
+  },
+  "compelling": {
+    "type": "root",
+    "lines": [
+      "com-（一起）+ pel（推、驅使，拉丁 pellere）→ 把人往同一個方向推 → 讓人不得不信服的。",
+      "同字根：compel（強迫）、propel（推進）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/compelling"
+    ]
+  },
+  "forebode": {
+    "type": "root",
+    "lines": [
+      "fore-（在前、事先）+ bode（預告，古英文 bodian）→ 事先預告，多半是壞事 → 預示。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/forebode"
+    ]
+  },
+  "interim": {
+    "type": "root",
+    "lines": [
+      "拉丁文 interim＝在此期間、同時，開頭 inter 是「之間」→ 兩個時間點之間的 → 暫時的、過渡的。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/interim"
+    ]
+  },
+  "transmission": {
+    "type": "root",
+    "lines": [
+      "trans-（跨越）+ miss（送，拉丁 mittere）→ 送到另一邊 → 傳遞、傳導。",
+      "同字根：mission（任務）、transmit（傳送）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/transmission"
+    ]
+  },
+  "equanimity": {
+    "type": "root",
+    "lines": [
+      "拉丁文 aequus（平的）+ animus（心）→ 心是平的 → 平靜、沉著。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/equanimity"
+    ]
+  },
+  "reflexivity": {
+    "type": "root",
+    "lines": [
+      "re-（回）+ flex（彎，拉丁 flectere）→ 彎回去、作用回到自己身上 → 反身性。",
+      "同字根：reflect（反射）、flexible（可彎的）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/reflexive",
+      "https://www.etymonline.com/word/reflect"
+    ]
+  },
+  "euphoria": {
+    "type": "root",
+    "lines": [
+      "希臘文 eu（好）+ pherein（承受、攜帶）→ 字面「輕鬆承受」→ 感覺很好 → 狂熱、極度興奮。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/euphoria"
+    ]
+  },
+  "tenaciously": {
+    "type": "root",
+    "lines": [
+      "拉丁文 tenere（握住）→ 抓緊不放 → 頑強地。",
+      "同家族：tenacity（堅持）、tenant（承租人，字面「持有者」）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/tenacious"
+    ]
+  },
+  "ensnare": {
+    "type": "root",
+    "lines": [
+      "en-（使進入）+ snare（圈套、陷阱）→ 掉進圈套 → 使陷入圈套。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/ensnare"
+    ]
+  },
+  "benign": {
+    "type": "root",
+    "lines": [
+      "拉丁文 bene（好）+ gignere（生）→ 字面「生得好」→ 和善的 → 溫和的、良性的。",
+      "反義字：malignant（惡性的）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/benign"
+    ]
+  },
+  "contrarianism": {
+    "type": "root",
+    "lines": [
+      "contra（相反、對抗）+ -ian（…的人）→ 跟大家唱反調的人 → contrarianism 逆向思考。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/contrarian"
+    ]
+  },
+  "aloof": {
+    "type": "story",
+    "lines": [
+      "原本是航海用語：把船頭轉向上風，讓船離開下風處的危險海岸 → 保持距離 → 冷淡疏離的、置身事外的。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/aloof"
+    ]
+  },
+  "supplant": {
+    "type": "story",
+    "lines": [
+      "拉丁文 supplantare＝絆倒人：sub（在下面）+ planta（腳底）→ 從腳下把人絆倒、擠掉 → 取代。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/supplant"
+    ]
+  },
+  "hawkish": {
+    "type": "story",
+    "lines": [
+      "hawk（鷹）+ -ish（像…的）。鷹代表主戰，相對於 dove（鴿）代表主和 → 鷹派的。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/hawkish",
+      "https://www.etymonline.com/word/hawk"
+    ]
+  },
+  "mania": {
+    "type": "story",
+    "lines": [
+      "來自希臘文 mania「瘋狂、狂熱」；1680 年代起也指一時的狂熱、風潮。",
+      "同一字尾：kleptomania（偷竊癖）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/mania"
+    ]
+  },
+  "specious": {
+    "type": "story",
+    "lines": [
+      "來自拉丁文 speciosus，原本是「好看的」（species 本義是外觀）；後來變成「表面合理、其實站不住腳」→ 似是而非的。",
+      "易混字：spacious（寬敞的）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/specious"
+    ]
+  },
+  "roll over": {
+    "type": "usage",
+    "lines": [
+      "roll over 字面是「翻過去」。",
+      "交易上：上升趨勢見頂後往下翻（本課用法）。",
+      "金融上：把到期的債務延期，或把資金轉到同類的新投資（展期、轉存）。看上下文分辨。"
+    ],
+    "src": [
+      "data/minervini.json（roll over 的交易用法）",
+      "https://www.merriam-webster.com/dictionary/roll%20over"
+    ]
+  }
+}

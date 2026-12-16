@@ -10,3 +10,10 @@
 - 圖的優先順序：`bubble-vocab-img.js`（BUBBLE_VIMG）→ `dict/icons.js`（VICON，emoji 會自動換成 `vocab-img/` 插畫）→ `vocab-review-icons.js`（`VR_ICON_EXTRA`，手動補的圖示，key 用小寫）。都沒有就不顯示圖。
 - 新增課文的新單字若在 `dict/icons.json` 有圖示就會自動有圖；沒有的話可在 `vocab-review-icons.js` 補一個貼切的 emoji（需是 `tools/vocab_img_map.json` 裡有插畫的 emoji）。
 - 缺 KK 的字從 `dict/vocab-review-kk.json` 補（來源 ECDICT），沒有就不顯示。
+
+## 記憶法（v63 樣品）
+- 檔案 `dict/memory-hooks.json`；key＝小寫、去頭尾空白、統一彎引號的單字（同牌組去重 key）。
+- 欄位：`type`（root＝字根／字首字尾拆解，story＝字源故事，usage＝用法或易混字對比）、`lines`（1～3 行繁體中文）、`src`（查證來源網址陣列，不顯示）。
+- 每個字只放一招最好記的；字源、字根必須查證過（如 Etymonline），查不到就改用易混字或用法；不要顯示 src。
+- 新增或修改只要改 JSON，不用改程式；沒有的字就不顯示按鈕。
+- 顯示位置：vocab-review.html 卡片背面；X 投資名人課程頁單字彈窗。
