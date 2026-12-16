@@ -1,14 +1,4 @@
 {
-  "complacent": {
-    "type": "root",
-    "lines": [
-      "com（完全）+ plac（使高興，跟 please 同源）→ 太滿意自己，就鬆懈了。",
-      "易混字：complaisant（順從的、樂於討好的）。"
-    ],
-    "src": [
-      "https://www.etymonline.com/word/complacent"
-    ]
-  },
   "conflicting": {
     "type": "root",
     "lines": [
@@ -39,13 +29,67 @@
       "https://www.etymonline.com/word/compelling"
     ]
   },
-  "forebode": {
-    "type": "root",
+  "roll over": {
+    "type": "usage",
     "lines": [
-      "fore-（在前、事先）+ bode（預告，古英文 bodian）→ 事先預告，多半是壞事 → 預示。"
+      "roll over 字面是「翻過去」。",
+      "交易上：上升趨勢見頂後往下翻（本課用法）。",
+      "金融上：把到期的債務延期，或把資金轉到同類的新投資（展期、轉存）。看上下文分辨。"
     ],
     "src": [
-      "https://www.etymonline.com/word/forebode"
+      "data/minervini.json（roll over 的交易用法）",
+      "https://www.merriam-webster.com/dictionary/roll%20over"
+    ]
+  },
+  "underway": {
+    "type": "story",
+    "lines": [
+      "under（在…之下）+ way（路）：英文是仿荷蘭語 onderweg 造出來的詞。",
+      "字面是「已經在路上」→ 事情已經啟動、進行中。常寫成 under way，意思一樣。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/underway"
+    ]
+  },
+  "complacent": {
+    "type": "root",
+    "lines": [
+      "com（完全）+ plac（使高興，跟 please 同源）→ 太滿意自己，就鬆懈了。",
+      "易混字：complaisant（順從的、樂於討好的）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/complacent"
+    ]
+  },
+  "bookings": {
+    "type": "usage",
+    "lines": [
+      "book 當動詞有「登記、預約」的意思。",
+      "商業上 bookings＝一段期間新簽下來的訂單或合約，和會計上認列的營收不同。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/booking",
+      "https://en.wiktionary.org/wiki/bookings",
+      "站上課文單字說明（data 內該課 vocab note）"
+    ]
+  },
+  "remaining performance obligations": {
+    "type": "root",
+    "lines": [
+      "obligation：ob-（向、對）+ ligāre（綁）→ 被綁住的責任。",
+      "performance obligation＝簽了約、被綁住「還得去履行」的義務；remaining 就是還沒做完的那一部分。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/remaining_performance_obligations"
+    ]
+  },
+  "removal": {
+    "type": "root",
+    "lines": [
+      "remove + -al（名詞字尾）→ 移除、拿掉。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/removal"
     ]
   },
   "interim": {
@@ -55,6 +99,199 @@
     ],
     "src": [
       "https://www.etymonline.com/word/interim"
+    ]
+  },
+  "forebode": {
+    "type": "root",
+    "lines": [
+      "fore-（在前、事先）+ bode（預告，古英文 bodian）→ 事先預告，多半是壞事 → 預示。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/forebode"
+    ]
+  },
+  "disclaimer": {
+    "type": "root",
+    "lines": [
+      "dis-（否定、去除）+ claim（主張）+ -er → 聲明放棄或撇清某項主張、責任 → 免責聲明。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/disclaimer"
+    ]
+  },
+  "game changer": {
+    "type": "usage",
+    "lines": [
+      "字面是「改變比賽的人事物」。",
+      "指讓整個局面從此不一樣的事，好事壞事都能用。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/game_changer",
+      "https://en.wiktionary.org/wiki/game%20changer",
+      "站上課文單字說明（data 內該課 vocab note）"
+    ]
+  },
+  "encryption": {
+    "type": "root",
+    "lines": [
+      "encrypt + -ion。encrypt：en- + crypt，crypt 源自希臘文 kryptós（隱藏的）。",
+      "把內容藏起來讓人看不懂 → 加密。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/encryption",
+      "https://en.wiktionary.org/wiki/encrypt"
+    ]
+  },
+  "full faith and credit": {
+    "type": "root",
+    "lines": [
+      "credit 來自拉丁文 crēdere（相信）；faith 來自拉丁文 fidem（信任）。",
+      "兩個字都是「信」，疊在一起加上 full → 百分之百的信任，也就是完全的信用擔保。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/full_faith_and_credit"
+    ]
+  },
+  "ladder maturities": {
+    "type": "usage",
+    "lines": [
+      "ladder＝梯子，一階一階往上。把債券到期日像梯子一樣錯開，每隔一段時間就有一批到期。",
+      "目的是不要全部集中在同一天到期。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/ladder_maturities"
+    ]
+  },
+  "guarantee": {
+    "type": "story",
+    "lines": [
+      "字源是法蘭克語 *warjan（抵擋、擋開）→ 擋住風險 → 保證。",
+      "和 warranty（保固）是同源雙胞胎（doublet）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/guarantee"
+    ]
+  },
+  "volatility": {
+    "type": "usage",
+    "lines": [
+      "volatile + -ity。volatile 源自拉丁文 volātilis（會飛的），來自 volō（飛）。",
+      "價格像會飛一樣上上下下 → 波動性。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/volatility"
+    ]
+  },
+  "unpredictable": {
+    "type": "root",
+    "lines": [
+      "un-（不）+ predictable（可預測的）→ 無法預測的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/unpredictable"
+    ]
+  },
+  "inevitable": {
+    "type": "root",
+    "lines": [
+      "in-（不）+ ēvītāre（避開，來自 ē- 出 + vītāre 躲避）→ 沒辦法躲開的。",
+      "和 unavoidable 很像，但 inevitable 比較強調「照這情況，後果自然會來」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/inevitable"
+    ]
+  },
+  "in motion": {
+    "type": "root",
+    "lines": [
+      "motion 來自拉丁文 mōtiō，與 movēre（移動）相關，跟 move、remove、promote 同一家族。",
+      "in motion＝已經動起來 → 事情已啟動。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/in_motion"
+    ]
+  },
+  "anecdote": {
+    "type": "root",
+    "lines": [
+      "an-（不）+ ek-（出）+ dot（給）→ 還沒「發表出去」的東西。",
+      "原義是未公開的軼事，現在指個別的小故事、實例。",
+      "投資語境常有 anecdotal evidence：只是個案，不能當統計證據。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/anecdote"
+    ]
+  },
+  "backfill": {
+    "type": "root",
+    "lines": [
+      "back（回）+ fill（填）→ 把挖空的洞填回去。",
+      "原指工程回填土方；離職留下空缺，就像留下一個洞，所以叫補人。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/backfill"
+    ]
+  },
+  "substantial": {
+    "type": "root",
+    "lines": [
+      "substance（實質）+ -ial → 有實質內容的 → 實在的、分量夠的 → 可觀的。",
+      "易混字：insubstantial 是沒有實質的、站不住腳的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/substantial"
+    ]
+  },
+  "secured": {
+    "type": "root",
+    "lines": [
+      "secure 源自拉丁文 sēcūrus：sē-（沒有）+ cūra（擔憂、照料）→ 沒有擔憂 → 安全、有保障。",
+      "secured debt＝有抵押品擔保的債務。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/secured"
+    ]
+  },
+  "cost of equity capital": {
+    "type": "root",
+    "lines": [
+      "capital 來自拉丁文 caput（頭）：古時交易以牛的「頭數」計算財產，後來才指資本。",
+      "equity 來自拉丁文 aequitās（公平、均等）→ 股東的權益。",
+      "合起來＝向股東籌資要付出的代價。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/cost_of_equity_capital"
+    ]
+  },
+  "presser": {
+    "type": "root",
+    "lines": [
+      "press（新聞界／新聞稿）+ -er（口語後綴）→ 口語縮寫，指記者會或新聞發布。",
+      "注意：另一個 presser 是指壓東西的人或機器，兩者同形不同源。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/presser"
+    ]
+  },
+  "hawkish": {
+    "type": "story",
+    "lines": [
+      "hawk（鷹）+ -ish（像…的）。鷹代表主戰，相對於 dove（鴿）代表主和 → 鷹派的。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/hawkish",
+      "https://www.etymonline.com/word/hawk"
+    ]
+  },
+  "astute": {
+    "type": "root",
+    "lines": [
+      "來自拉丁文 astūtus，源自 astus（詭計、機巧）。",
+      "原本帶一點「機靈、會算計」的味道 → 精明的、敏銳的。",
+      "易混字：acute（敏銳的、急性的），拼法接近。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/astute"
     ]
   },
   "transmission": {
@@ -67,13 +304,446 @@
       "https://www.etymonline.com/word/transmission"
     ]
   },
-  "equanimity": {
+  "downplay": {
     "type": "root",
     "lines": [
-      "拉丁文 aequus（平的）+ animus（心）→ 心是平的 → 平靜、沉著。"
+      "down（往下）+ play：是 play down 合起來寫的形式。",
+      "把事情說得不重要 → 淡化、輕描淡寫。"
     ],
     "src": [
-      "https://www.etymonline.com/word/equanimity"
+      "https://en.wiktionary.org/wiki/downplay"
+    ]
+  },
+  "threshold": {
+    "type": "story",
+    "lines": [
+      "古英語指「門檻」，字根來自 thresh（脫穀，原義是用腳踩）。",
+      "門檻是人進門一定會踩過的地方 → 跨過去就是新階段 → 臨界點。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/threshold"
+    ]
+  },
+  "use case": {
+    "type": "usage",
+    "lines": [
+      "use（使用）+ case（案例、情況）→ 一個「在什麼情況下怎麼用」的情境。",
+      "源自軟體工程，現在泛指產品適合用在哪些場景。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/use_case"
+    ]
+  },
+  "sustainable": {
+    "type": "root",
+    "lines": [
+      "sustain（支撐、維持）+ -able（能…的）→ 能持續下去的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/sustainable"
+    ]
+  },
+  "round": {
+    "type": "usage",
+    "lines": [
+      "round 源自拉丁文 rotundus（圓的），和 rotund 是同源雙胞胎字。",
+      "募資裡的 round＝一輪融資（例如 seed round）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/round"
+    ]
+  },
+  "acolyte": {
+    "type": "story",
+    "lines": [
+      "源自希臘文 akólouthos（隨從、侍者）。",
+      "原本是教會裡幫忙捧酒、水、燈的助手 → 追隨者；現在常帶貶義，指盲目崇拜的信徒。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/acolyte"
+    ]
+  },
+  "out of character": {
+    "type": "story",
+    "lines": [
+      "character 源自希臘文 kharaktḗr，來自 kharássō（刻、雕）→ 刻在身上的特徵 → 性格。",
+      "out of character＝不在那個「刻出來的樣子」裡 → 不像他平常的作風。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/out_of_character"
+    ]
+  },
+  "come out of one's shell": {
+    "type": "usage",
+    "lines": [
+      "字面是「從自己的殼裡出來」，像烏龜把頭伸出殼外。",
+      "比喻變得不再害羞、開始願意跟人交流。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/come%20out%20of%20one%27s%20shell"
+    ]
+  },
+  "early innings": {
+    "type": "usage",
+    "lines": [
+      "innings 是棒球、板球的「局」。",
+      "early innings＝比賽才剛開始 → 事情還在早期階段。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/early%20innings"
+    ]
+  },
+  "ovarian lottery": {
+    "type": "story",
+    "lines": [
+      "巴菲特常用的說法：生在什麼時代、國家、家庭，就像抽樂透，不是自己努力來的。",
+      "ovarian＝卵巢的；lottery＝樂透。"
+    ],
+    "src": [
+      "站上課文單字說明（data 內該課 vocab note）"
+    ]
+  },
+  "barely": {
+    "type": "usage",
+    "lines": [
+      "雖然沒有 not，但語意是否定的，所以搭配 ever 而不是 never。",
+      "例：barely ever 幾乎從不；不說 barely never。",
+      "和 hardly、scarcely 差不多，都是「差一點點就沒有」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/barely"
+    ]
+  },
+  "streak": {
+    "type": "usage",
+    "lines": [
+      "streak 原指一條線、條紋。",
+      "引申為連續一段：a winning streak＝連勝；losing streak＝連敗。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/streak"
+    ]
+  },
+  "recognise": {
+    "type": "usage",
+    "lines": [
+      "recognise 是英式拼法，美式寫 recognize。",
+      "同類：-ise／-ize，例如 organise／organize。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/recognise"
+    ]
+  },
+  "practise": {
+    "type": "usage",
+    "lines": [
+      "英式拼法：名詞用 practice，動詞用 practise。",
+      "可以類比 advice（名詞）／advise（動詞）。",
+      "美式不分，名詞動詞都寫 practice。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/practise"
+    ]
+  },
+  "discipline": {
+    "type": "story",
+    "lines": [
+      "來自拉丁文 disciplina（教導），源自 discipulus（學生）。",
+      "學生要被教導、要自我約束 → 紀律、自制；也能指一門學科。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/discipline"
+    ]
+  },
+  "feedback": {
+    "type": "root",
+    "lines": [
+      "feed（供給）+ back（回）→ 把結果送回去。",
+      "→ 回饋、意見回饋。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/feedback"
+    ]
+  },
+  "tenner": {
+    "type": "root",
+    "lines": [
+      "ten（十）+ -er → 十元的鈔票。",
+      "同類：fiver（五元鈔票）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/tenner"
+    ]
+  },
+  "tally": {
+    "type": "story",
+    "lines": [
+      "原本是木棍上刻的「刻痕」，用來記帳、記欠債。",
+      "現在的「計數、劃記」就是從刻痕來的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/tally"
+    ]
+  },
+  "fortnight": {
+    "type": "story",
+    "lines": [
+      "fourteen nights 的縮寫：古英語 fēowertīene niht。",
+      "盎格魯撒克遜人以「夜」計日，所以兩週就是十四夜。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/fortnight"
+    ]
+  },
+  "irrational exuberance": {
+    "type": "root",
+    "lines": [
+      "ir-（不）+ rational（理性的）。",
+      "exuberance：ex-（出）+ über（乳房）→ 原指奶多到滿出來 → 過度豐沛。",
+      "合起來＝失去理性的過度熱情。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/irrational_exuberance"
+    ]
+  },
+  "mania": {
+    "type": "story",
+    "lines": [
+      "來自希臘文 mania「瘋狂、狂熱」；1680 年代起也指一時的狂熱、風潮。",
+      "同一字尾：kleptomania（偷竊癖）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/mania"
+    ]
+  },
+  "market capitalization": {
+    "type": "root",
+    "lines": [
+      "market 源自拉丁文 mercātus（交易），跟 merchant 商人同一家族（merx＝商品）。",
+      "capital 本義是 caput（頭）→ 資本；capitalization＝把公司「換算成資本額」→ 市值。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/market_capitalization"
+    ]
+  },
+  "discern": {
+    "type": "root",
+    "lines": [
+      "dis（分開）+ cern（區分）→ 把東西分開看清楚 → 辨別、看出。",
+      "cern 跟 certain（確定的）同源：分得清楚才確定。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/discern"
+    ]
+  },
+  "lexicon": {
+    "type": "story",
+    "lines": [
+      "源自希臘文 lexikòn biblíon，字面是「詞語之書」（léxis＝詞語）。",
+      "→ 詞彙、用語庫。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/lexicon"
+    ]
+  },
+  "adage": {
+    "type": "usage",
+    "lines": [
+      "adage＝流傳很久、大家都信的老話，例如「時間就是金錢」。",
+      "字典也提到：被用到俗套時，也可指陳腔濫調的格言。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/adage"
+    ]
+  },
+  "maxim": {
+    "type": "story",
+    "lines": [
+      "來自拉丁文 maximus（最大的），原指「最大的前提」。",
+      "最高原則、濃縮成一句 → 格言、準則。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/maxim"
+    ]
+  },
+  "dispirited": {
+    "type": "root",
+    "lines": [
+      "dis-（去除）+ spirit（精神、士氣）→ 精神被抽走 → 沮喪、意志消沉。",
+      "dispirit 是原形動詞。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/dispirited"
+    ]
+  },
+  "skewed": {
+    "type": "story",
+    "lines": [
+      "skew 源自古法文 eschuer／eschiver（躲開、閃避）→ 往旁邊閃 → 歪向一邊。",
+      "統計上用來指數據偏斜、有偏誤。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/skewed"
+    ]
+  },
+  "aloof": {
+    "type": "story",
+    "lines": [
+      "原本是航海用語：把船頭轉向上風，讓船離開下風處的危險海岸 → 保持距離 → 冷淡疏離的、置身事外的。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/aloof"
+    ]
+  },
+  "tether": {
+    "type": "usage",
+    "lines": [
+      "tether 原指拴牲畜的繩子，繩長有限，活動範圍就有限。",
+      "at the end of one's tether＝繩子放到盡頭 → 耐心、資源、能力都到極限了。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/tether"
+    ]
+  },
+  "specious": {
+    "type": "story",
+    "lines": [
+      "來自拉丁文 speciosus，原本是「好看的」（species 本義是外觀）；後來變成「表面合理、其實站不住腳」→ 似是而非的。",
+      "易混字：spacious（寬敞的）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/specious"
+    ]
+  },
+  "pedestal": {
+    "type": "story",
+    "lines": [
+      "來自義大利文 piedistallo，字面是「foot stand」（腳＋站立處）→ 放雕像的基座。",
+      "put someone on a pedestal＝把人捧上神壇，當成完美偶像。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/pedestal"
+    ]
+  },
+  "tenaciously": {
+    "type": "root",
+    "lines": [
+      "拉丁文 tenere（握住）→ 抓緊不放 → 頑強地。",
+      "同家族：tenacity（堅持）、tenant（承租人，字面「持有者」）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/tenacious"
+    ]
+  },
+  "fad": {
+    "type": "usage",
+    "lines": [
+      "fad＝一陣風，熱得快、退得也快。",
+      "對比：trend（趨勢）可以持續較久。字源不明。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/fad"
+    ]
+  },
+  "supplant": {
+    "type": "story",
+    "lines": [
+      "拉丁文 supplantare＝絆倒人：sub（在下面）+ planta（腳底）→ 從腳下把人絆倒、擠掉 → 取代。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/supplant"
+    ]
+  },
+  "downside": {
+    "type": "usage",
+    "lines": [
+      "down（下）+ side（面）→ 往下的那一面。",
+      "金融上指價格下跌的一面（下檔風險），反義字是 upside（上檔空間）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/downside"
+    ]
+  },
+  "thrive": {
+    "type": "story",
+    "lines": [
+      "源自古北歐語 þrífa（抓住、拿到 → 興旺）。",
+      "「抓得住機會、把東西握在手裡」→ 愈來愈興旺、茁壯。",
+      "同源字：thrift（節儉，字典列為相關）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/thrive"
+    ]
+  },
+  "evaporate": {
+    "type": "root",
+    "lines": [
+      "e-（ex-，出）+ vapor（蒸氣）+ -ate（動詞字尾）→ 變成蒸氣散出去。",
+      "比喻用法：熱情、利潤、信心「蒸發」了 → 消失無蹤。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/evaporate"
+    ]
+  },
+  "discounting": {
+    "type": "root",
+    "lines": [
+      "discount：dis-（離開、去掉）+ count（計算，源自拉丁文 computō「算」）→ 把一筆數字算掉一部分。",
+      "把未來的錢「扣掉」時間成本，換算成現在的價值，就是折現。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/discounting"
+    ]
+  },
+  "premium": {
+    "type": "story",
+    "lines": [
+      "拉丁文 praemium＝獎賞（prize）→ 額外給的好處。",
+      "「溢價」就是比正常價多付的那一塊；保險的 premium 是保費。",
+      "at a premium：價格高於一般，也可指搶手、稀有。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/premium"
+    ]
+  },
+  "multiple": {
+    "type": "usage",
+    "lines": [
+      "一般意思是「多個的」；數學是「倍數」。",
+      "財經裡 multiple 指本益比（P/E）這類倍數：股價是盈餘的幾倍。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/multiple"
+    ]
+  },
+  "marginal": {
+    "type": "usage",
+    "lines": [
+      "margin＝邊緣 → marginal 是「在邊邊的」，所以也有「勉強的、小幅的」意思。",
+      "經濟學的 marginal：每多生產或多消費一單位所帶來的變化（邊際）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/marginal"
+    ]
+  },
+  "persistence": {
+    "type": "root",
+    "lines": [
+      "persist + -ence。persist 源自拉丁文 persistō：per-（徹底）+ sistere（站立）→ 一直站著。",
+      "一路站著不倒 → 堅持。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/persist"
+    ]
+  },
+  "incumbent": {
+    "type": "root",
+    "lines": [
+      "in-（在上面）+ cumbō（躺、靠）→ 靠著、壓在上面 → 穩坐在位子上的人。",
+      "incumbent＝現任者；商業上指已經占住市場的大廠。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/incumbent"
     ]
   },
   "reflexivity": {
@@ -87,32 +757,34 @@
       "https://www.etymonline.com/word/reflect"
     ]
   },
-  "euphoria": {
-    "type": "root",
+  "en masse": {
+    "type": "story",
     "lines": [
-      "希臘文 eu（好）+ pherein（承受、攜帶）→ 字面「輕鬆承受」→ 感覺很好 → 狂熱、極度興奮。"
+      "借自法文 en masse，字面是「in a mass（成一團）」。",
+      "大家擠成一團一起行動 → 集體地、大批地。"
     ],
     "src": [
-      "https://www.etymonline.com/word/euphoria"
+      "https://en.wiktionary.org/wiki/en_masse"
     ]
   },
-  "tenaciously": {
+  "intrinsic value": {
     "type": "root",
     "lines": [
-      "拉丁文 tenere（握住）→ 抓緊不放 → 頑強地。",
-      "同家族：tenacity（堅持）、tenant（承租人，字面「持有者」）。"
+      "intrinsic：源自拉丁文 intrīnsecus＝在裡面、內在的。",
+      "intrinsic value＝東西本身固有的價值，不看市場價格。"
     ],
     "src": [
-      "https://www.etymonline.com/word/tenacious"
+      "https://en.wiktionary.org/wiki/intrinsic_value"
     ]
   },
-  "ensnare": {
+  "decile": {
     "type": "root",
     "lines": [
-      "en-（使進入）+ snare（圈套、陷阱）→ 掉進圈套 → 使陷入圈套。"
+      "dec-（十）+ -ile → 把資料分成十等份的分位點。",
+      "同類字：quantile（分位數）。例如第一個 decile 就是最低的那 10%。"
     ],
     "src": [
-      "https://www.etymonline.com/word/ensnare"
+      "https://en.wiktionary.org/wiki/decile"
     ]
   },
   "benign": {
@@ -125,6 +797,811 @@
       "https://www.etymonline.com/word/benign"
     ]
   },
+  "warranted": {
+    "type": "story",
+    "lines": [
+      "warrant 原義是「保護者、擔保」：源自法蘭克語 *warjan（擋開、阻止）→ 古法語 garant（保證、授權）。",
+      "有人擔保、站得住腳 → warranted ＝ 有正當理由的、有根據的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/warranted"
+    ]
+  },
+  "frothy": {
+    "type": "usage",
+    "lines": [
+      "froth（泡沫）+ -y → 起泡沫的。",
+      "比喻泡沫多、實質少：frothy market＝炒得過熱、帶泡沫的市場。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/frothy"
+    ]
+  },
+  "fomo": {
+    "type": "story",
+    "lines": [
+      "FOMO＝fear of missing out（害怕錯過）的縮寫。",
+      "Wiktionary 記載約 2004 年在美國出現。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/FOMO"
+    ]
+  },
+  "cofound": {
+    "type": "root",
+    "lines": [
+      "co-（一起）+ found（創立）→ 共同創辦。cofounder ＝ 共同創辦人。",
+      "別把 found 當成 find 的過去式；這裡的 found 是「創立」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/cofound"
+    ]
+  },
+  "set forth": {
+    "type": "usage",
+    "lines": [
+      "字面是「向前（forth）擺出來（set）」→ 把論點擺到檯面上：闡述、提出。",
+      "另一個常見意思是出發，set forth on a journey。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/set_forth"
+    ]
+  },
+  "apply": {
+    "type": "root",
+    "lines": [
+      "ap-（ad-，朝向）+ ply（plicō，折）→ 把東西折貼過去、放上去 → 運用、適用。",
+      "同源字：applicant（申請人）、applicable（適用的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/apply"
+    ]
+  },
+  "minor": {
+    "type": "root",
+    "lines": [
+      "min-（較小）：拉丁文 minor ＝ 較小的，跟 minus（減、負）是同源雙胞胎字。",
+      "小的、次要的 → minor；對比 major。",
+      "注意：跟 mini- 無關。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/minor"
+    ]
+  },
+  "prospect": {
+    "type": "root",
+    "lines": [
+      "pro-（向前）+ spect（看，同 inspect、spectator）→ 往前看 → 前景、展望。",
+      "往前看到的是機會，所以也指有望成為客戶的人。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/prospect"
+    ]
+  },
+  "essential": {
+    "type": "root",
+    "lines": [
+      "essence（本質）+ -al（……的）→ 本質上不可少的 → 必要的。",
+      "拉丁文 essentia ＝ 存在、本質。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/essential"
+    ]
+  },
+  "fundamental": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 fundus（底部）→ fundāmentum（地基）→ 根本的。",
+      "fund-＝底、基礎，fundamental＝在最底下撐著一切的東西。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/fundamental"
+    ]
+  },
+  "omit": {
+    "type": "root",
+    "lines": [
+      "ob-（離開）+ mitt（送，同 mission）→ 放手、讓它走 → 遺漏、省略。",
+      "可以是刻意省略，也可以是漏做。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/omit"
+    ]
+  },
+  "dispensable": {
+    "type": "usage",
+    "lines": [
+      "dispense + -able：可以被「免除、省掉」的 → 可有可無。",
+      "對比 essential（不可少）。想成 dispense with ＝ 不用也行。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/dispensable"
+    ]
+  },
+  "provide": {
+    "type": "root",
+    "lines": [
+      "pro-（事先）+ vide（看）→ 事先看到需要什麼 → 預先準備、提供。",
+      "provide for＝為未來需求預先備好；provide that＝事先在合約中載明條件。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/provide"
+    ]
+  },
+  "inclusion": {
+    "type": "root",
+    "lines": [
+      "in-（在裡面）+ clus（關上，源自 claudō「關」）→ 關進去 → 納入。",
+      "反義字 exclusion（ex-＝在外面）。同字根：include。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/inclusion"
+    ]
+  },
+  "all told": {
+    "type": "story",
+    "lines": [
+      "這裡的 told 是舊義「數出來」（tell 本來有 count 的意思；現在還留在 bank teller）。",
+      "all told＝全部數過一遍 → 總共。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/all_told"
+    ]
+  },
+  "thoughtful": {
+    "type": "usage",
+    "lines": [
+      "thought + -ful，有兩層意思：①深思熟慮的 ②體貼的。",
+      "看上下文：a thoughtful analysis（深思的分析）；a thoughtful gift（貼心的禮物）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/thoughtful"
+    ]
+  },
+  "aspect": {
+    "type": "root",
+    "lines": [
+      "a-（ad-，朝向）+ spect（看）→ 朝某個方向看過去，看到的那一面。",
+      "所以 aspect＝面向、層面。同字根：prospect。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/aspect"
+    ]
+  },
+  "satisfactory": {
+    "type": "usage",
+    "lines": [
+      "satisfactory：符合標準、夠用（合格）。",
+      "satisfying：真的讓人滿足、過癮。",
+      "答案可以 satisfactory 但不 satisfying：條件都達到，但還是意猶未盡。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/satisfactory"
+    ]
+  },
+  "creed": {
+    "type": "story",
+    "lines": [
+      "源自拉丁文 crēdō（相信），再往上溯是「心（heart）+ 放置（place）」→ 把話放在心上。",
+      "所以 creed＝信條。同源字：credence。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/creed"
+    ]
+  },
+  "guidepost": {
+    "type": "root",
+    "lines": [
+      "guide（引導）+ post（柱子）→ 路標。",
+      "引申為任何提供方向的指標、準則。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/guidepost"
+    ]
+  },
+  "pitfall": {
+    "type": "story",
+    "lines": [
+      "pit（坑）+ fall（陷阱）→ 挖坑讓獵物掉下去的陷阱。",
+      "比喻看不出來、容易踩到的隱藏風險。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/pitfall"
+    ]
+  },
+  "ensnare": {
+    "type": "root",
+    "lines": [
+      "en-（使進入）+ snare（圈套、陷阱）→ 掉進圈套 → 使陷入圈套。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/ensnare"
+    ]
+  },
+  "disservice": {
+    "type": "root",
+    "lines": [
+      "dis-（相反）+ service（服務）→ 反向的服務 → 幫倒忙、傷害。",
+      "常見搭配：do someone a disservice（對某人幫了倒忙）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/disservice"
+    ]
+  },
+  "asset class": {
+    "type": "story",
+    "lines": [
+      "asset 源自古法文 assez＝夠（enough）→ 足以清償債務的財產。",
+      "asset class＝性質和市場表現相近的一群資產，例如股票、債券。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/asset_class"
+    ]
+  },
+  "in the course of": {
+    "type": "root",
+    "lines": [
+      "course 源自拉丁文 cursus（賽跑的路線），來自 currō（跑）。",
+      "in the course of＝在…的過程中。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/in the course of"
+    ]
+  },
+  "recipe": {
+    "type": "story",
+    "lines": [
+      "拉丁文 recipe 是命令句「拿去！」（receive）。",
+      "古時醫生處方開頭寫這個字，後來變成各種配方、做法，也可比喻成功祕訣。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/recipe"
+    ]
+  },
+  "ratio": {
+    "type": "usage",
+    "lines": [
+      "和 ration（配給）、reason（理性）是同源字。",
+      "把兩個數放在一起比較，這個比較關係就是 ratio（比率）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/ratio"
+    ]
+  },
+  "tactics": {
+    "type": "story",
+    "lines": [
+      "希臘文 tássō＝排列、安排 → taktikós＝適合排兵布陣的。",
+      "tactics＝戰術，是把兵力安排好的方法，比 strategy（戰略）更貼近執行層面。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/tactics"
+    ]
+  },
+  "illustrate": {
+    "type": "story",
+    "lines": [
+      "古義是「照亮」；後來變成用例子或圖片把道理講清楚。",
+      "所以舉例說明、配插圖，都是 illustrate。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/illustrate"
+    ]
+  },
+  "simplify": {
+    "type": "root",
+    "lines": [
+      "simple（簡單）+ -ify（使成為）→ 使簡單 → 簡化。",
+      "同型：clarify（使清楚）、justify。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/simplify"
+    ]
+  },
+  "playing field": {
+    "type": "usage",
+    "lines": [
+      "字面是比賽場地；比喻競爭發生的舞台，例如市場。",
+      "level playing field＝公平的競爭環境，大家站在同一條起跑線。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/playing_field"
+    ]
+  },
+  "of a piece": {
+    "type": "usage",
+    "lines": [
+      "字面是「同一塊」→ 一體、同一類。",
+      "常用 of a piece with：與…前後一致、一脈相承。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/of_a_piece"
+    ]
+  },
+  "bear with": {
+    "type": "usage",
+    "lines": [
+      "bear（忍受）+ with → 對某人多忍耐一下。",
+      "Bear with me.＝請稍等、請多包涵，常用在說明講到一半或需要時間時。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/bear_with"
+    ]
+  },
+  "novel": {
+    "type": "root",
+    "lines": [
+      "拉丁文 novus＝新的（同 nova、novelty）。",
+      "novel 當形容詞是「新穎的」；當名詞（小說）原指「新鮮的故事」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/novel"
+    ]
+  },
+  "controversial": {
+    "type": "story",
+    "lines": [
+      "controversy 源自拉丁文 contrōversus（轉向相反方向的）。",
+      "兩方朝相反方向 → 有爭議的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/controversial",
+      "https://en.wiktionary.org/wiki/controversy"
+    ]
+  },
+  "bear out": {
+    "type": "usage",
+    "lines": [
+      "bear（承受、支撐）+ out（到最後）→ 撐到底、經得起檢驗。",
+      "事實或數據 bears out 某個說法＝證實、印證它。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/bear_out"
+    ]
+  },
+  "come across": {
+    "type": "usage",
+    "lines": [
+      "①偶然碰到（come across a report）。",
+      "②給人某種印象：come across as + 形容詞（come across as arrogant ＝ 顯得傲慢）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/come_across"
+    ]
+  },
+  "establish": {
+    "type": "root",
+    "lines": [
+      "字根來自拉丁文 stabilis（穩固的），跟 stable 同源。",
+      "establish＝讓它穩穩立起來 → 建立、確立。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/establish"
+    ]
+  },
+  "at once": {
+    "type": "usage",
+    "lines": [
+      "兩個意思：①同時（all at once）②立刻、馬上。",
+      "看上下文：Do it at once ＝ 馬上做；They arrived at once ＝ 同時抵達。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/at_once"
+    ]
+  },
+  "relevant": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 relevāns，來自 relevō（再舉起來、減輕）：re-（再次）+ levō（舉起）。",
+      "原是蘇格蘭法律用語「與案件有關的」。同字根：relieve（減輕）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/relevant"
+    ]
+  },
+  "sense": {
+    "type": "story",
+    "lines": [
+      "字根來自 sent-（感覺），拉丁文 sentiō = 感覺、察覺。",
+      "當動詞用就是「憑感官或直覺感覺到」；同源字：sensation、sensible。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/sense"
+    ]
+  },
+  "hone": {
+    "type": "story",
+    "lines": [
+      "hone 原本是名詞「磨刀石」，動詞就是拿磨刀石磨利。",
+      "磨刀 → 把技能磨得更鋒利、精進。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/hone"
+    ]
+  },
+  "accumulate": {
+    "type": "root",
+    "lines": [
+      "ad-（朝向）+ cumul（堆）→ 往上一直堆。",
+      "cumulus 就是「堆」（積雲）；cumulative（累積的）同源。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/accumulate"
+    ]
+  },
+  "nuts-and-bolts": {
+    "type": "usage",
+    "lines": [
+      "nuts and bolts ＝ 螺帽與螺栓，是組裝機器最基本的零件。",
+      "比喻最實際、基本的操作細節：the nuts and bolts of ……（……的實務細節）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/nuts-and-bolts"
+    ]
+  },
+  "quantitative": {
+    "type": "usage",
+    "lines": [
+      "quantitative（定量，quantity 數量）vs qualitative（定性，quality 品質）：差一個字母，意思相對。",
+      "quantitative：用數字量；qualitative：用描述、品質判斷。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/quantitative"
+    ]
+  },
+  "reconcile": {
+    "type": "usage",
+    "lines": [
+      "三個意思：①和好；②使兩件事不衝突、一致；③會計上對帳，讓帳目餘額吻合。",
+      "字根同 conciliate（安撫、調解）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/reconcile"
+    ]
+  },
+  "materialize": {
+    "type": "root",
+    "lines": [
+      "material（物質的）+ -ize（使成為）→ 變成實體 → 成為現實。",
+      "計畫、預期「真的實現了」常用 materialize；沒實現就是 fail to materialize。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/materialize"
+    ]
+  },
+  "doom": {
+    "type": "story",
+    "lines": [
+      "古英文 dōm 原義是「判決」，所以 doom 本來就是法官下的判決。",
+      "判決 → 注定的命運（多半是壞的）→ 動詞「使註定失敗」。",
+      "同源：deem（認為、判定）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/doom"
+    ]
+  },
+  "victimize": {
+    "type": "root",
+    "lines": [
+      "victim（受害者）+ -ize（使成為）→ 使成為受害者 → 坑害、欺負。",
+      "對比 materialize：-ize 一律是「使變成……」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/victimize"
+    ]
+  },
+  "variation": {
+    "type": "root",
+    "lines": [
+      "vary（變）+ -ation（名詞字尾）→ 變化、變形。",
+      "同源：variant（變體）、variety（多樣）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/variation"
+    ]
+  },
+  "implement": {
+    "type": "root",
+    "lines": [
+      "源自晚期拉丁文 implēmentum（填滿），來自 implēre（填滿）。",
+      "把計畫補齊、做出來 → 執行、落實。名詞 implement 是「工具」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/implement"
+    ]
+  },
+  "provocative": {
+    "type": "root",
+    "lines": [
+      "pro-（向前）+ voc（叫、喊）→ 把人「叫出來」→ 激起反應，在口語中常指挑釁、引發討論的。",
+      "同字根：vocal（出聲的）、provoke（激怒、引起）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/provocative"
+    ]
+  },
+  "qualitative": {
+    "type": "usage",
+    "lines": [
+      "qualitative（定性，quality 品質）vs quantitative（定量，quantity 數量）。",
+      "看到 qual-（品質）就想文字描述；quan-（數量）就想數字。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/qualitative"
+    ]
+  },
+  "ponder": {
+    "type": "story",
+    "lines": [
+      "拉丁文 pondus＝重量，ponderāre＝稱重量。",
+      "在心裡「秤一秤」輕重 → 仔細掂量、琢磨。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/ponder"
+    ]
+  },
+  "the sum of": {
+    "type": "story",
+    "lines": [
+      "sum 來自拉丁文 summa（最高點）← summus（最高的）。",
+      "把各項湊到一起的「最高點」→ 總和。the sum of A and B ＝ A 加 B 的總和。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/the_sum_of"
+    ]
+  },
+  "a variety of": {
+    "type": "root",
+    "lines": [
+      "vari-（不同）：拉丁文 varius ＝ 不同的、多樣的 → various、variety。",
+      "a variety of ＋ 複數名詞 ＝ 各式各樣的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/a_variety_of"
+    ]
+  },
+  "in terms of": {
+    "type": "usage",
+    "lines": [
+      "terms 原指數學或度量上的「項、單位」：in terms of X = 用 X 來表示、衡量。",
+      "後來延伸成「就…方面而言」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/in_terms_of"
+    ]
+  },
+  "circumstances": {
+    "type": "root",
+    "lines": [
+      "拉丁文 circumstantia：circum-（周圍）+ stāre（站）→ 站在周圍的東西。",
+      "→ 周遭的情況、處境。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/circumstance"
+    ]
+  },
+  "boom and bust": {
+    "type": "usage",
+    "lines": [
+      "boom（暴漲、榮景）＋ bust（破裂、破產）→ 繁榮後接著崩壞，形成循環。",
+      "可當名詞或形容詞用（boom-and-bust cycle）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/boom_and_bust"
+    ]
+  },
+  "doozy": {
+    "type": "usage",
+    "lines": [
+      "口語、美式：a doozy ＝ 非比尋常的東西，多半指麻煩、棘手的事。",
+      "例：The storm was a doozy.（那場風暴可不得了）",
+      "字源不明，別硬記由來。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/doozy"
+    ]
+  },
+  "embargo": {
+    "type": "story",
+    "lines": [
+      "字源是西班牙文 embargar（扣押、攔住），再往前追到 in- + barra（橫桿、柵欄）。",
+      "用一根橫桿把港口或貿易擋住 → 禁運。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/embargo"
+    ]
+  },
+  "stagflation": {
+    "type": "root",
+    "lines": [
+      "混合字：stag(nation)（停滯）+ (in)flation（通膨）→ stagflation。",
+      "意思是經濟停滯、失業高，物價卻還在漲。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/stagflation"
+    ]
+  },
+  "equities": {
+    "type": "story",
+    "lines": [
+      "equity 源自拉丁文 aequitās（均等、公平）。",
+      "財經上 equity 指股東權益；複數 equities＝股票。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/equities"
+    ]
+  },
+  "spike": {
+    "type": "story",
+    "lines": [
+      "spike 原本是名詞「大釘子、尖刺」。",
+      "把圖表上的陡峭尖角想成一根釘子 → 數字突然尖尖往上衝。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/spike"
+    ]
+  },
+  "freefall": {
+    "type": "usage",
+    "lines": [
+      "free + fall：原本是物理的「自由落體」，只受重力影響。",
+      "比喻成價格或情況快速、失控地下滑：in freefall。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/freefall"
+    ]
+  },
+  "meltdown": {
+    "type": "root",
+    "lines": [
+      "melt（融化）+ down（往下）→ 核反應爐燃料融化塌陷（核心熔毀）。",
+      "比喻整個體系崩潰，market meltdown 就是市場崩盤。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/meltdown"
+    ]
+  },
+  "default": {
+    "type": "root",
+    "lines": [
+      "源自古法文 defaute（失誤、欠缺），再往上是拉丁文 de- + fallō（欺騙、使人沒察覺）。",
+      "沒做到該做的 → 違約。電腦的「預設值」是另一個延伸義，別搞混。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/default"
+    ]
+  },
+  "formative": {
+    "type": "root",
+    "lines": [
+      "form（形成、塑造）+ -ative（有…作用的）→ 具有塑形作用的。",
+      "formative years = 塑造人格的成長關鍵期。易混：informative（提供資訊的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/formative"
+    ]
+  },
+  "virtually": {
+    "type": "usage",
+    "lines": [
+      "virtually ＝ 幾乎、實質上，別直接翻成「虛擬地」。",
+      "virtually all ＝ 幾乎全部（差一點點而已）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/virtually"
+    ]
+  },
+  "roll around": {
+    "type": "story",
+    "lines": [
+      "roll 源自拉丁文 rota（輪子）→ 像輪子轉圈。",
+      "輪子轉一圈又回到原點 → 時間或事件又輪到了（When tax season rolls around…）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/roll_around"
+    ]
+  },
+  "live through": {
+    "type": "usage",
+    "lines": [
+      "live + through（穿過）→ 從頭活著走完一段艱難時期。",
+      "重點是「撐過來」，不是只有「經歷」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/live_through"
+    ]
+  },
+  "instrument": {
+    "type": "root",
+    "lines": [
+      "in-（在內／向）+ stru（建造、布置）+ -ment（名詞字尾）→ 拿來建造、操作的東西 → 工具。",
+      "金融工具：拿來達成某個財務目的的手段，例如股票、債券。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/instrument"
+    ]
+  },
+  "bubble": {
+    "type": "story",
+    "lines": [
+      "bubble 當作經濟「泡沫」，最早跟 1720 年南海公司（South Sea Company）崩潰有關。",
+      "比喻：像吹大的肥皂泡，看起來飽滿，一戳就破。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/bubble"
+    ]
+  },
+  "scandal": {
+    "type": "story",
+    "lines": [
+      "原義是「絆腳石」：拉丁文 scandalum = 使人絆倒的東西，源自希臘文「陷阱」。",
+      "絆倒人的東西 → 讓人名譽受損的事 → 醜聞。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/scandal"
+    ]
+  },
+  "arise": {
+    "type": "root",
+    "lines": [
+      "a-（起來）+ rise（升起）→ 站起來、冒出來 → 出現、產生。",
+      "變化：arise – arose – arisen。arise 是不及物；要「舉起、提出」用 raise。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/arise"
+    ]
+  },
+  "exceed": {
+    "type": "root",
+    "lines": [
+      "ex-（向外）+ ceed（走，同 cede）→ 走出界線之外 → 超過。",
+      "同字根：proceed（往前走）、precede（走在前面）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/exceed"
+    ]
+  },
+  "needn't": {
+    "type": "usage",
+    "lines": [
+      "needn't ＝ need not，英式、較正式：你不必……",
+      "注意別跟 mustn't 混：needn't ＝ 不必；mustn't ＝ 不准。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/needn%27t"
+    ]
+  },
+  "merit": {
+    "type": "story",
+    "lines": [
+      "拉丁文 mereō = 值得、賺得，所以 merit 原本是「你應得的東西」。",
+      "名詞指優點、功績，動詞就是「值得（被關注、獎勵）」。",
+      "同源：meritorious（有功績的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/merit"
+    ]
+  },
+  "outstanding": {
+    "type": "root",
+    "lines": [
+      "out（外）+ stand（站）+ -ing → 站在群體外面、凸出來 → 傑出的。",
+      "另一個意思是「懸而未決、未結清的」（outstanding debt = 未償債務）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/outstanding"
+    ]
+  },
+  "foible": {
+    "type": "usage",
+    "lines": [
+      "foible 跟 feeble（虛弱的）是同源的雙胞胎字（doublet）。",
+      "feeble 指整個人弱；foible 只指性格上的小弱點、小怪癖，無傷大雅。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/foible"
+    ]
+  },
   "contrarianism": {
     "type": "root",
     "lines": [
@@ -134,16 +1611,1515 @@
       "https://www.etymonline.com/word/contrarian"
     ]
   },
-  "aloof": {
+  "trap": {
     "type": "story",
     "lines": [
-      "原本是航海用語：把船頭轉向上風，讓船離開下風處的危險海岸 → 保持距離 → 冷淡疏離的、置身事外的。"
+      "trap 的字源和「踩、踏」有關，可以想成讓獵物踩上去就被困住的機關。",
+      "→ 陷阱；動詞就是困住、誘捕。"
     ],
     "src": [
-      "https://www.etymonline.com/word/aloof"
+      "https://en.wiktionary.org/wiki/trap"
     ]
   },
-  "supplant": {
+  "underrated": {
+    "type": "root",
+    "lines": [
+      "under-（低於）+ rated（被評價的）→ 評價比實際低 → 被低估的。",
+      "反義：overrated（被高估的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/underrated"
+    ]
+  },
+  "benefit from": {
+    "type": "root",
+    "lines": [
+      "benefit 源自古法文 bienfait（做得好的事），後來受拉丁文 bene-（好）影響改了拼法。",
+      "benefit from＝從…得到好處。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/benefit_from"
+    ]
+  },
+  "there are lots of ways to skin the cat": {
+    "type": "usage",
+    "lines": [
+      "字面是「剝貓皮的方法有很多種」，比喻達成同一個目標可以走不同的路。",
+      "常見說法是 there are more ways than one to skin a cat。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/skin"
+    ]
+  },
+  "hasten to": {
+    "type": "usage",
+    "lines": [
+      "hasten 是 haste（匆忙）加動詞字尾 -en，本來指「加快」。",
+      "hasten to + 動詞：連忙補一句，像「我得趕緊說明一下」，常用來防止對方誤會。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/hasten_to"
+    ]
+  },
+  "aware": {
+    "type": "root",
+    "lines": [
+      "字根 wer-（留意、提防），跟 wary（警覺的）、beware（小心）同源。",
+      "aware 本來是「有戒心、留意到」，後來才變成「意識到」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/aware"
+    ]
+  },
+  "team up": {
+    "type": "story",
+    "lines": [
+      "team 古英語原指「一組拉車的牲口」，源自「拉、牽引」（*taumaz：that which draws or pulls）。",
+      "一起拉同一輛車 → 組成一隊 → team up 合作、結盟。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/team_up"
+    ]
+  },
+  "convinced": {
+    "type": "root",
+    "lines": [
+      "con- + 拉丁文 vincō（征服）→ 原本是「駁倒、證明」。",
+      "把對方的疑慮駁倒 → 說服、使深信。同源：convict（定罪），兩個是同源雙胞胎字。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/convinced"
+    ]
+  },
+  "were it not for": {
+    "type": "usage",
+    "lines": [
+      "倒裝版的 if it were not for：把 were 提到句首，省掉 if。",
+      "意思是「要不是有…」，用在假設與現實相反的情況。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/were_it_not_for"
+    ]
+  },
+  "creditable, if unspectacular": {
+    "type": "usage",
+    "lines": [
+      "creditable＝值得稱許的（credit + -able，值得記功）。別跟 credible（可信的）搞混。",
+      "if unspectacular＝「雖然不算亮眼」，整句是客氣的評語：表現還行但沒驚豔。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/creditable%2C_if_unspectacular"
+    ]
+  },
+  "lay investor": {
+    "type": "usage",
+    "lines": [
+      "lay 在這裡是形容詞，指「非專業的、外行的」，和 professional（專業的）相對。",
+      "不是動詞「放置」。lay investor＝外行投資人、一般散戶。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/lay",
+      "站上課文單字說明（data 內該課 vocab note）"
+    ]
+  },
+  "application": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 applicō（貼上、附上、接上）。",
+      "把東西貼上去 → 應用、塗抹；把心思貼在一件事上 → 投入；寫申請書 → 申請。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/application"
+    ]
+  },
+  "valid": {
+    "type": "root",
+    "lines": [
+      "來自 Latin valeō（強壯、有價值），valid 就是「夠強、站得住腳」。",
+      "論點站得穩 → 有效的、合理的；站不穩就是 invalid。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/valid"
+    ]
+  },
+  "algorithm": {
+    "type": "story",
+    "lines": [
+      "來自 9 世紀波斯數學家 al-Khwārizmī 的名字，意思是「花剌子模人」。",
+      "他的名字經中世紀拉丁文變成 algorismus，再因受 arithmos（數）影響，拼法變成 -th-。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/algorithm"
+    ]
+  },
+  "cause-and-effect": {
+    "type": "root",
+    "lines": [
+      "effect = ex（出來）+ faciō（做）→ 做出來的東西 → 結果。",
+      "cause（起因）→ 做出 → effect（結果），因果關係就是這樣。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/cause-and-effect"
+    ]
+  },
+  "variable": {
+    "type": "root",
+    "lines": [
+      "vary（改變）+ -able（能…的）→ 會變、可以變的。",
+      "數學上就是「沒有固定值」的變數。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/variable"
+    ]
+  },
+  "emulate": {
+    "type": "story",
+    "lines": [
+      "Latin aemulor 是「與人競爭、匹敵」。",
+      "想追上對方 → 模仿、仿效。舊義還有「嫉妒」。",
+      "用法：emulate 是想「趕上」，不只是照抄。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/emulate"
+    ]
+  },
+  "blunt": {
+    "type": "usage",
+    "lines": [
+      "blunt 原指刀、尖端「不利」，所以動詞是把刀口磨鈍。",
+      "比喻用法：削弱（blunt the impact）。形容人時，是說話不繞彎、直接。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/blunt"
+    ]
+  },
+  "appreciate": {
+    "type": "root",
+    "lines": [
+      "a(d)（朝向）+ pretium（價格）→ 給它定個價 → 看出價值。",
+      "所以有「欣賞、感激」，也有「增值」的意思。同源字：appraise（估價）、precious（珍貴的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/appreciate"
+    ]
+  },
+  "reduce to": {
+    "type": "root",
+    "lines": [
+      "re（回）+ dūcō（帶領）→ 帶回去 → 帶回到更簡單的形式。",
+      "reduce A to B：把 A 簡化、化約成 B。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/reduce_to"
+    ]
+  },
+  "play a major role": {
+    "type": "root",
+    "lines": [
+      "major 來自 Latin maior（較大的），是 magnus（大）的比較級。",
+      "play a major role：扮演比較大的角色 → 重要角色。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/play_a_major_role"
+    ]
+  },
+  "eventually": {
+    "type": "usage",
+    "lines": [
+      "eventually = 最後、終究，不是「可能」。",
+      "歐洲語言（法文 éventuellement 等）的「可能」會讓非母語者誤用，母語者這樣用會被認為錯誤。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/eventually"
+    ]
+  },
+  "bear in mind": {
+    "type": "story",
+    "lines": [
+      "bear 是「攜帶、扛著」，in mind 是「在心裡」。",
+      "把事情扛在心上 → 記住、放在心上。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/bear_in_mind"
+    ]
+  },
+  "replicate": {
+    "type": "root",
+    "lines": [
+      "re（回）+ plicāre（折）→ 折回去，再做一次 → 重複、複製。",
+      "科學上指把實驗「重做一遍」得到同樣結果。同源字：reply、replica。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/replicate"
+    ]
+  },
+  "intuitive": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 intueor（注視、觀看）：in- + tueor（看）。",
+      "不用推理、一眼就「看出來」→ 直覺的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/intuitive",
+      "https://en.wiktionary.org/wiki/intuition"
+    ]
+  },
+  "index fund": {
+    "type": "story",
+    "lines": [
+      "index 的拉丁字源是 indicō（指出），原義也是「食指」。",
+      "食指用來指出方向 → 指標、指數。index fund 就是跟著指數走的基金。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/index_fund"
+    ]
+  },
+  "market returns": {
+    "type": "story",
+    "lines": [
+      "market 來自 Latin mercātus（交易、市場），源自 merx（貨物）。",
+      "是 mart 的同源字，字面上就是「貨物交易的地方」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/market_returns"
+    ]
+  },
+  "count on": {
+    "type": "usage",
+    "lines": [
+      "count 源自拉丁文 computō，與 compute 同源：算進去 → 把某人「算在內」→ 指望、仰賴。",
+      "count on 後面接人或事，近義：rely on、bank on。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/count_on"
+    ]
+  },
+  "insight": {
+    "type": "root",
+    "lines": [
+      "in（裡面）+ sight（看）→ 看進事物內部 → 洞察。",
+      "字面是往裡看，所以重點是看懂事情的本質。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/insight"
+    ]
+  },
+  "eloquently": {
+    "type": "root",
+    "lines": [
+      "eloquent 源自拉丁文 ēloquor（說出來）：ē-（出）+ loquor（說）。",
+      "能把話好好說出來 → eloquently 雄辯地、有說服力地。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/eloquently",
+      "https://en.wiktionary.org/wiki/eloquent"
+    ]
+  },
+  "conduct": {
+    "type": "story",
+    "lines": [
+      "來自拉丁文 condūcō「帶到一起」，原義是引導、護送（conductus 有「護衛」之意）。",
+      "帶領、主導一件事 → 指揮、進行（conduct a survey 進行調查）。",
+      "同源字：conduit（導管，引導水流通過的東西）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/conduct"
+    ]
+  },
+  "depend on": {
+    "type": "root",
+    "lines": [
+      "de（向下）+ pendeō（懸掛）→ 掛在…下面 → 靠…支撐 → 依賴。",
+      "同源字：pendant（吊墜）、suspend（懸吊）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/depend_on"
+    ]
+  },
+  "accomplish": {
+    "type": "root",
+    "lines": [
+      "字源是 Latin complēre（填滿、做滿），跟 complete 同源。",
+      "把事情「填滿到完整」→ 完成、達成。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/accomplish"
+    ]
+  },
+  "superior": {
+    "type": "usage",
+    "lines": [
+      "拉丁文比較級，本身就含「比…更高」，所以後面接 to，不接 than。",
+      "用法：superior to ...；相反詞 inferior to ...。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/superior"
+    ]
+  },
+  "manage to": {
+    "type": "root",
+    "lines": [
+      "manus（手）+ -izāre（動詞字尾）→ 用手去處理、操控。",
+      "manage to do：想辦法用手搞定 → 設法做到。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/manage_to"
+    ]
+  },
+  "acquire": {
+    "type": "root",
+    "lines": [
+      "ad-（朝向）+ quaerō（尋求）→ 去追尋而得到 → 取得、習得。",
+      "同源字：quest（探求）。常指靠自己努力得來的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/acquire"
+    ]
+  },
+  "profit motive": {
+    "type": "root",
+    "lines": [
+      "profit 來自 proficiō（前進、進步）→ 往前增加的部分 → 利潤。",
+      "motive 來自 Late Latin motivum（使人行動的原因），profit motive 就是推動人去賺錢的原因。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/profit_motive"
+    ]
+  },
+  "stamina": {
+    "type": "story",
+    "lines": [
+      "來自 Latin stāmina，是 stāmen 的複數，stāmen 有「生命之線」的意思。",
+      "生命線拉得長 → 持久不斷的體力、耐力。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/stamina"
+    ]
+  },
+  "would-be": {
+    "type": "usage",
+    "lines": [
+      "would-be + 名詞＝想成為、卻還沒成為的。",
+      "例如 would-be investor：想當投資人的人。口語近義：wannabe。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/would-be"
+    ]
+  },
+  "edge": {
+    "type": "story",
+    "lines": [
+      "字源是印歐語「尖、銳」，原指刀刃。",
+      "刀刃鋒利的那一方占上風 → 引申為優勢、勝出的關鍵。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/edge"
+    ]
+  },
+  "sufficient": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 sufficiō（供應、足夠）：sub-（在下）+ faciō（做）。",
+      "→ 足夠的。動詞 suffice＝足夠。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/sufficient",
+      "https://en.wiktionary.org/wiki/suffice"
+    ]
+  },
+  "overrated": {
+    "type": "root",
+    "lines": [
+      "over-（過度）+ rated（被評價的）→ 評價比實際高 → 被高估的。",
+      "反義：underrated（被低估的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/overrated"
+    ]
+  },
+  "dump": {
+    "type": "usage",
+    "lines": [
+      "dump 原本是把垃圾一股腦倒下去。",
+      "金融上引申為大量、不顧價格地拋出，也指低價傾銷（sell below cost）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/dump"
+    ]
+  },
+  "simplistic": {
+    "type": "usage",
+    "lines": [
+      "simple = 簡單（中性）；simplistic = 簡化到失真、忽略細節。",
+      "simplistic 帶有批評意味，例如：a simplistic view（過度簡化的看法）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/simplistic"
+    ]
+  },
+  "superficial": {
+    "type": "story",
+    "lines": [
+      "來自 superficiēs（頂部、表面）+ -al。",
+      "字面就是「只在表面上的」→ 沒深入看的、膚淺的。",
+      "對照：profound 是深入的；superficial 只停在表層。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/superficial"
+    ]
+  },
+  "a step ahead": {
+    "type": "story",
+    "lines": [
+      "ahead 由 a- + head 組成，字面是「在頭之前」。",
+      "可能原本是航海用語，指船頭前方，a step ahead 就是比別人領先一步。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/a_step_ahead"
+    ]
+  },
+  "front of the pack": {
+    "type": "story",
+    "lines": [
+      "front 來自 Latin frōns（額頭）→ 臉最前面的部分 → 前面。",
+      "front of the pack：一群（pack）中跑在最前面的那一批。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/front_of_the_pack"
+    ]
+  },
+  "mentoring": {
+    "type": "story",
+    "lines": [
+      "Mentor 原本是荷馬史詩《奧德賽》裡的人物，奧德修斯把兒子託付給他指導。",
+      "名字跟 mind 同一個字根（想、思考），所以 mentor 就是「幫你動腦的人」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/mentoring"
+    ]
+  },
+  "possess": {
+    "type": "root",
+    "lines": [
+      "potis（有力的）+ sedeō（坐）→ 有力地「坐在」上面 → 占有、擁有。",
+      "想像國王坐在王位上，那塊地就是他的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/possess"
+    ]
+  },
+  "in short": {
+    "type": "story",
+    "lines": [
+      "short 和 shirt、skirt 是同源字（doublet），都有「被截短」的意思。",
+      "in short＝把話截短來說 → 簡單說、總之。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/in_short"
+    ]
+  },
+  "convoluted": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 convolvere（捲在一起）：con- + volvere（捲、滾）。",
+      "捲成一團、繞來繞去 → 錯綜複雜的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/convoluted",
+      "https://en.wiktionary.org/wiki/convolute",
+      "https://en.wiktionary.org/wiki/convolution"
+    ]
+  },
+  "take into account": {
+    "type": "story",
+    "lines": [
+      "account 來自 Latin computō（加總、計算），原義是把東西「算進帳裡」。",
+      "take into account：把某個因素算進去考慮。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/take_into_account"
+    ]
+  },
+  "comport with": {
+    "type": "root",
+    "lines": [
+      "com-（一起）+ 拉丁文 portāre（攜帶）→ 原義「帶到一起」。",
+      "comport with＝與…相符、一致。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/comport_with"
+    ]
+  },
+  "consensus": {
+    "type": "root",
+    "lines": [
+      "con（一起）+ sentiō（感覺）→ 大家「感覺一致」→ 共識。",
+      "同源字：consent（同意）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/consensus"
+    ]
+  },
+  "bullish or bearish": {
+    "type": "usage",
+    "lines": [
+      "bull（公牛）+ -ish → 看漲的；bear（熊）+ -ish → 看跌的。",
+      "bullish or bearish＝看多還是看空。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/bullish or bearish"
+    ]
+  },
+  "antithesis": {
+    "type": "root",
+    "lines": [
+      "anti-（相反）+ thesis（命題、主張）→ 與主張對立的那一個。",
+      "指完全相反的事物；修辭上則是把兩個對比的想法並排。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/antithesis"
+    ]
+  },
+  "try one's darnedest": {
+    "type": "usage",
+    "lines": [
+      "darnedest＝darned + -est，是最高級，語氣加強：盡最大努力。",
+      "口語說法，常見：I'll try my darnedest.（我會拚了命試試。）"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/try_one%27s_darnedest"
+    ]
+  },
+  "mercenary": {
+    "type": "story",
+    "lines": [
+      "來自 Latin mercēs（報酬、工資）→ 為了錢才做事的人。",
+      "可以指傭兵，也可以指唯利是圖的人。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/mercenary"
+    ]
+  },
+  "proselytizer": {
+    "type": "story",
+    "lines": [
+      "proselyte 源自希臘文 prosḗlytos（新來的人、改信者），由 prós（朝向）+「來」組成。",
+      "proselytizer＝勸人改變信仰或立場的人。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/proselytizer",
+      "https://en.wiktionary.org/wiki/proselyte"
+    ]
+  },
+  "practitioner": {
+    "type": "story",
+    "lines": [
+      "practitioner 其實是 practician + -er，後面的 -er 是多加的（多餘的字尾）。",
+      "類似 musicianer。意思是實際執業的人，例如醫師、律師。",
+      "對照：theorist 是談理論的人。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/practitioner"
+    ]
+  },
+  "tote up": {
+    "type": "story",
+    "lines": [
+      "tote 在這裡是 total 的縮寫。",
+      "tote up＝把總數加起來，口語用法。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/tote_up"
+    ]
+  },
+  "overlook": {
+    "type": "usage",
+    "lines": [
+      "over + look 有兩個方向：從上往下看（俯瞰）和看過頭。",
+      "看過頭 → 沒注意到、忽略；也可以指假裝沒看到錯誤，睜一隻眼閉一隻眼。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/overlook"
+    ]
+  },
+  "attribute … to": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 attribuere：ad-（朝向）+ tribuere（分配、給予）。",
+      "attribute A to B＝把 A 歸給 B → 把…歸因於。同字根：tribute（貢品）。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/attribute"
+    ]
+  },
+  "range": {
+    "type": "story",
+    "lines": [
+      "字源是「一排、一列」（rank、row），源自 Frankish 的 ring。",
+      "與 ring 是同源字。一排排東西所涵蓋的幅度 → 範圍、區間。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/range"
+    ]
+  },
+  "differ from": {
+    "type": "root",
+    "lines": [
+      "dis（分開）+ ferō（攜帶）→ 往不同方向帶開 → 不同。",
+      "同源字：defer（延後）、refer（參考）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/differ_from"
+    ]
+  },
+  "incorporate": {
+    "type": "root",
+    "lines": [
+      "in（進入）+ corpus（身體）→ 放進同一個「身體」裡 → 納入、合併。",
+      "同字根：corporation（公司，法人團體）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/incorporate"
+    ]
+  },
+  "turn out": {
+    "type": "usage",
+    "lines": [
+      "turn out to be／turn out well：結果是…、最後成了…",
+      "另一個意思是「到場」，名詞 turnout 就是出席（投票）人數。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/turn_out"
+    ]
+  },
+  "massive": {
+    "type": "root",
+    "lines": [
+      "mass（大量、團塊）+ -ive → 巨大的、大規模的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/massive"
+    ]
+  },
+  "capable of": {
+    "type": "usage",
+    "lines": [
+      "capable 源自晚期拉丁文 capābilis。",
+      "capable of + 名詞或 V-ing＝有能力做…。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/capable of",
+      "https://en.wiktionary.org/wiki/capable"
+    ]
+  },
+  "the latter / the former": {
+    "type": "root",
+    "lines": [
+      "latter = late（晚）+ -er → 比較晚被提到的，所以是「後者」。",
+      "former 是 forme（first，最早的）的比較級 → 先被提到的，所以是「前者」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/the_latter_/_the_former"
+    ]
+  },
+  "characterize": {
+    "type": "story",
+    "lines": [
+      "字源是希臘文 kharaktēr，原意是「刻上去的記號」。",
+      "在事物上刻下特徵記號 → 描述其特徵、形容為。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/characterize"
+    ]
+  },
+  "associated": {
+    "type": "root",
+    "lines": [
+      "ad-（朝向）+ soci（夥伴，socius）→ 結為夥伴 → 相關的、有關聯的。",
+      "同源字：society（社會）、social。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/associated"
+    ]
+  },
+  "overestimate": {
+    "type": "root",
+    "lines": [
+      "over-（過度）+ estimate（估計）→ 估計得太高 → 高估。",
+      "反義：underestimate（低估）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/overestimate"
+    ]
+  },
+  "sea change": {
+    "type": "story",
+    "lines": [
+      "出自莎士比亞《暴風雨》：溺死者的骨頭在海裡變成珊瑚、眼睛變成珍珠，經歷 a sea-change。",
+      "被大海徹底改造，變成「豐富而奇異」的東西 → 徹底的巨變。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/sea_change"
+    ]
+  },
+  "synonymous with": {
+    "type": "root",
+    "lines": [
+      "synonym（同義字）+ -ous；synonym 源自希臘文 synṓnymos：syn-（共同）+ ónoma（名字）。",
+      "be synonymous with＝和…幾乎同義 → 一提到 A 就想到 B。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/synonymous%20with"
+    ]
+  },
+  "non-investment grade": {
+    "type": "story",
+    "lines": [
+      "grade 來自拉丁文 gradus「台階、一步」→ 一階一階分出來的「等級」。",
+      "non-investment grade 就是信評階梯上，掉到「投資等級」那一階以下的債券。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/non-investment_grade"
+    ]
+  },
+  "high yield bond": {
+    "type": "story",
+    "lines": [
+      "yield 的古英文 ġieldan 原意是「付錢」。",
+      "債券會「付出」的錢（利息）比較多，就是高收益債券（high yield）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/high_yield_bond"
+    ]
+  },
+  "leveraged buyout": {
+    "type": "root",
+    "lines": [
+      "leverage = lever（槓桿）+ -age → 借槓桿的力。",
+      "LBO 就是借錢（以資產抵押）去收購，用較少的自有資金撬動大交易。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/leveraged_buyout"
+    ]
+  },
+  "private equity": {
+    "type": "story",
+    "lines": [
+      "private 來自拉丁文 prīvātus「被隔開的」，源自 prīvō（剝奪、使脫離），原義是「和公眾分開的」。",
+      "所以 private equity 就是不對一般大眾公開發行的公司股權。",
+      "對照：public 是對大眾公開的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/private_equity"
+    ]
+  },
+  "risk/return": {
+    "type": "root",
+    "lines": [
+      "return = re-（回）+ turn（轉）→ 轉回來的東西 → 回報、報酬。",
+      "risk/return 就是「冒的風險」對上「轉回來的報酬」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/risk/return"
+    ]
+  },
+  "distressed debt": {
+    "type": "story",
+    "lines": [
+      "debt 來自拉丁文 dēbitum（所欠之物），跟 debit 是雙胞胎字。",
+      "b 不發音：它是後來為了貼近拉丁原文才硬加上去的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/distressed_debt"
+    ]
+  },
+  "self-fulfilling": {
+    "type": "usage",
+    "lines": [
+      "self（自己）+ fulfilling（實現）：預測自己造成自己成真。",
+      "常見搭配：self-fulfilling prophecy（自我實現的預言），例如大家都預期恐慌，結果拋售真的引發恐慌。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/self-fulfilling"
+    ]
+  },
+  "ushered in": {
+    "type": "story",
+    "lines": [
+      "usher 原指「門房」，字根是拉丁文 ōstium（門）。",
+      "站在門口帶人進場的人 → usher in：迎進來、開啟新時代。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/ushered_in"
+    ]
+  },
+  "compound annual return": {
+    "type": "root",
+    "lines": [
+      "compound = com（一起）+ pon（放，ponō）→ 放在一起、合併。",
+      "return = re-（回）+ turn（轉）→ 轉回來的錢，即報酬。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/compound_annual_return"
+    ]
+  },
+  "basis point": {
+    "type": "usage",
+    "lines": [
+      "basis point（bp）是一個百分點的 1%，也就是 0.01%。",
+      "100 bp = 1 個百分點；利率升 25 bp = 升 0.25 個百分點。",
+      "用 bp 講小幅變動，不會跟「百分比」搞混。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/basis_point"
+    ]
+  },
+  "discount rate": {
+    "type": "root",
+    "lines": [
+      "dis-（去掉）+ count（計算，computō）→ 把數字「算掉」一部分 → 折現、打折。",
+      "discount rate 就是把未來的錢折算回現在所用的比率。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/discount_rate"
+    ]
+  },
+  "wealth effect": {
+    "type": "story",
+    "lines": [
+      "wealth 本來是 weal（福祉、繁榮）+ -th，原指「幸福安康」，後來才專指財富。",
+      "wealth effect：資產變多，人覺得更富有，就更敢花錢。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/wealth_effect"
+    ]
+  },
+  "bonanza": {
+    "type": "story",
+    "lines": [
+      "源自拉丁文 malacia（平靜的海面），字首 mal- 本來是「壞」的假象。",
+      "後人誤以為是 bonus（好），就變成「好運、富礦脈」→ 意外的大豐收。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/bonanza"
+    ]
+  },
+  "lever up": {
+    "type": "root",
+    "lines": [
+      "lever 來自拉丁文 levō（舉起）→ 槓桿是「把東西撬起來的工具」。",
+      "lever up：用槓桿把部位放大，舉債放大部位。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/lever_up"
+    ]
+  },
+  "moving walkway": {
+    "type": "usage",
+    "lines": [
+      "機場那種水平的電動步道，美式叫 moving walkway，英式叫 travelator。",
+      "跟 escalator（電扶梯）的差別：walkway 多半是水平或小斜坡。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/moving_walkway"
+    ]
+  },
+  "tailwind": {
+    "type": "usage",
+    "lines": [
+      "tail + wind：從後方吹來的風，推著你前進 → 有利因素。",
+      "反義是 headwind（逆風、阻力）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/tailwind"
+    ]
+  },
+  "quantitative easing": {
+    "type": "story",
+    "lines": [
+      "字源說法是可能部分仿自日文「量的緩和」（量的＝quantitative，緩和＝easing）。",
+      "重點在 quantitative：放鬆的是貨幣「數量」（買債券增加銀行體系的錢），而不是調降利率。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/quantitative_easing"
+    ]
+  },
+  "risk aversion": {
+    "type": "usage",
+    "lines": [
+      "aversion 是「厭惡」。risk aversion＝厭惡風險。",
+      "定義：寧可拿確定的報酬，也不選期望值更高但不確定的。",
+      "形容詞是 risk-averse（風險趨避的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/risk_aversion"
+    ]
+  },
+  "paltry": {
+    "type": "story",
+    "lines": [
+      "源自中低地德語 palter（破布、碎布）。",
+      "像破布一樣沒價值 → 微薄的、少得可憐的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/paltry"
+    ]
+  },
+  "exogenous": {
+    "type": "root",
+    "lines": [
+      "exo-（外面）+ -genous（產生）→ 從外部產生的。",
+      "對比：endogenous（內生的，從內部產生）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/exogenous"
+    ]
+  },
+  "salutary": {
+    "type": "root",
+    "lines": [
+      "字根 salus（健康）→ 對健康有益 → 有益的、有矯正功效的。",
+      "易混字：salutatory（問候的，跟 salutation 同類）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/salutary"
+    ]
+  },
+  "transitory": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 trānsitōrius，和 transit（通過、過境）同家族。",
+      "一下子就過去 → 短暫的、過渡性的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/transitory"
+    ]
+  },
+  "rear its head": {
+    "type": "usage",
+    "lines": [
+      "rear 就是「抬起」，是 raise 的雙胞胎字。",
+      "壞事像怪物把頭抬起來 → 冒出來、重新浮現（常說 rear its ugly head）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/rear_its_head"
+    ]
+  },
+  "careen": {
+    "type": "story",
+    "lines": [
+      "字源是拉丁文 carīna（船的龍骨）。",
+      "原指把船翻向一側露出龍骨以清理船底 → 傾斜 → 猛然傾斜、失控地衝。",
+      "易混字：career（疾馳），有人認為 careen 表示「快速移動」是誤用。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/careen"
+    ]
+  },
+  "soft landing": {
+    "type": "usage",
+    "lines": [
+      "原指太空船、飛機「不摔壞」的軟著陸。",
+      "經濟學借用：景氣降溫但避免陷入衰退。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/soft_landing"
+    ]
+  },
+  "pivot": {
+    "type": "story",
+    "lines": [
+      "原指「門軸、鉸鏈上的銷」，也就是東西繞著轉的支點。",
+      "現在指企業或策略突然轉向（pivot to ...）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/pivot"
+    ]
+  },
+  "halcyon days": {
+    "type": "story",
+    "lines": [
+      "希臘神話：Alcyone 的丈夫遇難，她與丈夫被神變成翠鳥（halcyon）。",
+      "她在海邊築巢時，風神讓風平靜七天，這就是 halcyon days → 平靜美好的日子，多半帶點懷舊。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/halcyon_days"
+    ]
+  },
+  "in the cards": {
+    "type": "story",
+    "lines": [
+      "字面是「牌裡寫著」，源於用塔羅牌占卜未來。",
+      "牌上已經顯示了 → 注定會發生、很可能發生。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/in_the_cards"
+    ]
+  },
+  "bargain hunter": {
+    "type": "usage",
+    "lines": [
+      "bargain（便宜貨）+ hunter（獵人）→ 到處找便宜貨的人。",
+      "投資上指專找價格低於價值的標的的投資人。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/bargain_hunter",
+      "https://en.wiktionary.org/wiki/bargain%20hunter",
+      "站上課文單字說明（data 內該課 vocab note）"
+    ]
+  },
+  "race to the bottom": {
+    "type": "usage",
+    "lines": [
+      "字面是「比賽誰先跑到谷底」，比喻各方彼此競爭，卻越比越差。",
+      "例：各國競相放寬監管、各家為了成本砍福利。對比 race to the top（良性競爭）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/race_to_the_bottom"
+    ]
+  },
+  "better mousetrap": {
+    "type": "story",
+    "lines": [
+      "源自俗語：build a better mousetrap, and the world will beat a path to your door.",
+      "做出更好的捕鼠器，大家自然會找上門 → 更好的產品或方法。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/mousetrap",
+      "站上課文單字說明（data 內該課 vocab note）"
+    ]
+  },
+  "commodity": {
+    "type": "usage",
+    "lines": [
+      "商品界有兩類：有品牌、有差異的商品，和 commodity。",
+      "commodity 指「無差異、可互換」的商品（石油、小麥、銅），利潤低，只能比價格。",
+      "對比 differentiated（有差異化的）：有差異才有定價權。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/commodity"
+    ]
+  },
+  "any way you slice it": {
+    "type": "story",
+    "lines": [
+      "可能是指蛋糕或香腸，不管怎麼切，裡面看起來都一樣。",
+      "引申為「不管從哪個角度看，結論都一樣」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/any_way_you_slice_it"
+    ]
+  },
+  "pet peeve": {
+    "type": "story",
+    "lines": [
+      "pet 本來是「寵愛的」，peeve 是惱怒、煩人的事。",
+      "→ 反諷地把某件煩人的事當成「自己養的寵物」：專屬於你、天天惦記的討厭事。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/pet_peeve"
+    ]
+  },
+  "outbid": {
+    "type": "root",
+    "lines": [
+      "out-（超過）+ bid（出價）→ 出價比別人高 → 出價勝過。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/outbid"
+    ]
+  },
+  "rule of thumb": {
+    "type": "story",
+    "lines": [
+      "字面是「拇指的規則」：用拇指粗估長度、方向，不是精確測量。",
+      "字源不確定，但常見說法是拿拇指當量尺 → 憑經驗的粗略準則。",
+      "「拇指粗細的棍子可打老婆」是誤傳，別信。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/rule_of_thumb"
+    ]
+  },
+  "teaser rate": {
+    "type": "usage",
+    "lines": [
+      "teaser = tease + -er，是「逗引的東西」。",
+      "用一開始很低的利率當誘餌吸引借款人，之後才調整（常見於浮動利率房貸）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/teaser_rate"
+    ]
+  },
+  "amortization": {
+    "type": "root",
+    "lines": [
+      "ad-（朝向）+ mors（死）→ 讓債務一點一點「死掉」。",
+      "本金分期攤還、直到歸零。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/amortization"
+    ]
+  },
+  "margin for error": {
+    "type": "root",
+    "lines": [
+      "margin 來自拉丁文 margō（邊緣）：離邊緣還有一段空間。",
+      "error 來自 errō（走偏、遊蕩）：走偏就是錯。",
+      "合起來是離「走偏」的邊緣還有多少空間 → 容錯空間。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/margin_for_error"
+    ]
+  },
+  "moral hazard": {
+    "type": "story",
+    "lines": [
+      "hazard 來自古法文 hasart（骰子遊戲），源頭是阿拉伯文「骰子」。",
+      "擲骰子 → 碰運氣 → 危險。",
+      "moral hazard：有人幫你扛風險，你就更敢賭。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/moral_hazard"
+    ]
+  },
+  "hot potato": {
+    "type": "usage",
+    "lines": [
+      "字面是燙手的馬鈴薯，拿著就想趕快傳出去。",
+      "比喻棘手、沒人想接的問題（drop like a hot potato：趕緊撇清）。",
+      "也是一種傳球遊戲：時間到時手上有球的人輸。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/hot_potato"
+    ]
+  },
+  "spac": {
+    "type": "usage",
+    "lines": [
+      "SPAC＝special-purpose acquisition company（特殊目的收購公司）的縮寫。",
+      "先上市募資、之後再找公司合併，所以俗稱 blank check company（空白支票公司）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/SPAC"
+    ]
+  },
+  "warrant": {
+    "type": "story",
+    "lines": [
+      "字源是法蘭克語 *warjan（擋開、保護）→ 保護者 → 保證、授權。",
+      "所以 warrant 是「有憑據的保證／授權」：搜索令、也是認股權證。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/warrant"
+    ]
+  },
+  "due diligence": {
+    "type": "root",
+    "lines": [
+      "due 源自古法文 deü，來自拉丁文 dēbēre（欠、應該）；diligence＝勤勉。",
+      "due diligence＝該盡的仔細查核 → 盡職調查。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/due_diligence"
+    ]
+  },
+  "underwriting": {
+    "type": "root",
+    "lines": [
+      "under（在…之下）+ write（寫）：字面是「寫在下面」。",
+      "→ 在文件底下簽名、承擔風險，也就是承銷、承保，並對授信做審查。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/underwriting"
+    ]
+  },
+  "margin of safety": {
+    "type": "story",
+    "lines": [
+      "margin 源自拉丁文 margō（邊緣、界線）。",
+      "→ margin of safety 就是「離邊緣還有多遠的緩衝」。價值投資指內在價值和市價之間的差距。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/margin_of_safety"
+    ]
+  },
+  "covenant": {
+    "type": "root",
+    "lines": [
+      "來自拉丁文 conveniō（同意），同源字：convene（召集）、convenient。",
+      "大家聚在一起達成同意 → 契約、約定條款。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/covenant"
+    ]
+  },
+  "fiduciary duty": {
+    "type": "root",
+    "lines": [
+      "fiduciary 源自拉丁文 fīdūcia（信任），原義是「held in trust」（被託付保管的）。",
+      "→ fiduciary 就是被託付的人，fiduciary duty 就是受託人必須忠誠、不得自肥的法律義務。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/fiduciary_duty"
+    ]
+  },
+  "indenture": {
+    "type": "story",
+    "lines": [
+      "原本是把契約寫成兩份，在中間裁切出不規則的鋸齒狀缺口（indent）。",
+      "兩份缺口能對上，就證明是真的 → indenture：債券契約。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/indenture"
+    ]
+  },
+  "gresham's law": {
+    "type": "usage",
+    "lines": [
+      "格雷欣法則：「劣幣驅逐良幣」，人們把好錢收起來、只花壞錢。",
+      "Marks 引申為壞的投資人把好的投資人擠出去。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/Gresham%27s_law",
+      "站上課文單字說明（data 內該課 vocab note）"
+    ]
+  },
+  "barometer": {
+    "type": "usage",
+    "lines": [
+      "本義是氣壓計，1665 年由 Robert Boyle 命名。",
+      "比喻「指標」：看市場晴雨表（如某指數是經濟的 barometer）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/barometer"
+    ]
+  },
+  "term sheet": {
+    "type": "story",
+    "lines": [
+      "term 源自拉丁文 terminus（界線、邊界、終點）→ 後來也指「約定的期限、條款」。",
+      "term sheet 就是把雙方交易的條款界線先寫成一張紙。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/term_sheet"
+    ]
+  },
+  "payment-in-kind": {
+    "type": "usage",
+    "lines": [
+      "in kind = 用「同類的東西」支付，而不是用現金。",
+      "PIK 債券：利息不給現金，而是多發債券或其他同類憑證。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/payment-in-kind"
+    ]
+  },
+  "day of reckoning": {
+    "type": "usage",
+    "lines": [
+      "字面是「算帳的日子」，原指宗教的最後審判日。",
+      "引申為：該有人負起責任、付出代價的時刻。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/day_of_reckoning"
+    ]
+  },
+  "glut": {
+    "type": "story",
+    "lines": [
+      "源自古法文「貪婪地吃」，拉丁文 gluttīre（吞下）。同源：glutton（貪吃鬼）。",
+      "市場被商品「吞到撐」→ 供過於求。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/glut"
+    ]
+  },
+  "euphoria": {
+    "type": "root",
+    "lines": [
+      "希臘文 eu（好）+ pherein（承受、攜帶）→ 字面「輕鬆承受」→ 感覺很好 → 狂熱、極度興奮。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/euphoria"
+    ]
+  },
+  "naysayer": {
+    "type": "root",
+    "lines": [
+      "nay（說不）+ say + -er → 老是說「不」的人。",
+      "反義：yea-sayer（凡事說好的人）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/naysayer"
+    ]
+  },
+  "old fogey": {
+    "type": "story",
+    "lines": [
+      "1811 年 Old Fogey 是對傷殘老兵的暱稱，據說源自法文 fougueux（激烈的）。",
+      "另一說和蘇格蘭文 foggie（長滿苔蘚的 → 老舊的）有關。→ 老古板、守舊的人。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/old%20fogey",
+      "https://en.wiktionary.org/wiki/fogey"
+    ]
+  },
+  "abstain": {
+    "type": "root",
+    "lines": [
+      "abs-（離開）+ ten（握住）→ 把自己拉住、不去碰 → 戒除、棄權。",
+      "同字根：tenable（站得住腳的，抓得住）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/abstain"
+    ]
+  },
+  "deliberations": {
+    "type": "story",
+    "lines": [
+      "deliberate 源自拉丁文 dēlīberō（仔細考慮、好好秤一秤），和 libra（天秤）有關。",
+      "在心裡反覆秤量 → 深思熟慮、審議。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/deliberations",
+      "https://en.wiktionary.org/wiki/deliberate"
+    ]
+  },
+  "gyrating": {
+    "type": "root",
+    "lines": [
+      "gyr（圈、旋轉）+ -ate → 繞圈打轉、劇烈擺動。",
+      "源自拉丁文 gȳrus（圓圈、環行）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/gyrating"
+    ]
+  },
+  "top-down": {
+    "type": "usage",
+    "lines": [
+      "top（頂）+ down（往下）→ 由上而下。",
+      "對比 bottom-up（由下而上）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/top-down"
+    ]
+  },
+  "thesis": {
+    "type": "root",
+    "lines": [
+      "源自希臘文 tithēmi（放置、擺出）→ 把一個主張「擺出來」。",
+      "同字根：antithesis（對立論點）、hypothesis（假設）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/thesis"
+    ]
+  },
+  "compute": {
+    "type": "usage",
+    "lines": [
+      "compute 跟 count 是同源的雙胞胎字（doublet），都來自拉丁文 computō（計算）。",
+      "→ 動詞是「計算」，名詞 compute 指「可用的運算資源、算力」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/compute"
+    ]
+  },
+  "granular": {
+    "type": "root",
+    "lines": [
+      "gran（穀粒）+ -ar → 像一粒一粒的。",
+      "資料很 granular = 切得細、細到一粒一粒。同源：grain。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/granular"
+    ]
+  },
+  "extrapolating": {
+    "type": "usage",
+    "lines": [
+      "extra-（外面）+ (inter)polate → 把已知資料往「外面」延伸去推測。",
+      "對比 interpolate：在已知資料「之間」補值。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/extrapolating"
+    ]
+  },
+  "daunting": {
+    "type": "story",
+    "lines": [
+      "daunt 源自拉丁文 domitāre，是 domāre（馴服）的反覆形式。",
+      "把人的勇氣壓下去 → 令人卻步的、令人生畏的。反義：dauntless（無所畏懼的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/daunting",
+      "https://www.etymonline.com/word/daunt"
+    ]
+  },
+  "sycophancy": {
+    "type": "story",
+    "lines": [
+      "sycophant 源自希臘文 sȳkophántēs，由 sŷkon（無花果）+ phaínō（顯示）組成，原指告密者、騙子。",
+      "→ 諂媚、拍馬屁。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/sycophancy",
+      "https://en.wiktionary.org/wiki/sycophant"
+    ]
+  },
+  "entrusted": {
+    "type": "root",
+    "lines": [
+      "en-（使）+ trust（信任）→ 因為信任而交出去 → 託付。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/entrusted"
+    ]
+  },
+  "transformative": {
+    "type": "root",
+    "lines": [
+      "trans-（跨越）+ form（形狀）→ 跨過去變成另一個形狀。",
+      "transformative = 帶來明顯又持久改變的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/transformative"
+    ]
+  },
+  "monopolies": {
+    "type": "root",
+    "lines": [
+      "mono（單獨）+ pol（賣）→ 一個人獨家販售。",
+      "希臘文原義是「獨家銷售的權利」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/monopolies"
+    ]
+  },
+  "moats": {
+    "type": "usage",
+    "lines": [
+      "moat＝護城河，城堡外圍用來擋敵人的水溝。",
+      "巴菲特用來比喻企業的競爭優勢：保護企業不被對手攻破。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/moats",
+      "https://en.wiktionary.org/wiki/moat"
+    ]
+  },
+  "forge ahead": {
+    "type": "usage",
+    "lines": [
+      "forge ahead＝穩定而用力地向前推進。",
+      "（forge 另有「鍛造」的意思。）"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/forge_ahead",
+      "https://en.wiktionary.org/wiki/forge%20ahead",
+      "站上課文單字說明（data 內該課 vocab note）"
+    ]
+  },
+  "supplanted": {
     "type": "story",
     "lines": [
       "拉丁文 supplantare＝絆倒人：sub（在下面）+ planta（腳底）→ 從腳下把人絆倒、擠掉 → 取代。"
@@ -152,46 +3128,521 @@
       "https://www.etymonline.com/word/supplant"
     ]
   },
-  "hawkish": {
-    "type": "story",
+  "incumbents": {
+    "type": "root",
     "lines": [
-      "hawk（鷹）+ -ish（像…的）。鷹代表主戰，相對於 dove（鴿）代表主和 → 鷹派的。"
+      "in-（在上面）+ cumb（躺、靠）→ 靠在、壓在位子上的人。",
+      "引申為「現任者、現有龍頭」，已經坐在位子上的。"
     ],
     "src": [
-      "https://www.etymonline.com/word/hawkish",
-      "https://www.etymonline.com/word/hawk"
+      "https://en.wiktionary.org/wiki/incumbents"
     ]
   },
-  "mania": {
-    "type": "story",
-    "lines": [
-      "來自希臘文 mania「瘋狂、狂熱」；1680 年代起也指一時的狂熱、風潮。",
-      "同一字尾：kleptomania（偷竊癖）。"
-    ],
-    "src": [
-      "https://www.etymonline.com/word/mania"
-    ]
-  },
-  "specious": {
-    "type": "story",
-    "lines": [
-      "來自拉丁文 speciosus，原本是「好看的」（species 本義是外觀）；後來變成「表面合理、其實站不住腳」→ 似是而非的。",
-      "易混字：spacious（寬敞的）。"
-    ],
-    "src": [
-      "https://www.etymonline.com/word/specious"
-    ]
-  },
-  "roll over": {
+  "fell by the wayside": {
     "type": "usage",
     "lines": [
-      "roll over 字面是「翻過去」。",
-      "交易上：上升趨勢見頂後往下翻（本課用法）。",
-      "金融上：把到期的債務延期，或把資金轉到同類的新投資（展期、轉存）。看上下文分辨。"
+      "字面：倒在路邊。比喻半途掉隊、被淘汰。",
+      "原型是 fall by the wayside，fell 是它的過去式。"
     ],
     "src": [
-      "data/minervini.json（roll over 的交易用法）",
-      "https://www.merriam-webster.com/dictionary/roll%20over"
+      "https://en.wiktionary.org/wiki/fell_by_the_wayside"
+    ]
+  },
+  "cash flows": {
+    "type": "story",
+    "lines": [
+      "cash 源自拉丁文 capsa（箱子），原指裝錢的箱子。",
+      "cash flow 就是錢箱裡「流進流出」的錢。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/cash_flows"
+    ]
+  },
+  "depreciation": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 dēpretiō：dē-（向下）+ pretium（價格）。",
+      "價值往下掉 → 折舊、貶值。反義：appreciation（增值）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/depreciation",
+      "https://en.wiktionary.org/wiki/depreciate"
+    ]
+  },
+  "breakneck": {
+    "type": "root",
+    "lines": [
+      "break（折斷）+ neck（脖子）→ 快到可能摔斷脖子。",
+      "指危險的高速。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/breakneck"
+    ]
+  },
+  "capital expenditures": {
+    "type": "story",
+    "lines": [
+      "capital 來自拉丁文 caput（頭）：早期貿易以「牛的頭數」計財產。",
+      "expenditure：ex（出）+ pend（秤重）→ 秤出去付錢。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/capital_expenditures"
+    ]
+  },
+  "conglomerates": {
+    "type": "root",
+    "lines": [
+      "con-（一起）+ glom（球）→ 滾成一大團。",
+      "conglomerate = 各種事業滾在一起的綜合企業集團。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/conglomerates"
+    ]
+  },
+  "conjecture": {
+    "type": "root",
+    "lines": [
+      "con-（一起）+ ject（丟）→ 把零碎線索「丟在一起」湊出猜測。",
+      "同字根：project、reject、inject。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/conjecture"
+    ]
+  },
+  "picks and shovels": {
+    "type": "usage",
+    "lines": [
+      "典故：淘金熱時，大家去挖金，賣鎬與鏟的人反而穩穩賺錢。",
+      "比喻：不押注熱門產業本身，而是供應它所需的工具、原料的那一類公司。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/picks_and_shovels"
+    ]
+  },
+  "obsolescence": {
+    "type": "usage",
+    "lines": [
+      "obsolete 是「過時的」，obsolescence 是「變得過時的過程或狀態」。",
+      "常見搭配：planned obsolescence（計畫性淘汰）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/obsolescence"
+    ]
+  },
+  "borne": {
+    "type": "usage",
+    "lines": [
+      "borne 是 bear（承擔、攜帶）的過去分詞，如 borne by（由…承擔）。",
+      "易混字：born（出生），專指「被生下來」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/borne"
+    ]
+  },
+  "hurdles": {
+    "type": "story",
+    "lines": [
+      "hurdle 原本是用樹枝編成的臨時柵欄（frame of intertwined twigs），用來擋路。",
+      "→ 擋在前面、得跨過去的東西，就是「障礙、門檻」。跨欄賽跑 hurdles 也是這個意思。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/hurdles"
+    ]
+  },
+  "bottlenecks": {
+    "type": "usage",
+    "lines": [
+      "bottle（瓶子）+ neck（頸）→ 瓶頸，瓶子最窄的地方。",
+      "流量卡在最窄處 → 瓶頸、卡住進度的環節。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/bottlenecks"
+    ]
+  },
+  "constrain": {
+    "type": "root",
+    "lines": [
+      "con-（一起）+ strain（拉緊、綁緊）→ 綁緊 → 限制。",
+      "同字根：restrain、constrict、strain。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/constrain"
+    ]
+  },
+  "moratoriums": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 mora（延遲），moror（拖延）。",
+      "moratorium = 官方要求「延後、暫停」某件事。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/moratoriums"
+    ]
+  },
+  "layup": {
+    "type": "usage",
+    "lines": [
+      "籃球的上籃：近距離輕鬆把球打板進籃。",
+      "口語比喻「輕而易舉的事」，近似 slam dunk。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/layup"
+    ]
+  },
+  "insulated": {
+    "type": "root",
+    "lines": [
+      "insul 源自拉丁文 īnsula（島）→ 把東西變成「孤島」，隔絕外界。",
+      "同源：isolate（隔離）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/insulated"
+    ]
+  },
+  "oversupply": {
+    "type": "root",
+    "lines": [
+      "over-（過多）+ supply（供給）→ 供給過多 → 供給過剩。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/oversupply"
+    ]
+  },
+  "disproportionate": {
+    "type": "root",
+    "lines": [
+      "dis-（不）+ proportionate（成比例的）→ 不成比例的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/disproportionate"
+    ]
+  },
+  "outsized": {
+    "type": "root",
+    "lines": [
+      "out-（超出）+ size（尺寸）+ -ed → 超出一般尺寸的 → 特別大的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/outsized"
+    ]
+  },
+  "knock-on effects": {
+    "type": "usage",
+    "lines": [
+      "一件事撞到下一件事，再引發下一件事。",
+      "→ 連鎖效應、間接影響。美式也說 ripple effects（漣漪效應）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/knock-on_effect",
+      "https://en.wiktionary.org/wiki/knock-on%20effects",
+      "站上課文單字說明（data 內該課 vocab note）"
+    ]
+  },
+  "aggregate": {
+    "type": "root",
+    "lines": [
+      "ag-（to）+ greg（羊群）→ 趕成一群 → 合計、總體。",
+      "同字根：gregarious（合群的）、egregious。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/aggregate"
+    ]
+  },
+  "concentrated": {
+    "type": "root",
+    "lines": [
+      "con-（一起）+ center（中心）+ -ate（使…）→ 把東西「聚到中心」。",
+      "→ 集中的；濃縮的（not dilute）。例：concentrated portfolio 就是持股集中。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/concentrated"
+    ]
+  },
+  "fault line": {
+    "type": "usage",
+    "lines": [
+      "原本是地質用語「斷層線」。",
+      "比喻隱藏的結構性弱點，一旦錯動就會出大事。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/fault_line",
+      "https://en.wiktionary.org/wiki/fault%20line",
+      "站上課文單字說明（data 內該課 vocab note）"
+    ]
+  },
+  "incontrovertible": {
+    "type": "root",
+    "lines": [
+      "in-（不）+ controvert（爭論）+ -ible（可…的）→ 不可被爭論的。",
+      "同源：controversy（爭議）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/incontrovertible"
+    ]
+  },
+  "pioneered": {
+    "type": "story",
+    "lines": [
+      "pioneer 原本是法文的「步兵」，與西洋棋的 pawn（小兵）同源。",
+      "走在大軍最前面開路的小兵 → 開拓者、先驅。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/pioneered"
+    ]
+  },
+  "cornerstones": {
+    "type": "story",
+    "lines": [
+      "corner（角落）+ stone（石頭）→ 建築物轉角處的基石。",
+      "比喻義部分來自《聖經》詩篇 118:22 的「匠人所棄的石頭成了房角石」→ 基石、最重要的基礎。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/cornerstones",
+      "https://en.wiktionary.org/wiki/cornerstone"
+    ]
+  },
+  "incremental": {
+    "type": "root",
+    "lines": [
+      "increment 源自拉丁文 incrēmentum（增長），和 increase（增加）同源。",
+      "→ 逐步增加的、漸進的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/incremental",
+      "https://en.wiktionary.org/wiki/increment"
+    ]
+  },
+  "investment grade": {
+    "type": "usage",
+    "lines": [
+      "grade 源自拉丁文 gradus（台階、等級）。",
+      "investment grade = 信用評等階梯上，達到「可作為投資」門檻的那一階以上。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/investment_grade"
+    ]
+  },
+  "high yield": {
+    "type": "story",
+    "lines": [
+      "yield 原義是「付出、償付」（古英語 ġieldan = 付錢）。",
+      "投資標的「付出」的回報高 → 高收益。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/high_yield"
+    ]
+  },
+  "leverage": {
+    "type": "usage",
+    "lines": [
+      "lever（槓桿）+ -age：用一根桿子以小力撬動大重量。",
+      "財務上：借錢放大投資規模，同時放大報酬與風險。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/leverage"
+    ]
+  },
+  "collateralized": {
+    "type": "root",
+    "lines": [
+      "collateral 源自拉丁文 collaterālis：col-（一起）+ latus（側邊）→ 在旁邊的。",
+      "放在旁邊的擔保品 → collateralized＝有擔保品擔保的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/collateralized",
+      "https://en.wiktionary.org/wiki/collateral"
+    ]
+  },
+  "arm's length": {
+    "type": "usage",
+    "lines": [
+      "字面是「一臂的距離」：保持距離、不過分親密。",
+      "arm's length 交易：雙方各自獨立、互不施壓，像陌生人談生意。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/arm%27s_length"
+    ]
+  },
+  "off balance sheets": {
+    "type": "story",
+    "lines": [
+      "balance 源自拉丁文 bilanx：bi-（二）+ lanx（盤）→ 兩個秤盤的天秤。",
+      "balance sheet 就是左右兩邊要秤平的表；off 表示不列在這張表上。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/off_balance_sheets"
+    ]
+  },
+  "exuberance": {
+    "type": "root",
+    "lines": [
+      "ex-（出）+ 拉丁文 über（乳房）：原指母牛或母羊奶多到自然滴出來。",
+      "→ 精力或情緒滿到溢出來 → 狂熱。常見 irrational exuberance。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/exuberance"
+    ]
+  },
+  "confluence": {
+    "type": "root",
+    "lines": [
+      "con-（一起）+ flu（流）→ 水流匯合。",
+      "引申為多種因素碰在一起。同字根：affluence、influence。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/confluence"
+    ]
+  },
+  "vigilant": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 vigil（醒著的）→ 保持清醒、不打瞌睡。",
+      "同源：vigilante（自發的治安維護者）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/vigilant"
+    ]
+  },
+  "undercut": {
+    "type": "usage",
+    "lines": [
+      "under（在下面）+ cut（砍）→ 從下面砍一刀。",
+      "商業上：開出比對手更低的價格，削弱對方競爭力。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/undercut"
+    ]
+  },
+  "guardrails": {
+    "type": "usage",
+    "lines": [
+      "guard（防護）+ rail（欄杆）→ 護欄。",
+      "比喻防止出錯、防止失控的防護機制。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/guardrails"
+    ]
+  },
+  "bells and whistles": {
+    "type": "usage",
+    "lines": [
+      "字面是「鈴鐺和哨子」，只為好看熱鬧，不是核心功能。",
+      "指花俏、錦上添花的附加功能；對比 nice-to-have。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/bells_and_whistles"
+    ]
+  },
+  "equanimity": {
+    "type": "root",
+    "lines": [
+      "拉丁文 aequus（平的）+ animus（心）→ 心是平的 → 平靜、沉著。"
+    ],
+    "src": [
+      "https://www.etymonline.com/word/equanimity"
+    ]
+  },
+  "imprudent": {
+    "type": "root",
+    "lines": [
+      "im-（不）+ prudent（有遠見、審慎）→ 沒有先見之明。",
+      "拉丁原義：not foreseeing，不去預想後果。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/imprudent"
+    ]
+  },
+  "overhyped": {
+    "type": "root",
+    "lines": [
+      "over-（過度）+ hyped（被炒作的）→ 被過度炒作的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/overhyped"
+    ]
+  },
+  "fated": {
+    "type": "story",
+    "lines": [
+      "fate 源自拉丁文 fātum，原義是「說出來的話」，來自 for（說）。",
+      "神說出口就定了 → 命運；fated＝注定的。同源：fatal（致命的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/fated",
+      "https://en.wiktionary.org/wiki/fate"
+    ]
+  },
+  "consequential": {
+    "type": "root",
+    "lines": [
+      "consequent（隨之而來的）+ -ial → 會帶來後果的 → 重大的、有影響的。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/consequential"
+    ]
+  },
+  "paralysis": {
+    "type": "usage",
+    "lines": [
+      "原指身體失去控制的癱瘓，引申為「無法行動」。",
+      "常見搭配：analysis paralysis（想太多、分析過頭而動不了）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/paralysis"
+    ]
+  },
+  "calibrated": {
+    "type": "story",
+    "lines": [
+      "calibrate 來自 calibre（口徑、尺寸），源自法文 calibre。",
+      "按標準尺寸調整 → 校準；引申為拿捏得精準。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/calibrated",
+      "https://en.wiktionary.org/wiki/calibrate",
+      "https://en.wiktionary.org/wiki/caliber"
+    ]
+  },
+  "amplify": {
+    "type": "root",
+    "lines": [
+      "ampl（寬大、豐富）+ -ify（使成為）→ 使變得更大。",
+      "同字根：ample（充足的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/amplify"
+    ]
+  },
+  "crutch": {
+    "type": "usage",
+    "lines": [
+      "crutch＝拐杖，受傷時撐著走路用。",
+      "比喻依賴、依靠的東西：a crutch＝靠山、依賴。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/crutch"
+    ]
+  },
+  "goosed": {
+    "type": "usage",
+    "lines": [
+      "goose 當動詞，口語可指「推、催、刺激」。",
+      "本課 goosed＝被推升、被刺激。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/goose",
+      "data（本課單字說明）"
+    ]
+  },
+  "intractability": {
+    "type": "root",
+    "lines": [
+      "in-（不）+ tractable（易處理的）+ -ity。",
+      "難以處理、難以解決 → 棘手。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/intractability",
+      "https://en.wiktionary.org/wiki/intractable"
     ]
   }
 }
