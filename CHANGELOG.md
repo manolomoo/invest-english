@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — v61：單字複習卡加上記憶圖（預覽，待使用者確認）
+- 原因：使用者想在單字卡加圖幫助記憶。
+- 做法：vocab-review.html 的卡片正面與背面，在單字上方顯示小圖。優先順序：On Bubble Watch 的單字配圖（bubble-vocab-img/，11 個字，背面附圖說）→ 全站單字圖示 dict/icons.js（402 個字，emoji 會換成 vocab-img/ 插畫）→ 新增 vocab-review-icons.js 手動挑選的貼切圖示（53 個字）。目前 476 個字中 466 個有圖；hawkish 與 9 個文法用語沒有貼切的圖，就不顯示。沒有產生 AI 圖片。
+- KK：原本缺 KK 的 32 個字中，14 個從 ECDICT（repo 內字典資料的來源，MIT）補上，存成 dict/vocab-review-kk.json（recognise 用同音的 recognize 條目）；其餘 18 個多為片語，字典沒有音標，維持空白，不自行拼湊。
+- version.txt 60 → 61。
+
 ## 2026-12-16 — v60：新增「單字複習」間隔重複頁（預覽，待使用者確認）
 - 原因：使用者同意加單字複習，學過的單字容易忘。
 - 做法：新頁 vocab-review.html，執行時讀 data/minervini、ackman、annawong、x-reads、marks-pool 的 JSON 與 bubble-data.js，依小寫單字去重後組成牌組（目前 476 個），新增課文自動出現。正面單字（點了發音）、背面 KK 音標／詞性／中文／情境說明／例句／來源連結；忘了／模糊／記得三個評分，Leitner 簡化（1、3、7、14、30、60 天），每天新卡上限 10 張（X 名人與交易者推文優先，再 Marks），進度存 localStorage（invVocabSRS1），日期以 Asia/Taipei 計。缺 KK 的字不顯示音標；Marks 單字的情境說明從各課資料檔補上。用既有音檔，不產生新音檔。首頁加一行小連結。review.html 不動。詳見 tools/VOCAB-REVIEW.md。

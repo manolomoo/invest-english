@@ -1,10 +1,19 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>🃏 單字複習｜學英文</title><link rel="stylesheet" href="style.css?v=60"><link rel="stylesheet" href="layout.css?v=60">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>🃏 單字複習｜學英文</title><link rel="stylesheet" href="style.css?v=61"><link rel="stylesheet" href="layout.css?v=61">
 <style>
 .vr-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:var(--fs-meta);color:var(--mu)}
 .vr-top select{font-size:16px;border:1px solid var(--ln);background:var(--cd);color:var(--fg);border-radius:8px;padding:6px 8px;max-width:100%}
 .vr-card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:22px 16px;display:flex;flex-direction:column;gap:12px;min-width:0;min-height:240px;margin-top:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .vr-w{font-size:clamp(30px,9vw,44px);font-weight:800;line-height:1.25;text-align:center;overflow-wrap:anywhere;margin:0}
 .vr-w.f{margin-top:36px}
+.vr-pic{display:flex;justify-content:center;align-items:center;margin:0 auto}
+.vr-pic .vic,.vr-pic .vic-lg{display:block;margin:0;font-size:64px;line-height:1;text-align:center}
+.vr-pic .vic-i{display:block;width:84px;height:84px;object-fit:contain}
+.vr-pic.vr-pic-b .vic,.vr-pic.vr-pic-b .vic-lg{font-size:48px}
+.vr-pic.vr-pic-b .vic-i{width:64px;height:64px}
+.vr-pic img.vr-photo{display:block;width:200px;max-width:100%;height:auto;border-radius:8px}
+.vr-pic.vr-pic-b img.vr-photo{width:170px}
+.vr-picnote{font-size:13px;color:var(--mu);text-align:center;margin-top:-6px}
+.vr-w.f{margin-top:14px}
 .vr-hint{text-align:center;color:var(--mu);font-size:var(--fs-meta)}
 .vr-ipa{text-align:center;color:var(--mu);font-size:calc(var(--fs-en) - 1px);overflow-wrap:anywhere}
 .vr-pos{color:var(--mu);font-size:var(--fs-meta)}
@@ -28,10 +37,10 @@
 <div id="vrmain"></div>
 <p class="vr-foot">間隔 1、3、7、14… 天會回來考你；進度只存在這台裝置的瀏覽器，不會上傳。</p>
 </div>
-<script>window.PAGEVER="60"</script><script src="version.js?v=60"></script><script src="speech.js?v=60"></script><script src="dict/icons.js?v=60"></script>
+<script>window.PAGEVER="61"</script><script src="version.js?v=61"></script><script src="speech.js?v=61"></script><script src="dict/icons.js?v=61"></script><script src="vocab-review-icons.js?v=61"></script><script src="bubble-vocab-img.js?v=61"></script>
 <script>
 (function(){
-var PV="60",KEY="invVocabSRS1",INTERVALS=[1,3,7,14,30,60],NEWMAX=10;
+var PV="61",KEY="invVocabSRS1",INTERVALS=[1,3,7,14,30,60],NEWMAX=10;
 var MARKS=[["WEEK","lesson01-data.js"],["WEEK","lesson02-data.js"],["WEEK","lesson03-data.js"],["WEEK","lesson04-data.js"],["WEEK","lesson05-data.js"],["WEEK","lesson06-data.js"],["WEEK","lesson07-data.js"],["WEEK","lesson08-data.js"],["WEEK","lesson09-data.js"],["WEEK","lesson10-data.js"],["SEA","sea-change-data.js"],["RACE","race-to-the-bottom-data.js"],["MEMO","memo-ai-data.js"]];
 /* Marks 的情境說明在各課資料檔（cards[].def／vocab[].exp），marks-pool.json 沒有收。各課都寫 window.WEEK，所以依序載入、載下一課前先取走上一課 */
 var MNOTE={};
@@ -132,9 +141,23 @@ function render(){
   }
   cur=queue[0];flipped=false;
   var c=cur,v=c.v,card=el("div","vr-card");
+  function picture(back){
+    /* 圖：On Bubble Watch 的單字配圖 → 全站單字圖示（dict/icons.js，emoji 會換成 vocab-img 插畫）→ 本頁補的圖示 */
+    var bm=(window.BUBBLE_VIMG||{})[v.w]||(window.BUBBLE_VIMG||{})[c.key];
+    var box=el("div","vr-pic"+(back?" vr-pic-b":""));
+    if(bm&&bm.f){var im=new Image();im.className="vr-photo";im.alt=bm.alt||"";if(bm.t)im.title=bm.t;im.width=400;im.height=200;im.loading="lazy";im.decoding="async";im.src=bm.f;box.appendChild(im);box.setAttribute("data-src","photo");return {box:box,note:back?(bm.c||""):""}}
+    var e="";
+    try{if(window.VICON)e=VICON.get(v.w)||VICON.get(c.key)||""}catch(err){}
+    if(!e){var X=window.VR_ICON_EXTRA||{};e=X[c.key]||X[norm(v.w)]||""}
+    if(!e)return null;
+    var sp=el("span","vic vic-lg",e);sp.setAttribute("aria-hidden","true");box.appendChild(sp);
+    try{if(window.VICON&&VICON.img){var u=VICON.img(e);if(u){var i2=new Image();i2.alt="";i2.decoding="async";i2.className="vic-i";i2.setAttribute("aria-hidden","true");i2.onerror=function(){if(i2.parentNode)i2.parentNode.textContent=e};i2.src=u;sp.textContent="";sp.appendChild(i2)}}}catch(err){}
+    return {box:box,note:""};
+  }
   function front(){
     card.textContent="";
-    var w=el("p","vr-w f",v.w);w.onclick=function(e){e.stopPropagation();say(v.w,v.ex)};
+    var pc=picture(false);if(pc)card.appendChild(pc.box);
+    var w=el("p","vr-w"+(pc?"":" f"),v.w);w.onclick=function(e){e.stopPropagation();say(v.w,v.ex)};
     card.appendChild(w);card.appendChild(el("div","vr-hint","🔊 點單字聽發音｜點卡片看意思"));
   }
   front();
@@ -146,8 +169,10 @@ function render(){
   m.appendChild(btns);
   function flip(){
     flipped=true;card.textContent="";card.style.cursor="default";show.style.display="none";btns.style.display="flex";
+    var pb=picture(true);if(pb)card.appendChild(pb.box);
+    if(pb&&pb.note)card.appendChild(el("div","vr-picnote",pb.note));
     var w=el("p","vr-w",v.w);w.style.cursor="pointer";w.onclick=function(){say(v.w,v.ex)};card.appendChild(w);
-    var ipa=v.ipa;
+    var ipa=v.ipa||c.kk;
     if(ipa)card.appendChild(el("div","vr-ipa",/^\//.test(ipa)?ipa:"/"+ipa+"/"));
     if(v.pos)card.appendChild(el("div","vr-ipa vr-pos",v.pos));
     card.appendChild(el("div","vr-zh",v.zh||""));
@@ -192,8 +217,11 @@ function start(){
     return loadNotes().then(function(){
     DECK=buildDeck(D);DECK.forEach(function(c){BYKEY[c.key]=c});
     CI=null;
-    /* 缺 KK 的字不顯示音標，不用字典補（dict/lex.json 的片語多半查不到，會得到錯誤內容） */
+    /* 缺 KK 的字：從 dict/vocab-review-kk.json 補（取自 ECDICT 的 KK 音標），沒有就不顯示 */
+    return getJ("dict/vocab-review-kk.json").then(function(kk){
+    if(kk)DECK.forEach(function(c){if(!c.v.ipa&&kk[c.key])c.kk=kk[c.key]});
     pickNew();buildQueue();render();
+    });
     });
   }).catch(function(){$("vrst").textContent="載入失敗，請重新整理。"});
 }
