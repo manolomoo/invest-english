@@ -1,0 +1,204 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>🃏 單字複習｜學英文</title><link rel="stylesheet" href="style.css?v=60"><link rel="stylesheet" href="layout.css?v=60">
+<style>
+.vr-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:var(--fs-meta);color:var(--mu)}
+.vr-top select{font-size:16px;border:1px solid var(--ln);background:var(--cd);color:var(--fg);border-radius:8px;padding:6px 8px;max-width:100%}
+.vr-card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:22px 16px;display:flex;flex-direction:column;gap:12px;min-width:0;min-height:240px;margin-top:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vr-w{font-size:clamp(30px,9vw,44px);font-weight:800;line-height:1.25;text-align:center;overflow-wrap:anywhere;margin:0}
+.vr-w.f{margin-top:36px}
+.vr-hint{text-align:center;color:var(--mu);font-size:var(--fs-meta)}
+.vr-ipa{text-align:center;color:var(--mu);font-size:calc(var(--fs-en) - 1px);overflow-wrap:anywhere}
+.vr-pos{color:var(--mu);font-size:var(--fs-meta)}
+.vr-zh{font-size:calc(var(--fs-zh) + 3px);font-weight:700;line-height:1.5;text-align:center;overflow-wrap:anywhere}
+.vr-note{font-size:var(--fs-meta);line-height:1.7;color:var(--fg);overflow-wrap:anywhere}
+.vr-ex{border-left:3px solid var(--ac);padding:2px 0 2px 10px;cursor:pointer}
+.vr-ex .e{font-size:var(--fs-en);line-height:var(--lh-en);overflow-wrap:anywhere}
+.vr-ex .z{font-size:var(--fs-zh);line-height:var(--lh-zh);color:var(--mu);overflow-wrap:anywhere}
+.vr-src{font-size:var(--fs-small);color:var(--mu);line-height:1.8;overflow-wrap:anywhere}
+.vr-src a{color:var(--ac);margin-right:10px;display:inline-block}
+.vr-btns{display:flex;gap:8px;margin-top:12px}
+.vr-btns button{flex:1;padding:14px 6px;font-size:var(--fs-btn);font-weight:700;border-radius:10px;border:1px solid var(--ln);background:var(--cd);color:var(--fg)}
+.vr-btns .f{color:var(--bad)}.vr-btns .m{color:var(--mu)}.vr-btns .g{color:var(--ok)}
+.vr-show{display:block;width:100%;margin-top:12px;padding:14px;font-size:var(--fs-btn);font-weight:700;border-radius:10px;border:0;background:var(--ac);color:#fff}
+.vr-done{text-align:center;padding:36px 8px;line-height:1.9;font-size:var(--fs-zh)}
+.vr-foot{font-size:var(--fs-small);color:var(--mu);margin-top:18px;line-height:1.7}
+</style></head><body><div class="w">
+<header class="wk"><div class="wk-top"><div class="navrow"><a class="nav" href="index.html">← 回首頁</a></div>
+<h1>🃏 單字複習</h1><div class="en">Vocabulary Review</div></div></header>
+<div class="vr-top"><span id="vrst">載入中…</span><select id="vrf" aria-label="來源篩選"><option value="all">全部來源</option><option value="marks">Marks</option><option value="minervini">Minervini</option><option value="ackman">Ackman</option><option value="annawong">Anna Wong</option><option value="trader">交易者推文</option></select></div>
+<div id="vrmain"></div>
+<p class="vr-foot">間隔 1、3、7、14… 天會回來考你；進度只存在這台裝置的瀏覽器，不會上傳。</p>
+</div>
+<script>window.PAGEVER="60"</script><script src="version.js?v=60"></script><script src="speech.js?v=60"></script><script src="dict/icons.js?v=60"></script>
+<script>
+(function(){
+var PV="60",KEY="invVocabSRS1",INTERVALS=[1,3,7,14,30,60],NEWMAX=10;
+var MARKS=[["WEEK","lesson01-data.js"],["WEEK","lesson02-data.js"],["WEEK","lesson03-data.js"],["WEEK","lesson04-data.js"],["WEEK","lesson05-data.js"],["WEEK","lesson06-data.js"],["WEEK","lesson07-data.js"],["WEEK","lesson08-data.js"],["WEEK","lesson09-data.js"],["WEEK","lesson10-data.js"],["SEA","sea-change-data.js"],["RACE","race-to-the-bottom-data.js"],["MEMO","memo-ai-data.js"]];
+/* Marks 的情境說明在各課資料檔（cards[].def／vocab[].exp），marks-pool.json 沒有收。各課都寫 window.WEEK，所以依序載入、載下一課前先取走上一課 */
+var MNOTE={};
+function grabNotes(k){var o=window[k];if(!o)return;((k==="WEEK"?o.cards:o.vocab)||[]).forEach(function(x){var n=x.def||x.exp;if(n&&!MNOTE[norm(x.w)])MNOTE[norm(x.w)]=n})}
+function loadNotes(){var chain=Promise.resolve(),prev=null;MARKS.forEach(function(m){chain=chain.then(function(){if(prev)grabNotes(prev);prev=m[0];return load(m[1])})});return chain.then(function(){grabNotes(prev)}).catch(function(){})}
+var AUDIO=["daily","minervini","ackman","annawong","x-reads"].map(function(n){return n+"-audio.js"})
+ .concat(["memo","sea-change","race-to-the-bottom","bubble"].map(function(n){return n+"-vocab-audio.js"}))
+ .concat([1,2,3,4,5,6,7,8,9,10].map(function(i){return "lesson"+(i<10?"0":"")+i+"-audio.js"}));
+var $=function(i){return document.getElementById(i)};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function norm(s){return String(s||"").replace(/[‘’ʼ]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g," ").trim().toLowerCase()}
+function today(){return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei"}).format(new Date())}
+function addDays(d,n){var t=new Date(d+"T00:00:00Z");t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10)}
+function mdTaipei(iso){var t=new Date(new Date(iso).getTime()+8*3600*1000);return (t.getUTCMonth()+1)+"/"+t.getUTCDate()}
+function load(s){var t=document.createElement("script");return new Promise(function(r){t.src=s+"?v="+PV;t.onload=t.onerror=function(){r()};document.head.appendChild(t)})}
+function getJ(u){return fetch(u+"?v="+PV).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null})}
+
+/* ---------- 牌組 ---------- */
+var WHO={minervini:"Minervini",ackman:"Ackman",annawong:"Anna Wong"};
+function buildDeck(D){
+  var items=[],ord=0;
+  function add(g,rank,v,src){if(!v||!v.w)return;items.push({g:g,rank:rank,ord:ord++,v:v,src:src})}
+  ["minervini","ackman","annawong"].forEach(function(k){
+    var d=D[k];if(!d)return;
+    d.posts.forEach(function(p){(p.vocab||[]).forEach(function(v){
+      add(k,[0,-new Date(p.created_at).getTime()],{w:v.w,pos:v.pos,ipa:v.ipa,zh:v.zh,note:v.note,ex:v.ex,exzh:v.ex_zh},
+        {t:WHO[k]+" "+mdTaipei(p.created_at)+" 推文",u:"x-investors.html?who="+k+"#p"+p.id})})});
+  });
+  if(D.xr)D.xr.posts.forEach(function(p){(p.vocab||[]).forEach(function(v){
+    add("trader",[1,-new Date(p.created_at).getTime()],{w:v.w,pos:v.pos,ipa:v.ipa,zh:v.zh,note:v.note,ex:v.ex,exzh:v.ex_zh},
+      {t:"交易者推文｜"+(p.title_en||p.title||"").slice(0,40),u:"x-reads.html#p"+p.id})})});
+  var bb=window.BUBBLE;
+  if(bb&&bb.vocab)bb.vocab.forEach(function(v){add("marks",[2,0],{w:v.w,pos:v.pos,ipa:v.ipa,zh:v.zh,note:v.exp,ex:v.ex,exzh:v.exzh},{t:"Marks｜On Bubble Watch",u:"bubble-watch.html"})});
+  if(D.mp)D.mp.words.forEach(function(v){add("marks",[3,0],{w:v.w,pos:v.pos,ipa:v.ipa,zh:v.zh,note:MNOTE[norm(v.w)]||"",ex:v.s,exzh:v.szh},{t:v.pl,u:v.p})});
+  var map={},list=[];
+  items.forEach(function(it){
+    var k=norm(it.v.w),c=map[k];
+    if(!c){c=map[k]={key:k,v:it.v,score:0,rank:it.rank,ord:it.ord,g:{},srcs:[]};list.push(c);c.score=sc(it.v)}
+    else{var s=sc(it.v);if(s>c.score){c.v=it.v;c.score=s}
+      if(cmp(it.rank,it.ord,c.rank,c.ord)<0){c.rank=it.rank;c.ord=it.ord}}
+    c.g[it.g]=1;
+    if(!c.srcs.some(function(x){return x.t===it.src.t&&x.u===it.src.u}))c.srcs.push(it.src);
+  });
+  function sc(v){return (v.ipa?2:0)+(v.note?2:0)+(v.ex?1:0)}
+  function cmp(r1,o1,r2,o2){return r1[0]-r2[0]||r1[1]-r2[1]||o1-o2}
+  list.sort(function(a,b){return cmp(a.rank,a.ord,b.rank,b.ord)});
+  return list;
+}
+
+/* ---------- 音檔查找 ---------- */
+var CI=null;
+function audioIdx(){CI={};var C=window.UNIT_C||{};Object.keys(C).forEach(function(k){var n=norm(k);if(!(n in CI))CI[n]=C[k]})}
+function speakable(text,fallback){
+  var C=window.UNIT_C=window.UNIT_C||{};
+  if(!CI)audioIdx();
+  if(C[text])return text;
+  var f=CI[norm(text)];
+  if(!f&&fallback)f=C[fallback]||CI[norm(fallback)];
+  if(f){C[text]=f}
+  return text;
+}
+function say(text,fb){if(!text)return;try{window.TTS.unlock&&TTS.unlock();TTS.play(speakable(text,fb))}catch(e){}}
+
+/* ---------- SRS 狀態 ---------- */
+function loadState(){var s;try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(!s||!s.cards)s={cards:{},day:"",deck:0};if(!Array.isArray(s.newDone))s.newDone=[];return s}
+function saveState(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}}
+var ST=loadState(),DECK=[],BYKEY={},TODAY="",queue=[],total=0,done=0,cur=null,flipped=false,filter="all",retry={};
+
+/* 每天新卡上限 NEWMAX：只計算「今天第一次評分」的新卡，所以切換來源篩選不會浪費或超用額度 */
+function rollDay(){if(ST.day!==TODAY){ST.day=TODAY;ST.newDone=[];saveState()}}
+function pickNew(){rollDay();ST.deck=DECK.length;saveState()}
+function newLeft(){return Math.max(0,NEWMAX-(ST.newDone||[]).length)}
+function inFilter(c){return filter==="all"||!!c.g[filter]}
+function buildQueue(){
+  retry={};
+  var due=[],nw=[];
+  DECK.forEach(function(c){var s=ST.cards[c.key];if(s&&s.d<=TODAY&&inFilter(c))due.push(c)});
+  due.sort(function(a,b){return ST.cards[a.key].d<ST.cards[b.key].d?-1:ST.cards[a.key].d>ST.cards[b.key].d?1:0});
+  var left=newLeft();
+  for(var i=0;i<DECK.length&&nw.length<left;i++){var c=DECK[i];if(!ST.cards[c.key]&&inFilter(c))nw.push(c)}
+  queue=due.concat(nw);total=queue.length;done=0;
+}
+
+/* ---------- 畫面 ---------- */
+function status(){
+  $("vrst").textContent=total?("今天要複習 "+total+" 個　"+Math.min(done,total)+" / "+total):"今天要複習 0 個";
+}
+function render(){
+  status();
+  var m=$("vrmain");m.textContent="";
+  if(!queue.length){
+    var d=el("div","vr-done");
+    var tm=addDays(TODAY,1),n=0;
+    DECK.forEach(function(c){var s=ST.cards[c.key];if(s&&s.d<=tm&&inFilter(c))n++});
+    d.appendChild(el("div",null,total?"🎉 今天複習完成了":"今天沒有要複習的單字"));
+    d.appendChild(el("div","mu","明天預計到期 "+n+" 個"+(filter==="all"?"（另有新單字每天最多 "+NEWMAX+" 個）":"")));
+    m.appendChild(d);return;
+  }
+  cur=queue[0];flipped=false;
+  var c=cur,v=c.v,card=el("div","vr-card");
+  function front(){
+    card.textContent="";
+    var w=el("p","vr-w f",v.w);w.onclick=function(e){e.stopPropagation();say(v.w,v.ex)};
+    card.appendChild(w);card.appendChild(el("div","vr-hint","🔊 點單字聽發音｜點卡片看意思"));
+  }
+  front();
+  card.onclick=function(){if(!flipped)flip()};
+  m.appendChild(card);
+  var show=el("button","vr-show","看意思");show.type="button";show.onclick=function(){if(!flipped)flip()};m.appendChild(show);
+  var btns=el("div","vr-btns");btns.style.display="none";
+  [["忘了","f",0],["模糊","m",1],["記得","g",2]].forEach(function(b){var x=el("button",b[1],b[0]);x.type="button";x.onclick=function(){grade(b[2])};btns.appendChild(x)});
+  m.appendChild(btns);
+  function flip(){
+    flipped=true;card.textContent="";card.style.cursor="default";show.style.display="none";btns.style.display="flex";
+    var w=el("p","vr-w",v.w);w.style.cursor="pointer";w.onclick=function(){say(v.w,v.ex)};card.appendChild(w);
+    var ipa=v.ipa;
+    if(ipa)card.appendChild(el("div","vr-ipa",/^\//.test(ipa)?ipa:"/"+ipa+"/"));
+    if(v.pos)card.appendChild(el("div","vr-ipa vr-pos",v.pos));
+    card.appendChild(el("div","vr-zh",v.zh||""));
+    if(v.note)card.appendChild(el("div","vr-note",v.note));
+    if(v.ex){var ex=el("div","vr-ex");ex.appendChild(el("div","e",v.ex));if(v.exzh)ex.appendChild(el("div","z",v.exzh));ex.onclick=function(){say(v.ex)};card.appendChild(ex)}
+    var s=el("div","vr-src","來源：");
+    c.srcs.forEach(function(x){var a=el("a",null,x.t);a.href=x.u;s.appendChild(a)});
+    card.appendChild(s);
+  }
+}
+function grade(q){
+  var c=cur;if(!c)return;
+  var k=c.key,isRetry=!!retry[k],wasNew=!ST.cards[k];
+  queue.shift();
+  if(!isRetry){
+    var s=ST.cards[k]||{b:0,d:TODAY};
+    if(q===2){s.b=Math.min((ST.cards[k]?s.b+1:1),INTERVALS.length);s.d=addDays(TODAY,INTERVALS[s.b-1])}
+    else if(q===1){s.d=addDays(TODAY,1);s.b=s.b||0}
+    else{s.b=0;s.d=addDays(TODAY,1)}
+    s.r=TODAY;ST.cards[k]=s;
+    rollDay();if(wasNew&&ST.newDone.indexOf(k)<0)ST.newDone.push(k);
+    saveState();
+  }
+  var rq=(q===0&&!isRetry);
+  if(rq)retry[k]=1;else done++;
+  if(wasNew&&!isRetry){ /* 新卡評分後，補上下一張可學的新卡 */
+    var pend=queue.filter(function(x){return retry[x.key]});
+    var dn=done,rt=retry;buildQueue();retry=rt;done=dn;total=dn+queue.length;
+    pend.forEach(function(x){if(queue.indexOf(x)<0)queue.push(x)});
+  }
+  if(rq){queue.push(c);total=done+queue.length}
+  render();
+}
+
+/* ---------- 啟動 ---------- */
+function start(){
+  TODAY=today();
+  Promise.all([getJ("data/minervini.json"),getJ("data/ackman.json"),getJ("data/annawong.json"),getJ("data/x-reads.json"),getJ("data/marks-pool.json"),
+    load("bubble-data.js")].concat(AUDIO.map(load))).then(function(r){
+    var D={minervini:r[0],ackman:r[1],annawong:r[2],xr:r[3],mp:r[4]};
+    if(!r[0]&&!r[4]){$("vrst").textContent="載入失敗，請重新整理。";return}
+    return loadNotes().then(function(){
+    DECK=buildDeck(D);DECK.forEach(function(c){BYKEY[c.key]=c});
+    CI=null;
+    /* 缺 KK 的字不顯示音標，不用字典補（dict/lex.json 的片語多半查不到，會得到錯誤內容） */
+    pickNew();buildQueue();render();
+    });
+  }).catch(function(){$("vrst").textContent="載入失敗，請重新整理。"});
+}
+$("vrf").onchange=function(){filter=this.value;var rt=retry,pend=queue.filter(function(x){return rt[x.key]&&inFilter(x)});buildQueue();retry=rt;pend.forEach(function(x){if(queue.indexOf(x)<0)queue.push(x)});total=queue.length;render()};
+window.VR_DECK=function(){return DECK};
+start();
+})();
+</script></body></html>

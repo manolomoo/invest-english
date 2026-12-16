@@ -1,0 +1,7 @@
+# 單字複習（vocab-review.html）
+
+- 牌組在執行時從資料檔產生，**新增課文不需任何額外步驟**：`data/minervini.json`、`ackman.json`、`annawong.json`（posts[].vocab）、`data/x-reads.json`、`data/marks-pool.json`（words）、`bubble-data.js`（BUBBLE.vocab）。
+- 去重 key：小寫、去頭尾空白、統一彎引號的 `w`；合併時保留有 KK、有說明的那筆，來源全部列出。缺 KK 的字就不顯示音標（不從字典補，避免片語查到錯誤內容）。Marks 單字的情境說明從各課資料檔（lessonNN-data.js 的 `cards[].def`、memo 的 `vocab[].exp`）依序載入補上。
+- 語音：動態載入既有 `*-audio.js`（`?v=PAGEVER`），先精確、再不分大小寫比對，找不到字就退回例句音檔；不產生新音檔。**新增一種音檔對照表時，要把檔名加進頁面的 AUDIO 清單。**
+- 排程：記得 → 升一盒（1、3、7、14、30、60 天）；模糊 → 盒子不變、明天再來；忘了 → 回第 0 盒、本輪隊尾再出現一次、明天到期。新卡每天最多 10 張，順序固定（X 名人／交易者推文依日期新到舊，再 Marks）。日期用 Asia/Taipei。
+- localStorage key：`invVocabSRS1` = `{cards:{key:{b:盒子,d:到期日,r:最後評分日}}, day, newDone:[今天第一次評分的新卡], deck:牌組大小}`。每天新卡上限只算今天第一次評分的新卡，切換來源篩選共用同一個額度。首頁的「今天 N 個」也讀這個 key。
