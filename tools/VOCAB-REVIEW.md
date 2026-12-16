@@ -5,3 +5,8 @@
 - 語音：動態載入既有 `*-audio.js`（`?v=PAGEVER`），先精確、再不分大小寫比對，找不到字就退回例句音檔；不產生新音檔。**新增一種音檔對照表時，要把檔名加進頁面的 AUDIO 清單。**
 - 排程：記得 → 升一盒（1、3、7、14、30、60 天）；模糊 → 盒子不變、明天再來；忘了 → 回第 0 盒、本輪隊尾再出現一次、明天到期。新卡每天最多 10 張，順序固定（X 名人／交易者推文依日期新到舊，再 Marks）。日期用 Asia/Taipei。
 - localStorage key：`invVocabSRS1` = `{cards:{key:{b:盒子,d:到期日,r:最後評分日}}, day, newDone:[今天第一次評分的新卡], deck:牌組大小}`。每天新卡上限只算今天第一次評分的新卡，切換來源篩選共用同一個額度。首頁的「今天 N 個」也讀這個 key。
+
+## 記憶圖與 KK 補充（v61）
+- 圖的優先順序：`bubble-vocab-img.js`（BUBBLE_VIMG）→ `dict/icons.js`（VICON，emoji 會自動換成 `vocab-img/` 插畫）→ `vocab-review-icons.js`（`VR_ICON_EXTRA`，手動補的圖示，key 用小寫）。都沒有就不顯示圖。
+- 新增課文的新單字若在 `dict/icons.json` 有圖示就會自動有圖；沒有的話可在 `vocab-review-icons.js` 補一個貼切的 emoji（需是 `tools/vocab_img_map.json` 裡有插畫的 emoji）。
+- 缺 KK 的字從 `dict/vocab-review-kk.json` 補（來源 ECDICT），沒有就不顯示。

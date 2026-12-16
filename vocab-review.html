@@ -1,10 +1,19 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>🃏 單字複習｜學英文</title><link rel="stylesheet" href="style.css?v=60"><link rel="stylesheet" href="layout.css?v=60">
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta http-equiv="Cache-Control" content="no-cache"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>🃏 單字複習｜學英文</title><link rel="stylesheet" href="style.css?v=61"><link rel="stylesheet" href="layout.css?v=61">
 <style>
 .vr-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:var(--fs-meta);color:var(--mu)}
 .vr-top select{font-size:16px;border:1px solid var(--ln);background:var(--cd);color:var(--fg);border-radius:8px;padding:6px 8px;max-width:100%}
 .vr-card{background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:22px 16px;display:flex;flex-direction:column;gap:12px;min-width:0;min-height:240px;margin-top:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .vr-w{font-size:clamp(30px,9vw,44px);font-weight:800;line-height:1.25;text-align:center;overflow-wrap:anywhere;margin:0}
 .vr-w.f{margin-top:36px}
+.vr-pic{display:flex;justify-content:center;align-items:center;margin:0 auto}
+.vr-pic .vic,.vr-pic .vic-lg{display:block;margin:0;font-size:64px;line-height:1;text-align:center}
+.vr-pic .vic-i{display:block;width:84px;height:84px;object-fit:contain}
+.vr-pic.vr-pic-b .vic,.vr-pic.vr-pic-b .vic-lg{font-size:48px}
+.vr-pic.vr-pic-b .vic-i{width:64px;height:64px}
+.vr-pic img.vr-photo{display:block;width:200px;max-width:100%;height:auto;border-radius:8px}
+.vr-pic.vr-pic-b img.vr-photo{width:170px}
+.vr-picnote{font-size:13px;color:var(--mu);text-align:center;margin-top:-6px}
+.vr-w.f{margin-top:14px}
 .vr-hint{text-align:center;color:var(--mu);font-size:var(--fs-meta)}
 .vr-ipa{text-align:center;color:var(--mu);font-size:calc(var(--fs-en) - 1px);overflow-wrap:anywhere}
 .vr-pos{color:var(--mu);font-size:var(--fs-meta)}
@@ -20,18 +29,67 @@
 .vr-btns .f{color:var(--bad)}.vr-btns .m{color:var(--mu)}.vr-btns .g{color:var(--ok)}
 .vr-show{display:block;width:100%;margin-top:12px;padding:14px;font-size:var(--fs-btn);font-weight:700;border-radius:10px;border:0;background:var(--ac);color:#fff}
 .vr-done{text-align:center;padding:36px 8px;line-height:1.9;font-size:var(--fs-zh)}
+.vr-front,.vr-ftxt,.vr-bl,.vr-br{display:contents}
 .vr-foot{font-size:var(--fs-small);color:var(--mu);margin-top:18px;line-height:1.7}
-</style></head><body><div class="w">
+/* 大螢幕：沿用 layout.css 的 min-width 慣例；手機（<900px）維持原樣 */
+@media (min-width:900px){
+  body.vr-page .w{max-width:1040px;padding-left:28px;padding-right:28px}
+  .vr-top{font-size:17px}
+  .vr-card{padding:40px 44px;min-height:340px;gap:14px}
+  .vr-front{display:flex;align-items:center;justify-content:center;gap:48px;flex:1;padding:20px 0}
+  .vr-ftxt{display:flex;flex-direction:column;align-items:center;gap:14px;min-width:0}
+  .vr-front .vr-pic{margin:0}
+  .vr-front .vr-pic .vic,.vr-front .vr-pic .vic-lg{font-size:110px}
+  .vr-front .vr-pic .vic-i{width:150px;height:150px}
+  .vr-front .vr-pic img.vr-photo{width:320px}
+  .vr-front .vr-w{font-size:60px;text-align:center}
+  .vr-front .vr-w.f{margin-top:0}
+  .vr-front .vr-hint{font-size:17px}
+  .vr-card.vr-back{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);column-gap:44px;align-content:center}
+  .vr-bl,.vr-br{display:flex;flex-direction:column;gap:12px;min-width:0}
+  .vr-bl{align-items:center;justify-content:center;text-align:center}
+  .vr-br{justify-content:center;border-left:1px solid var(--ln);padding-left:44px}
+  .vr-back .vr-pic-b .vic,.vr-back .vr-pic-b .vic-lg{font-size:72px}
+  .vr-back .vr-pic-b .vic-i{width:96px;height:96px}
+  .vr-back .vr-pic-b img.vr-photo{width:260px}
+  .vr-back .vr-w{font-size:50px}
+  .vr-back .vr-ipa{font-size:24px}
+  .vr-back .vr-pos{font-size:17px}
+  .vr-back .vr-zh{font-size:28px}
+  .vr-back .vr-note{font-size:18px;text-align:left}
+  .vr-back .vr-ex .e{font-size:24px}
+  .vr-back .vr-ex .z{font-size:21px}
+  .vr-back .vr-src{font-size:16px}
+  .vr-show{width:320px;margin-left:auto;margin-right:auto;font-size:19px}
+  .vr-btns{justify-content:center;gap:16px}
+  .vr-btns button{flex:0 0 200px;font-size:19px;padding:16px 8px}
+  .vr-done{font-size:22px}
+}
+@media (min-width:1280px){
+  body.vr-page .w{max-width:1200px}
+  .vr-card{padding:48px 56px;min-height:400px}
+  .vr-front{gap:64px}
+  .vr-front .vr-pic .vic,.vr-front .vr-pic .vic-lg{font-size:128px}
+  .vr-front .vr-pic .vic-i{width:180px;height:180px}
+  .vr-front .vr-pic img.vr-photo{width:380px}
+  .vr-front .vr-w{font-size:68px}
+  .vr-card.vr-back{column-gap:56px}
+  .vr-br{padding-left:56px}
+  .vr-back .vr-w{font-size:56px}
+  .vr-back .vr-zh{font-size:30px}
+  .vr-btns button{flex-basis:220px}
+}
+</style></head><body class="vr-page"><div class="w">
 <header class="wk"><div class="wk-top"><div class="navrow"><a class="nav" href="index.html">← 回首頁</a></div>
 <h1>🃏 單字複習</h1><div class="en">Vocabulary Review</div></div></header>
 <div class="vr-top"><span id="vrst">載入中…</span><select id="vrf" aria-label="來源篩選"><option value="all">全部來源</option><option value="marks">Marks</option><option value="minervini">Minervini</option><option value="ackman">Ackman</option><option value="annawong">Anna Wong</option><option value="trader">交易者推文</option></select></div>
 <div id="vrmain"></div>
 <p class="vr-foot">間隔 1、3、7、14… 天會回來考你；進度只存在這台裝置的瀏覽器，不會上傳。</p>
 </div>
-<script>window.PAGEVER="60"</script><script src="version.js?v=60"></script><script src="speech.js?v=60"></script><script src="dict/icons.js?v=60"></script>
+<script>window.PAGEVER="61"</script><script src="version.js?v=61"></script><script src="speech.js?v=61"></script><script src="dict/icons.js?v=61"></script><script src="vocab-review-icons.js?v=61"></script><script src="bubble-vocab-img.js?v=61"></script>
 <script>
 (function(){
-var PV="60",KEY="invVocabSRS1",INTERVALS=[1,3,7,14,30,60],NEWMAX=10;
+var PV="61",KEY="invVocabSRS1",INTERVALS=[1,3,7,14,30,60],NEWMAX=10;
 var MARKS=[["WEEK","lesson01-data.js"],["WEEK","lesson02-data.js"],["WEEK","lesson03-data.js"],["WEEK","lesson04-data.js"],["WEEK","lesson05-data.js"],["WEEK","lesson06-data.js"],["WEEK","lesson07-data.js"],["WEEK","lesson08-data.js"],["WEEK","lesson09-data.js"],["WEEK","lesson10-data.js"],["SEA","sea-change-data.js"],["RACE","race-to-the-bottom-data.js"],["MEMO","memo-ai-data.js"]];
 /* Marks 的情境說明在各課資料檔（cards[].def／vocab[].exp），marks-pool.json 沒有收。各課都寫 window.WEEK，所以依序載入、載下一課前先取走上一課 */
 var MNOTE={};
@@ -132,10 +190,26 @@ function render(){
   }
   cur=queue[0];flipped=false;
   var c=cur,v=c.v,card=el("div","vr-card");
+  function picture(back){
+    /* 圖：On Bubble Watch 的單字配圖 → 全站單字圖示（dict/icons.js，emoji 會換成 vocab-img 插畫）→ 本頁補的圖示 */
+    var bm=(window.BUBBLE_VIMG||{})[v.w]||(window.BUBBLE_VIMG||{})[c.key];
+    var box=el("div","vr-pic"+(back?" vr-pic-b":""));
+    if(bm&&bm.f){var im=new Image();im.className="vr-photo";im.alt=bm.alt||"";if(bm.t)im.title=bm.t;im.width=400;im.height=200;im.loading="lazy";im.decoding="async";im.src=bm.f;box.appendChild(im);box.setAttribute("data-src","photo");return {box:box,note:back?(bm.c||""):""}}
+    var e="";
+    try{if(window.VICON)e=VICON.get(v.w)||VICON.get(c.key)||""}catch(err){}
+    if(!e){var X=window.VR_ICON_EXTRA||{};e=X[c.key]||X[norm(v.w)]||""}
+    if(!e)return null;
+    var sp=el("span","vic vic-lg",e);sp.setAttribute("aria-hidden","true");box.appendChild(sp);
+    try{if(window.VICON&&VICON.img){var u=VICON.img(e);if(u){var i2=new Image();i2.alt="";i2.decoding="async";i2.className="vic-i";i2.setAttribute("aria-hidden","true");i2.onerror=function(){if(i2.parentNode)i2.parentNode.textContent=e};i2.src=u;sp.textContent="";sp.appendChild(i2)}}}catch(err){}
+    return {box:box,note:""};
+  }
   function front(){
-    card.textContent="";
-    var w=el("p","vr-w f",v.w);w.onclick=function(e){e.stopPropagation();say(v.w,v.ex)};
-    card.appendChild(w);card.appendChild(el("div","vr-hint","🔊 點單字聽發音｜點卡片看意思"));
+    card.textContent="";card.classList.remove("vr-back");
+    var fr=el("div","vr-front"),ft=el("div","vr-ftxt");
+    var pc=picture(false);if(pc)fr.appendChild(pc.box);
+    var w=el("p","vr-w"+(pc?"":" f"),v.w);w.onclick=function(e){e.stopPropagation();say(v.w,v.ex)};
+    ft.appendChild(w);ft.appendChild(el("div","vr-hint","🔊 點單字聽發音｜點卡片看意思"));
+    fr.appendChild(ft);card.appendChild(fr);
   }
   front();
   card.onclick=function(){if(!flipped)flip()};
@@ -145,17 +219,20 @@ function render(){
   [["忘了","f",0],["模糊","m",1],["記得","g",2]].forEach(function(b){var x=el("button",b[1],b[0]);x.type="button";x.onclick=function(){grade(b[2])};btns.appendChild(x)});
   m.appendChild(btns);
   function flip(){
-    flipped=true;card.textContent="";card.style.cursor="default";show.style.display="none";btns.style.display="flex";
-    var w=el("p","vr-w",v.w);w.style.cursor="pointer";w.onclick=function(){say(v.w,v.ex)};card.appendChild(w);
-    var ipa=v.ipa;
-    if(ipa)card.appendChild(el("div","vr-ipa",/^\//.test(ipa)?ipa:"/"+ipa+"/"));
-    if(v.pos)card.appendChild(el("div","vr-ipa vr-pos",v.pos));
-    card.appendChild(el("div","vr-zh",v.zh||""));
-    if(v.note)card.appendChild(el("div","vr-note",v.note));
-    if(v.ex){var ex=el("div","vr-ex");ex.appendChild(el("div","e",v.ex));if(v.exzh)ex.appendChild(el("div","z",v.exzh));ex.onclick=function(){say(v.ex)};card.appendChild(ex)}
+    flipped=true;card.textContent="";card.classList.add("vr-back");card.style.cursor="default";show.style.display="none";btns.style.display="flex";
+    var L=el("div","vr-bl"),R=el("div","vr-br");card.appendChild(L);card.appendChild(R);
+    var pb=picture(true);if(pb)L.appendChild(pb.box);
+    if(pb&&pb.note)L.appendChild(el("div","vr-picnote",pb.note));
+    var w=el("p","vr-w",v.w);w.style.cursor="pointer";w.onclick=function(){say(v.w,v.ex)};L.appendChild(w);
+    var ipa=v.ipa||c.kk;
+    if(ipa)L.appendChild(el("div","vr-ipa",/^\//.test(ipa)?ipa:"/"+ipa+"/"));
+    if(v.pos)L.appendChild(el("div","vr-ipa vr-pos",v.pos));
+    L.appendChild(el("div","vr-zh",v.zh||""));
+    if(v.note)L.appendChild(el("div","vr-note",v.note));
+    if(v.ex){var ex=el("div","vr-ex");ex.appendChild(el("div","e",v.ex));if(v.exzh)ex.appendChild(el("div","z",v.exzh));ex.onclick=function(){say(v.ex)};R.appendChild(ex)}
     var s=el("div","vr-src","來源：");
     c.srcs.forEach(function(x){var a=el("a",null,x.t);a.href=x.u;s.appendChild(a)});
-    card.appendChild(s);
+    R.appendChild(s);
   }
 }
 function grade(q){
@@ -192,8 +269,11 @@ function start(){
     return loadNotes().then(function(){
     DECK=buildDeck(D);DECK.forEach(function(c){BYKEY[c.key]=c});
     CI=null;
-    /* 缺 KK 的字不顯示音標，不用字典補（dict/lex.json 的片語多半查不到，會得到錯誤內容） */
+    /* 缺 KK 的字：從 dict/vocab-review-kk.json 補（取自 ECDICT 的 KK 音標），沒有就不顯示 */
+    return getJ("dict/vocab-review-kk.json").then(function(kk){
+    if(kk)DECK.forEach(function(c){if(!c.v.ipa&&kk[c.key])c.kk=kk[c.key]});
     pickNew();buildQueue();render();
+    });
     });
   }).catch(function(){$("vrst").textContent="載入失敗，請重新整理。"});
 }
