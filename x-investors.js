@@ -139,6 +139,27 @@ var popEl=null;
 function closePop(){if(popEl){popEl.remove();popEl=null}}
 function ipaOf(v){return (v&&(v.ipa||v.kk))||""}
 
+var HOOKS=null,hooksP=null;
+function loadHooks(){
+  if(!hooksP)hooksP=fetch("dict/memory-hooks.json?v="+VER).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){HOOKS=(d&&typeof d==="object")?d:{}}).catch(function(){HOOKS={}});
+  return hooksP;
+}
+loadHooks();
+function addHook(box,v){
+  var h=HOOKS&&HOOKS[String(v.w||"").trim().toLowerCase()];
+  if(!h||!Array.isArray(h.lines)||!h.lines.length||!box.isConnected)return;
+  var wrap=el("div","xi-hook"),btn=el("button","xi-hook-b","💡 記憶法 ▾"),body=el("div","xi-hook-t");
+  btn.type="button";btn.setAttribute("aria-expanded","false");body.hidden=true;
+  h.lines.forEach(function(t){body.appendChild(el("div",null,String(t)))});
+  btn.onclick=function(e){
+    e.preventDefault();e.stopPropagation();
+    var o=body.hidden;body.hidden=!o;btn.setAttribute("aria-expanded",o?"true":"false");btn.textContent="💡 記憶法 "+(o?"▴":"▾");
+    var vh=document.documentElement.clientHeight,r=box.getBoundingClientRect();
+    if(r.bottom>vh-8)box.style.top=(parseFloat(box.style.top)||0)-Math.min(r.bottom-(vh-8),Math.max(0,r.top-8))+"px";
+  };
+  body.onclick=function(e){e.stopPropagation()};
+  wrap.appendChild(btn);wrap.appendChild(body);box.appendChild(wrap);
+}
 function showPop(v,anchor){
   closePop();
   try{if(window.MW&&MW.closeDrawer)MW.closeDrawer()}catch(e){}
@@ -159,6 +180,7 @@ function showPop(v,anchor){
   if(v.note)box.appendChild(el("div","xi-wpop-n",v.note));
   if(v.ex){var ex=el("div","xi-wpop-ex",v.ex);if(v.ex_zh)ex.appendChild(el("div","z",v.ex_zh));ex.onclick=function(e){e.stopPropagation();try{TTS.unlock();TTS.play(v.ex,rate)}catch(x){}};box.appendChild(ex)}
   document.body.appendChild(box);popEl=box;
+  if(HOOKS)addHook(box,v);else loadHooks().then(function(){addHook(box,v)});
   var r=anchor.getBoundingClientRect();
   var pad=8,gap=6,bw=box.offsetWidth,bh=box.offsetHeight;
   var vw=document.documentElement.clientWidth,vh=document.documentElement.clientHeight;
