@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-16 — v64：單字記憶法補齊全部單字（預覽，待使用者確認）
+- 原因：使用者確認 v63 的 20 字「💡 記憶法」樣品並同意上線，接著要把單字複習的全部單字都補上記憶法。
+- 做法：dict/memory-hooks.json 從 20 字增加到 360 字（單字複習牌組共 476 字）。每個字一樣只放一招：字根拆解 158 字、字源故事 103 字、用法或易混字對比 99 字。字根、字源逐條對照英文 Wiktionary 或 Etymonline 查證，來源記在 src（頁面不顯示）。沒有可靠又好記的記憶法的 116 字不放，卡片上就不顯示按鈕。程式沒有改，只改資料。
+- 沒放記憶法的字：destined for、fdic coverage、armed and dangerous、wide swings、in the near term、policy mistake、tip into、financial conditions、misguided、highly regulated、forward deployed、brand awareness、take shortcuts、productive、pick things up、get corrected、basics、stick、gassed、sloppy、valuation、brewing、disrupter、conjectural、annualized、take、adjustment、primarily、occasional、passage、pull together、end up、workings、set out to、on track、surefire、stick to、lasting、relevance、extend beyond、simultaneously、go on to、summation、limitation、repetition、thought provoking、in particular、challenging、what makes something tick、conscientiously、be exposed to、synthesize、put to work、in that sense、shape、risk bearing、implementation、widely、association、on the part of、accomplishment、have what it takes、call for、messy、attainable、a minimum of、a trace of、turn over to、reliable、routinize、adaptive、mechanistic、at bottom、in the sense that、hold、emphasize、a matter of、universality、pursuit、perceptive、by definition、count for、consistently、awareness、outlook、favorable、run into、collectively、actively managed、nifty fifty、fed funds rate、cap rate、hung loans、yield spread、neutral interest rate、foregone conclusion、differentiated、cheapen、it's different this time、time-honored、loan-to-value ratio、non-recourse、creditworthiness、debtor-in-possession、syndicated loan、sweat the details、cope、interpretability、furnish、hyperscalers、frontier labs、notched、crowding out、cash hoards、out clauses、circular transactions
+- 全站 ?v= 與 PAGEVER 統一改 64。
+- version.txt 63 → 64。
+
 ## 2026-12-16 — v63：單字卡加「💡 記憶法」可收合區塊（20 字樣品，預覽，待使用者確認）
 - 原因：使用者想在單字卡加記憶法（字根、字源、易混字），但怕資訊太多，所以每字只放一招、點開才看。
 - 做法：資料放 dict/memory-hooks.json（20 個字，每字一筆 type／lines／src）。vocab-review.html 卡片背面左欄（中文／情境說明之後、例句之前）有「💡 記憶法 ▾」小按鈕，預設收合，點開顯示 1～3 行；X 投資名人課程頁（x-investors、minervini、ackman、annawong）的單字彈窗最後（例句之後）也有同樣區塊。沒有記憶法的字不顯示按鈕；src 不顯示；讀不到 JSON 就當作沒有。單字彈窗原本在右下角「練習」浮動按鈕下面（z-index 80 對 90），記憶法展開後彈窗變高，按鈕會蓋住最後一行，所以把彈窗提高到 95。
