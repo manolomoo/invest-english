@@ -29,8 +29,57 @@
 .vr-btns .f{color:var(--bad)}.vr-btns .m{color:var(--mu)}.vr-btns .g{color:var(--ok)}
 .vr-show{display:block;width:100%;margin-top:12px;padding:14px;font-size:var(--fs-btn);font-weight:700;border-radius:10px;border:0;background:var(--ac);color:#fff}
 .vr-done{text-align:center;padding:36px 8px;line-height:1.9;font-size:var(--fs-zh)}
+.vr-front,.vr-ftxt,.vr-bl,.vr-br{display:contents}
 .vr-foot{font-size:var(--fs-small);color:var(--mu);margin-top:18px;line-height:1.7}
-</style></head><body><div class="w">
+/* 大螢幕：沿用 layout.css 的 min-width 慣例；手機（<900px）維持原樣 */
+@media (min-width:900px){
+  body.vr-page .w{max-width:1040px;padding-left:28px;padding-right:28px}
+  .vr-top{font-size:17px}
+  .vr-card{padding:40px 44px;min-height:340px;gap:14px}
+  .vr-front{display:flex;align-items:center;justify-content:center;gap:48px;flex:1;padding:20px 0}
+  .vr-ftxt{display:flex;flex-direction:column;align-items:center;gap:14px;min-width:0}
+  .vr-front .vr-pic{margin:0}
+  .vr-front .vr-pic .vic,.vr-front .vr-pic .vic-lg{font-size:110px}
+  .vr-front .vr-pic .vic-i{width:150px;height:150px}
+  .vr-front .vr-pic img.vr-photo{width:320px}
+  .vr-front .vr-w{font-size:60px;text-align:center}
+  .vr-front .vr-w.f{margin-top:0}
+  .vr-front .vr-hint{font-size:17px}
+  .vr-card.vr-back{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);column-gap:44px;align-content:center}
+  .vr-bl,.vr-br{display:flex;flex-direction:column;gap:12px;min-width:0}
+  .vr-bl{align-items:center;justify-content:center;text-align:center}
+  .vr-br{justify-content:center;border-left:1px solid var(--ln);padding-left:44px}
+  .vr-back .vr-pic-b .vic,.vr-back .vr-pic-b .vic-lg{font-size:72px}
+  .vr-back .vr-pic-b .vic-i{width:96px;height:96px}
+  .vr-back .vr-pic-b img.vr-photo{width:260px}
+  .vr-back .vr-w{font-size:50px}
+  .vr-back .vr-ipa{font-size:24px}
+  .vr-back .vr-pos{font-size:17px}
+  .vr-back .vr-zh{font-size:28px}
+  .vr-back .vr-note{font-size:18px;text-align:left}
+  .vr-back .vr-ex .e{font-size:24px}
+  .vr-back .vr-ex .z{font-size:21px}
+  .vr-back .vr-src{font-size:16px}
+  .vr-show{width:320px;margin-left:auto;margin-right:auto;font-size:19px}
+  .vr-btns{justify-content:center;gap:16px}
+  .vr-btns button{flex:0 0 200px;font-size:19px;padding:16px 8px}
+  .vr-done{font-size:22px}
+}
+@media (min-width:1280px){
+  body.vr-page .w{max-width:1200px}
+  .vr-card{padding:48px 56px;min-height:400px}
+  .vr-front{gap:64px}
+  .vr-front .vr-pic .vic,.vr-front .vr-pic .vic-lg{font-size:128px}
+  .vr-front .vr-pic .vic-i{width:180px;height:180px}
+  .vr-front .vr-pic img.vr-photo{width:380px}
+  .vr-front .vr-w{font-size:68px}
+  .vr-card.vr-back{column-gap:56px}
+  .vr-br{padding-left:56px}
+  .vr-back .vr-w{font-size:56px}
+  .vr-back .vr-zh{font-size:30px}
+  .vr-btns button{flex-basis:220px}
+}
+</style></head><body class="vr-page"><div class="w">
 <header class="wk"><div class="wk-top"><div class="navrow"><a class="nav" href="index.html">← 回首頁</a></div>
 <h1>🃏 單字複習</h1><div class="en">Vocabulary Review</div></div></header>
 <div class="vr-top"><span id="vrst">載入中…</span><select id="vrf" aria-label="來源篩選"><option value="all">全部來源</option><option value="marks">Marks</option><option value="minervini">Minervini</option><option value="ackman">Ackman</option><option value="annawong">Anna Wong</option><option value="trader">交易者推文</option></select></div>
@@ -155,10 +204,12 @@ function render(){
     return {box:box,note:""};
   }
   function front(){
-    card.textContent="";
-    var pc=picture(false);if(pc)card.appendChild(pc.box);
+    card.textContent="";card.classList.remove("vr-back");
+    var fr=el("div","vr-front"),ft=el("div","vr-ftxt");
+    var pc=picture(false);if(pc)fr.appendChild(pc.box);
     var w=el("p","vr-w"+(pc?"":" f"),v.w);w.onclick=function(e){e.stopPropagation();say(v.w,v.ex)};
-    card.appendChild(w);card.appendChild(el("div","vr-hint","🔊 點單字聽發音｜點卡片看意思"));
+    ft.appendChild(w);ft.appendChild(el("div","vr-hint","🔊 點單字聽發音｜點卡片看意思"));
+    fr.appendChild(ft);card.appendChild(fr);
   }
   front();
   card.onclick=function(){if(!flipped)flip()};
@@ -168,19 +219,20 @@ function render(){
   [["忘了","f",0],["模糊","m",1],["記得","g",2]].forEach(function(b){var x=el("button",b[1],b[0]);x.type="button";x.onclick=function(){grade(b[2])};btns.appendChild(x)});
   m.appendChild(btns);
   function flip(){
-    flipped=true;card.textContent="";card.style.cursor="default";show.style.display="none";btns.style.display="flex";
-    var pb=picture(true);if(pb)card.appendChild(pb.box);
-    if(pb&&pb.note)card.appendChild(el("div","vr-picnote",pb.note));
-    var w=el("p","vr-w",v.w);w.style.cursor="pointer";w.onclick=function(){say(v.w,v.ex)};card.appendChild(w);
+    flipped=true;card.textContent="";card.classList.add("vr-back");card.style.cursor="default";show.style.display="none";btns.style.display="flex";
+    var L=el("div","vr-bl"),R=el("div","vr-br");card.appendChild(L);card.appendChild(R);
+    var pb=picture(true);if(pb)L.appendChild(pb.box);
+    if(pb&&pb.note)L.appendChild(el("div","vr-picnote",pb.note));
+    var w=el("p","vr-w",v.w);w.style.cursor="pointer";w.onclick=function(){say(v.w,v.ex)};L.appendChild(w);
     var ipa=v.ipa||c.kk;
-    if(ipa)card.appendChild(el("div","vr-ipa",/^\//.test(ipa)?ipa:"/"+ipa+"/"));
-    if(v.pos)card.appendChild(el("div","vr-ipa vr-pos",v.pos));
-    card.appendChild(el("div","vr-zh",v.zh||""));
-    if(v.note)card.appendChild(el("div","vr-note",v.note));
-    if(v.ex){var ex=el("div","vr-ex");ex.appendChild(el("div","e",v.ex));if(v.exzh)ex.appendChild(el("div","z",v.exzh));ex.onclick=function(){say(v.ex)};card.appendChild(ex)}
+    if(ipa)L.appendChild(el("div","vr-ipa",/^\//.test(ipa)?ipa:"/"+ipa+"/"));
+    if(v.pos)L.appendChild(el("div","vr-ipa vr-pos",v.pos));
+    L.appendChild(el("div","vr-zh",v.zh||""));
+    if(v.note)L.appendChild(el("div","vr-note",v.note));
+    if(v.ex){var ex=el("div","vr-ex");ex.appendChild(el("div","e",v.ex));if(v.exzh)ex.appendChild(el("div","z",v.exzh));ex.onclick=function(){say(v.ex)};R.appendChild(ex)}
     var s=el("div","vr-src","來源：");
     c.srcs.forEach(function(x){var a=el("a",null,x.t);a.href=x.u;s.appendChild(a)});
-    card.appendChild(s);
+    R.appendChild(s);
   }
 }
 function grade(q){
