@@ -3644,5 +3644,34 @@
       "https://en.wiktionary.org/wiki/intractability",
       "https://en.wiktionary.org/wiki/intractable"
     ]
+  },
+  "baseline": {
+    "type": "root",
+    "lines": [
+      "base（基礎）+ line（線）→ 拿來比較的那條基準線 → 基準。",
+      "經濟學家的 baseline 是「最可能發生的基準情境」，其他情境是風險情境。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/baseline"
+    ]
+  },
+  "recession": {
+    "type": "root",
+    "lines": [
+      "來自拉丁文 recedere：re-（往回）+ cedere（走）→ 往後退 → 衰退。",
+      "同字根：recede（後退）、concede（讓步）、proceed（前進）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/recession"
+    ]
+  },
+  "outcome": {
+    "type": "root",
+    "lines": [
+      "out（出來）+ come（來）→ 最後跑出來的東西 → 結果。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/outcome"
+    ]
   }
 }

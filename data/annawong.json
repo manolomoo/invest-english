@@ -9,6 +9,269 @@
   },
   "posts": [
     {
+      "id": "2133071000606547978",
+      "url": "https://x.com/AnnaEconomist/status/2133071000606547978",
+      "created_at": "2026-12-16T05:25:31Z",
+      "title": "明年走向「技術性衰退」的路出乎意料地不難：她說這不是基準情境，但也不是很難出現的結果",
+      "kind": "original post（原創貼文，附一張圖）",
+      "text": "Like GS, we also think the path to a technical recession (negative gdp growth for two quarters) next year is surprisingly not hard. Not our baseline - but not a hard outcome to get.\n\nWe discuss this @TheTerminal in our outlook.\n\nhttps://blinks.bloomberg.com/news/stories/TQ3UGDT96OSG",
+      "zh": "和高盛（GS）一樣，我們也認為，明年走向技術性衰退（連續兩季 GDP 負成長）的路，出乎意料地不難。 這不是我們的基準情境──但也不是很難出現的結果。\n\n我們在 Bloomberg 終端機（@TheTerminal）上的展望報告裡討論了這件事。",
+      "paras": [
+        {
+          "en": "Like GS, we also think the path to a technical recession (negative gdp growth for two quarters) next year is surprisingly not hard. Not our baseline - but not a hard outcome to get.",
+          "zh": "和高盛（GS）一樣，我們也認為，明年走向技術性衰退（連續兩季 GDP 負成長）的路，出乎意料地不難。 這不是我們的基準情境──但也不是很難出現的結果。"
+        },
+        {
+          "en": "We discuss this @TheTerminal in our outlook.",
+          "zh": "我們在 Bloomberg 終端機（@TheTerminal）上的展望報告裡討論了這件事。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "technical recession",
+          "pos": "n. phr.",
+          "ipa": "/rɪˈsɛʃən/",
+          "zh": "技術性衰退：連續兩季 GDP（國內生產毛額）負成長",
+          "note": "technical 在這裡是「按技術定義來看的」。原文括號裡就解釋了：negative gdp growth for two quarters = 連續兩季 GDP 負成長。",
+          "ex": "Like GS, we also think the path to a technical recession (negative gdp growth for two quarters) next year is surprisingly not hard.",
+          "ex_zh": "和高盛（GS）一樣，我們也認為，明年走向技術性衰退（連續兩季 GDP 負成長）的路，出乎意料地不難。"
+        },
+        {
+          "w": "baseline",
+          "pos": "n.",
+          "ipa": "/ˈbesˌlaɪn/",
+          "zh": "基準情境、基準預測",
+          "note": "base（基本）+ line（線）。經濟學家的 baseline 是他們認為最可能發生的情境，其他情境是風險情境。",
+          "ex": "Not our baseline - but not a hard outcome to get.",
+          "ex_zh": "這不是我們的基準情境──但也不是很難出現的結果。"
+        },
+        {
+          "w": "outcome",
+          "pos": "n.",
+          "ipa": "/ˈaʊtˌkʌm/",
+          "zh": "結果、結局",
+          "note": "out + come，直觀想成「最後跑出來的東西」。a hard outcome to get = 很難出現的結果。",
+          "ex": "not a hard outcome to get",
+          "ex_zh": "不是很難出現的結果"
+        },
+        {
+          "w": "outlook",
+          "pos": "n.",
+          "ipa": "/ˈaʊtˌlʊk/",
+          "zh": "展望、前景；（研究機構的）展望報告",
+          "note": "look out 是往外看，outlook 是對未來的看法。economic outlook = 經濟展望。",
+          "ex": "We discuss this @TheTerminal in our outlook.",
+          "ex_zh": "我們在 Bloomberg 終端機（@TheTerminal）上的展望報告裡討論了這件事。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Like A, B also …：「和 A 一樣，B 也…」",
+          "quote": "Like GS, we also think the path to a technical recession … is surprisingly not hard.",
+          "spoken": "跟高盛一樣，我們也這樣想。",
+          "align": [
+            {
+              "zh": "和高盛一樣",
+              "en": "Like GS"
+            },
+            {
+              "zh": "我們也認為",
+              "en": "we also think"
+            },
+            {
+              "zh": "…並不難",
+              "en": "… is surprisingly not hard"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Like 【某人／某機構】, 【另一個人】 also 【看法】.",
+              "examples": [
+                {
+                  "en": "Like GS, we also think the path is not hard.",
+                  "zh": "和高盛一樣，我們也認為這條路不難。",
+                  "fills": [
+                    "GS",
+                    "we",
+                    "think the path is not hard"
+                  ]
+                },
+                {
+                  "en": "Like my brother, I also like coffee.",
+                  "zh": "和我哥哥一樣，我也喜歡咖啡。",
+                  "fills": [
+                    "my brother",
+                    "I",
+                    "like coffee"
+                  ]
+                },
+                {
+                  "en": "Like many analysts, she also expects slower growth.",
+                  "zh": "和許多分析師一樣，她也預期成長會放慢。",
+                  "fills": [
+                    "many analysts",
+                    "she",
+                    "expects slower growth"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "equal",
+            "from": {
+              "label": "GS",
+              "text": "高盛的看法"
+            },
+            "arrow": "＝",
+            "to": {
+              "label": "we",
+              "text": "我們（Anna 的團隊）也這樣看"
+            }
+          },
+          "note": "句首的 Like + 名詞 = 「和…一樣」，後面常搭配 also。注意這裡的 like 不是「喜歡」。"
+        },
+        {
+          "title": "the path to A is (surprisingly) not hard：「走向 A 的路並不難」",
+          "quote": "the path to a technical recession (negative gdp growth for two quarters) next year is surprisingly not hard",
+          "spoken": "要走到衰退，其實沒那麼難。",
+          "align": [
+            {
+              "zh": "走向…的路",
+              "en": "the path to"
+            },
+            {
+              "zh": "技術性衰退",
+              "en": "a technical recession"
+            },
+            {
+              "zh": "明年",
+              "en": "next year"
+            },
+            {
+              "zh": "出乎意料地不難",
+              "en": "is surprisingly not hard"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "The path to 【目標／結果】 is 【難易程度】.",
+              "examples": [
+                {
+                  "en": "The path to a technical recession is surprisingly not hard.",
+                  "zh": "走向技術性衰退的路出乎意料地不難。",
+                  "fills": [
+                    "a technical recession",
+                    "surprisingly not hard"
+                  ]
+                },
+                {
+                  "en": "The path to success is long.",
+                  "zh": "通往成功的路很長。",
+                  "fills": [
+                    "success",
+                    "long"
+                  ]
+                },
+                {
+                  "en": "The path to recovery is not easy.",
+                  "zh": "復甦的路並不容易。",
+                  "fills": [
+                    "recovery",
+                    "not easy"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "path to + 名詞 = 通往…的路、走向…的過程。括號裡的 negative gdp growth for two quarters 是在解釋 technical recession 的定義。"
+        },
+        {
+          "title": "Not A, but not B：「不是 A，但也不是 B」",
+          "quote": "Not our baseline - but not a hard outcome to get.",
+          "spoken": "我們不認為這最可能發生，但它也不難發生。",
+          "align": [
+            {
+              "zh": "不是我們的基準情境",
+              "en": "Not our baseline"
+            },
+            {
+              "zh": "但也不是",
+              "en": "- but not"
+            },
+            {
+              "zh": "很難出現的結果",
+              "en": "a hard outcome to get"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Not 【A】, but not 【B】.",
+              "examples": [
+                {
+                  "en": "Not our baseline, but not a hard outcome to get.",
+                  "zh": "不是我們的基準情境，但也不是很難出現的結果。",
+                  "fills": [
+                    "our baseline",
+                    "a hard outcome to get"
+                  ]
+                },
+                {
+                  "en": "Not my favorite, but not bad.",
+                  "zh": "不是我最喜歡的，但也不差。",
+                  "fills": [
+                    "my favorite",
+                    "bad"
+                  ]
+                },
+                {
+                  "en": "Not a sure thing, but not impossible.",
+                  "zh": "不是十拿九穩，但也不是不可能。",
+                  "fills": [
+                    "a sure thing",
+                    "impossible"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "不是",
+              "text": "our baseline（基準情境）"
+            },
+            "arrow": "但",
+            "to": {
+              "label": "也不是",
+              "text": "a hard outcome to get（很難出現的結果）"
+            }
+          },
+          "note": "兩個 Not 開頭的短句都省略了主詞和動詞（完整是 It is not…）。中間的破折號等於停頓，語氣是「雖然不是前者，但也不是後者」。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）這則原創貼文發在 2026-12-16 05:25 UTC（台北 12/16 13:25），附一張圖。貼文寫道：和高盛（GS）一樣，她們也認為明年走向技術性衰退（原文括號解釋為連續兩季 GDP 負成長）的路出乎意料地不難；這不是她們的基準情境，但也不是很難出現的結果；她們在 Bloomberg 終端機上的展望報告裡討論了這件事，並附上 Bloomberg 連結。附圖是一段投影片文字：「The risk that concerns us most is recession – and the path to one is surprisingly short: AI capex disappoints. If credit conditions tighten sharply in the first quarter of 2027, investment growth could turn negative on an annualized basis in both 2Q and 3Q. A $300-$400 billion shortfall in hyperscalers' capex relative to expectations – even if capex totals $800-900 billion – plus some credit-market frictions, could be enough to tip the economy into recession.」（大意：我們最擔心的風險是衰退，而且走向衰退的路出乎意料地短：AI 資本支出令人失望。如果 2027 年第一季信用條件急遽緊縮，投資成長在第二、三季可能以年化計算轉為負值。大型雲端業者的資本支出比預期少 3,000–4,000 億美元──即使資本支出總額仍有 8,000–9,000 億美元──再加上一些信用市場的摩擦，可能就足以把經濟推入衰退。）附圖沒有標示出處，貼文說「Like GS」，但本頁無法確認附圖是否就是高盛的內容。以上都是貼文與附圖中的說法，本頁沒有另外查證。",
+        "opinion": "以下是她（們）的看法：明年走向技術性衰退的路出乎意料地不難；這不是她們的基準情境，但也不是很難出現的結果。附圖則描述一個情境：AI 資本支出不如預期，加上信用條件緊縮，可能足以把經濟推入衰退（原文用 could，是可能性）。",
+        "risk": "這是情境分析，不是預測：她自己說技術性衰退不是基準情境。經濟與市場走勢難以預測，衰退風險的討論可能讓股市波動加大。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
+      },
+      "units": [
+        {
+          "en": "Like GS, we also think the path to a technical recession (negative gdp growth for two quarters) next year is surprisingly not hard.",
+          "zh": "和高盛（GS）一樣，我們也認為，明年走向技術性衰退（連續兩季 GDP 負成長）的路，出乎意料地不難。"
+        },
+        {
+          "en": "Not our baseline - but not a hard outcome to get.",
+          "zh": "這不是我們的基準情境──但也不是很難出現的結果。"
+        },
+        {
+          "en": "We discuss this @TheTerminal in our outlook.",
+          "zh": "我們在 Bloomberg 終端機（@TheTerminal）上的展望報告裡討論了這件事。"
+        }
+      ],
+      "audio": "annawong-audio/en_bae5f49203161316.mp3"
+    },
+    {
       "id": "2132697536225739237",
       "url": "https://x.com/AnnaEconomist/status/2132697536225739237",
       "created_at": "2026-12-15T04:41:30Z",
@@ -704,420 +967,6 @@
         }
       ],
       "audio": "annawong-audio/en_72b0570e2e4ff7c4.mp3"
-    },
-    {
-      "id": "2130777124072292680",
-      "url": "https://x.com/AnnaEconomist/status/2130777124072292680",
-      "created_at": "2026-12-09T21:30:28Z",
-      "title": "Warsh 記者會的幾個重點：一再提 Jackson Hole 框架、談同步升息與美元、淡化股市——她擔心「Fed put」不會來",
-      "kind": "original post",
-      "text": "Some noteworthy things from Warsh’s presser:\n\n- mentioned “Jackson hole framework” at least 5 times.\n\nPoint here I think is that he knows his JH speech was received as hawkish and decisive, and wants to guide people back to those “first principles” - a politically astute way of sounding hawkish\n\n-the reference to synchronized hiking with other countries — and his long comment in the dollar — is also very interesting. I don’t recall any recent Fed chair going on for so long about the dollar. He is making a case that if others are hiking, the Fed also should also hike, as one transmission of monetary policy is through the dollar.\n\n- his downplaying equites is entirely consistent with his views over the past 2 decades. I fear that Fed put will not come for the equities. \n\nHe said:\n\n\"So I wouldn't describe myself as terribly focused on the equity markets per se.\"\n\nCompared to almost 20 years ago:\n\n•On March 21, 2007 — as some subprime-mortgage lenders were starting to go under — Warsh said “our job is not to make sure that people make money in those markets.”\n•On Oct. 5, 2007, he argued that falling equity prices alone did not justify rate cuts — market dysfunction was the relevant threshold.\n•On June 25, 2008, he characterized falling financial stocks as “an equity story.”\n\nHang on to your seats on this one!",
-      "zh": "Warsh 記者會上幾個值得注意的地方：\n\n－他提到「Jackson Hole 框架」至少 5 次。\n\n我認為重點在於：他知道自己在 Jackson Hole（JH）的演講被市場解讀為鷹派又果斷，所以想把大家帶回那些「基本原則」──這是一種在政治上很精明、聽起來偏鷹派的說法。\n\n－他提到要和其他國家同步升息，還針對美元講了很長一段，這也非常有意思。我不記得最近有哪位 Fed 主席講美元講這麼久。他是在主張：如果其他國家都在升息，Fed 也應該跟著升息，因為貨幣政策的傳導管道之一就是透過美元。\n\n－他淡化股市的態度，和他過去 20 年的看法完全一致。我擔心股市等不到「Fed put」（Fed 出手托底）了。\n\n他說：\n\n「所以我不會說自己特別在意股市本身。」\n\n對照將近 20 年前：\n\n・2007 年 3 月 21 日──當時一些次級房貸業者開始倒閉──Warsh 說：「我們的工作不是確保大家在那些市場賺到錢。」\n・2007 年 10 月 5 日，他主張光是股價下跌，不足以成為降息的理由──市場失靈才是該看的門檻。\n・2008 年 6 月 25 日，他把金融股下跌形容為「一個股市的問題（an equity story）」。\n\n這次請大家坐穩了！",
-      "paras": [
-        {
-          "en": "Some noteworthy things from Warsh’s presser:",
-          "zh": "Warsh 記者會上幾個值得注意的地方："
-        },
-        {
-          "en": "- mentioned “Jackson hole framework” at least 5 times.",
-          "zh": "－他提到「Jackson Hole 框架」至少 5 次。"
-        },
-        {
-          "en": "Point here I think is that he knows his JH speech was received as hawkish and decisive, and wants to guide people back to those “first principles” - a politically astute way of sounding hawkish",
-          "zh": "我認為重點在於：他知道自己在 Jackson Hole（JH）的演講被市場解讀為鷹派又果斷，所以想把大家帶回那些「基本原則」──這是一種在政治上很精明、聽起來偏鷹派的說法。"
-        },
-        {
-          "en": "-the reference to synchronized hiking with other countries — and his long comment in the dollar — is also very interesting.",
-          "zh": "－他提到要和其他國家同步升息，還針對美元講了很長一段，這也非常有意思。"
-        },
-        {
-          "en": "I don’t recall any recent Fed chair going on for so long about the dollar.",
-          "zh": "我不記得最近有哪位 Fed 主席講美元講這麼久。"
-        },
-        {
-          "en": "He is making a case that if others are hiking, the Fed also should also hike, as one transmission of monetary policy is through the dollar.",
-          "zh": "他是在主張：如果其他國家都在升息，Fed 也應該跟著升息，因為貨幣政策的傳導管道之一就是透過美元。"
-        },
-        {
-          "en": "- his downplaying equites is entirely consistent with his views over the past 2 decades. I fear that Fed put will not come for the equities.",
-          "zh": "－他淡化股市的態度，和他過去 20 年的看法完全一致。我擔心股市等不到「Fed put」（Fed 出手托底）了。"
-        },
-        {
-          "en": "He said: \"So I wouldn't describe myself as terribly focused on the equity markets per se.\"",
-          "zh": "他說：「所以我不會說自己特別在意股市本身。」"
-        },
-        {
-          "en": "Compared to almost 20 years ago:",
-          "zh": "對照將近 20 年前："
-        },
-        {
-          "en": "•On March 21, 2007 — as some subprime-mortgage lenders were starting to go under — Warsh said “our job is not to make sure that people make money in those markets.”",
-          "zh": "・2007 年 3 月 21 日──當時一些次級房貸業者開始倒閉──Warsh 說：「我們的工作不是確保大家在那些市場賺到錢。」"
-        },
-        {
-          "en": "•On Oct. 5, 2007, he argued that falling equity prices alone did not justify rate cuts — market dysfunction was the relevant threshold.",
-          "zh": "・2007 年 10 月 5 日，他主張光是股價下跌，不足以成為降息的理由──市場失靈才是該看的門檻。"
-        },
-        {
-          "en": "•On June 25, 2008, he characterized falling financial stocks as “an equity story.”",
-          "zh": "・2008 年 6 月 25 日，他把金融股下跌形容為「一個股市的問題（an equity story）」。"
-        },
-        {
-          "en": "Hang on to your seats on this one!",
-          "zh": "這次請大家坐穩了！"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "presser",
-          "pos": "n.",
-          "ipa": "/ˈprɛsɚ/",
-          "zh": "記者會（press conference 的口語說法）",
-          "note": "財經新聞很常見：Fed presser 就是 FOMC 會後主席的記者會。",
-          "ex": "Some noteworthy things from Warsh’s presser",
-          "ex_zh": "Warsh 記者會上幾個值得注意的地方"
-        },
-        {
-          "w": "hawkish",
-          "pos": "adj.",
-          "ipa": "/ˈhɔkɪʃ/",
-          "zh": "鷹派的（偏向升息、緊縮打通膨）",
-          "note": "相反是 dovish（鴿派、偏寬鬆）。sound hawkish = 聽起來偏鷹。",
-          "ex": "his JH speech was received as hawkish and decisive",
-          "ex_zh": "他在 Jackson Hole 的演講被解讀為鷹派又果斷"
-        },
-        {
-          "w": "astute",
-          "pos": "adj.",
-          "ipa": "/əˈstut/",
-          "zh": "精明的、敏銳的",
-          "note": "politically astute = 政治上很精明、懂得拿捏分寸。比 smart 更強調看得透局勢。",
-          "ex": "a politically astute way of sounding hawkish",
-          "ex_zh": "一種政治上很精明、聽起來偏鷹的說法"
-        },
-        {
-          "w": "transmission",
-          "pos": "n.",
-          "ipa": "/trænsˈmɪʃən/",
-          "zh": "傳導（政策影響經濟的管道）",
-          "note": "monetary policy transmission = 貨幣政策傳導：利率變動透過匯率、借貸成本、資產價格等管道影響經濟。",
-          "ex": "one transmission of monetary policy is through the dollar",
-          "ex_zh": "貨幣政策的傳導管道之一就是透過美元"
-        },
-        {
-          "w": "downplay",
-          "pos": "v.",
-          "ipa": "/ˈdaʊnˌple/",
-          "zh": "淡化、輕描淡寫",
-          "form": "downplaying",
-          "note": "刻意把某件事講得不那麼重要。文中 his downplaying equities = 他淡化股市（原文拼成 equites）。她接著說的 Fed put，指市場期待股市大跌時 Fed 會出手托底，像買了一張賣權保險。",
-          "ex": "his downplaying equites is entirely consistent with his views",
-          "ex_zh": "他淡化股市的態度和他的一貫看法完全一致"
-        },
-        {
-          "w": "threshold",
-          "pos": "n.",
-          "ipa": "/ˈθrɛʃold/",
-          "zh": "門檻、臨界點",
-          "note": "the relevant threshold = 真正該看的門檻。文中指：股價下跌還不夠，要到市場失靈才算過關。",
-          "ex": "market dysfunction was the relevant threshold",
-          "ex_zh": "市場失靈才是該看的門檻"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "a + 形容詞 + way of V-ing：「一種…的方式去做某事」",
-          "quote": "a politically astute way of sounding hawkish",
-          "spoken": "這是一種很聰明的說法，聽起來夠鷹派又不得罪人。",
-          "align": [
-            {
-              "zh": "一種",
-              "en": "a"
-            },
-            {
-              "zh": "政治上很精明的",
-              "en": "politically astute"
-            },
-            {
-              "zh": "方式",
-              "en": "way of"
-            },
-            {
-              "zh": "聽起來偏鷹",
-              "en": "sounding hawkish"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "That's a 【怎樣的】 way of 【做什麼】.",
-              "examples": [
-                {
-                  "en": "That's a politically astute way of sounding hawkish.",
-                  "zh": "這是一種政治上很精明、聽起來偏鷹的說法。",
-                  "fills": [
-                    "politically astute",
-                    "sounding hawkish"
-                  ]
-                },
-                {
-                  "en": "That's a polite way of saying no.",
-                  "zh": "這是一種客氣的拒絕方式。",
-                  "fills": [
-                    "polite",
-                    "saying no"
-                  ]
-                },
-                {
-                  "en": "That's a simple way of saving money.",
-                  "zh": "這是一種簡單的存錢方法。",
-                  "fills": [
-                    "simple",
-                    "saving money"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "way of 後面接 V-ing。形容詞放在 way 前面，說明是「怎樣的」方式。"
-        },
-        {
-          "title": "make a case that if A, B should also V：「主張：如果 A，B 也該跟著做」",
-          "quote": "He is making a case that if others are hiking, the Fed also should also hike",
-          "spoken": "他的意思是：別人都升息了，我們也該升。",
-          "align": [
-            {
-              "zh": "他在主張",
-              "en": "He is making a case that"
-            },
-            {
-              "zh": "如果其他國家都在升息",
-              "en": "if others are hiking"
-            },
-            {
-              "zh": "Fed 也應該升息",
-              "en": "the Fed also should also hike"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "If 【別人在做的事】, 【我們】 should also 【跟著做】.",
-              "examples": [
-                {
-                  "en": "If others are hiking, the Fed should also hike.",
-                  "zh": "如果別人都在升息，Fed 也應該升息。",
-                  "fills": [
-                    "others are hiking",
-                    "the Fed",
-                    "hike"
-                  ]
-                },
-                {
-                  "en": "If prices are rising, wages should also rise.",
-                  "zh": "如果物價在漲，薪水也應該漲。",
-                  "fills": [
-                    "prices are rising",
-                    "wages",
-                    "rise"
-                  ]
-                },
-                {
-                  "en": "If your friends are saving, you should also save.",
-                  "zh": "如果你朋友都在存錢，你也應該存。",
-                  "fills": [
-                    "your friends are saving",
-                    "you",
-                    "save"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "condition",
-            "from": {
-              "label": "條件",
-              "text": "if others are hiking"
-            },
-            "arrow": "→ 那麼",
-            "to": {
-              "label": "結論",
-              "text": "the Fed should also hike"
-            }
-          },
-          "note": "make a case that… = 提出論點、主張…。原文 also 用了兩次（the Fed also should also hike），是隨手打字的重複，一個 also 就夠。"
-        },
-        {
-          "title": "I wouldn't describe myself as…：委婉地說「我不算是…」",
-          "quote": "So I wouldn't describe myself as terribly focused on the equity markets per se.",
-          "spoken": "我不會說自己特別在意股市本身啦。",
-          "align": [
-            {
-              "zh": "我不會說自己",
-              "en": "I wouldn't describe myself as"
-            },
-            {
-              "zh": "特別在意",
-              "en": "terribly focused on"
-            },
-            {
-              "zh": "股市本身",
-              "en": "the equity markets per se"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "I wouldn't describe myself as 【怎樣的人】.",
-              "examples": [
-                {
-                  "en": "I wouldn't describe myself as terribly focused on the equity markets.",
-                  "zh": "我不會說自己特別在意股市。",
-                  "fills": [
-                    "terribly focused on the equity markets"
-                  ]
-                },
-                {
-                  "en": "I wouldn't describe myself as a morning person.",
-                  "zh": "我不算是早起型的人。",
-                  "fills": [
-                    "a morning person"
-                  ]
-                },
-                {
-                  "en": "I wouldn't describe myself as a risk taker.",
-                  "zh": "我不算是愛冒險的人。",
-                  "fills": [
-                    "a risk taker"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "用 wouldn't describe myself as 比直接說 I'm not 更委婉。terribly 在這裡是「非常」，per se 是「本身」。"
-        },
-        {
-          "title": "A alone does not justify B：「光有 A，還不足以做 B」",
-          "quote": "falling equity prices alone did not justify rate cuts — market dysfunction was the relevant threshold",
-          "spoken": "光是股價跌，還不夠構成降息的理由。",
-          "align": [
-            {
-              "zh": "光是股價下跌",
-              "en": "falling equity prices alone"
-            },
-            {
-              "zh": "不足以成為…的理由",
-              "en": "did not justify"
-            },
-            {
-              "zh": "降息",
-              "en": "rate cuts"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【某個情況】 alone did not justify 【某個決定】.",
-              "examples": [
-                {
-                  "en": "Falling equity prices alone did not justify rate cuts.",
-                  "zh": "光是股價下跌，不足以成為降息的理由。",
-                  "fills": [
-                    "Falling equity prices",
-                    "rate cuts"
-                  ]
-                },
-                {
-                  "en": "One bad day alone did not justify selling everything.",
-                  "zh": "光是一天表現差，當時並不足以成為全部賣光的理由。",
-                  "fills": [
-                    "One bad day",
-                    "selling everything"
-                  ]
-                },
-                {
-                  "en": "A good story alone did not justify buying a stock.",
-                  "zh": "光有好故事，當時並不足以成為買那檔股票的理由。",
-                  "fills": [
-                    "A good story",
-                    "buying a stock"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "不夠",
-              "text": "falling equity prices alone"
-            },
-            "arrow": "↔ 真正的門檻是",
-            "to": {
-              "label": "門檻",
-              "text": "market dysfunction"
-            }
-          },
-          "note": "alone 放在名詞後面＝「光是…」。justify = 構成正當理由。這裡用過去式 did not，是在轉述當年的主張。"
-        }
-      ],
-      "notes": {
-        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）這則原創貼文發在 2026-12-09 21:30 UTC（台北 12/10 05:30），沒有圖片或引用。以下是她貼文中的引述與描述：Warsh 在記者會上提到「Jackson hole framework」至少 5 次（她的計數）；他說「So I wouldn't describe myself as terribly focused on the equity markets per se.」她並引述 Warsh 近 20 年前的發言：2007 年 3 月 21 日說「our job is not to make sure that people make money in those markets.」；2007 年 10 月 5 日主張光是股價下跌不足以降息、市場失靈才是門檻（她的轉述）；2008 年 6 月 25 日把金融股下跌形容為「an equity story」。",
-        "opinion": "以下是她的解讀：Warsh 知道自己的 Jackson Hole 演講被看成鷹派又果斷，一再提這個框架是想把大家帶回「基本原則」，是一種政治上精明、聽起來偏鷹的做法；他談與其他國家同步升息、又花很長時間講美元，等於在主張別國升息 Fed 也該升，因為美元是貨幣政策的傳導管道之一；她不記得最近有哪位 Fed 主席講美元講這麼久；他淡化股市與過去 20 年的看法一致，她擔心股市等不到「Fed put」（Fed 出手托底），並提醒大家「坐穩」。",
-        "risk": "這是她對記者會的個人解讀，不代表 Fed 的正式政策或未來一定會升息；「Fed put 可能不來」也只是她的擔憂，不是預測保證。據此押注利率、美元或股市方向都有風險，不保證獲利。本頁只供學英文，不構成投資建議，投資有風險。"
-      },
-      "units": [
-        {
-          "en": "Some noteworthy things from Warsh’s presser:",
-          "zh": "Warsh 記者會上幾個值得注意的地方："
-        },
-        {
-          "en": "- mentioned “Jackson hole framework” at least 5 times.",
-          "zh": "－他提到「Jackson Hole 框架」至少 5 次。"
-        },
-        {
-          "en": "Point here I think is that he knows his JH speech was received as hawkish and decisive, and wants to guide people back to those “first principles” - a politically astute way of sounding hawkish",
-          "zh": "我認為重點在於：他知道自己在 Jackson Hole（JH）的演講被市場解讀為鷹派又果斷，所以想把大家帶回那些「基本原則」──這是一種在政治上很精明、聽起來偏鷹派的說法。"
-        },
-        {
-          "en": "-the reference to synchronized hiking with other countries — and his long comment in the dollar — is also very interesting.",
-          "zh": "－他提到要和其他國家同步升息，還針對美元講了很長一段，這也非常有意思。"
-        },
-        {
-          "en": "I don’t recall any recent Fed chair going on for so long about the dollar.",
-          "zh": "我不記得最近有哪位 Fed 主席講美元講這麼久。"
-        },
-        {
-          "en": "He is making a case that if others are hiking, the Fed also should also hike, as one transmission of monetary policy is through the dollar.",
-          "zh": "他是在主張：如果其他國家都在升息，Fed 也應該跟著升息，因為貨幣政策的傳導管道之一就是透過美元。"
-        },
-        {
-          "en": "- his downplaying equites is entirely consistent with his views over the past 2 decades. I fear that Fed put will not come for the equities.",
-          "zh": "－他淡化股市的態度，和他過去 20 年的看法完全一致。我擔心股市等不到「Fed put」（Fed 出手托底）了。"
-        },
-        {
-          "en": "He said: \"So I wouldn't describe myself as terribly focused on the equity markets per se.\"",
-          "zh": "他說：「所以我不會說自己特別在意股市本身。」"
-        },
-        {
-          "en": "Compared to almost 20 years ago:",
-          "zh": "對照將近 20 年前："
-        },
-        {
-          "en": "•On March 21, 2007 — as some subprime-mortgage lenders were starting to go under — Warsh said “our job is not to make sure that people make money in those markets.”",
-          "zh": "・2007 年 3 月 21 日──當時一些次級房貸業者開始倒閉──Warsh 說：「我們的工作不是確保大家在那些市場賺到錢。」"
-        },
-        {
-          "en": "•On Oct. 5, 2007, he argued that falling equity prices alone did not justify rate cuts — market dysfunction was the relevant threshold.",
-          "zh": "・2007 年 10 月 5 日，他主張光是股價下跌，不足以成為降息的理由──市場失靈才是該看的門檻。"
-        },
-        {
-          "en": "•On June 25, 2008, he characterized falling financial stocks as “an equity story.”",
-          "zh": "・2008 年 6 月 25 日，他把金融股下跌形容為「一個股市的問題（an equity story）」。"
-        },
-        {
-          "en": "Hang on to your seats on this one!",
-          "zh": "這次請大家坐穩了！"
-        }
-      ],
-      "audio": "annawong-audio/en_1fd09dade6781f7f.mp3"
     }
   ]
 }
