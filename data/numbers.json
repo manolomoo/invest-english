@@ -1,0 +1,845 @@
+{
+ "title": "🔢 英文數字念法",
+ "sections": [
+  {
+   "id": "years",
+   "title": "年份",
+   "en": "Years",
+   "intro": "四位數年份大多「兩位一組」念，像電話號碼一樣拆成前兩位、後兩位。",
+   "rules": [
+    "為什麼拆兩組：英文念四位數很少一口氣念成「一千九百九十」（one thousand nine hundred ninety），日常都拆成 19｜90 → nineteen ninety，比較短、好講。所以 1990 不是「19、90」分開念兩個數字，而是一個詞組 nineteen ninety。",
+    "後兩位是 01–09：中間的 0 念 oh，例如 1905 = nineteen oh-five；1901 = nineteen oh-one。",
+    "整百年（後兩位 00）：念「前兩位 + hundred」，1900 = nineteen hundred，1800 = eighteen hundred。",
+    "2000 年本身念 two thousand。",
+    "2001–2009：最常見 two thousand + 個位數，2007 = two thousand seven；也可以念 twenty oh-seven。",
+    "2010 年起：習慣念成兩組，2010 = twenty ten，2026 = twenty twenty-six。2010 也可以念 two thousand ten，但越往後越少人這樣說。",
+    "記法：把年份想成「世紀 + 後兩位」。19xx 就是 nineteen 開頭，20xx 在 10 年以後就是 twenty 開頭。",
+    "年代：the 1990s = the nineteen nineties（字尾加 -ies）；省略世紀就說 the nineties 或寫成 the '90s，都念 the nineties。the 1920s = the nineteen twenties。"
+   ],
+   "items": [
+    {
+     "w": "1990",
+     "say": "nineteen ninety",
+     "tip": "拆成 19｜90 兩組"
+    },
+    {
+     "w": "1998",
+     "say": "nineteen ninety-eight",
+     "tip": "同樣是 19｜98"
+    },
+    {
+     "w": "1905",
+     "say": "nineteen oh-five",
+     "tip": "後兩位 05，0 念 oh"
+    },
+    {
+     "w": "1901",
+     "say": "nineteen oh-one",
+     "tip": "1901–1909 都加 oh"
+    },
+    {
+     "w": "1900",
+     "say": "nineteen hundred",
+     "tip": "整百年：前兩位 + hundred"
+    },
+    {
+     "w": "1800",
+     "say": "eighteen hundred",
+     "tip": "整百年的規則一樣"
+    },
+    {
+     "w": "2000",
+     "say": "two thousand",
+     "tip": "2000 年念 two thousand"
+    },
+    {
+     "w": "2007",
+     "say": "two thousand seven",
+     "tip": "2001–2009 最常見的念法"
+    },
+    {
+     "w": "2007",
+     "say": "twenty oh-seven",
+     "alt": true,
+     "tip": "另一種說法：拆兩組，0 念 oh"
+    },
+    {
+     "w": "2010",
+     "say": "twenty ten",
+     "tip": "2010 年起習慣拆兩組"
+    },
+    {
+     "w": "2010",
+     "say": "two thousand ten",
+     "alt": true,
+     "tip": "也可以，但比較少"
+    },
+    {
+     "w": "2026",
+     "say": "twenty twenty-six",
+     "tip": "20｜26"
+    },
+    {
+     "w": "2027",
+     "say": "twenty twenty-seven",
+     "tip": "20｜27"
+    },
+    {
+     "w": "the 1990s",
+     "say": "the nineteen nineties",
+     "tip": "年代字尾加 -ies"
+    },
+    {
+     "w": "the '90s",
+     "say": "the nineties",
+     "tip": "省略世紀，念 the nineties"
+    },
+    {
+     "w": "the 1920s",
+     "say": "the nineteen twenties",
+     "tip": "1923–1929 那波多頭常用"
+    },
+    {
+     "w": "1923–1929",
+     "say": "nineteen twenty-three to nineteen twenty-nine",
+     "tip": "年份範圍用 to 連接",
+     "ex": true
+    }
+   ]
+  },
+  {
+   "id": "teens",
+   "title": "-teen 和 -ty（13 和 30）",
+   "en": "Teens vs. Tens",
+   "intro": "thirteen 和 thirty 最容易聽錯，關鍵在重音和字尾長度。",
+   "rules": [
+    "重音位置不同：-teen 重音在後面，thir-TEEN、four-TEEN；-ty 重音在前面，THIR-ty、FOR-ty。",
+    "-teen 的 ee 是長音，而且重讀，聽起來比較長、比較清楚；-ty 的 y 很短、很輕。",
+    "美式英語的「彈舌 t」（flap t）：t 夾在兩個母音（或母音和 n 之間、後面沒重音）時，會念得像很輕的 d。thirty、forty、twenty 的 t 都是這樣，所以 thirty 聽起來有點像「瑟滴」，twenty 常聽起來像 twenny。",
+    "-teen 的 t 在重音音節開頭，念清楚的 t，不會變成輕 d。",
+    "聽的時候：重音在後、結尾拉長 → -teen（13）；重音在前、結尾短、t 變輕 → -ty（30）。",
+    "自己說的訣竅：念 -teen 時把 -TEEN 拉長、加重；念 -ty 時前面加重、-ty 輕輕帶過。",
+    "另外注意：forty 拼法沒有 u（不是 fourty）；fifteen / fifty 的母音不同。"
+   ],
+   "items": [
+    {
+     "w": "13",
+     "say": "thirteen",
+     "kk": "thir-TEEN",
+     "tip": "重音在後，-teen 拉長"
+    },
+    {
+     "w": "30",
+     "say": "thirty",
+     "kk": "THIR-ty",
+     "tip": "重音在前，t 變輕 d"
+    },
+    {
+     "w": "14",
+     "say": "fourteen",
+     "kk": "four-TEEN"
+    },
+    {
+     "w": "40",
+     "say": "forty",
+     "kk": "FOR-ty",
+     "tip": "拼法沒有 u"
+    },
+    {
+     "w": "15",
+     "say": "fifteen",
+     "kk": "fif-TEEN"
+    },
+    {
+     "w": "50",
+     "say": "fifty",
+     "kk": "FIF-ty"
+    },
+    {
+     "w": "16",
+     "say": "sixteen",
+     "kk": "six-TEEN"
+    },
+    {
+     "w": "60",
+     "say": "sixty",
+     "kk": "SIX-ty"
+    },
+    {
+     "w": "17",
+     "say": "seventeen",
+     "kk": "seven-TEEN"
+    },
+    {
+     "w": "70",
+     "say": "seventy",
+     "kk": "SEV-en-ty"
+    },
+    {
+     "w": "18",
+     "say": "eighteen",
+     "kk": "eigh-TEEN"
+    },
+    {
+     "w": "80",
+     "say": "eighty",
+     "kk": "EIGH-ty"
+    },
+    {
+     "w": "19",
+     "say": "nineteen",
+     "kk": "nine-TEEN"
+    },
+    {
+     "w": "90",
+     "say": "ninety",
+     "kk": "NINE-ty"
+    },
+    {
+     "w": "20",
+     "say": "twenty",
+     "kk": "TWEN-ty",
+     "tip": "美式常聽起來像 twenny"
+    }
+   ]
+  },
+  {
+   "id": "days",
+   "title": "星期",
+   "en": "Days of the Week",
+   "intro": "星期字尾都是 -day，重音都在前面；要注意的是不發音的字母和 th。",
+   "rules": [
+    "Wednesday：第一個 d 不發音，念 WENZ-day（兩個音節），不是「威德尼斯」。",
+    "Tuesday：美式多念 TOOZ-day（開頭像「吐」），也有人念 TYOOZ-day。",
+    "Thursday：開頭是 th（舌尖放在上下齒之間吹氣），不是 t 或 s；字尾 -day 輕讀。",
+    "Saturday：中間的 t 是彈舌 t，聽起來像 SAD-er-day，三個音節。",
+    "縮寫 Mon、Tue、Wed、Thu（或 Thur）、Fri、Sat、Sun 只是寫法，念的時候還是念完整的星期。"
+   ],
+   "items": [
+    {
+     "w": "Monday",
+     "say": "Monday",
+     "kk": "MUN-day",
+     "abbr": "Mon"
+    },
+    {
+     "w": "Tuesday",
+     "say": "Tuesday",
+     "kk": "TOOZ-day",
+     "abbr": "Tue"
+    },
+    {
+     "w": "Wednesday",
+     "say": "Wednesday",
+     "kk": "WENZ-day",
+     "abbr": "Wed",
+     "tip": "第一個 d 不發音"
+    },
+    {
+     "w": "Thursday",
+     "say": "Thursday",
+     "kk": "THURZ-day",
+     "abbr": "Thu",
+     "tip": "開頭 th"
+    },
+    {
+     "w": "Friday",
+     "say": "Friday",
+     "kk": "FRY-day",
+     "abbr": "Fri"
+    },
+    {
+     "w": "Saturday",
+     "say": "Saturday",
+     "kk": "SAT-er-day",
+     "abbr": "Sat",
+     "tip": "t 變輕 d"
+    },
+    {
+     "w": "Sunday",
+     "say": "Sunday",
+     "kk": "SUN-day",
+     "abbr": "Sun"
+    }
+   ]
+  },
+  {
+   "id": "months",
+   "title": "月份",
+   "en": "Months",
+   "intro": "月份大多好念，重點是 February、重音位置和縮寫。",
+   "rules": [
+    "February：FEB-roo-ary 和 FEB-yoo-ary 都是標準念法。很多人（包括母語人士）會省略第一個 r，念成 FEB-yoo-ary；兩種都可以，聽得懂就好。",
+    "January：JAN-u-ary，重音在第一個音節。",
+    "August（月份）：重音在前面 AU-gust。",
+    "September、October、November、December：重音都在 -tem- / -to- / -vem- / -cem-，也就是倒數第二個音節。",
+    "縮寫：Jan、Feb、Mar、Apr、May、Jun、Jul、Aug、Sep（或 Sept）、Oct、Nov、Dec，念的時候一樣念完整月份。"
+   ],
+   "items": [
+    {
+     "w": "January",
+     "say": "January",
+     "kk": "JAN-u-ary",
+     "abbr": "Jan"
+    },
+    {
+     "w": "February",
+     "say": "February",
+     "kk": "FEB-roo-ary / FEB-yoo-ary",
+     "abbr": "Feb",
+     "tip": "兩種都標準"
+    },
+    {
+     "w": "March",
+     "say": "March",
+     "abbr": "Mar"
+    },
+    {
+     "w": "April",
+     "say": "April",
+     "kk": "AY-pril",
+     "abbr": "Apr"
+    },
+    {
+     "w": "May",
+     "say": "May",
+     "abbr": "May"
+    },
+    {
+     "w": "June",
+     "say": "June",
+     "abbr": "Jun"
+    },
+    {
+     "w": "July",
+     "say": "July",
+     "kk": "ju-LY",
+     "abbr": "Jul"
+    },
+    {
+     "w": "August",
+     "say": "August",
+     "kk": "AU-gust",
+     "abbr": "Aug",
+     "tip": "重音在前"
+    },
+    {
+     "w": "September",
+     "say": "September",
+     "kk": "sep-TEM-ber",
+     "abbr": "Sep / Sept"
+    },
+    {
+     "w": "October",
+     "say": "October",
+     "kk": "oc-TO-ber",
+     "abbr": "Oct"
+    },
+    {
+     "w": "November",
+     "say": "November",
+     "kk": "no-VEM-ber",
+     "abbr": "Nov"
+    },
+    {
+     "w": "December",
+     "say": "December",
+     "kk": "de-CEM-ber",
+     "abbr": "Dec"
+    }
+   ]
+  },
+  {
+   "id": "dates",
+   "title": "日期",
+   "en": "Dates",
+   "intro": "日期「寫基數、念序數」：寫 16，念 sixteenth。",
+   "rules": [
+    "美式寫法：December 16, 2026；念的時候日期要變成序數：December sixteenth, twenty twenty-six。",
+    "英式寫法：16 December 或 the 16th of December，念 the sixteenth of December。",
+    "序數規則：1st first、2nd second、3rd third 是不規則，要特別記；其他多半加 -th（fourth、sixth）。以 y 結尾改成 -ieth：twenty → twentieth，thirty → thirtieth。",
+    "兩位數日期看最後一位：21st twenty-first、22nd twenty-second、23rd twenty-third、31st thirty-first。",
+    "美式數字日期是「月/日」：12/16 = December 16。台灣習慣「年/月/日」，看到 12/16 不要念成 12 月以外的順序；遇到 5/6 這種兩邊都可能是月份的，最好看上下文。",
+    "年份前面有逗號時，念的時候稍微停一下：December sixteenth, twenty twenty-six。"
+   ],
+   "items": [
+    {
+     "w": "December 16, 2026",
+     "say": "December sixteenth, twenty twenty-six",
+     "tip": "寫 16，念 sixteenth"
+    },
+    {
+     "w": "the 16th of December",
+     "say": "the sixteenth of December",
+     "tip": "英式常見寫法"
+    },
+    {
+     "w": "November 19, 2026",
+     "say": "November nineteenth, twenty twenty-six",
+     "ex": true
+    },
+    {
+     "w": "12/16",
+     "say": "December sixteenth",
+     "tip": "美式是月/日"
+    },
+    {
+     "w": "1st",
+     "say": "first",
+     "tip": "不規則"
+    },
+    {
+     "w": "2nd",
+     "say": "second",
+     "tip": "不規則"
+    },
+    {
+     "w": "3rd",
+     "say": "third",
+     "tip": "不規則"
+    },
+    {
+     "w": "4th",
+     "say": "fourth"
+    },
+    {
+     "w": "5th",
+     "say": "fifth",
+     "tip": "注意拼法 five → fifth"
+    },
+    {
+     "w": "12th",
+     "say": "twelfth",
+     "tip": "twelve → twelfth"
+    },
+    {
+     "w": "20th",
+     "say": "twentieth",
+     "tip": "y 改成 -ieth"
+    },
+    {
+     "w": "21st",
+     "say": "twenty-first"
+    },
+    {
+     "w": "22nd",
+     "say": "twenty-second"
+    },
+    {
+     "w": "23rd",
+     "say": "twenty-third"
+    },
+    {
+     "w": "30th",
+     "say": "thirtieth"
+    },
+    {
+     "w": "31st",
+     "say": "thirty-first"
+    }
+   ]
+  },
+  {
+   "id": "big",
+   "title": "大數字與投資數字",
+   "en": "Big Numbers & Market Numbers",
+   "intro": "財經新聞最常出現的是 million、billion、百分比、小數和股價。以下數字都是「例句」，不是市場資料。",
+   "rules": [
+    "單位：thousand 千、million 百萬、billion 十億、trillion 兆。換算成中文：1 million = 100 萬，1 billion = 10 億，1 trillion = 1 兆。",
+    "前面有數字時，hundred、thousand、million、billion 不加 s：$26 billion = twenty-six billion dollars，不是 billions。沒有具體數字、表示「很多」才說 billions of dollars。",
+    "hundred 後面的 and：美式通常不加，1,250 = one thousand two hundred fifty；英式常加 and：one thousand two hundred and fifty。兩種都聽得懂。",
+    "小數點念 point，後面的數字一個一個念：4.5 = four point five，13.6% = thirteen point six percent。",
+    "0.25 可以念 zero point two five 或省略 zero 念 point two five；利率常用分數說 a quarter point（一碼，0.25 個百分點）。",
+    "basis point 基點：1 個百分點 = 100 個基點，所以 25 basis points = 0.25 個百分點。",
+    "分數：1/2 a half（或 one half）、1/4 a quarter、1/3 a third。分子大於 1 時分母加 s：2/3 two thirds。",
+    "負數：數學上念 minus，例如 -2 = minus two；市場新聞常說 down two（跌 2）。",
+    "股價：常省略 dollars 和 point，分成兩段念，$185.20 = one eighty-five twenty（185｜20）。",
+    "季度：Q3 = Q three，或說 the third quarter。",
+    "範圍：2–4 = two to four；2x 或 ×2 = two times（兩倍）。"
+   ],
+   "items": [
+    {
+     "w": "1,000",
+     "say": "one thousand",
+     "zh": "一千"
+    },
+    {
+     "w": "1,000,000",
+     "say": "one million",
+     "zh": "一百萬"
+    },
+    {
+     "w": "1 billion",
+     "say": "one billion",
+     "zh": "十億"
+    },
+    {
+     "w": "1 trillion",
+     "say": "one trillion",
+     "zh": "一兆"
+    },
+    {
+     "w": "1,250",
+     "say": "one thousand two hundred fifty",
+     "tip": "美式通常不加 and",
+     "ex": true
+    },
+    {
+     "w": "1,250",
+     "say": "one thousand two hundred and fifty",
+     "alt": true,
+     "tip": "英式常加 and",
+     "ex": true
+    },
+    {
+     "w": "$26 billion",
+     "say": "twenty-six billion dollars",
+     "tip": "billion 不加 s",
+     "ex": true
+    },
+    {
+     "w": "4.5",
+     "say": "four point five",
+     "ex": true
+    },
+    {
+     "w": "13.6%",
+     "say": "thirteen point six percent",
+     "ex": true
+    },
+    {
+     "w": "0.25",
+     "say": "zero point two five",
+     "ex": true
+    },
+    {
+     "w": "0.25",
+     "say": "point two five",
+     "alt": true,
+     "tip": "省略 zero",
+     "ex": true
+    },
+    {
+     "w": "a quarter point",
+     "say": "a quarter point",
+     "zh": "一碼（0.25 個百分點）"
+    },
+    {
+     "w": "25 basis points",
+     "say": "twenty-five basis points",
+     "zh": "25 個基點",
+     "ex": true
+    },
+    {
+     "w": "1/2",
+     "say": "a half"
+    },
+    {
+     "w": "1/4",
+     "say": "a quarter"
+    },
+    {
+     "w": "1/3",
+     "say": "a third"
+    },
+    {
+     "w": "2/3",
+     "say": "two thirds",
+     "tip": "分母加 s"
+    },
+    {
+     "w": "-2",
+     "say": "minus two"
+    },
+    {
+     "w": "-2%",
+     "say": "down two percent",
+     "tip": "市場新聞常說 down",
+     "ex": true
+    },
+    {
+     "w": "$185.20",
+     "say": "one eighty-five twenty",
+     "tip": "股價分兩段念",
+     "ex": true
+    },
+    {
+     "w": "Q3",
+     "say": "Q three",
+     "tip": "或 the third quarter"
+    },
+    {
+     "w": "Q3",
+     "say": "the third quarter",
+     "alt": true
+    },
+    {
+     "w": "2027 forecast",
+     "say": "twenty twenty-seven forecast",
+     "zh": "2027 年預測",
+     "ex": true
+    },
+    {
+     "w": "2–4",
+     "say": "two to four",
+     "ex": true
+    },
+    {
+     "w": "2x",
+     "say": "two times",
+     "zh": "兩倍"
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "時間與 0 的念法",
+   "en": "Times & Zero",
+   "intro": "0 有時念 oh、有時念 zero，看場合。",
+   "rules": [
+    "時間：8:30 = eight thirty；8:00 = eight o'clock 或直接 eight；8:05 = eight oh five。",
+    "0 念 oh：年份（1905 nineteen oh-five）、一個一個念的號碼（房間、電話、航班）、時間的分鐘（eight oh five）。",
+    "0 念 zero：單獨的數字 0、小數點前（zero point two five）、溫度、科學或正式場合。小數也可以省略成 point two five。",
+    "電話號碼一個一個念，例如 555-0190 可以念 five five five, oh one nine oh。"
+   ],
+   "items": [
+    {
+     "w": "8:30",
+     "say": "eight thirty"
+    },
+    {
+     "w": "8:00",
+     "say": "eight o'clock"
+    },
+    {
+     "w": "8:05",
+     "say": "eight oh five"
+    },
+    {
+     "w": "0",
+     "say": "zero",
+     "tip": "單獨的 0"
+    },
+    {
+     "w": "1905",
+     "say": "nineteen oh-five",
+     "tip": "年份裡的 0 念 oh"
+    },
+    {
+     "w": "555-0190",
+     "say": "five five five, oh one nine oh",
+     "tip": "號碼一個一個念",
+     "ex": true
+    }
+   ]
+  }
+ ],
+ "quiz_listen": [
+  {
+   "say": "thirteen",
+   "answer": "13",
+   "options": [
+    "13",
+    "30"
+   ]
+  },
+  {
+   "say": "thirty",
+   "answer": "30",
+   "options": [
+    "13",
+    "30"
+   ]
+  },
+  {
+   "say": "forty",
+   "answer": "40",
+   "options": [
+    "14",
+    "40"
+   ]
+  },
+  {
+   "say": "fifteen",
+   "answer": "15",
+   "options": [
+    "15",
+    "50"
+   ]
+  },
+  {
+   "say": "ninety",
+   "answer": "90",
+   "options": [
+    "19",
+    "90"
+   ]
+  },
+  {
+   "say": "sixteen",
+   "answer": "16",
+   "options": [
+    "16",
+    "60"
+   ]
+  },
+  {
+   "say": "nineteen ninety",
+   "answer": "1990",
+   "options": [
+    "1990",
+    "1919"
+   ]
+  },
+  {
+   "say": "nineteen oh-five",
+   "answer": "1905",
+   "options": [
+    "1905",
+    "1950"
+   ]
+  },
+  {
+   "say": "nineteen hundred",
+   "answer": "1900",
+   "options": [
+    "1900",
+    "1090"
+   ]
+  },
+  {
+   "say": "two thousand seven",
+   "answer": "2007",
+   "options": [
+    "2007",
+    "2070"
+   ]
+  },
+  {
+   "say": "twenty twenty-six",
+   "answer": "2026",
+   "options": [
+    "2026",
+    "2020"
+   ]
+  },
+  {
+   "say": "the nineteen nineties",
+   "answer": "the 1990s",
+   "options": [
+    "the 1990s",
+    "1990"
+   ]
+  },
+  {
+   "say": "December sixteenth, twenty twenty-six",
+   "answer": "December 16, 2026",
+   "options": [
+    "December 16, 2026",
+    "December 6, 2026"
+   ]
+  },
+  {
+   "say": "twenty-six billion dollars",
+   "answer": "$26 billion",
+   "options": [
+    "$26 billion",
+    "$26 million"
+   ]
+  },
+  {
+   "say": "thirteen point six percent",
+   "answer": "13.6%",
+   "options": [
+    "13.6%",
+    "30.6%"
+   ]
+  },
+  {
+   "say": "one eighty-five twenty",
+   "answer": "$185.20",
+   "options": [
+    "$185.20",
+    "$185.02"
+   ]
+  },
+  {
+   "say": "eight thirty",
+   "answer": "8:30",
+   "options": [
+    "8:30",
+    "8:13"
+   ]
+  }
+ ],
+ "quiz_say": [
+  {
+   "w": "1990",
+   "say": "nineteen ninety"
+  },
+  {
+   "w": "1905",
+   "say": "nineteen oh-five"
+  },
+  {
+   "w": "1900",
+   "say": "nineteen hundred"
+  },
+  {
+   "w": "2007",
+   "say": "two thousand seven"
+  },
+  {
+   "w": "2026",
+   "say": "twenty twenty-six"
+  },
+  {
+   "w": "the 1990s",
+   "say": "the nineteen nineties"
+  },
+  {
+   "w": "13",
+   "say": "thirteen"
+  },
+  {
+   "w": "30",
+   "say": "thirty"
+  },
+  {
+   "w": "Wednesday",
+   "say": "Wednesday"
+  },
+  {
+   "w": "February",
+   "say": "February"
+  },
+  {
+   "w": "December 16, 2026",
+   "say": "December sixteenth, twenty twenty-six"
+  },
+  {
+   "w": "21st",
+   "say": "twenty-first"
+  },
+  {
+   "w": "$26 billion",
+   "say": "twenty-six billion dollars"
+  },
+  {
+   "w": "1,250",
+   "say": "one thousand two hundred fifty"
+  },
+  {
+   "w": "$185.20",
+   "say": "one eighty-five twenty"
+  },
+  {
+   "w": "25 basis points",
+   "say": "twenty-five basis points"
+  },
+  {
+   "w": "8:30",
+   "say": "eight thirty"
+  }
+ ]
+}
