@@ -6,6 +6,404 @@
   },
   "posts": [
     {
+      "id": "2133250612372689111",
+      "url": "https://x.com/markminervini/status/2133250612372689111",
+      "created_at": "2026-12-16T17:19:14Z",
+      "title": "從「賺錢」變成「花錢」：他把現在的 AI 基礎建設支出，比成 1990 年代末只看營收、不看獲利的時期",
+      "kind": "original post（原創長文）",
+      "text": "The current environment—where the focus has shifted from making money to spending money—reminds me of the late 1990s, when Wall Street started valuing companies based on sales rather than earnings.\n\nWhen profitability became difficult to justify, the justification changed. Suddenly, it wasn’t about what a company earned; it was about revenue growth, eyeballs, clicks, market share and how much money it could spend to capture the opportunity.\n\nToday, we're seeing some similarities. Massive amounts of capital are being spent on AI infrastructure, data centers and computing capacity, while investors increasingly focus on the size of the opportunity and the magnitude of the investment rather than the earnings being generated from it.\n\nSpending money is easy. Making money is what ultimately matters. At some point, the market demands a return on all that investment. That's when where the rubber meets the road - expectations collide with economics - and when you find out which companies actually have a business and which ones merely had a great story to raise money on.",
+      "zh": "現在的環境——焦點已經從「賺錢」轉成「花錢」——讓我想起 1990 年代末，那時華爾街開始用營收、而不是獲利來評價公司。\n\n當獲利能力變得很難說得通時，拿來說服人的理由就換了。突然之間，重點不再是一家公司賺了多少，而是營收成長、眼球數、點擊數、市占率，以及它能花多少錢去抓住這個機會。\n\n今天，我們看到一些相似之處。大量資金正投入 AI 基礎建設、資料中心和運算能力，而投資人越來越關注機會有多大、投資規模有多大，而不是這些投資產生了多少獲利。\n\n花錢很容易。真正重要的是賺錢。 到了某個時候，市場會要求這些投資都要有回報。那就是見真章的時刻——預期和經濟現實正面碰撞——也是你會發現哪些公司真的有生意、哪些只是有個很棒的故事可以拿來募資的時候。",
+      "paras": [
+        {
+          "en": "The current environment—where the focus has shifted from making money to spending money—reminds me of the late 1990s, when Wall Street started valuing companies based on sales rather than earnings.",
+          "zh": "現在的環境——焦點已經從「賺錢」轉成「花錢」——讓我想起 1990 年代末，那時華爾街開始用營收、而不是獲利來評價公司。"
+        },
+        {
+          "en": "When profitability became difficult to justify, the justification changed. Suddenly, it wasn’t about what a company earned; it was about revenue growth, eyeballs, clicks, market share and how much money it could spend to capture the opportunity.",
+          "zh": "當獲利能力變得很難說得通時，拿來說服人的理由就換了。突然之間，重點不再是一家公司賺了多少，而是營收成長、眼球數、點擊數、市占率，以及它能花多少錢去抓住這個機會。"
+        },
+        {
+          "en": "Today, we're seeing some similarities. Massive amounts of capital are being spent on AI infrastructure, data centers and computing capacity, while investors increasingly focus on the size of the opportunity and the magnitude of the investment rather than the earnings being generated from it.",
+          "zh": "今天，我們看到一些相似之處。大量資金正投入 AI 基礎建設、資料中心和運算能力，而投資人越來越關注機會有多大、投資規模有多大，而不是這些投資產生了多少獲利。"
+        },
+        {
+          "en": "Spending money is easy. Making money is what ultimately matters.",
+          "zh": "花錢很容易。真正重要的是賺錢。"
+        },
+        {
+          "en": "At some point, the market demands a return on all that investment. That's when where the rubber meets the road - expectations collide with economics - and when you find out which companies actually have a business and which ones merely had a great story to raise money on.",
+          "zh": "到了某個時候，市場會要求這些投資都要有回報。那就是見真章的時刻——預期和經濟現實正面碰撞——也是你會發現哪些公司真的有生意、哪些只是有個很棒的故事可以拿來募資的時候。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "justification",
+          "pos": "n.",
+          "ipa": "/ˌdʒʌstəfəˈkeʃən/",
+          "zh": "理由、正當化的說法",
+          "note": "動詞 justify 是「替…找理由、證明合理」。原文 the justification changed = 拿來說服人的理由換了：獲利說不通，就改講營收和流量。",
+          "ex": "When profitability became difficult to justify, the justification changed.",
+          "ex_zh": "當獲利能力變得很難說得通時，拿來說服人的理由就換了。"
+        },
+        {
+          "w": "eyeballs",
+          "pos": "n. (pl.)",
+          "ipa": "/ˈaɪˌbɔlz/",
+          "zh": "眼球；行銷用語指「看到的人數、流量、觀眾」",
+          "note": "網路泡沫時期常用 eyeballs 衡量網站價值：不看賺多少錢，只看有多少人來。attract more eyeballs = 吸引更多流量。",
+          "ex": "it was about revenue growth, eyeballs, clicks, market share",
+          "ex_zh": "重點是營收成長、眼球數、點擊數、市占率"
+        },
+        {
+          "w": "infrastructure",
+          "pos": "n.",
+          "ipa": "/ˈɪnfrəˌstrʌktʃɚ/",
+          "zh": "基礎建設、基礎設施",
+          "note": "AI infrastructure 指支撐 AI 運作的資料中心、晶片、電力、網路等。不可數名詞。",
+          "ex": "Massive amounts of capital are being spent on AI infrastructure, data centers and computing capacity",
+          "ex_zh": "大量資金正投入 AI 基礎建設、資料中心和運算能力"
+        },
+        {
+          "w": "magnitude",
+          "pos": "n.",
+          "ipa": "/ˈmæɡnəˌtud/",
+          "zh": "大小、規模、程度",
+          "note": "the magnitude of the investment = 投資的規模。也用在地震規模（magnitude 7）或問題的嚴重程度。",
+          "ex": "the size of the opportunity and the magnitude of the investment",
+          "ex_zh": "機會有多大、投資規模有多大"
+        },
+        {
+          "w": "rubber meets the road",
+          "pos": "idiom",
+          "ipa": "/ˈrʌbɚ/",
+          "form": "the rubber meets the road",
+          "zh": "見真章的時刻、理論要接受現實檢驗的時候",
+          "note": "字面是輪胎橡膠碰到路面的地方，比喻計畫或說法真正要交出成果的時刻。常和 where／when 一起用。",
+          "ex": "That's when where the rubber meets the road - expectations collide with economics",
+          "ex_zh": "那就是見真章的時刻——預期和經濟現實正面碰撞"
+        },
+        {
+          "w": "collide",
+          "pos": "v.",
+          "ipa": "/kəˈlaɪd/",
+          "zh": "相撞、碰撞；（意見、利益）衝突",
+          "note": "collide with = 和…相撞。expectations collide with economics = 市場的期待碰上經濟現實，也就是期待落空、要面對實際獲利。",
+          "ex": "expectations collide with economics",
+          "ex_zh": "預期和經濟現實正面碰撞"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "A rather than B：「是 A，而不是 B」",
+          "quote": "when Wall Street started valuing companies based on sales rather than earnings.",
+          "spoken": "重點放在 A，不是 B。",
+          "align": [
+            {
+              "zh": "華爾街開始",
+              "en": "Wall Street started"
+            },
+            {
+              "zh": "評價公司",
+              "en": "valuing companies"
+            },
+            {
+              "zh": "根據營收",
+              "en": "based on sales"
+            },
+            {
+              "zh": "而不是獲利",
+              "en": "rather than earnings"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【看重的】 rather than 【被忽略的】",
+              "examples": [
+                {
+                  "en": "They valued companies based on sales rather than earnings.",
+                  "zh": "他們根據營收、而不是獲利來評價公司。",
+                  "fills": [
+                    "sales",
+                    "earnings"
+                  ]
+                },
+                {
+                  "en": "Investors focused on growth rather than profits.",
+                  "zh": "投資人關注成長，而不是利潤。",
+                  "fills": [
+                    "growth",
+                    "profits"
+                  ]
+                },
+                {
+                  "en": "I look at the chart rather than the headlines.",
+                  "zh": "我看圖表，而不是新聞標題。",
+                  "fills": [
+                    "the chart",
+                    "the headlines"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "看重的",
+              "text": "sales（營收）"
+            },
+            "arrow": "rather than（而不是）",
+            "to": {
+              "label": "被忽略的",
+              "text": "earnings（獲利）"
+            }
+          },
+          "note": "rather than 前後通常放同一種詞性：sales／earnings 都是名詞。文末他也用了同樣結構：the magnitude of the investment rather than the earnings。"
+        },
+        {
+          "title": "it wasn’t about A; it was about B：「重點不是 A，而是 B」",
+          "quote": "Suddenly, it wasn’t about what a company earned; it was about revenue growth, eyeballs, clicks, market share …",
+          "spoken": "以前看賺多少，一下子變成看營收和流量。",
+          "align": [
+            {
+              "zh": "重點不是",
+              "en": "it wasn’t about"
+            },
+            {
+              "zh": "一家公司賺了多少",
+              "en": "what a company earned"
+            },
+            {
+              "zh": "而是",
+              "en": "it was about"
+            },
+            {
+              "zh": "營收成長、眼球數、點擊數、市占率",
+              "en": "revenue growth, eyeballs, clicks, market share"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "It wasn’t about 【舊重點】; it was about 【新重點】.",
+              "examples": [
+                {
+                  "en": "It wasn’t about what a company earned; it was about revenue growth.",
+                  "zh": "重點不是一家公司賺了多少，而是營收成長。",
+                  "fills": [
+                    "what a company earned",
+                    "revenue growth"
+                  ]
+                },
+                {
+                  "en": "It wasn’t about profits; it was about market share.",
+                  "zh": "重點不是利潤，而是市占率。",
+                  "fills": [
+                    "profits",
+                    "market share"
+                  ]
+                },
+                {
+                  "en": "It wasn’t about the price; it was about the trend.",
+                  "zh": "重點不是價格，而是趨勢。",
+                  "fills": [
+                    "the price",
+                    "the trend"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "原本的重點",
+              "text": "what a company earned（公司賺了多少）"
+            },
+            "arrow": "→ 換成",
+            "to": {
+              "label": "新的重點",
+              "text": "revenue growth, eyeballs, clicks, market share"
+            }
+          },
+          "note": "be about + 名詞／子句 = 「重點在於…」。這裡用分號把兩個對比的句子接在一起。what a company earned 是名詞子句，當 about 的受詞。"
+        },
+        {
+          "title": "while 連接兩個同時發生、互相對照的情況：「而…、同時…」",
+          "quote": "Massive amounts of capital are being spent on AI infrastructure …, while investors increasingly focus on the size of the opportunity …",
+          "spoken": "一邊大把花錢蓋 AI，一邊大家只看機會多大。",
+          "align": [
+            {
+              "zh": "大量資金正被投入",
+              "en": "Massive amounts of capital are being spent"
+            },
+            {
+              "zh": "在 AI 基礎建設上",
+              "en": "on AI infrastructure"
+            },
+            {
+              "zh": "而",
+              "en": "while"
+            },
+            {
+              "zh": "投資人越來越關注",
+              "en": "investors increasingly focus on"
+            },
+            {
+              "zh": "機會有多大",
+              "en": "the size of the opportunity"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【情況一】, while 【對照的情況二】.",
+              "examples": [
+                {
+                  "en": "Spending keeps rising, while profits stay flat.",
+                  "zh": "支出一直上升，而利潤持平。",
+                  "fills": [
+                    "Spending keeps rising",
+                    "profits stay flat"
+                  ]
+                },
+                {
+                  "en": "The index went up, while my stocks went down.",
+                  "zh": "指數上漲，而我的股票下跌。",
+                  "fills": [
+                    "The index went up",
+                    "my stocks went down"
+                  ]
+                },
+                {
+                  "en": "Some companies make money, while others only tell stories.",
+                  "zh": "有些公司賺錢，而其他公司只會說故事。",
+                  "fills": [
+                    "Some companies make money",
+                    "others only tell stories"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "while 除了「當…的時候」，也常用來對比兩件事。這句前半是現在進行式的被動 are being spent（正在被投入）。focus on = 關注。"
+        },
+        {
+          "title": "That’s when …：「那就是…的時候」",
+          "quote": "At some point, the market demands a return on all that investment. That's when where the rubber meets the road … and when you find out which companies actually have a business …",
+          "spoken": "總有一天市場要看回報，到那時候就見真章了。",
+          "align": [
+            {
+              "zh": "那就是",
+              "en": "That's"
+            },
+            {
+              "zh": "…的時候",
+              "en": "when"
+            },
+            {
+              "zh": "見真章",
+              "en": "where the rubber meets the road"
+            },
+            {
+              "zh": "以及",
+              "en": "and when"
+            },
+            {
+              "zh": "你發現哪些公司真的有生意",
+              "en": "you find out which companies actually have a business"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【前面的情況】. That’s when 【接下來發生的事】.",
+              "examples": [
+                {
+                  "en": "The market demands a return. That’s when you see who has a real business.",
+                  "zh": "市場要求回報。那就是你看出誰有真正生意的時候。",
+                  "fills": [
+                    "The market demands a return",
+                    "you see who has a real business"
+                  ]
+                },
+                {
+                  "en": "The stock broke its support. That’s when I sold.",
+                  "zh": "股票跌破支撐。那時我就賣了。",
+                  "fills": [
+                    "The stock broke its support",
+                    "I sold"
+                  ]
+                },
+                {
+                  "en": "Earnings come out. That’s when the story gets tested.",
+                  "zh": "財報公布。那就是故事接受檢驗的時候。",
+                  "fills": [
+                    "Earnings come out",
+                    "the story gets tested"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "先",
+              "text": "At some point, the market demands a return（市場開始要求回報）"
+            },
+            "arrow": "→ 接著",
+            "to": {
+              "label": "後",
+              "text": "expectations collide with economics（預期碰上經濟現實）"
+            }
+          },
+          "note": "前一句先講發生什麼事，下一句用 That’s when 指出「到那個時候」會怎樣。原文 That’s when where the rubber meets the road 把 when 和 where 疊在一起，意思是「那就是見真章的時候」。後面 and when you find out 再接一個 when，列出同時會發生的另一件事。"
+        }
+      ],
+      "notes": {
+        "fact": "Mark Minervini（@markminervini）這則原創長文發在 2026-12-16 17:19 UTC（台北 12/17 01:19）。他提到 1990 年代末，華爾街開始用營收（sales）而不是獲利（earnings）來評價公司，當時看的是營收成長、眼球數、點擊數、市占率，以及公司能花多少錢去抓住機會；也提到今天大量資金正投入 AI 基礎建設、資料中心和運算能力。這些是他貼文中的描述，本頁沒有另外查證當時或現在的市場數字。",
+        "opinion": "以下是他的看法：現在的環境焦點已經從「賺錢」轉成「花錢」，讓他想起 1990 年代末。他認為今天和那時有些相似：投資人越來越關注機會的大小和投資的規模，而不是這些投資產生的獲利。他說花錢很容易，真正重要的是賺錢；到了某個時候，市場會要求這些投資都要有回報，那時預期會和經濟現實碰撞，也會看出哪些公司真的有生意、哪些只是有個很棒的故事可以拿來募資。",
+        "risk": "這是他對市場氛圍的個人觀察與類比，不是對特定股票或時間點的預測；和 1990 年代末相似，不代表之後一定會出現同樣的結果。AI 相關投資的報酬何時、能否實現並不確定，題材熱門時股價波動也可能很大。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
+      },
+      "units": [
+        {
+          "en": "The current environment—where the focus has shifted from making money to spending money—reminds me of the late 1990s, when Wall Street started valuing companies based on sales rather than earnings.",
+          "zh": "現在的環境——焦點已經從「賺錢」轉成「花錢」——讓我想起 1990 年代末，那時華爾街開始用營收、而不是獲利來評價公司。"
+        },
+        {
+          "en": "When profitability became difficult to justify, the justification changed.",
+          "zh": "當獲利能力變得很難說得通時，拿來說服人的理由就換了。"
+        },
+        {
+          "en": "Suddenly, it wasn’t about what a company earned; it was about revenue growth, eyeballs, clicks, market share and how much money it could spend to capture the opportunity.",
+          "zh": "突然之間，重點不再是一家公司賺了多少，而是營收成長、眼球數、點擊數、市占率，以及它能花多少錢去抓住這個機會。"
+        },
+        {
+          "en": "Today, we're seeing some similarities.",
+          "zh": "今天，我們看到一些相似之處。"
+        },
+        {
+          "en": "Massive amounts of capital are being spent on AI infrastructure, data centers and computing capacity, while investors increasingly focus on the size of the opportunity and the magnitude of the investment rather than the earnings being generated from it.",
+          "zh": "大量資金正投入 AI 基礎建設、資料中心和運算能力，而投資人越來越關注機會有多大、投資規模有多大，而不是這些投資產生了多少獲利。"
+        },
+        {
+          "en": "Spending money is easy.",
+          "zh": "花錢很容易。"
+        },
+        {
+          "en": "Making money is what ultimately matters.",
+          "zh": "真正重要的是賺錢。"
+        },
+        {
+          "en": "At some point, the market demands a return on all that investment.",
+          "zh": "到了某個時候，市場會要求這些投資都要有回報。"
+        },
+        {
+          "en": "That's when where the rubber meets the road - expectations collide with economics - and when you find out which companies actually have a business and which ones merely had a great story to raise money on.",
+          "zh": "那就是見真章的時刻——預期和經濟現實正面碰撞——也是你會發現哪些公司真的有生意、哪些只是有個很棒的故事可以拿來募資的時候。"
+        }
+      ],
+      "audio": "minervini-audio/en_caae26790be1d072.mp3"
+    },
+    {
       "id": "2132942224669433983",
       "url": "https://x.com/markminervini/status/2132942224669433983",
       "created_at": "2026-12-15T20:53:49Z",
@@ -870,207 +1268,6 @@
         "risk": "「銀行不負責」是他對未來的預測，實際條款要看你自己銀行的合約；FDIC 保障怎麼算（所有權類別等）以 FDIC 與銀行的正式說明為準。國庫券到期前賣出價格會變動，也要考慮流動性與稅務；台灣讀者的存款保險規定也不同。這不是個人化的理財建議，不保證獲利；本頁只供學英文，不構成投資建議，投資有風險。"
       },
       "audio": "minervini-audio/en_cf45cab258d4948b.mp3"
-    },
-    {
-      "id": "2131408959823061260",
-      "url": "https://x.com/markminervini/status/2131408959823061260",
-      "created_at": "2026-12-11T15:21:10Z",
-      "title": "市場現在「全副武裝、很危險」：就算指數不再大跌，短線也幾乎一定大幅震盪",
-      "kind": "quote post（引用自己 12/11 早上的貼文）",
-      "text": "For the time being, this market is considered armed and dangerous. Even if the indexes don't go significantly lower, it's practically a guarantee that we are going to see wide swings and experience volatility in the near term.",
-      "zh": "目前這個市場被視為「全副武裝、很危險」。就算指數沒有再明顯走低，短期內我們幾乎一定會看到大幅震盪、經歷波動。",
-      "paras": [
-        {
-          "en": "For the time being, this market is considered armed and dangerous. Even if the indexes don't go significantly lower, it's practically a guarantee that we are going to see wide swings and experience volatility in the near term.",
-          "zh": "目前這個市場被視為「全副武裝、很危險」。就算指數沒有再明顯走低，短期內我們幾乎一定會看到大幅震盪、經歷波動。"
-        }
-      ],
-      "quote": {
-        "label": "他引用自己 12/11 早上的貼文",
-        "by": "@markminervini（他自己）",
-        "url": "https://x.com/markminervini/status/2131199825546809782",
-        "text": "As the market rallied off the lows, we added light exposure in some of the stronger names. We advised clients to keep overall exposure at roughly 25%—a toe in the water. …（引用，節錄）",
-        "summary": "他 12/11 早上說：建議客戶整體持股約 25%；多數突破失敗、出貨主導盤面，Fed 和盤勢都不利時現金為王，別只因跌很多就猜底。",
-        "note": "被引用的是 Minervini 自己 2026-12-11 01:30 UTC（台北 12/11 09:30）的貼文；因為每人只保留最新 3 則，這則已不在本頁，這裡只附摘要。"
-      },
-      "vocab": [
-        {
-          "w": "armed and dangerous",
-          "pos": "phr.",
-          "ipa": "/ɑrmd/",
-          "zh": "全副武裝、非常危險（警方通緝用語）",
-          "note": "原本是警方形容嫌犯「持有武器、危險」的說法，這裡借來形容市場隨時可能傷人。片語只標主要單字 armed。",
-          "ex": "For the time being, this market is considered armed and dangerous.",
-          "ex_zh": "目前這個市場被視為全副武裝、很危險。"
-        },
-        {
-          "w": "guarantee",
-          "form": "practically a guarantee",
-          "pos": "n.",
-          "ipa": "/ˌɡærənˈti/",
-          "zh": "保證；幾乎可以肯定的事",
-          "note": "it’s practically a guarantee that…＝幾乎可以保證…。practically 這裡是「幾乎」（＝almost），不是「實際地」。",
-          "ex": "it's practically a guarantee that we are going to see wide swings",
-          "ex_zh": "我們幾乎一定會看到大幅震盪"
-        },
-        {
-          "w": "wide swings",
-          "pos": "n.",
-          "ipa": "/swɪŋz/",
-          "zh": "大幅震盪、大起大落",
-          "note": "swing＝擺盪，用在價格就是上下波動；wide＝幅度大。也常說 big swings、wild swings。",
-          "ex": "we are going to see wide swings and experience volatility in the near term",
-          "ex_zh": "短期內我們會看到大幅震盪、經歷波動"
-        },
-        {
-          "w": "volatility",
-          "pos": "n.",
-          "ipa": "/ˌvɑləˈtɪlətɪ/",
-          "zh": "波動（性）",
-          "note": "形容詞 volatile＝波動大的、不穩定的。投資常說 high volatility（高波動）。",
-          "ex": "we are going to see wide swings and experience volatility in the near term",
-          "ex_zh": "我們會看到大幅震盪、經歷波動"
-        },
-        {
-          "w": "in the near term",
-          "pos": "phr.",
-          "ipa": "/tɝm/",
-          "zh": "短期內、近期",
-          "note": "near term＝短期；相對的是 in the long term（長期）。片語只標主要單字 term。",
-          "ex": "we are going to see wide swings and experience volatility in the near term",
-          "ex_zh": "短期內我們會看到大幅震盪、經歷波動"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "Even if A, it’s practically a guarantee that B：「就算 A，也幾乎一定 B」",
-          "quote": "Even if the indexes don't go significantly lower, it's practically a guarantee that we are going to see wide swings …",
-          "spoken": "就算指數沒再大跌，接下來還是幾乎一定會上沖下洗。",
-          "align": [
-            {
-              "zh": "就算指數沒有",
-              "en": "Even if the indexes don't"
-            },
-            {
-              "zh": "再明顯走低",
-              "en": "go significantly lower"
-            },
-            {
-              "zh": "幾乎可以保證",
-              "en": "it's practically a guarantee that"
-            },
-            {
-              "zh": "我們會看到大幅震盪",
-              "en": "we are going to see wide swings"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Even if 【A】, it's practically a guarantee that 【B】.",
-              "examples": [
-                {
-                  "en": "Even if it doesn't rain, it's practically a guarantee that the roads will be busy.",
-                  "zh": "就算沒下雨，路上幾乎一定會很塞。",
-                  "fills": [
-                    "it doesn't rain",
-                    "the roads will be busy"
-                  ]
-                },
-                {
-                  "en": "Even if we leave now, it's practically a guarantee that we'll be late.",
-                  "zh": "就算現在出發，我們幾乎一定會遲到。",
-                  "fills": [
-                    "we leave now",
-                    "we'll be late"
-                  ]
-                },
-                {
-                  "en": "Even if prices stop rising, it's practically a guarantee that people will complain.",
-                  "zh": "就算物價不再漲，大家幾乎一定還是會抱怨。",
-                  "fills": [
-                    "prices stop rising",
-                    "people will complain"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "condition",
-            "from": {
-              "label": "就算",
-              "text": "the indexes don't go significantly lower"
-            },
-            "arrow": "→",
-            "to": {
-              "label": "也幾乎一定",
-              "text": "we are going to see wide swings"
-            }
-          },
-          "note": "even if＝就算（不管這件事有沒有發生，結果都一樣）。和 even though（雖然，事情已經是真的）不同。"
-        },
-        {
-          "title": "For the time being, S is considered + 形容詞：「目前，…被視為…」──被動語態",
-          "quote": "For the time being, this market is considered armed and dangerous.",
-          "spoken": "現在這個盤，大家都當它是危險人物。",
-          "align": [
-            {
-              "zh": "目前",
-              "en": "For the time being"
-            },
-            {
-              "zh": "這個市場",
-              "en": "this market"
-            },
-            {
-              "zh": "被視為",
-              "en": "is considered"
-            },
-            {
-              "zh": "全副武裝、很危險",
-              "en": "armed and dangerous"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "For the time being, 【某事物】 is considered 【怎樣】.",
-              "examples": [
-                {
-                  "en": "For the time being, the bridge is considered unsafe.",
-                  "zh": "目前，這座橋被認為不安全。",
-                  "fills": [
-                    "the bridge",
-                    "unsafe"
-                  ]
-                },
-                {
-                  "en": "For the time being, cash is considered the safer choice.",
-                  "zh": "目前，現金被視為比較安全的選擇。",
-                  "fills": [
-                    "cash",
-                    "the safer choice"
-                  ]
-                },
-                {
-                  "en": "For the time being, the project is considered on hold.",
-                  "zh": "目前，這個案子算是暫停中。",
-                  "fills": [
-                    "the project",
-                    "on hold"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "for the time being＝暫時、目前（之後可能會變）。be considered＋形容詞／名詞＝被看作…，不必說是誰這樣看。"
-        }
-      ],
-      "notes": {
-        "fact": "發文時間 2026-12-11 15:21 UTC（台北 12/11 23:21），是引用貼文，引用他自己 2026-12-11 01:30 UTC（台北 12/11 09:30）的貼文。沒有圖片，本人文字只有兩句，沒有任何數字。",
-        "opinion": "這兩句都是他的判斷：目前市場「全副武裝、很危險」；就算指數不再明顯下跌，短期內幾乎一定會出現大幅震盪和波動。",
-        "risk": "「幾乎可以保證」是他的說法，市場沒有真正的保證；波動可能往上也可能往下。這不是買賣訊號或放空建議，不保證獲利；本頁只供學英文，不構成投資建議，投資有風險。"
-      },
-      "audio": "minervini-audio/en_00c5a8441dc35989.mp3"
     }
   ]
 }

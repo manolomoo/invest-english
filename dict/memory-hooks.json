@@ -3673,5 +3673,66 @@
     "src": [
       "https://en.wiktionary.org/wiki/outcome"
     ]
+  },
+  "justification": {
+    "type": "root",
+    "lines": [
+      "just（正當的、合理的）+ -ify（使…）→ justify（證明合理）+ -ation（名詞）→ 讓事情顯得合理的理由。",
+      "原文 the justification changed：獲利說不通，拿來說服人的理由就換了。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/justification",
+      "https://en.wiktionary.org/wiki/justify"
+    ]
+  },
+  "eyeballs": {
+    "type": "root",
+    "lines": [
+      "eye（眼睛）+ ball（球）→ 眼球。",
+      "行銷上用複數 eyeballs 代表「有多少雙眼睛在看」→ 流量、觀眾人數。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/eyeball"
+    ]
+  },
+  "infrastructure": {
+    "type": "root",
+    "lines": [
+      "infra-（在下面）+ structure（結構）→ 撐在底下的結構 → 基礎建設。",
+      "同字首：infrared（紅外線，在紅光之下）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/infrastructure"
+    ]
+  },
+  "magnitude": {
+    "type": "root",
+    "lines": [
+      "來自拉丁文 magnitudo（大小、巨大），源於 magnus（大的）→ 大小、規模。",
+      "同字根：magnify（放大）、magnificent（宏偉的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/magnitude"
+    ]
+  },
+  "rubber meets the road": {
+    "type": "story",
+    "lines": [
+      "字面：輪胎的橡膠碰到路面的地方——車子真正往前跑，靠的就是這裡。",
+      "所以 where the rubber meets the road = 計畫或說法真正要交出成果、見真章的時刻。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/the_rubber_meets_the_road"
+    ]
+  },
+  "collide": {
+    "type": "root",
+    "lines": [
+      "來自拉丁文 collidere：col-（一起）+ laedere（撞擊）→ 撞在一起 → 碰撞、衝突。",
+      "名詞是 collision（碰撞）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/collide"
+    ]
   }
 }
