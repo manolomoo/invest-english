@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-17 — v68：X 投資名人新增 Anna Wong 12/17 兩則貼文（GPU 租賃價格的多空辯論；工業生產數據令人失望）
+- 原因：Anna Wong 2026-12-17 的兩則原創貼文值得做成課文：02:07 UTC（台北 10:07）的 2133383470395093293 整理 GPU 租賃價格的多空說法；02:39 UTC（台北 10:39）的 2133391602370396335 談工業生產數據令人失望、2026 年製造業榮景預計在 2027 年放緩。X 投資名人專區依既有授權，檢查通過後直接上線。
+- 內容：兩課都約兩句一段、中譯在各段下面。GPU 課：單字 6 個（characterize、bulls and bears、pushback、on-demand、imply、temporary），文法 3 點（This is how…、see A as B、現在分詞 implying…）；貼文中的數字依原文「All figures as posted, not independently verified」標為「貼文引用、未經查證」。工業生產課：單字 5 個（disappointment、sensitive、boom、be set to、monetary policy tightening），文法 3 點（aside from、sensitive to、be set to）。兩課都把事實／觀點／風險分開，並提醒不構成投資建議。
+- 語音以 edge-tts en-US-AndrewNeural 產生；念法調整：GPU 逐字母念，A100／H200／B200／B300 念成「字母＋數字」，@silicondata 念 Silicon Data，@liquidtrading 念 Liquid Trading，@GavinSBaker 念 Gavin Baker。
+- 單字記憶法新增 10 個：bulls and bears、pushback、on-demand、imply、temporary、disappointment、sensitive、boom、be set to、monetary policy tightening，每字一招（來源：英文 Wiktionary）。
+- 每人只留最新 3 則：Anna Wong 刪除 12/15 Oracle 剩餘履約義務（2132697536225739237）與 12/11 AI 自動化（2131381315396059276）兩課及其專用音檔，保留 12/16 技術性衰退一課。Minervini、Ackman 各 3 則未變動。
+- 另一則新貼文 2133382636353597837（引用 TrendForce：記憶體價格走緩，AI 上游供需平衡正在放鬆）不收錄。
+- 全站 ?v= 與 PAGEVER 統一改 68。version.txt 67 → 68。
+
 ## 2026-12-17 — v67：X 投資名人新增 Minervini 12/16 貼文（從「賺錢」變成「花錢」：AI 基礎建設支出與 1990 年代末的類比）
 - 原因：Minervini 2026-12-16 17:19 UTC（台北 12/17 01:19）的原創長文 2133250612372689111 值得做成課文；他把現在 AI 基礎建設的大筆支出，比成 1990 年代末市場只看營收、不看獲利的時期。X 投資名人專區依既有授權，檢查通過後直接上線。
 - 內容：課文約兩句一段（共 5 段）、中譯在各段下面；單字 6 個（justification、eyeballs、infrastructure、magnitude、rubber meets the road、collide，含 KK 音標、詞性、交易情境）；文法 4 點（rather than、it wasn’t about A; it was about B、while 對比、That’s when）；事實／觀點／風險分開，並提醒不構成投資建議。語音以 edge-tts en-US-AndrewNeural 產生，AI 逐字母念。單字記憶法新增上述 6 個字，每字一招（來源：英文 Wiktionary）。
