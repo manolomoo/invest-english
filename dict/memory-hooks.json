@@ -3734,5 +3734,105 @@
     "src": [
       "https://en.wiktionary.org/wiki/collide"
     ]
+  },
+  "bulls and bears": {
+    "type": "usage",
+    "lines": [
+      "用法對比：bull（公牛）往上頂 → 多方、看漲的人；bear（熊）往下撲 → 空方、看跌的人。",
+      "bull market 多頭市場；bear market 空頭市場。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/bull",
+      "https://en.wiktionary.org/wiki/bear"
+    ]
+  },
+  "pushback": {
+    "type": "root",
+    "lines": [
+      "push（推）+ back（回去）→ 把對方推回去 → 反彈、反對意見。",
+      "動詞片語 push back on … = 反駁…。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/pushback"
+    ]
+  },
+  "on-demand": {
+    "type": "usage",
+    "lines": [
+      "on demand = 有需要（demand）時才提供 → 隨選的、按需的。",
+      "GPU 租賃的 on-demand rates 是不用長約、隨時租的價格，通常比長約貴。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/demand"
+    ]
+  },
+  "imply": {
+    "type": "root",
+    "lines": [
+      "來自拉丁文 in（在裡面）+ plicare（摺疊）→ 把意思摺在話裡面、沒有直說 → 暗示、意味著。",
+      "易混：imply 是說話的人暗示；infer 是聽的人推論出來。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/imply"
+    ]
+  },
+  "temporary": {
+    "type": "root",
+    "lines": [
+      "字源是拉丁文 tempus（時間）→ 只存在一段時間的 → 暫時的。",
+      "相反詞：permanent（永久的）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/temporary"
+    ]
+  },
+  "disappointment": {
+    "type": "root",
+    "lines": [
+      "disappoint（使失望）+ -ment（名詞字尾）→ 失望；令人失望的事。",
+      "市場上數據令人失望，就是結果不如預期。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/disappointment"
+    ]
+  },
+  "sensitive": {
+    "type": "root",
+    "lines": [
+      "和 sense（感覺）同源 → 容易感覺到 → 敏感的。",
+      "sensitive to interest rates = 對利率敏感、容易受利率影響。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/sensitive"
+    ]
+  },
+  "boom": {
+    "type": "usage",
+    "lines": [
+      "用法對比：boom 是快速擴張、榮景；相反詞 bust 是蕭條、崩跌。",
+      "boom and bust = 繁榮與蕭條的循環。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/boom"
+    ]
+  },
+  "be set to": {
+    "type": "usage",
+    "lines": [
+      "be set to + 原形動詞 = 預計會…、即將…，新聞標題很常用。",
+      "例：is set to slow = 預計會放緩；is set to rise = 預計會上升。"
+    ],
+    "src": []
+  },
+  "monetary policy tightening": {
+    "type": "root",
+    "lines": [
+      "monetary 來自拉丁文 moneta（鑄幣、錢幣）→ 貨幣的。",
+      "tighten（收緊）的名詞 tightening：央行讓借錢變貴 → 緊縮；相反是 easing（寬鬆）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/monetary",
+      "https://en.wiktionary.org/wiki/tighten"
+    ]
   }
 }

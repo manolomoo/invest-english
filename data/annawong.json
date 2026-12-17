@@ -9,6 +9,545 @@
   },
   "posts": [
     {
+      "id": "2133391602370396335",
+      "url": "https://x.com/AnnaEconomist/status/2133391602370396335",
+      "created_at": "2026-12-17T02:39:29Z",
+      "title": "工業生產數據令人失望：她說除了金融條件和房市，這是下一個對利率較敏感的領域，2026 年的製造業榮景預計在 2027 年放緩",
+      "kind": "original post（原創貼文）",
+      "text": "On the disappointment of industrial production data today — aside from financial conditions and housing, this is the next more sensitive area to interest rates.\n\nThe manufacturing boom that we experienced in 2026 is set to slow going into 2027. A feature of monetary policy tightening.",
+      "zh": "關於今天工業生產數據令人失望這件事──除了金融條件和房市之外，這是下一個對利率比較敏感的領域。\n\n我們在 2026 年經歷的製造業榮景，預計進入 2027 年時會放緩。這是貨幣政策緊縮的一個特徵。",
+      "paras": [
+        {
+          "en": "On the disappointment of industrial production data today — aside from financial conditions and housing, this is the next more sensitive area to interest rates.",
+          "zh": "關於今天工業生產數據令人失望這件事──除了金融條件和房市之外，這是下一個對利率比較敏感的領域。"
+        },
+        {
+          "en": "The manufacturing boom that we experienced in 2026 is set to slow going into 2027. A feature of monetary policy tightening.",
+          "zh": "我們在 2026 年經歷的製造業榮景，預計進入 2027 年時會放緩。這是貨幣政策緊縮的一個特徵。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "disappointment",
+          "pos": "n.",
+          "ipa": "/ˌdɪsəˈpɔɪntmənt/",
+          "zh": "失望；令人失望的事（結果不如預期）",
+          "note": "動詞是 disappoint。市場上 the disappointment of the data 指數據不如預期，常造成相關資產價格波動。",
+          "ex": "On the disappointment of industrial production data today",
+          "ex_zh": "關於今天工業生產數據令人失望這件事"
+        },
+        {
+          "w": "sensitive",
+          "pos": "adj.",
+          "ipa": "/ˈsɛnsətɪv/",
+          "zh": "敏感的；容易受影響的",
+          "note": "sensitive to + 名詞 = 對…敏感。an area sensitive to interest rates = 容易受利率影響的領域，例如房市、製造業。",
+          "ex": "this is the next more sensitive area to interest rates",
+          "ex_zh": "這是下一個對利率比較敏感的領域"
+        },
+        {
+          "w": "boom",
+          "pos": "n.",
+          "ipa": "/bum/",
+          "zh": "繁榮、榮景；快速成長",
+          "note": "相反詞是 bust（蕭條、崩跌）。boom and bust = 繁榮與蕭條的循環。manufacturing boom = 製造業榮景。",
+          "ex": "The manufacturing boom that we experienced in 2026 is set to slow going into 2027.",
+          "ex_zh": "我們在 2026 年經歷的製造業榮景，預計進入 2027 年時會放緩。"
+        },
+        {
+          "w": "be set to",
+          "pos": "phr.",
+          "ipa": "/sɛt/",
+          "zh": "預計會…、即將…",
+          "form": "is set to",
+          "note": "be set to + 原形動詞，表示預期接下來會發生，新聞標題很常用，例如 is set to rise（預計上升）。",
+          "ex": "is set to slow going into 2027",
+          "ex_zh": "預計進入 2027 年時會放緩"
+        },
+        {
+          "w": "monetary policy tightening",
+          "pos": "n. phr.",
+          "ipa": "/ˈmʌnəˌtɛrɪ/",
+          "zh": "貨幣政策緊縮",
+          "note": "monetary（貨幣的）policy（政策）+ tightening（收緊）。央行升息或收回資金，讓借錢變貴，就是緊縮；相反是 easing（寬鬆）。",
+          "ex": "A feature of monetary policy tightening.",
+          "ex_zh": "這是貨幣政策緊縮的一個特徵。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "aside from A and B：「除了 A 和 B 之外」",
+          "quote": "aside from financial conditions and housing, this is the next more sensitive area to interest rates",
+          "spoken": "除了金融情勢和房市，下一個就是這裡。",
+          "align": [
+            {
+              "zh": "除了…之外",
+              "en": "aside from"
+            },
+            {
+              "zh": "金融條件和房市",
+              "en": "financial conditions and housing"
+            },
+            {
+              "zh": "這是下一個對利率比較敏感的領域",
+              "en": "this is the next more sensitive area to interest rates"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Aside from 【其他項目】, 【主題】 is 【描述】.",
+              "examples": [
+                {
+                  "en": "Aside from housing, manufacturing is sensitive to interest rates.",
+                  "zh": "除了房市，製造業也對利率敏感。",
+                  "fills": [
+                    "housing",
+                    "manufacturing",
+                    "sensitive to interest rates"
+                  ]
+                },
+                {
+                  "en": "Aside from the weather, the trip was great.",
+                  "zh": "除了天氣之外，這趟旅行很棒。",
+                  "fills": [
+                    "the weather",
+                    "the trip",
+                    "great"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "aside from = apart from = 除了…之外。句首的 aside from 片語後面通常加逗號。"
+        },
+        {
+          "title": "sensitive to + 名詞：「對…敏感」",
+          "quote": "the next more sensitive area to interest rates",
+          "spoken": "這個領域很容易受到利率影響。",
+          "align": [
+            {
+              "zh": "下一個",
+              "en": "the next"
+            },
+            {
+              "zh": "比較敏感的",
+              "en": "more sensitive"
+            },
+            {
+              "zh": "領域",
+              "en": "area"
+            },
+            {
+              "zh": "對利率",
+              "en": "to interest rates"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【某事物】 is sensitive to 【影響因素】.",
+              "examples": [
+                {
+                  "en": "Housing is sensitive to interest rates.",
+                  "zh": "房市對利率很敏感。",
+                  "fills": [
+                    "Housing",
+                    "interest rates"
+                  ]
+                },
+                {
+                  "en": "Tech stocks are sensitive to bond yields.",
+                  "zh": "科技股對債券殖利率很敏感。",
+                  "fills": [
+                    "Tech stocks",
+                    "bond yields"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "原文把 to interest rates 放到 area 後面：sensitive area to interest rates = 對利率敏感的領域。比較級 more sensitive = 比較敏感。"
+        },
+        {
+          "title": "be set to + 原形動詞：「預計會…」",
+          "quote": "The manufacturing boom that we experienced in 2026 is set to slow going into 2027.",
+          "spoken": "製造業的榮景預計明年會慢下來。",
+          "align": [
+            {
+              "zh": "製造業榮景",
+              "en": "The manufacturing boom"
+            },
+            {
+              "zh": "我們在 2026 年經歷的",
+              "en": "that we experienced in 2026"
+            },
+            {
+              "zh": "預計會",
+              "en": "is set to"
+            },
+            {
+              "zh": "放緩",
+              "en": "slow"
+            },
+            {
+              "zh": "進入 2027 年時",
+              "en": "going into 2027"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 is set to 【原形動詞】 【時間】.",
+              "examples": [
+                {
+                  "en": "The manufacturing boom is set to slow next year.",
+                  "zh": "製造業榮景預計明年會放緩。",
+                  "fills": [
+                    "The manufacturing boom",
+                    "slow",
+                    "next year"
+                  ]
+                },
+                {
+                  "en": "The company is set to report earnings on Friday.",
+                  "zh": "這家公司預計星期五公布財報。",
+                  "fills": [
+                    "The company",
+                    "report earnings",
+                    "on Friday"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "2026",
+              "text": "製造業榮景"
+            },
+            "arrow": "→ 進入",
+            "to": {
+              "label": "2027",
+              "text": "預計放緩"
+            }
+          },
+          "note": "be set to + 原形動詞表示預期或安排好的事。that we experienced in 2026 是關係子句，修飾 boom。going into + 年份 = 進入那一年的時候。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）這則原創貼文發在 2026-12-17 02:39 UTC（台北 12/17 10:39）；X 顯示這則經過編輯，這裡用的是最後一版。她寫道：關於今天工業生產數據令人失望這件事，除了金融條件和房市之外，這是下一個對利率比較敏感的領域；她們在 2026 年經歷的製造業榮景，預計進入 2027 年時會放緩；這是貨幣政策緊縮的一個特徵。貼文沒有附上工業生產的具體數字，本頁也不補。",
+        "opinion": "以下是她的看法：工業生產是繼金融條件和房市之後，下一個對利率比較敏感的領域；2026 年的製造業榮景預計在 2027 年放緩，而這是貨幣政策緊縮的特徵之一。",
+        "risk": "這是她對經濟數據的解讀和預期，不是預測保證，之後的數據可能不同。經濟數據和利率預期會影響股市與債市，波動可能加大。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
+      },
+      "units": [
+        {
+          "en": "On the disappointment of industrial production data today — aside from financial conditions and housing, this is the next more sensitive area to interest rates.",
+          "zh": "關於今天工業生產數據令人失望這件事──除了金融條件和房市之外，這是下一個對利率比較敏感的領域。"
+        },
+        {
+          "en": "The manufacturing boom that we experienced in 2026 is set to slow going into 2027.",
+          "zh": "我們在 2026 年經歷的製造業榮景，預計進入 2027 年時會放緩。"
+        },
+        {
+          "en": "A feature of monetary policy tightening.",
+          "zh": "這是貨幣政策緊縮的一個特徵。"
+        }
+      ],
+      "audio": "annawong-audio/en_8db0c30abb245e9b.mp3"
+    },
+    {
+      "id": "2133383470395093293",
+      "url": "https://x.com/AnnaEconomist/status/2133383470395093293",
+      "created_at": "2026-12-17T02:07:10Z",
+      "title": "GPU 租賃價格的多空辯論：一方說價格還在漲，另一方指出長約比隨選價便宜很多",
+      "kind": "original post（原創貼文）",
+      "text": "This is how my daily wrap characterizes the GPU rental price debate:\n\nGPU rental prices: bulls and bears disagree — @GavinSBaker wrote that GPU rental prices are still going up and token spending is accelerating in December (about 2,700 likes). @silicondata said its A100 rental index is up about 30% this year. Pushback: @liquidtrading, citing Galaxy, said five-year contracts for H200, B200 and B300 chips trade 63% to 72% below on-demand rates, implying the market sees today’s prices as temporary. All figures as posted, not independently verified. Cuts both ways on pricing.",
+      "zh": "我的每日總結是這樣描述 GPU 租賃價格的辯論：\n\nGPU 租賃價格：多方和空方意見不一──Gavin Baker（@GavinSBaker）寫道，GPU 租賃價格仍在上漲，而且 12 月的 token 支出正在加速（大約 2,700 個讚）。Silicon Data（@silicondata）說，它的 A100 租賃指數今年上漲約 30%。反方意見：Liquid Trading（@liquidtrading）引用 Galaxy 的說法，指出 H200、B200 和 B300 晶片的五年合約，成交價比隨選（on-demand）價格低 63% 到 72%，意味著市場認為現在的價格是暫時的。所有數字都照貼文原樣引用，未經獨立查證。這對價格的看法兩面都說得通。",
+      "paras": [
+        {
+          "en": "This is how my daily wrap characterizes the GPU rental price debate:",
+          "zh": "我的每日總結是這樣描述 GPU 租賃價格的辯論："
+        },
+        {
+          "en": "GPU rental prices: bulls and bears disagree — @GavinSBaker wrote that GPU rental prices are still going up and token spending is accelerating in December (about 2,700 likes).",
+          "zh": "GPU 租賃價格：多方和空方意見不一──Gavin Baker（@GavinSBaker）寫道，GPU 租賃價格仍在上漲，而且 12 月的 token 支出正在加速（大約 2,700 個讚）。"
+        },
+        {
+          "en": "@silicondata said its A100 rental index is up about 30% this year. Pushback: @liquidtrading, citing Galaxy, said five-year contracts for H200, B200 and B300 chips trade 63% to 72% below on-demand rates, implying the market sees today’s prices as temporary.",
+          "zh": "Silicon Data（@silicondata）說，它的 A100 租賃指數今年上漲約 30%（貼文引用、未經查證）。反方意見：Liquid Trading（@liquidtrading）引用 Galaxy 的說法，指出 H200、B200 和 B300 晶片的五年合約，成交價比隨選（on-demand）價格低 63% 到 72%（貼文引用、未經查證），意味著市場認為現在的價格是暫時的。"
+        },
+        {
+          "en": "All figures as posted, not independently verified. Cuts both ways on pricing.",
+          "zh": "所有數字都照貼文原樣引用，未經獨立查證。這對價格的看法兩面都說得通。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "characterize",
+          "pos": "v.",
+          "ipa": "/ˈkærəktəˌraɪz/",
+          "zh": "描述、刻畫（某事物的特點）",
+          "note": "characterize A 是把 A 描述成某種樣子。新聞和報告常用 This is how … characterizes … 表示「某人／某份報告是這樣描述的」。",
+          "ex": "This is how my daily wrap characterizes the GPU rental price debate:",
+          "ex_zh": "我的每日總結是這樣描述 GPU 租賃價格的辯論："
+        },
+        {
+          "w": "bulls and bears",
+          "pos": "n. phr.",
+          "ipa": "/bʊlz/",
+          "zh": "多方與空方；看漲的人和看跌的人",
+          "note": "bull（公牛）代表看漲、多方；bear（熊）代表看跌、空方。bull market 是多頭市場，bear market 是空頭市場。",
+          "ex": "GPU rental prices: bulls and bears disagree",
+          "ex_zh": "GPU 租賃價格：多方和空方意見不一"
+        },
+        {
+          "w": "pushback",
+          "pos": "n.",
+          "ipa": "/ˈpʊʃˌbæk/",
+          "zh": "反彈、反對意見",
+          "note": "push + back，把對方推回去。市場上的 pushback 是對某個看法提出的反對或質疑。動詞片語是 push back on …（反駁…）。",
+          "ex": "Pushback: @liquidtrading, citing Galaxy, said five-year contracts for H200, B200 and B300 chips trade 63% to 72% below on-demand rates,",
+          "ex_zh": "反方意見：Liquid Trading 引用 Galaxy 的說法，指出 H200、B200 和 B300 晶片的五年合約，成交價比隨選價格低 63% 到 72%，"
+        },
+        {
+          "w": "on-demand",
+          "pos": "adj.",
+          "ipa": "/dɪˈmænd/",
+          "zh": "隨選的、按需的（需要時才用、才付費）",
+          "note": "on demand = 有需要時才提供。雲端和 GPU 租賃的 on-demand rates 是不用長約、隨時租用的價格，通常比長約貴。",
+          "ex": "trade 63% to 72% below on-demand rates",
+          "ex_zh": "成交價比隨選價格低 63% 到 72%"
+        },
+        {
+          "w": "imply",
+          "pos": "v.",
+          "ipa": "/ɪmˈplaɪ/",
+          "zh": "意味著、暗示",
+          "form": "implying",
+          "note": "implying … 接在句子後面，表示「這意味著…」。注意 imply 是說話的人暗示，infer 是聽的人推論出來。",
+          "ex": "implying the market sees today’s prices as temporary",
+          "ex_zh": "意味著市場認為現在的價格是暫時的"
+        },
+        {
+          "w": "temporary",
+          "pos": "adj.",
+          "ipa": "/ˈtɛmpəˌrɛrɪ/",
+          "zh": "暫時的、臨時的",
+          "note": "相反詞是 permanent（永久的）。市場 sees today’s prices as temporary = 市場認為今天的高價不會一直持續。",
+          "ex": "the market sees today’s prices as temporary",
+          "ex_zh": "市場認為現在的價格是暫時的"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "This is how + 主詞 + 動詞：「這就是…如何…」",
+          "quote": "This is how my daily wrap characterizes the GPU rental price debate:",
+          "spoken": "我的每日總結是這樣講這件事的。",
+          "align": [
+            {
+              "zh": "這是",
+              "en": "This is"
+            },
+            {
+              "zh": "如何",
+              "en": "how"
+            },
+            {
+              "zh": "我的每日總結",
+              "en": "my daily wrap"
+            },
+            {
+              "zh": "描述",
+              "en": "characterizes"
+            },
+            {
+              "zh": "GPU 租賃價格的辯論",
+              "en": "the GPU rental price debate"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "This is how 【某人／某來源】 【描述／處理】 【某事】.",
+              "examples": [
+                {
+                  "en": "This is how my daily wrap characterizes the debate.",
+                  "zh": "我的每日總結是這樣描述這場辯論的。",
+                  "fills": [
+                    "my daily wrap",
+                    "characterizes",
+                    "the debate"
+                  ]
+                },
+                {
+                  "en": "This is how the report explains the slowdown.",
+                  "zh": "這份報告是這樣解釋這次放緩的。",
+                  "fills": [
+                    "the report",
+                    "explains",
+                    "the slowdown"
+                  ]
+                },
+                {
+                  "en": "This is how she sees the market.",
+                  "zh": "她是這樣看這個市場的。",
+                  "fills": [
+                    "she",
+                    "sees",
+                    "the market"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "This is how + 子句，用來引出接下來的內容或做法。how 後面是正常語序（主詞 + 動詞），不用倒裝。"
+        },
+        {
+          "title": "see A as B：「認為 A 是 B」",
+          "quote": "implying the market sees today’s prices as temporary",
+          "spoken": "市場覺得現在的價格只是暫時的。",
+          "align": [
+            {
+              "zh": "市場",
+              "en": "the market"
+            },
+            {
+              "zh": "認為",
+              "en": "sees"
+            },
+            {
+              "zh": "現在的價格",
+              "en": "today’s prices"
+            },
+            {
+              "zh": "是暫時的",
+              "en": "as temporary"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【某人】 sees 【某事物】 as 【某種狀態】.",
+              "examples": [
+                {
+                  "en": "The market sees today’s prices as temporary.",
+                  "zh": "市場認為現在的價格是暫時的。",
+                  "fills": [
+                    "The market",
+                    "today’s prices",
+                    "temporary"
+                  ]
+                },
+                {
+                  "en": "Investors see the dip as a chance to buy.",
+                  "zh": "投資人把這次回檔看成買進的機會。",
+                  "fills": [
+                    "Investors",
+                    "the dip",
+                    "a chance to buy"
+                  ]
+                },
+                {
+                  "en": "We see this as a warning sign.",
+                  "zh": "我們把這看成一個警訊。",
+                  "fills": [
+                    "We",
+                    "this",
+                    "a warning sign"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "see A as B = 把 A 看成 B。類似的說法還有 view A as B、regard A as B。"
+        },
+        {
+          "title": "現在分詞片語補充說明：…, implying …「…，這意味著…」",
+          "quote": "… trade 63% to 72% below on-demand rates, implying the market sees today’s prices as temporary.",
+          "spoken": "長約比較便宜，這表示市場覺得現在的價格撐不久。",
+          "align": [
+            {
+              "zh": "成交價比隨選價格低 63% 到 72%",
+              "en": "trade 63% to 72% below on-demand rates"
+            },
+            {
+              "zh": "這意味著",
+              "en": "implying"
+            },
+            {
+              "zh": "市場認為現在的價格是暫時的",
+              "en": "the market sees today’s prices as temporary"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【前面的事實】, implying 【推論】.",
+              "examples": [
+                {
+                  "en": "Long contracts are much cheaper, implying the market expects prices to fall.",
+                  "zh": "長約便宜很多，意味著市場預期價格會下跌。",
+                  "fills": [
+                    "Long contracts are much cheaper",
+                    "the market expects prices to fall"
+                  ]
+                },
+                {
+                  "en": "Sales fell for three months, implying demand is weakening.",
+                  "zh": "銷售連續三個月下滑，意味著需求正在減弱。",
+                  "fills": [
+                    "Sales fell for three months",
+                    "demand is weakening"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "觀察",
+              "text": "長約比隨選價便宜很多"
+            },
+            "arrow": "→ 意味著",
+            "to": {
+              "label": "推論",
+              "text": "市場認為現在的價格是暫時的"
+            }
+          },
+          "note": "逗號後的 V-ing 片語補充說明前面整件事帶來的意思，主詞通常就是前面那件事。新聞裡常見 implying、suggesting、signaling。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）這則原創貼文發在 2026-12-17 02:07 UTC（台北 12/17 10:07）。她轉述自己每日總結（daily wrap）對 GPU 租賃價格辯論的描述：Gavin Baker（@GavinSBaker）寫道 GPU 租賃價格仍在上漲、12 月 token 支出正在加速（貼文註明約 2,700 個讚）；Silicon Data（@silicondata）說它的 A100 租賃指數今年上漲約 30%；反方是 Liquid Trading（@liquidtrading）引用 Galaxy 的說法，指出 H200、B200、B300 晶片的五年合約比隨選價格低 63% 到 72%。貼文自己寫明「All figures as posted, not independently verified」，所以上面的數字都是貼文引用、未經查證，本頁也沒有另外查證。",
+        "opinion": "她最後寫「Cuts both ways on pricing.」，意思是這些證據對價格的解讀兩面都說得通：現貨／隨選租賃價格上漲，支持多方；長約大幅折價，則表示市場可能認為現在的價格不會持久。她沒有說哪一邊是對的。",
+        "risk": "這是她整理的多方與空方說法，不是預測，而且數字未經查證。GPU 租賃價格和 AI 相關股票的走勢很難預測，多空爭論本身就代表不確定性高。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
+      },
+      "units": [
+        {
+          "en": "This is how my daily wrap characterizes the GPU rental price debate:",
+          "zh": "我的每日總結是這樣描述 GPU 租賃價格的辯論："
+        },
+        {
+          "en": "GPU rental prices: bulls and bears disagree — @GavinSBaker wrote that GPU rental prices are still going up and token spending is accelerating in December (about 2,700 likes).",
+          "zh": "GPU 租賃價格：多方和空方意見不一──Gavin Baker（@GavinSBaker）寫道，GPU 租賃價格仍在上漲，而且 12 月的 token 支出正在加速（大約 2,700 個讚）。"
+        },
+        {
+          "en": "@silicondata said its A100 rental index is up about 30% this year.",
+          "zh": "Silicon Data（@silicondata）說，它的 A100 租賃指數今年上漲約 30%（貼文引用、未經查證）。"
+        },
+        {
+          "en": "Pushback: @liquidtrading, citing Galaxy, said five-year contracts for H200, B200 and B300 chips trade 63% to 72% below on-demand rates, implying the market sees today’s prices as temporary.",
+          "zh": "反方意見：Liquid Trading（@liquidtrading）引用 Galaxy 的說法，指出 H200、B200 和 B300 晶片的五年合約，成交價比隨選（on-demand）價格低 63% 到 72%（貼文引用、未經查證），意味著市場認為現在的價格是暫時的。"
+        },
+        {
+          "en": "All figures as posted, not independently verified.",
+          "zh": "所有數字都照貼文原樣引用，未經獨立查證。"
+        },
+        {
+          "en": "Cuts both ways on pricing.",
+          "zh": "這對價格的看法兩面都說得通。"
+        }
+      ],
+      "audio": "annawong-audio/en_43a0c7d9ccd6e16c.mp3"
+    },
+    {
       "id": "2133071000606547978",
       "url": "https://x.com/AnnaEconomist/status/2133071000606547978",
       "created_at": "2026-12-16T05:25:31Z",
@@ -270,703 +809,6 @@
         }
       ],
       "audio": "annawong-audio/en_bae5f49203161316.mp3"
-    },
-    {
-      "id": "2132697536225739237",
-      "url": "https://x.com/AnnaEconomist/status/2132697536225739237",
-      "created_at": "2026-12-15T04:41:30Z",
-      "title": "Oracle 的剩餘履約義務減少 260 億美元：她把部分原因連到美國對海外資料中心的 AI 晶片限制，並提醒 2027 年的監管風險",
-      "kind": "original post",
-      "text": "Despite substantial new bookings, Oracle's remaining performance obligations declined by $26 billion. Part of that decline is due to contract removals following US restrictions on supplying advanced AI chips to overseas data centers serving Chinese customers. \n\nThe underlying BIS interim final rule was published November 19, 2026. It extends licensing requirements to advanced semiconductor supplies destined for data centers providing substantial remote compute access to designated foreign entities.\n\nThis flags increased regulatory risk in 2027 for overseas AI infrastructure projects that are dependent on Chinese customers. \n\nCould forebode further cancellations, downsizing or customer substitution.",
-      "zh": "儘管有可觀的新訂單，Oracle 的剩餘履約義務仍減少了 260 億美元。這部分減少，是因為美國限制向「服務中國客戶的海外資料中心」供應先進 AI 晶片之後，有合約被移除。\n\n背後依據的 BIS（美國商務部工業與安全局）暫行最終規則，是在 2026 年 11 月 19 日發布的。它把許可要求擴大到：供應給那些向指定外國實體提供大量遠端運算服務的資料中心的先進半導體。\n\n這顯示，依賴中國客戶的海外 AI 基礎設施項目，在 2027 年的監管風險升高了。\n\n這可能預示之後還會有更多取消、縮減規模，或改換客戶。",
-      "paras": [
-        {
-          "en": "Despite substantial new bookings, Oracle's remaining performance obligations declined by $26 billion.",
-          "zh": "儘管有可觀的新訂單，Oracle 的剩餘履約義務仍減少了 260 億美元。"
-        },
-        {
-          "en": "Part of that decline is due to contract removals following US restrictions on supplying advanced AI chips to overseas data centers serving Chinese customers.",
-          "zh": "這部分減少，是因為美國限制向「服務中國客戶的海外資料中心」供應先進 AI 晶片之後，有合約被移除。"
-        },
-        {
-          "en": "The underlying BIS interim final rule was published November 19, 2026.",
-          "zh": "背後依據的 BIS（美國商務部工業與安全局）暫行最終規則，是在 2026 年 11 月 19 日發布的。"
-        },
-        {
-          "en": "It extends licensing requirements to advanced semiconductor supplies destined for data centers providing substantial remote compute access to designated foreign entities.",
-          "zh": "它把許可要求擴大到：供應給那些向指定外國實體提供大量遠端運算服務的資料中心的先進半導體。"
-        },
-        {
-          "en": "This flags increased regulatory risk in 2027 for overseas AI infrastructure projects that are dependent on Chinese customers.",
-          "zh": "這顯示，依賴中國客戶的海外 AI 基礎設施項目，在 2027 年的監管風險升高了。"
-        },
-        {
-          "en": "Could forebode further cancellations, downsizing or customer substitution.",
-          "zh": "這可能預示之後還會有更多取消、縮減規模，或改換客戶。"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "bookings",
-          "pos": "n. (pl.)",
-          "ipa": "/ˈbʊkɪŋz/",
-          "zh": "（新接的）訂單、合約",
-          "note": "商業上 new bookings 指一段期間新簽下來的訂單或合約金額，和會計上的營收不同。",
-          "ex": "Despite substantial new bookings, Oracle's remaining performance obligations declined by $26 billion.",
-          "ex_zh": "儘管有可觀的新訂單，Oracle 的剩餘履約義務仍減少了 260 億美元。"
-        },
-        {
-          "w": "remaining performance obligations",
-          "pos": "n. phr.",
-          "ipa": "/ˌɑbləˈɡeʃənz/",
-          "zh": "剩餘履約義務（RPO）：已簽約、但還沒交付或認列的合約金額",
-          "form": "remaining performance obligations",
-          "note": "obligation 是「義務、責任」。RPO 常被當成未來營收的參考，但它不是已入帳的營收，也可能因合約取消而減少。",
-          "ex": "Oracle's remaining performance obligations declined by $26 billion.",
-          "ex_zh": "Oracle 的剩餘履約義務減少了 260 億美元。"
-        },
-        {
-          "w": "removal",
-          "pos": "n.",
-          "ipa": "/rɪˈmuvḷ/",
-          "zh": "移除、拿掉",
-          "form": "removals",
-          "note": "動詞是 remove。contract removals 指原本的合約被拿掉（例如取消）。",
-          "ex": "Part of that decline is due to contract removals.",
-          "ex_zh": "這部分減少是因為有合約被移除。"
-        },
-        {
-          "w": "interim",
-          "pos": "adj.",
-          "ipa": "/ˈɪntərɪm/",
-          "zh": "臨時的、過渡期的",
-          "note": "interim final rule 直譯是「暫行最終規則」：先發布生效，之後可能再修改的規則。",
-          "ex": "The underlying BIS interim final rule was published November 19, 2026.",
-          "ex_zh": "背後依據的 BIS 暫行最終規則，是在 2026 年 11 月 19 日發布的。"
-        },
-        {
-          "w": "destined for",
-          "pos": "phr.",
-          "ipa": "/ˈdɛstɪnd/",
-          "zh": "運往…的、以…為目的地的",
-          "note": "destined for + 地點 = 要送去那裡的。常用在貨物、供應品。",
-          "ex": "advanced semiconductor supplies destined for data centers",
-          "ex_zh": "要供應給資料中心的先進半導體"
-        },
-        {
-          "w": "forebode",
-          "pos": "v.",
-          "ipa": "/fɔrˈbod/",
-          "zh": "預示（不好的事）",
-          "note": "比較書面的字，通常指壞事要來了。名詞是 foreboding（不祥的預感）。原文省略主詞，完整是 It could forebode…。",
-          "ex": "Could forebode further cancellations, downsizing or customer substitution.",
-          "ex_zh": "這可能預示之後還會有更多取消、縮減規模，或改換客戶。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "Despite + 名詞, 主句：「儘管…，仍然…」",
-          "quote": "Despite substantial new bookings, Oracle's remaining performance obligations declined by $26 billion.",
-          "spoken": "明明接了不少新單，可是還沒做完的合約金額反而變少了。",
-          "align": [
-            {
-              "zh": "儘管有可觀的新訂單",
-              "en": "Despite substantial new bookings"
-            },
-            {
-              "zh": "Oracle 的剩餘履約義務",
-              "en": "Oracle's remaining performance obligations"
-            },
-            {
-              "zh": "減少了",
-              "en": "declined by"
-            },
-            {
-              "zh": "260 億美元",
-              "en": "$26 billion"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Despite 【讓步的情況】, 【結果】.",
-              "examples": [
-                {
-                  "en": "Despite substantial new bookings, the backlog declined.",
-                  "zh": "儘管有可觀的新訂單，待交付訂單還是減少了。",
-                  "fills": [
-                    "substantial new bookings",
-                    "the backlog declined"
-                  ]
-                },
-                {
-                  "en": "Despite the good news, the stock fell.",
-                  "zh": "儘管有好消息，股價還是跌了。",
-                  "fills": [
-                    "the good news",
-                    "the stock fell"
-                  ]
-                },
-                {
-                  "en": "Despite the rain, we went out.",
-                  "zh": "儘管下雨，我們還是出門了。",
-                  "fills": [
-                    "the rain",
-                    "we went out"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "預期",
-              "text": "substantial new bookings（新訂單很多）"
-            },
-            "arrow": "卻",
-            "to": {
-              "label": "結果",
-              "text": "remaining performance obligations declined（剩餘履約義務減少）"
-            }
-          },
-          "note": "Despite 後面只能接名詞或動名詞，不能接完整句子（要接句子用 although）。decline by + 數量 = 減少了多少。"
-        },
-        {
-          "title": "be due to + 名詞：「是因為…、起因於…」",
-          "quote": "Part of that decline is due to contract removals following US restrictions on supplying advanced AI chips…",
-          "spoken": "少掉的那部分，有一部分是因為合約被拿掉了。",
-          "align": [
-            {
-              "zh": "那部分減少中的一部分",
-              "en": "Part of that decline"
-            },
-            {
-              "zh": "是因為",
-              "en": "is due to"
-            },
-            {
-              "zh": "合約被移除",
-              "en": "contract removals"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【結果】 is due to 【原因】.",
-              "examples": [
-                {
-                  "en": "Part of that decline is due to contract removals.",
-                  "zh": "這部分減少是因為有合約被移除。",
-                  "fills": [
-                    "Part of that decline",
-                    "contract removals"
-                  ]
-                },
-                {
-                  "en": "The delay is due to bad weather.",
-                  "zh": "延誤是因為天氣不好。",
-                  "fills": [
-                    "The delay",
-                    "bad weather"
-                  ]
-                },
-                {
-                  "en": "The drop is due to weaker demand.",
-                  "zh": "下滑是因為需求變弱。",
-                  "fills": [
-                    "The drop",
-                    "weaker demand"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "原因",
-              "text": "contract removals（合約被移除）"
-            },
-            "arrow": "→ 造成",
-            "to": {
-              "label": "結果",
-              "text": "part of the decline（部分的減少）"
-            }
-          },
-          "note": "due to 後面接受詞（名詞），所以這裡用名詞 removals，不是動詞。注意原文說的是 part of that decline（部分），不是全部。"
-        },
-        {
-          "title": "following + 名詞：「在…之後」；on + 動名詞：「關於…、針對…」",
-          "quote": "contract removals following US restrictions on supplying advanced AI chips to overseas data centers",
-          "spoken": "美國限制之後，有些合約就被拿掉了。",
-          "align": [
-            {
-              "zh": "合約被移除",
-              "en": "contract removals"
-            },
-            {
-              "zh": "在…之後",
-              "en": "following"
-            },
-            {
-              "zh": "美國的限制",
-              "en": "US restrictions"
-            },
-            {
-              "zh": "關於供應先進 AI 晶片",
-              "en": "on supplying advanced AI chips"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【發生的事】 following 【前面的事件】",
-              "examples": [
-                {
-                  "en": "contract removals following US restrictions",
-                  "zh": "美國限制之後的合約移除",
-                  "fills": [
-                    "contract removals",
-                    "US restrictions"
-                  ]
-                },
-                {
-                  "en": "a sell-off following the report",
-                  "zh": "報告公布後的拋售",
-                  "fills": [
-                    "a sell-off",
-                    "the report"
-                  ]
-                },
-                {
-                  "en": "a meeting following the announcement",
-                  "zh": "宣布之後的會議",
-                  "fills": [
-                    "a meeting",
-                    "the announcement"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "這裡的 following 是介系詞，意思是 after。restrictions on + 動名詞表示「限制做某件事」。"
-        },
-        {
-          "title": "（It）could + 原形動詞：省略主詞，表示「可能會…」",
-          "quote": "Could forebode further cancellations, downsizing or customer substitution.",
-          "spoken": "這搞不好代表後面還會有更多取消或縮減。",
-          "align": [
-            {
-              "zh": "（這）可能",
-              "en": "Could"
-            },
-            {
-              "zh": "預示",
-              "en": "forebode"
-            },
-            {
-              "zh": "更多的取消、縮減或改換客戶",
-              "en": "further cancellations, downsizing or customer substitution"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "It could 【原形動詞】 【可能的後果】.",
-              "examples": [
-                {
-                  "en": "It could forebode further cancellations.",
-                  "zh": "這可能預示之後還會有更多取消。",
-                  "fills": [
-                    "forebode",
-                    "further cancellations"
-                  ]
-                },
-                {
-                  "en": "It could mean higher costs.",
-                  "zh": "這可能代表成本變高。",
-                  "fills": [
-                    "mean",
-                    "higher costs"
-                  ]
-                },
-                {
-                  "en": "It could lead to delays.",
-                  "zh": "這可能導致延誤。",
-                  "fills": [
-                    "lead to",
-                    "delays"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "推文口語常省略句首的 It 或 This。could 表示可能性，不是確定會發生；further 是「更多的、進一步的」。"
-        }
-      ],
-      "notes": {
-        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）這則原創貼文發在 2026-12-15 04:41 UTC（台北 12/15 12:41）。她寫道：儘管有可觀的新訂單，Oracle 的剩餘履約義務（remaining performance obligations）減少了 $26 billion；部分減少是因為美國限制向「服務中國客戶的海外資料中心」供應先進 AI 晶片之後，有合約被移除。她也寫到，背後依據的 BIS（美國商務部工業與安全局）暫行最終規則（interim final rule）於 2026 年 11 月 19 日發布，把許可要求擴大到供應給「向指定外國實體提供大量遠端運算服務的資料中心」的先進半導體。以上數字和規則內容都是她貼文中的說法，本頁沒有另外查證。",
-        "opinion": "以下是她的看法：這件事顯示，依賴中國客戶的海外 AI 基礎設施項目，在 2027 年的監管風險升高了；她也說這可能預示之後還會有更多取消、縮減規模，或改換客戶（原文用 Could，是可能性，不是確定）。",
-        "risk": "「部分減少是因為合約被移除」是她的解讀，之後會不會有更多取消也只是她的推測。監管規則和企業合約的變化難以預測，AI 基礎設施相關公司與個股的股價可能因此大幅波動。提到 Oracle 不代表推薦。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
-      },
-      "units": [
-        {
-          "en": "Despite substantial new bookings, Oracle's remaining performance obligations declined by $26 billion.",
-          "zh": "儘管有可觀的新訂單，Oracle 的剩餘履約義務仍減少了 260 億美元。"
-        },
-        {
-          "en": "Part of that decline is due to contract removals following US restrictions on supplying advanced AI chips to overseas data centers serving Chinese customers.",
-          "zh": "這部分減少，是因為美國限制向「服務中國客戶的海外資料中心」供應先進 AI 晶片之後，有合約被移除。"
-        },
-        {
-          "en": "The underlying BIS interim final rule was published November 19, 2026.",
-          "zh": "背後依據的 BIS（美國商務部工業與安全局）暫行最終規則，是在 2026 年 11 月 19 日發布的。"
-        },
-        {
-          "en": "It extends licensing requirements to advanced semiconductor supplies destined for data centers providing substantial remote compute access to designated foreign entities.",
-          "zh": "它把許可要求擴大到：供應給那些向指定外國實體提供大量遠端運算服務的資料中心的先進半導體。"
-        },
-        {
-          "en": "This flags increased regulatory risk in 2027 for overseas AI infrastructure projects that are dependent on Chinese customers.",
-          "zh": "這顯示，依賴中國客戶的海外 AI 基礎設施項目，在 2027 年的監管風險升高了。"
-        },
-        {
-          "en": "Could forebode further cancellations, downsizing or customer substitution.",
-          "zh": "這可能預示之後還會有更多取消、縮減規模，或改換客戶。"
-        }
-      ],
-      "audio": "annawong-audio/en_1cc50f3f070210ae.mp3"
-    },
-    {
-      "id": "2131381315396059276",
-      "url": "https://x.com/AnnaEconomist/status/2131381315396059276",
-      "created_at": "2026-12-11T13:31:19Z",
-      "title": "2027 年最難預測的是 AI 自動化來得多快：她認為會先從「初階與退休的缺不補人」開始，退休這塊會很大",
-      "kind": "original post",
-      "text": "Most unpredictable part of 2027 is how fast things like this — inevitable, and clearly in motion across many firms (see NI ORANGEBOOK <go> for the many earnings anecdotes of examples like this)— will happen.\n\nMy sense is that the automation will come as reduced backfills for the entry level and the retiring first, the latter will be substantial.",
-      "zh": "2027 年最難預測的，是像這樣的事會發生得多快──這件事無法避免，而且很明顯已經在許多公司展開（可以看 Bloomberg 終端機的 NI ORANGEBOOK <go>，裡面有很多財報中提到的類似例子）。\n\n我的感覺是，自動化會先以「少補人」的形式出現：先從初階職位和退休人員離開後不再補滿開始，而後者（退休這塊）的規模會相當大。",
-      "paras": [
-        {
-          "en": "Most unpredictable part of 2027 is how fast things like this — inevitable, and clearly in motion across many firms (see NI ORANGEBOOK <go> for the many earnings anecdotes of examples like this)— will happen.",
-          "zh": "2027 年最難預測的，是像這樣的事會發生得多快──這件事無法避免，而且很明顯已經在許多公司展開（可以看 Bloomberg 終端機的 NI ORANGEBOOK <go>，裡面有很多財報中提到的類似例子）。"
-        },
-        {
-          "en": "My sense is that the automation will come as reduced backfills for the entry level and the retiring first, the latter will be substantial.",
-          "zh": "我的感覺是，自動化會先以「少補人」的形式出現：先從初階職位和退休人員離開後不再補滿開始，而後者（退休這塊）的規模會相當大。"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "unpredictable",
-          "pos": "adj.",
-          "ipa": "/ˌʌnprɪˈdɪktəbḷ/",
-          "zh": "無法預測的、難以預料的",
-          "note": "un-（不）+ predict（預測）+ -able（可以）。the most unpredictable part = 最難預測的部分。",
-          "ex": "Most unpredictable part of 2027 is how fast things like this will happen.",
-          "ex_zh": "2027 年最難預測的，是這類事情會發生得多快。"
-        },
-        {
-          "w": "inevitable",
-          "pos": "adj.",
-          "ipa": "/ɪnˈɛvətəbḷ/",
-          "zh": "不可避免的、必然會發生的",
-          "note": "重音在第二音節 -ev-。常見說法 It's inevitable that… = …是遲早的事。",
-          "ex": "things like this — inevitable, and clearly in motion across many firms",
-          "ex_zh": "像這樣的事──無法避免，而且很明顯已在許多公司展開"
-        },
-        {
-          "w": "in motion",
-          "pos": "phr.",
-          "ipa": "/ˈmoʃən/",
-          "zh": "已經在進行中、已經啟動",
-          "note": "motion 是「運動、移動」；in motion 指事情已經動起來了。set something in motion = 讓某事啟動。",
-          "ex": "clearly in motion across many firms",
-          "ex_zh": "很明顯已經在許多公司展開"
-        },
-        {
-          "w": "anecdote",
-          "pos": "n.",
-          "ipa": "/ˈænɪkˌdot/",
-          "zh": "（個別的）實例、小故事、軼事",
-          "form": "anecdotes",
-          "note": "財經圈的 earnings anecdotes 指公司在財報或法說會上提到的個別例子，不是完整統計數據。",
-          "ex": "the many earnings anecdotes of examples like this",
-          "ex_zh": "財報中提到的許多類似例子"
-        },
-        {
-          "w": "backfill",
-          "pos": "n./v.",
-          "ipa": "/ˈbækˌfɪl/",
-          "zh": "（有人離職後）補人、遞補職缺",
-          "form": "backfills",
-          "note": "職場用語：有人離開後找人補上這個位置。reduced backfills = 離職的缺不再全部補滿。",
-          "ex": "the automation will come as reduced backfills for the entry level and the retiring first",
-          "ex_zh": "自動化會先以初階職位和退休人員「少補人」的形式出現"
-        },
-        {
-          "w": "substantial",
-          "pos": "adj.",
-          "ipa": "/səbˈstænʃəl/",
-          "zh": "相當大的、可觀的",
-          "note": "比 big 正式，常用在金額、數量、影響：a substantial increase = 大幅增加。",
-          "ex": "the latter will be substantial",
-          "ex_zh": "後者的規模會相當大"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "The most + 形容詞 + part of A is + how/what 子句：「A 最…的部分，是…」",
-          "quote": "Most unpredictable part of 2027 is how fast things like this … will happen.",
-          "spoken": "明年最難猜的，是這些事會來得多快。",
-          "align": [
-            {
-              "zh": "最難預測的部分",
-              "en": "(The) most unpredictable part"
-            },
-            {
-              "zh": "2027 年的",
-              "en": "of 2027"
-            },
-            {
-              "zh": "是…多快",
-              "en": "is how fast"
-            },
-            {
-              "zh": "這類事情會發生",
-              "en": "things like this will happen"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "The most 【怎樣的】 part of 【某件事】 is 【how/what 子句】.",
-              "examples": [
-                {
-                  "en": "The most unpredictable part of 2027 is how fast things will happen.",
-                  "zh": "2027 年最難預測的，是事情會發生得多快。",
-                  "fills": [
-                    "unpredictable",
-                    "2027",
-                    "how fast things will happen"
-                  ]
-                },
-                {
-                  "en": "The most difficult part of investing is how long you have to wait.",
-                  "zh": "投資最難的部分，是你得等多久。",
-                  "fills": [
-                    "difficult",
-                    "investing",
-                    "how long you have to wait"
-                  ]
-                },
-                {
-                  "en": "The most interesting part of the report is what the companies said.",
-                  "zh": "這份報告最有趣的部分，是那些公司說了什麼。",
-                  "fills": [
-                    "interesting",
-                    "the report",
-                    "what the companies said"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "is 後面的 how fast… 是名詞子句，要用直述語序（things will happen），不是問句語序。原文省略了開頭的 The，是推文口語寫法。"
-        },
-        {
-          "title": "My sense is that + 子句：委婉地說「我的感覺／判斷是…」",
-          "quote": "My sense is that the automation will come as reduced backfills …",
-          "spoken": "我的感覺是，自動化會先從少補人開始。",
-          "align": [
-            {
-              "zh": "我的感覺是",
-              "en": "My sense is that"
-            },
-            {
-              "zh": "自動化會",
-              "en": "the automation will"
-            },
-            {
-              "zh": "以少補人的形式出現",
-              "en": "come as reduced backfills"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "My sense is that 【我的判斷】.",
-              "examples": [
-                {
-                  "en": "My sense is that the automation will come slowly.",
-                  "zh": "我的感覺是，自動化會慢慢來。",
-                  "fills": [
-                    "the automation will come slowly"
-                  ]
-                },
-                {
-                  "en": "My sense is that the market is too optimistic.",
-                  "zh": "我的感覺是，市場太樂觀了。",
-                  "fills": [
-                    "the market is too optimistic"
-                  ]
-                },
-                {
-                  "en": "My sense is that he will say yes.",
-                  "zh": "我的感覺是，他會答應。",
-                  "fills": [
-                    "he will say yes"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "My sense is that… 比 I think… 更像專業人士給判斷：有把握但不說死。that 後面接完整句子。"
-        },
-        {
-          "title": "A will come as B first：「A 會先以 B 的形式出現」",
-          "quote": "the automation will come as reduced backfills for the entry level and the retiring first",
-          "spoken": "自動化不會一下子裁員，會先變成「有人走了不補」。",
-          "align": [
-            {
-              "zh": "自動化",
-              "en": "the automation"
-            },
-            {
-              "zh": "會以…的形式出現",
-              "en": "will come as"
-            },
-            {
-              "zh": "少補人",
-              "en": "reduced backfills"
-            },
-            {
-              "zh": "先",
-              "en": "first"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "The 【變化】 will come as 【什麼形式】 first.",
-              "examples": [
-                {
-                  "en": "The automation will come as reduced backfills first.",
-                  "zh": "自動化會先以少補人的形式出現。",
-                  "fills": [
-                    "automation",
-                    "reduced backfills"
-                  ]
-                },
-                {
-                  "en": "The slowdown will come as fewer new orders first.",
-                  "zh": "景氣放緩會先以新訂單變少的形式出現。",
-                  "fills": [
-                    "slowdown",
-                    "fewer new orders"
-                  ]
-                },
-                {
-                  "en": "The change will come as smaller bonuses first.",
-                  "zh": "這個變化會先以獎金變少的形式出現。",
-                  "fills": [
-                    "change",
-                    "smaller bonuses"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "sequence",
-            "from": {
-              "label": "先",
-              "text": "reduced backfills（少補人）"
-            },
-            "arrow": "→ 之後",
-            "to": {
-              "label": "再",
-              "text": "其他形式（原文只說 first，沒有細說）"
-            }
-          },
-          "note": "come as… 是「以…的形式到來」；句尾的 first 點出先後順序：先出現的是這種形式。"
-        },
-        {
-          "title": "the former / the latter：「前者／後者」",
-          "quote": "reduced backfills for the entry level and the retiring first, the latter will be substantial",
-          "spoken": "初階和退休這兩塊都會少補人，其中退休那塊會很大。",
-          "align": [
-            {
-              "zh": "初階職位",
-              "en": "the entry level"
-            },
-            {
-              "zh": "和退休人員",
-              "en": "and the retiring"
-            },
-            {
-              "zh": "後者會相當大",
-              "en": "the latter will be substantial"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "There are 【A】 and 【B】, and the latter 【說明】.",
-              "examples": [
-                {
-                  "en": "There are entry-level jobs and retiring workers, and the latter will be substantial.",
-                  "zh": "有初階職位和退休人員兩塊，後者的規模會相當大。",
-                  "fills": [
-                    "entry-level jobs",
-                    "retiring workers",
-                    "will be substantial"
-                  ]
-                },
-                {
-                  "en": "There are stocks and bonds, and the latter is safer.",
-                  "zh": "有股票和債券，後者比較安全。",
-                  "fills": [
-                    "stocks",
-                    "bonds",
-                    "is safer"
-                  ]
-                },
-                {
-                  "en": "There are cats and dogs, and the latter needs more walks.",
-                  "zh": "有貓和狗，後者需要多散步。",
-                  "fills": [
-                    "cats",
-                    "dogs",
-                    "needs more walks"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "equal",
-            "from": {
-              "label": "後者",
-              "text": "the latter"
-            },
-            "arrow": "＝",
-            "to": {
-              "label": "指的是",
-              "text": "the retiring（退休人員）"
-            }
-          },
-          "note": "the latter 指前面兩樣中的第二樣，the former 指第一樣，用來避免重複名詞。the retiring = 正在退休的人（the + 形容詞／分詞 = 一群人）。"
-        }
-      ],
-      "notes": {
-        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）這則原創貼文發在 2026-12-11 13:31 UTC（台北 12/11 21:31），附一張她貼的 Bloomberg 新聞截圖（作者 Todd Gillespie、Sridhar Natarajan，12/11/2026 12:45:06 [BN]）。標題：「Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold」。截圖中的 Bloomberg AI 摘要寫：高盛（Goldman Sachs）正考慮因 AI 帶來的生產力提升，大幅減少年輕銀行員的招募；高層討論把投資銀行部門每年的初階招募減少至少 10%，做法是減少從其他公司挖角，以及 2028 年暑期實習的名額；這些討論起因於銀行在面對客戶的職位上，看到發給員工的 AI 工具帶來的生產力提升。她文中的「NI ORANGEBOOK <go>」是 Bloomberg 終端機的新聞類別指令，她說裡面有很多財報中提到的類似例子（本頁沒有那些內容）。",
-        "opinion": "以下是她的看法：這類自動化是無法避免的，且很明顯已在許多公司展開；2027 年最難預測的是它會發生得多快；她的感覺是，自動化會先以「少補人」的形式出現──初階職位與退休人員離開後不再補滿，而退休這塊的規模會相當大。",
-        "risk": "這是她的個人判斷，不是統計預測；高盛的部分是報導中的「討論」，不代表已定案。AI 自動化對就業、企業獲利與股市的影響速度與方向都不確定，據此押注任何產業或個股都有風險，不保證獲利。本頁只供學英文，不構成投資建議，投資有風險。"
-      },
-      "units": [
-        {
-          "en": "Most unpredictable part of 2027 is how fast things like this — inevitable, and clearly in motion across many firms (see NI ORANGEBOOK <go> for the many earnings anecdotes of examples like this)— will happen.",
-          "zh": "2027 年最難預測的，是像這樣的事會發生得多快──這件事無法避免，而且很明顯已經在許多公司展開（可以看 Bloomberg 終端機的 NI ORANGEBOOK <go>，裡面有很多財報中提到的類似例子）。"
-        },
-        {
-          "en": "My sense is that the automation will come as reduced backfills for the entry level and the retiring first, the latter will be substantial.",
-          "zh": "我的感覺是，自動化會先以「少補人」的形式出現：先從初階職位和退休人員離開後不再補滿開始，而後者（退休這塊）的規模會相當大。"
-        }
-      ],
-      "audio": "annawong-audio/en_72b0570e2e4ff7c4.mp3"
     }
   ]
 }
