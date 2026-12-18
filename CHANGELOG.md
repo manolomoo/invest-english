@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-18 — v70：X 投資名人新增 Anna Wong（過去 24 小時 X 最火三張財經圖：摩根士丹利造市商 Gamma 倉位、Anthropic 生物 AI 曲線、標普兩日滾動報酬）
+- 原因：收錄 Anna Wong（@AnnaEconomist）2026-12-18 12:28 UTC（台北 2026-12-18 20:28）的原創附圖貼文 2133902263307399438，整理過去 24 小時 X 財經圈最瘋傳的三張圖表：摩根士丹利衍生品部門的造市商 Gamma 倉位、@AndrewCurran_ 分享的 Anthropic 生物學 AI 模型曲線、以及 @biancoresearch 的標普 500 兩日滾動報酬率圖。X 投資名人專區依既有授權，檢查通過後直接上線。
+- 內容：課文分 3 小段（每段一句）、中譯緊接各段下面，保留原文拼字（thee、thr）並在譯文簡短標註筆誤；精選單字 6 個（derivative、positioning、runner-up、conjecture、rolling、surge，均含 KK 音標與交易／財經說明）；文法 3 點（plot A against B、rising from A to B、a + N + this + adj + off a low，B+C+E 格式）；事實／觀點／風險分開，附圖數字忠實轉述不捏造，提醒不構成投資建議。
+- 語音以 edge-tts en-US-AndrewNeural 產生；念法補充 in thee past→in the past、on thr S&P→on the S and P、24 hrs→24 hours、@AndrewCurran_、@biancoresearch、S&P 500。
+- 單字記憶法新增 5 個（derivative、positioning、runner-up、rolling、surge，來源：英文 Wiktionary；conjecture 既有），每字一招；單字圖示自動補上 positioning（📍）。
+- 每人只留最新 3 則：Anna Wong 刪除最舊的 12/17 GPU 租賃價格辯論貼文（2133383470395093293）及其專用音檔，保留 2133902263307399438、2133646029899677773、2133391602370396335。Minervini、Ackman 各 3 則未變動。
+- 全站 ?v= 與 PAGEVER 統一改 70。version.txt 69 → 70。
+
 ## 2026-12-18 — v69：X 投資名人新增 Bill Ackman（房利美與房地美大跌 67% 反加碼）與 Anna Wong（X 最火三張財經圖談科技股便宜）兩則貼文
 - 原因：收錄 2026-12-17（台北 12/18）兩則有份量的原創貼文：Bill Ackman（2133711280804389188，台北 07:49）談房利美與房地美今年大跌 67% 但他反加碼 1,800 萬股、仍預期川普卸任前重新上市並解除託管；Anna Wong（2133646029899677773，台北 03:30）分享今早 X 上最火三張財經圖全在講科技股有多便宜，認為 X 上的 AI 討論確實會左右交易情緒。X 投資名人專區依既有授權，檢查通過後直接上線。
 - 內容：兩課皆約兩句一段、中譯在各段下面。Ackman 課：單字 6 個（mark to market、conservatorship、tax-loss selling、imperative、retained earnings、impair），文法 3 點（Despite + N、It is imperative for A that S + V、In light of + N），並明列利益揭露（他持有逾 2 億股）。Anna Wong 課：單字 4 個（round up、viral、vibrant、trading sentiment），文法 3 點（followed by、all about how + adj + S + be、強調助動詞 does），事實欄忠實描述附圖內容、不捏造數字。兩課皆將事實／觀點／風險分開，提醒不構成投資建議。

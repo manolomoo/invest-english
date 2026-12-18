@@ -3934,5 +3934,55 @@
     "src": [
       "https://en.wiktionary.org/wiki/sentiment"
     ]
+  },
+  "derivative": {
+    "type": "root",
+    "lines": [
+      "derive（源自、衍生）+ -ative（形容詞／名詞字尾）",
+      "金融市場的 derivative（衍生品）就是價值「衍生」自股票、指數等標的資產的合約（如選擇權、期貨）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/derivative"
+    ]
+  },
+  "positioning": {
+    "type": "usage",
+    "lines": [
+      "position（部位／倉位）+ -ing → 整體市場的「倉位配置、持倉結構」。",
+      "區分：my position（我自己的部位）vs. dealer positioning（造市商整體的部位分布）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/positioning"
+    ]
+  },
+  "runner-up": {
+    "type": "usage",
+    "lines": [
+      "runner（跑者）+ up（緊追在後）→ 比賽或排行裡的「亞軍、緊追在後者」。",
+      "注意複數是 runners-up（不是 runner-ups），因為核心名詞是 runner。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/runner-up"
+    ]
+  },
+  "rolling": {
+    "type": "usage",
+    "lines": [
+      "roll（滾動）+ -ing → 時間視窗每天往前「滾動」一格重新計算。",
+      "財經常見：rolling two-day return（兩日滾動報酬）、rolling average（移動平均）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/rolling"
+    ]
+  },
+  "surge": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 surgere（由下往上升起、湧起），原指海浪湧上來。",
+      "在財經新聞裡形容股價、成交量或通膨突然「急漲、猛增」，比 rise 強烈得多。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/surge"
+    ]
   }
 }
