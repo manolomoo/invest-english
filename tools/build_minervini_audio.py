@@ -17,7 +17,7 @@ js_path=f"{src}-audio.js"
 if not os.path.exists(data_path):
     sys.exit(f"missing {data_path}")
 D=json.load(open(data_path,encoding="utf-8"));VOICE="en-US-AndrewNeural";RATE="-5%"
-SAY={"P/Es":"P E's","P/E":"P E","tecnicals":"technicals","MinerviniMarkets360":"Minervini Markets 360","(MPA)":"(M P A)"," 🤑":"","...":",","FORESEEABLE FUTURE":"foreseeable future","FORESEEABLE":"foreseeable","Oct strength":"October strength"," 😇🙏":"","11/13 (1)":"November 13th, one,","11/24 (2)":"November 24th, two,","11/25 (1)":"November 25th, one,","12/1 (2)":"December 1st, two,","12/2 (1)":"December 2nd, one,","12/4 (1)":"December 4th, one","on 11/19":"on November 19th","@WeAreLegora Legora":"Legora","@MaxJunestrand":"Max Junestrand","@GavinSBaker":"Gavin Baker","high-ROI":"high R O I","and/or":"and or","on/off":"on-off","Warsh-bot":"Warsh bot","(ie acknowledge":"(that is, acknowledge","If - and only if -":"If, and only if,","criteria' I'm":"criteria, I'm","CPI report":"C P I report","ie  NLP fedspeak":"that is, N L P Fed-speak","taskforces":"task forces","- mentioned “Jackson hole":"He mentioned “Jackson Hole","-the reference":"The reference","- his downplaying equites":"His downplaying of equities","JH speech":"J H speech","•On March 21, 2007":"On March 21st, 2007","•On Oct. 5, 2007":"On October 5th, 2007","•On June 25, 2008":"On June 25th, 2008","March 21, 2007":"March 21st, 2007","Oct. 5, 2007":"October 5th, 2007","June 25, 2008":"June 25th, 2008","@SpaceX":"SpaceX","de globalization":"deglobalization","8.259%":"8.259 percent","$TGTX":"T G T X","$NATL":"N A T L","$ABNB":"Airbnb","in 2027":"in twenty twenty-seven","roughly 25%":"roughly 25 percent","50% discount":"50 percent discount","100% responsibility":"100 percent responsibility","NI ORANGEBOOK <go>":"N I Orange Book, go,","part of 2027":"part of twenty twenty-seven","Most unpredictable part":"The most unpredictable part","on Dec. 2 and":"on December 2nd and","by $26 billion":"by 26 billion dollars","The underlying BIS interim":"The underlying B I S interim","published November 19, 2026":"published November 19th, 2026","regulatory risk in 2027":"regulatory risk in twenty twenty-seven","Like GS, we":"Like G S, we","negative gdp growth":"negative G D P growth","@TheTerminal":"on the Bloomberg Terminal","GPU":"G P U","A100":"A. 100","H200":"H. 200","B200":"B. 200","B300":"B. 300","@silicondata":"Silicon Data","@liquidtrading":"Liquid Trading","fintwit":"Fin-Twit","@KobeissiLetter":"Kobeissi Letter"," esp ":" especially ","companyies":"companies","FHFA":"F H F A","SPS":"S P S","MBS":"M B S","NYSE":"N Y S E","@X":"X","in thee past":"in the past","on thr S&P":"on the S and P","24 hrs":"24 hours","@AndrewCurran_":"Andrew Curran","@biancoresearch":"Bianco Research","S&P 500":"S and P 500"}
+SAY={"P/Es":"P E's","P/E":"P E","tecnicals":"technicals","MinerviniMarkets360":"Minervini Markets 360","(MPA)":"(M P A)"," 🤑":"","...":",","FORESEEABLE FUTURE":"foreseeable future","FORESEEABLE":"foreseeable","Oct strength":"October strength"," 😇🙏":"","11/13 (1)":"November 13th, one,","11/24 (2)":"November 24th, two,","11/25 (1)":"November 25th, one,","12/1 (2)":"December 1st, two,","12/2 (1)":"December 2nd, one,","12/4 (1)":"December 4th, one","on 11/19":"on November 19th","@WeAreLegora Legora":"Legora","@MaxJunestrand":"Max Junestrand","@GavinSBaker":"Gavin Baker","high-ROI":"high R O I","and/or":"and or","on/off":"on-off","Warsh-bot":"Warsh bot","(ie acknowledge":"(that is, acknowledge","If - and only if -":"If, and only if,","criteria' I'm":"criteria, I'm","CPI report":"C P I report","ie  NLP fedspeak":"that is, N L P Fed-speak","taskforces":"task forces","- mentioned “Jackson hole":"He mentioned “Jackson Hole","-the reference":"The reference","- his downplaying equites":"His downplaying of equities","JH speech":"J H speech","•On March 21, 2007":"On March 21st, 2007","•On Oct. 5, 2007":"On October 5th, 2007","•On June 25, 2008":"On June 25th, 2008","March 21, 2007":"March 21st, 2007","Oct. 5, 2007":"October 5th, 2007","June 25, 2008":"June 25th, 2008","@SpaceX":"SpaceX","de globalization":"deglobalization","8.259%":"8.259 percent","$TGTX":"T G T X","$NATL":"N A T L","$ABNB":"Airbnb","in 2027":"in twenty twenty-seven","roughly 25%":"roughly 25 percent","50% discount":"50 percent discount","100% responsibility":"100 percent responsibility","NI ORANGEBOOK <go>":"N I Orange Book, go,","part of 2027":"part of twenty twenty-seven","Most unpredictable part":"The most unpredictable part","on Dec. 2 and":"on December 2nd and","by $26 billion":"by 26 billion dollars","The underlying BIS interim":"The underlying B I S interim","published November 19, 2026":"published November 19th, 2026","regulatory risk in 2027":"regulatory risk in twenty twenty-seven","Like GS, we":"Like G S, we","negative gdp growth":"negative G D P growth","@TheTerminal":"on the Bloomberg Terminal","GPU":"G P U","A100":"A. 100","H200":"H. 200","B200":"B. 200","B300":"B. 300","@silicondata":"Silicon Data","@liquidtrading":"Liquid Trading","fintwit":"Fin-Twit","@KobeissiLetter":"Kobeissi Letter"," esp ":" especially ","companyies":"companies","FHFA":"F H F A","SPS":"S P S","MBS":"M B S","NYSE":"N Y S E","@X":"X","in thee past":"in the past","on thr S&P":"on the S and P","24 hrs":"24 hours","@AndrewCurran_":"Andrew Curran","@biancoresearch":"Bianco Research","S&P 500":"S and P 500","(FTD)":", F. T. D.","FTDs":"F. T. Ds","FTD":"F. T. D.","TPR":"T P R","RPR":"R P R","ESR":"E S R","VCP":"V C P","$63.61B":"63.61 billion dollars","$68B":"68 billion dollars","1994–95":"1994 to 95","Keep in mind,":"Keep in mind:"}
 texts=[]
 def add(t):
     if t and t not in texts:texts.append(t)
@@ -93,11 +93,13 @@ def concat_units(p,out):
 
 async def tts_one(t,out,sem):
     async with sem:
-        for n in range(4):
+        for n in range(6):
             try:
-                await edge_tts.Communicate(spoken(t),VOICE,rate=RATE).save(out+".raw");break
+                sp=spoken(t)
+                if n>=2 and sp and sp[-1] not in ".!?": sp=sp[0].upper()+sp[1:]+"."
+                await edge_tts.Communicate(sp,VOICE,rate=RATE).save(out+".raw");break
             except Exception:
-                if n==3:raise
+                if n==5: print("TTS FAILED:", repr(spoken(t))); raise
                 await asyncio.sleep(2)
     subprocess.run(["ffmpeg","-y","-loglevel","error","-i",out+".raw","-ac","1","-ar","24000","-b:a","96k","-f","mp3",out],check=True);os.remove(out+".raw")
 
@@ -117,7 +119,13 @@ async def one(t,sem):
     await tts_one(t,out,sem)
 
 async def main():
-    sem=asyncio.Semaphore(4);await asyncio.gather(*[one(t,sem) for t in texts])
+    sem=asyncio.Semaphore(2)
+    para_set={pa.get("en") for p in posts for pa in (p.get("paras") or []) if playable_para(pa)}
+    s1=[t for t in texts if t not in post_texts and t not in para_set]
+    s2=[t for t in texts if t in para_set and t not in post_texts]
+    s3=[t for t in texts if t in post_texts]
+    for grp in (s1,s2,s3):
+        await asyncio.gather(*[one(t,sem) for t in grp])
 asyncio.run(main())
 keep={os.path.basename(fn(t)) for t in texts}
 # keep silence helper out of the published map, delete it after
