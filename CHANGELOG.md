@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-18 — v69：X 投資名人新增 Bill Ackman（房利美與房地美大跌 67% 反加碼）與 Anna Wong（X 最火三張財經圖談科技股便宜）兩則貼文
+- 原因：收錄 2026-12-17（台北 12/18）兩則有份量的原創貼文：Bill Ackman（2133711280804389188，台北 07:49）談房利美與房地美今年大跌 67% 但他反加碼 1,800 萬股、仍預期川普卸任前重新上市並解除託管；Anna Wong（2133646029899677773，台北 03:30）分享今早 X 上最火三張財經圖全在講科技股有多便宜，認為 X 上的 AI 討論確實會左右交易情緒。X 投資名人專區依既有授權，檢查通過後直接上線。
+- 內容：兩課皆約兩句一段、中譯在各段下面。Ackman 課：單字 6 個（mark to market、conservatorship、tax-loss selling、imperative、retained earnings、impair），文法 3 點（Despite + N、It is imperative for A that S + V、In light of + N），並明列利益揭露（他持有逾 2 億股）。Anna Wong 課：單字 4 個（round up、viral、vibrant、trading sentiment），文法 3 點（followed by、all about how + adj + S + be、強調助動詞 does），事實欄忠實描述附圖內容、不捏造數字。兩課皆將事實／觀點／風險分開，提醒不構成投資建議。
+- 語音以 edge-tts en-US-AndrewNeural 產生；念法補充 fintwit、@KobeissiLetter、esp、FHFA、SPS、MBS、NYSE、@X 與原文拼字 companyies。
+- 單字記憶法新增 10 個（來源：英文 Wiktionary），每字一招。
+- 每人只留最新 3 則：Ackman 刪除最舊的 12/5 巴菲特門徒貼文（2129195853902422439）及其專用音檔；Anna Wong 刪除最舊的 12/16 技術性衰退貼文（2133071000606547978）及其專用音檔（更早的 2124713172183474364 先前已在 main 移除）。Minervini 3 則未變動。
+- 全站 ?v= 與 PAGEVER 統一改 69。version.txt 68 → 69.
+
 ## 2026-12-17 — v68：X 投資名人新增 Anna Wong 12/17 兩則貼文（GPU 租賃價格的多空辯論；工業生產數據令人失望）
 - 原因：Anna Wong 2026-12-17 的兩則原創貼文值得做成課文：02:07 UTC（台北 10:07）的 2133383470395093293 整理 GPU 租賃價格的多空說法；02:39 UTC（台北 10:39）的 2133391602370396335 談工業生產數據令人失望、2026 年製造業榮景預計在 2027 年放緩。X 投資名人專區依既有授權，檢查通過後直接上線。
 - 內容：兩課都約兩句一段、中譯在各段下面。GPU 課：單字 6 個（characterize、bulls and bears、pushback、on-demand、imply、temporary），文法 3 點（This is how…、see A as B、現在分詞 implying…）；貼文中的數字依原文「All figures as posted, not independently verified」標為「貼文引用、未經查證」。工業生產課：單字 5 個（disappointment、sensitive、boom、be set to、monetary policy tightening），文法 3 點（aside from、sensitive to、be set to）。兩課都把事實／觀點／風險分開，並提醒不構成投資建議。

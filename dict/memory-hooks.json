@@ -3834,5 +3834,105 @@
       "https://en.wiktionary.org/wiki/monetary",
       "https://en.wiktionary.org/wiki/tighten"
     ]
+  },
+  "mark to market": {
+    "type": "usage",
+    "lines": [
+      "mark（標記價格）+ to market（照市價）",
+      "不看當初買進的帳面成本，直接改用現在市場上實際交易的價格來重算資產價值。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/mark_to_market"
+    ]
+  },
+  "conservatorship": {
+    "type": "root",
+    "lines": [
+      "conservator（監管人、保管人，來自 conserve 保護）+ -ship（狀態、職位）",
+      "公司交由政府或法院指派的監管人接管經營的狀態，即「託管」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/conservatorship"
+    ]
+  },
+  "tax-loss selling": {
+    "type": "usage",
+    "lines": [
+      "tax（稅）+ loss（虧損）+ selling（賣出）",
+      "年底刻意賣掉賠錢持股、用實現虧損來抵銷其他獲利稅負的「節稅賣壓」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/tax-loss_selling"
+    ]
+  },
+  "imperative": {
+    "type": "story",
+    "lines": [
+      "借自拉丁文 imperātīvus（「命令式的」），語氣比 important 強得多。",
+      "像命令一樣非做不可的事，就是「刻不容緩的、極其重要的」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/imperative"
+    ]
+  },
+  "retained earnings": {
+    "type": "root",
+    "lines": [
+      "retain（保留、留住）+ earnings（獲利）",
+      "公司賺到錢後不發成股利、留在帳上累積資本的部分，就是「保留盈餘」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/retain"
+    ]
+  },
+  "impair": {
+    "type": "root",
+    "lines": [
+      "in-（使…）+ 拉丁文 peiōrāre（變糟，來自 peiōrem「更糟」）",
+      "讓價值或能力變糟＝「損害、削弱」。注意它跟 pair（一對）沒有關係。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/impair"
+    ]
+  },
+  "round up": {
+    "type": "usage",
+    "lines": [
+      "原指把散開的牛羊「趕成一群」，引申成把零散新聞或圖表「彙整、整理精選」。",
+      "當名詞常用 roundup（每日精選、重點彙整）。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/round_up"
+    ]
+  },
+  "viral": {
+    "type": "root",
+    "lines": [
+      "virus（病毒）+ -al（…的）",
+      "像病毒一樣人傳人迅速擴散，在網路上就是「瘋傳的、爆紅的」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/viral"
+    ]
+  },
+  "vibrant": {
+    "type": "root",
+    "lines": [
+      "源自拉丁文 vibrare（振動），與 vibrate 同源。",
+      "一直在震動、很有能量＝「活躍的、熱絡的、充滿活力的」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/vibrant"
+    ]
+  },
+  "trading sentiment": {
+    "type": "root",
+    "lines": [
+      "sentiment 源自拉丁文 sentimentum（感覺、想法）。",
+      "加上 trading 就是市場參與者當下的「交易情緒、市場氣氛」。"
+    ],
+    "src": [
+      "https://en.wiktionary.org/wiki/sentiment"
+    ]
   }
 }
