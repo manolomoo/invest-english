@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-18 — v71：X 投資名人新增 Mark Minervini（昨天大漲不算「跟進日」：成交量縮、廣度偏弱，以 1994–95 與 1998 年對照）
+- 原因：收錄 Mark Minervini（@markminervini）2026-12-18 14:24 UTC（台北 2026-12-18 22:24）的原創長文 2133931391763046578（給客戶的盤前筆記），分析大盤反彈雖亮眼但因 NYSE 與 Nasdaq 量縮而不構成跟進日（FTD）、市場廣度仍偏弱，並以 1994–95 年與 1998 年兩種歷史類比說明操作節奏。X 投資名人專區依既有授權，檢查通過後直接上線。
+- 內容：課文分 17 小段（約兩句一段、不納入純網址）、口語繁中翻譯緊接各段下面；精選單字 6 個（follow-through day、breadth、short covering、analog、distribution、proliferation，均含 KK 音標與交易情境說明）；文法 3 點（Should + S + V 倒裝條件句、no matter how + adj.、not every A ... but no B ... without one，B+C+E 格式）；事實／觀點／風險分開，貼文數字皆標明來源為作者引述，不構成投資建議。
+- 語音以 edge-tts en-US-AndrewNeural 產生；念法補充 FTD/FTDs、TPR、RPR、ESR、VCP、$63.61B、$68B、1994–95，並優化音檔產生順序（先逐句、再小段與全文）與短詞重試機制。
+- 每人只留最新 3 則：Minervini 刪除最舊的 12/11 銀行 AI 攻擊與 FDIC 保障貼文（2131467593965858822）及其專用音檔，保留 2133931391763046578、2133250612372689111、2132942224669433983。Ackman、Anna Wong 各 3 則未變動。
+- 全站 ?v= 與 PAGEVER 統一改 71。version.txt 70 → 71。
+
 ## 2026-12-18 — v70：X 投資名人新增 Anna Wong（過去 24 小時 X 最火三張財經圖：摩根士丹利造市商 Gamma 倉位、Anthropic 生物 AI 曲線、標普兩日滾動報酬）
 - 原因：收錄 Anna Wong（@AnnaEconomist）2026-12-18 12:28 UTC（台北 2026-12-18 20:28）的原創附圖貼文 2133902263307399438，整理過去 24 小時 X 財經圈最瘋傳的三張圖表：摩根士丹利衍生品部門的造市商 Gamma 倉位、@AndrewCurran_ 分享的 Anthropic 生物學 AI 模型曲線、以及 @biancoresearch 的標普 500 兩日滾動報酬率圖。X 投資名人專區依既有授權，檢查通過後直接上線。
 - 內容：課文分 3 小段（每段一句）、中譯緊接各段下面，保留原文拼字（thee、thr）並在譯文簡短標註筆誤；精選單字 6 個（derivative、positioning、runner-up、conjecture、rolling、surge，均含 KK 音標與交易／財經說明）；文法 3 點（plot A against B、rising from A to B、a + N + this + adj + off a low，B+C+E 格式）；事實／觀點／風險分開，附圖數字忠實轉述不捏造，提醒不構成投資建議。
