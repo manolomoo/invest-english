@@ -9,6 +9,238 @@
   },
   "posts": [
     {
+      "id": "2133646029899677773",
+      "url": "https://x.com/AnnaEconomist/status/2133646029899677773",
+      "created_at": "2026-12-17T19:30:29Z",
+      "title": "今早 X 上最火的三張財經圖全在講「科技股有多便宜」：她說 X 上的 AI 討論確實會左右交易情緒",
+      "kind": "original post（原創貼文，附圖）",
+      "text": "I round up the three most viral fintwit chart on X every morning. And this morning, the three most viral ones are all about how cheap tech is. \n\nThe top one in the round up is @GavinSBaker’s chart below, followed by two by @KobeissiLetter .\n\nIt does seem that discussions on X — esp the very vibrant discussion on AI here —  does drive trading sentiment.",
+      "zh": "我每天早上都會整理 X 上最火紅的三張財經圖表（fintwit charts）。而今天早上，最爆紅的三張全都是在講科技股有多便宜。（註：原文 chart 用單數，這裡保留原文。）\n\n這份精選裡排第一的是下面 @GavinSBaker 發的這張圖，緊接著是 @KobeissiLetter 的兩張圖。\n\n看起來 X 上的討論──尤其是這裡非常熱絡的 AI 討論──確實會帶動交易情緒。（註：原文 discussions 為複數卻配 does drive，屬社群貼文隨性寫法，這裡保留原文。）",
+      "paras": [
+        {
+          "en": "I round up the three most viral fintwit chart on X every morning. And this morning, the three most viral ones are all about how cheap tech is.",
+          "zh": "我每天早上都會整理 X 上最火紅的三張財經圖表（fintwit charts）。而今天早上，最爆紅的三張全都是在講科技股有多便宜。（註：原文 chart 用單數，這裡保留原文。）"
+        },
+        {
+          "en": "The top one in the round up is @GavinSBaker’s chart below, followed by two by @KobeissiLetter .",
+          "zh": "這份精選裡排第一的是下面 @GavinSBaker 發的這張圖，緊接著是 @KobeissiLetter 的兩張圖。"
+        },
+        {
+          "en": "It does seem that discussions on X — esp the very vibrant discussion on AI here — does drive trading sentiment.",
+          "zh": "看起來 X 上的討論──尤其是這裡非常熱絡的 AI 討論──確實會帶動交易情緒。（註：原文 discussions 為複數卻配 does drive，屬社群貼文隨性寫法，這裡保留原文。）"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "round up",
+          "pos": "v. phr.",
+          "ipa": "/raʊnd/",
+          "zh": "彙整、整理精選（新聞或資訊）",
+          "note": "當名詞寫成 roundup 或 round-up（每日精選、重點彙整），像文中第二段的 in the round up。片語只標主要單字 round。",
+          "ex": "I round up the three most viral fintwit chart on X every morning.",
+          "ex_zh": "我每天早上都會整理 X 上最火紅的三張財經圖表。"
+        },
+        {
+          "w": "viral",
+          "pos": "adj.",
+          "ipa": "/ˈvaɪrəl/",
+          "zh": "瘋傳的、在網路上爆紅的",
+          "note": "原指「病毒的」，在社群媒體時代常用 go viral（爆紅）或 viral chart（瘋傳的圖表）。",
+          "ex": "the three most viral ones are all about how cheap tech is.",
+          "ex_zh": "最爆紅的那三張全都是在講科技股有多便宜。"
+        },
+        {
+          "w": "vibrant",
+          "pos": "adj.",
+          "ipa": "/ˈvaɪbrənt/",
+          "zh": "活躍的、熱絡的、充滿活力的",
+          "note": "形容討論、市場或社群很有活力，例如 a vibrant discussion（熱絡的討論）、a vibrant market（活絡的市場）。",
+          "ex": "esp the very vibrant discussion on AI here",
+          "ex_zh": "尤其是這裡非常熱絡的 AI 討論"
+        },
+        {
+          "w": "trading sentiment",
+          "pos": "n. phr.",
+          "ipa": "/ˈsɛntəmənt/",
+          "zh": "交易情緒、市場氣氛",
+          "note": "sentiment 指市場整體偏樂觀（bullish）或偏悲觀（bearish）的心理氛圍；drive sentiment＝帶動市場情緒。片語只標主要單字 sentiment。",
+          "ex": "does drive trading sentiment.",
+          "ex_zh": "確實會帶動交易情緒。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "A, followed by B：「排在前面的是 A，緊接著是 B」",
+          "quote": "The top one in the round up is @GavinSBaker’s chart below, followed by two by @KobeissiLetter .",
+          "spoken": "精選裡排第一的是這張圖，後面緊接著另外兩張。",
+          "align": [
+            {
+              "zh": "精選裡排第一的是",
+              "en": "The top one in the round up is"
+            },
+            {
+              "zh": "下面 Gavin Baker 的圖",
+              "en": "@GavinSBaker’s chart below,"
+            },
+            {
+              "zh": "緊接著是",
+              "en": "followed by"
+            },
+            {
+              "zh": "Kobeissi Letter 的兩張",
+              "en": "two by @KobeissiLetter ."
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "The top 【類別】 is 【第一項】, followed by 【下一項】.",
+              "examples": [
+                {
+                  "en": "The top sector today is tech, followed by financials.",
+                  "zh": "今天領漲的板塊是科技股，緊接著是金融股。",
+                  "fills": [
+                    "sector today",
+                    "tech",
+                    "financials"
+                  ]
+                },
+                {
+                  "en": "The top concern is inflation, followed by slow growth.",
+                  "zh": "最受關注的是通膨，緊接著是成長放緩。",
+                  "fills": [
+                    "concern",
+                    "inflation",
+                    "slow growth"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "第 1 名",
+              "text": "@GavinSBaker 的圖"
+            },
+            "arrow": "→ 接著",
+            "to": {
+              "label": "第 2、3 名",
+              "text": "@KobeissiLetter 的兩張圖"
+            }
+          },
+          "note": "followed by 是過去分詞片語（原本是 which is followed by），用來交代排名或先後順序，財經報導列舉前幾名時極常見。"
+        },
+        {
+          "title": "all about + how + 形容詞 + 主詞 + be：「全都是在講…有多…」",
+          "quote": "the three most viral ones are all about how cheap tech is.",
+          "spoken": "最紅的那三張，全都在講科技股現在有多便宜。",
+          "align": [
+            {
+              "zh": "最爆紅的那三張",
+              "en": "the three most viral ones"
+            },
+            {
+              "zh": "全都是在講",
+              "en": "are all about"
+            },
+            {
+              "zh": "科技股有多便宜",
+              "en": "how cheap tech is."
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【主詞】 are all about how 【形容詞】 【對象】 is.",
+              "examples": [
+                {
+                  "en": "The headlines are all about how strong the dollar is.",
+                  "zh": "新聞標題全都在講美元有多強。",
+                  "fills": [
+                    "The headlines",
+                    "strong",
+                    "the dollar"
+                  ]
+                },
+                {
+                  "en": "The reports are all about how tight the labor market is.",
+                  "zh": "這些報告全都在講勞動市場有多緊俏。",
+                  "fills": [
+                    "The reports",
+                    "tight",
+                    "the labor market"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "how + 形容詞 + 主詞 + 動詞 是間接問句語序（注意不是 how cheap is tech），放在介系詞 about 後面當受詞。"
+        },
+        {
+          "title": "助動詞 does / do + 原形動詞（強調語氣）：「確實…、真的…」",
+          "quote": "It does seem that discussions on X — esp the very vibrant discussion on AI here — does drive trading sentiment.",
+          "spoken": "看起來 X 上的討論，確實真的會左右交易情緒。",
+          "align": [
+            {
+              "zh": "看起來確實如此",
+              "en": "It does seem that"
+            },
+            {
+              "zh": "X 上的討論（尤其是這裡熱絡的 AI 討論）",
+              "en": "discussions on X — esp the very vibrant discussion on AI here —"
+            },
+            {
+              "zh": "確實會帶動交易情緒",
+              "en": "does drive trading sentiment."
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "It does seem that 【主詞】 【動詞片語】.",
+              "examples": [
+                {
+                  "en": "It does seem that market sentiment shifts very fast.",
+                  "zh": "市場情緒看起來確實轉變很快。",
+                  "fills": [
+                    "market sentiment",
+                    "shifts very fast"
+                  ]
+                },
+                {
+                  "en": "It does seem that retail flows move short-term prices.",
+                  "zh": "散戶資金流向看起來確實會影響短期價格。",
+                  "fills": [
+                    "retail flows",
+                    "move short-term prices"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "肯定句裡故意在動詞前加上 do / does / did，是用來加強語氣「真的、確實」。原文因為中間插了長破折號（指單數的 discussion），後面順手寫成 does drive，正式寫作對複數 discussions 會寫 do drive。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）於 2026-12-17 19:30 UTC（台北 2026-12-18 03:30）發出這則原創貼文。她寫道自己每天早上會整理 X 上最火紅的三張財經圖（fintwit charts），今早最火的三張全在談科技股有多便宜：第一名是 @GavinSBaker 的圖，後面兩張是 @KobeissiLetter 的圖。附圖為一張截圖，標題為「Tech's valuation relative to the S&P 500 has fallen to its lowest in ten years」，內含一張 Bloomberg 圖表（S5INFT Index，區間 2016/01/01–2026/12/16，圖上標示 Ratio 0.8918、2024/06/18 高點 1.4701、平均 1.1726、2026/12/07 低點 0.8911），下方註明由 @GavinSBaker 於美東時間 12/16 08:27 發布，截至 12/17 約 06:55 有 327.8K 次瀏覽、3.2K 個讚與 324 次轉發（以上數字皆照附圖原樣轉述，未經獨立查證）。",
+        "opinion": "她的觀察與看法是：X 上的討論——尤其是這裡非常熱絡的 AI 討論——看起來確實會左右交易情緒。",
+        "risk": "社群上瘋傳的圖表反映的是當下的關注度與市場情緒，並不代表「估值相對偏低就一定立刻反彈」，不同估值口徑或統計期間也會得出不同解讀。只憑社群熱度追買或反向操作風險都高。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
+      },
+      "units": [
+        {
+          "en": "I round up the three most viral fintwit chart on X every morning. And this morning, the three most viral ones are all about how cheap tech is.",
+          "zh": "我每天早上都會整理 X 上最火紅的三張財經圖表（fintwit charts）。而今天早上，最爆紅的三張全都是在講科技股有多便宜。（註：原文 chart 用單數，這裡保留原文。）"
+        },
+        {
+          "en": "The top one in the round up is @GavinSBaker’s chart below, followed by two by @KobeissiLetter .",
+          "zh": "這份精選裡排第一的是下面 @GavinSBaker 發的這張圖，緊接著是 @KobeissiLetter 的兩張圖。"
+        },
+        {
+          "en": "It does seem that discussions on X — esp the very vibrant discussion on AI here — does drive trading sentiment.",
+          "zh": "看起來 X 上的討論──尤其是這裡非常熱絡的 AI 討論──確實會帶動交易情緒。（註：原文 discussions 為複數卻配 does drive，屬社群貼文隨性寫法，這裡保留原文。）"
+        }
+      ],
+      "audio": "annawong-audio/en_ba0982b68170403f.mp3"
+    },
+    {
       "id": "2133391602370396335",
       "url": "https://x.com/AnnaEconomist/status/2133391602370396335",
       "created_at": "2026-12-17T02:39:29Z",
@@ -546,269 +778,6 @@
         }
       ],
       "audio": "annawong-audio/en_43a0c7d9ccd6e16c.mp3"
-    },
-    {
-      "id": "2133071000606547978",
-      "url": "https://x.com/AnnaEconomist/status/2133071000606547978",
-      "created_at": "2026-12-16T05:25:31Z",
-      "title": "明年走向「技術性衰退」的路出乎意料地不難：她說這不是基準情境，但也不是很難出現的結果",
-      "kind": "original post（原創貼文，附一張圖）",
-      "text": "Like GS, we also think the path to a technical recession (negative gdp growth for two quarters) next year is surprisingly not hard. Not our baseline - but not a hard outcome to get.\n\nWe discuss this @TheTerminal in our outlook.\n\nhttps://blinks.bloomberg.com/news/stories/TQ3UGDT96OSG",
-      "zh": "和高盛（GS）一樣，我們也認為，明年走向技術性衰退（連續兩季 GDP 負成長）的路，出乎意料地不難。 這不是我們的基準情境──但也不是很難出現的結果。\n\n我們在 Bloomberg 終端機（@TheTerminal）上的展望報告裡討論了這件事。",
-      "paras": [
-        {
-          "en": "Like GS, we also think the path to a technical recession (negative gdp growth for two quarters) next year is surprisingly not hard. Not our baseline - but not a hard outcome to get.",
-          "zh": "和高盛（GS）一樣，我們也認為，明年走向技術性衰退（連續兩季 GDP 負成長）的路，出乎意料地不難。 這不是我們的基準情境──但也不是很難出現的結果。"
-        },
-        {
-          "en": "We discuss this @TheTerminal in our outlook.",
-          "zh": "我們在 Bloomberg 終端機（@TheTerminal）上的展望報告裡討論了這件事。"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "technical recession",
-          "pos": "n. phr.",
-          "ipa": "/rɪˈsɛʃən/",
-          "zh": "技術性衰退：連續兩季 GDP（國內生產毛額）負成長",
-          "note": "technical 在這裡是「按技術定義來看的」。原文括號裡就解釋了：negative gdp growth for two quarters = 連續兩季 GDP 負成長。",
-          "ex": "Like GS, we also think the path to a technical recession (negative gdp growth for two quarters) next year is surprisingly not hard.",
-          "ex_zh": "和高盛（GS）一樣，我們也認為，明年走向技術性衰退（連續兩季 GDP 負成長）的路，出乎意料地不難。"
-        },
-        {
-          "w": "baseline",
-          "pos": "n.",
-          "ipa": "/ˈbesˌlaɪn/",
-          "zh": "基準情境、基準預測",
-          "note": "base（基本）+ line（線）。經濟學家的 baseline 是他們認為最可能發生的情境，其他情境是風險情境。",
-          "ex": "Not our baseline - but not a hard outcome to get.",
-          "ex_zh": "這不是我們的基準情境──但也不是很難出現的結果。"
-        },
-        {
-          "w": "outcome",
-          "pos": "n.",
-          "ipa": "/ˈaʊtˌkʌm/",
-          "zh": "結果、結局",
-          "note": "out + come，直觀想成「最後跑出來的東西」。a hard outcome to get = 很難出現的結果。",
-          "ex": "not a hard outcome to get",
-          "ex_zh": "不是很難出現的結果"
-        },
-        {
-          "w": "outlook",
-          "pos": "n.",
-          "ipa": "/ˈaʊtˌlʊk/",
-          "zh": "展望、前景；（研究機構的）展望報告",
-          "note": "look out 是往外看，outlook 是對未來的看法。economic outlook = 經濟展望。",
-          "ex": "We discuss this @TheTerminal in our outlook.",
-          "ex_zh": "我們在 Bloomberg 終端機（@TheTerminal）上的展望報告裡討論了這件事。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "Like A, B also …：「和 A 一樣，B 也…」",
-          "quote": "Like GS, we also think the path to a technical recession … is surprisingly not hard.",
-          "spoken": "跟高盛一樣，我們也這樣想。",
-          "align": [
-            {
-              "zh": "和高盛一樣",
-              "en": "Like GS"
-            },
-            {
-              "zh": "我們也認為",
-              "en": "we also think"
-            },
-            {
-              "zh": "…並不難",
-              "en": "… is surprisingly not hard"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Like 【某人／某機構】, 【另一個人】 also 【看法】.",
-              "examples": [
-                {
-                  "en": "Like GS, we also think the path is not hard.",
-                  "zh": "和高盛一樣，我們也認為這條路不難。",
-                  "fills": [
-                    "GS",
-                    "we",
-                    "think the path is not hard"
-                  ]
-                },
-                {
-                  "en": "Like my brother, I also like coffee.",
-                  "zh": "和我哥哥一樣，我也喜歡咖啡。",
-                  "fills": [
-                    "my brother",
-                    "I",
-                    "like coffee"
-                  ]
-                },
-                {
-                  "en": "Like many analysts, she also expects slower growth.",
-                  "zh": "和許多分析師一樣，她也預期成長會放慢。",
-                  "fills": [
-                    "many analysts",
-                    "she",
-                    "expects slower growth"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "equal",
-            "from": {
-              "label": "GS",
-              "text": "高盛的看法"
-            },
-            "arrow": "＝",
-            "to": {
-              "label": "we",
-              "text": "我們（Anna 的團隊）也這樣看"
-            }
-          },
-          "note": "句首的 Like + 名詞 = 「和…一樣」，後面常搭配 also。注意這裡的 like 不是「喜歡」。"
-        },
-        {
-          "title": "the path to A is (surprisingly) not hard：「走向 A 的路並不難」",
-          "quote": "the path to a technical recession (negative gdp growth for two quarters) next year is surprisingly not hard",
-          "spoken": "要走到衰退，其實沒那麼難。",
-          "align": [
-            {
-              "zh": "走向…的路",
-              "en": "the path to"
-            },
-            {
-              "zh": "技術性衰退",
-              "en": "a technical recession"
-            },
-            {
-              "zh": "明年",
-              "en": "next year"
-            },
-            {
-              "zh": "出乎意料地不難",
-              "en": "is surprisingly not hard"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "The path to 【目標／結果】 is 【難易程度】.",
-              "examples": [
-                {
-                  "en": "The path to a technical recession is surprisingly not hard.",
-                  "zh": "走向技術性衰退的路出乎意料地不難。",
-                  "fills": [
-                    "a technical recession",
-                    "surprisingly not hard"
-                  ]
-                },
-                {
-                  "en": "The path to success is long.",
-                  "zh": "通往成功的路很長。",
-                  "fills": [
-                    "success",
-                    "long"
-                  ]
-                },
-                {
-                  "en": "The path to recovery is not easy.",
-                  "zh": "復甦的路並不容易。",
-                  "fills": [
-                    "recovery",
-                    "not easy"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "path to + 名詞 = 通往…的路、走向…的過程。括號裡的 negative gdp growth for two quarters 是在解釋 technical recession 的定義。"
-        },
-        {
-          "title": "Not A, but not B：「不是 A，但也不是 B」",
-          "quote": "Not our baseline - but not a hard outcome to get.",
-          "spoken": "我們不認為這最可能發生，但它也不難發生。",
-          "align": [
-            {
-              "zh": "不是我們的基準情境",
-              "en": "Not our baseline"
-            },
-            {
-              "zh": "但也不是",
-              "en": "- but not"
-            },
-            {
-              "zh": "很難出現的結果",
-              "en": "a hard outcome to get"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Not 【A】, but not 【B】.",
-              "examples": [
-                {
-                  "en": "Not our baseline, but not a hard outcome to get.",
-                  "zh": "不是我們的基準情境，但也不是很難出現的結果。",
-                  "fills": [
-                    "our baseline",
-                    "a hard outcome to get"
-                  ]
-                },
-                {
-                  "en": "Not my favorite, but not bad.",
-                  "zh": "不是我最喜歡的，但也不差。",
-                  "fills": [
-                    "my favorite",
-                    "bad"
-                  ]
-                },
-                {
-                  "en": "Not a sure thing, but not impossible.",
-                  "zh": "不是十拿九穩，但也不是不可能。",
-                  "fills": [
-                    "a sure thing",
-                    "impossible"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "不是",
-              "text": "our baseline（基準情境）"
-            },
-            "arrow": "但",
-            "to": {
-              "label": "也不是",
-              "text": "a hard outcome to get（很難出現的結果）"
-            }
-          },
-          "note": "兩個 Not 開頭的短句都省略了主詞和動詞（完整是 It is not…）。中間的破折號等於停頓，語氣是「雖然不是前者，但也不是後者」。"
-        }
-      ],
-      "notes": {
-        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）這則原創貼文發在 2026-12-16 05:25 UTC（台北 12/16 13:25），附一張圖。貼文寫道：和高盛（GS）一樣，她們也認為明年走向技術性衰退（原文括號解釋為連續兩季 GDP 負成長）的路出乎意料地不難；這不是她們的基準情境，但也不是很難出現的結果；她們在 Bloomberg 終端機上的展望報告裡討論了這件事，並附上 Bloomberg 連結。附圖是一段投影片文字：「The risk that concerns us most is recession – and the path to one is surprisingly short: AI capex disappoints. If credit conditions tighten sharply in the first quarter of 2027, investment growth could turn negative on an annualized basis in both 2Q and 3Q. A $300-$400 billion shortfall in hyperscalers' capex relative to expectations – even if capex totals $800-900 billion – plus some credit-market frictions, could be enough to tip the economy into recession.」（大意：我們最擔心的風險是衰退，而且走向衰退的路出乎意料地短：AI 資本支出令人失望。如果 2027 年第一季信用條件急遽緊縮，投資成長在第二、三季可能以年化計算轉為負值。大型雲端業者的資本支出比預期少 3,000–4,000 億美元──即使資本支出總額仍有 8,000–9,000 億美元──再加上一些信用市場的摩擦，可能就足以把經濟推入衰退。）附圖沒有標示出處，貼文說「Like GS」，但本頁無法確認附圖是否就是高盛的內容。以上都是貼文與附圖中的說法，本頁沒有另外查證。",
-        "opinion": "以下是她（們）的看法：明年走向技術性衰退的路出乎意料地不難；這不是她們的基準情境，但也不是很難出現的結果。附圖則描述一個情境：AI 資本支出不如預期，加上信用條件緊縮，可能足以把經濟推入衰退（原文用 could，是可能性）。",
-        "risk": "這是情境分析，不是預測：她自己說技術性衰退不是基準情境。經濟與市場走勢難以預測，衰退風險的討論可能讓股市波動加大。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
-      },
-      "units": [
-        {
-          "en": "Like GS, we also think the path to a technical recession (negative gdp growth for two quarters) next year is surprisingly not hard.",
-          "zh": "和高盛（GS）一樣，我們也認為，明年走向技術性衰退（連續兩季 GDP 負成長）的路，出乎意料地不難。"
-        },
-        {
-          "en": "Not our baseline - but not a hard outcome to get.",
-          "zh": "這不是我們的基準情境──但也不是很難出現的結果。"
-        },
-        {
-          "en": "We discuss this @TheTerminal in our outlook.",
-          "zh": "我們在 Bloomberg 終端機（@TheTerminal）上的展望報告裡討論了這件事。"
-        }
-      ],
-      "audio": "annawong-audio/en_bae5f49203161316.mp3"
     }
   ]
 }
