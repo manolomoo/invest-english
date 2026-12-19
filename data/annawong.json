@@ -9,6 +9,268 @@
   },
   "posts": [
     {
+      "id": "2134134889871987036",
+      "url": "https://x.com/AnnaEconomist/status/2134134889871987036",
+      "created_at": "2026-12-19T03:53:02Z",
+      "title": "讀完《大西洋月刊》AI 2027 報導感到不安：聯想到 2020 年初白宮 CEA 與疫情前搶購潮，呼籲經濟學家嚴肅看待",
+      "kind": "quote post（引用貼文）",
+      "text": "I read this Atlantic article. \n\nThis is all very unsettling. \n\nThe last time I remotely felt this way was working at White House CEA in January/Feb 2020, when I knew before most people what was going down. \n\nThe price spikes we saw in Bloomberg Price Project of those essential items when people were hoarding during that week before Thanksgiving also gave me early Covid vibes. \n\nI’m no longer in the mix and have no idea to what extent these doomsday talk of RSI has merit.\n\nStill, I think economists should treat this scenario seriously.",
+      "zh": "我讀了這篇《大西洋月刊》的文章。\n\n這一切讓人非常不安。\n\n我上一次哪怕有一點點這種感覺，是在 2020 年 1、2 月於白宮經濟顧問委員會（CEA）工作時——當時我比大多數人更早知道即將發生什麼事。\n\n我們在「彭博價格計畫」（Bloomberg Price Project）裡看到，感恩節前那一週大家囤貨時，那些民生必需品出現價格飆漲，這也給了我一股疫情初期的既視感。\n\n我現在已經不在政策核心圈裡，也完全不知道這些關於「遞迴自我改進」（RSI）的末日論有多少根據。（註：原文 these doomsday talk 保留原樣。）\n\n不過，我認為經濟學家還是應該嚴肅看待這種情境。",
+      "paras": [
+        {
+          "en": "I read this Atlantic article.",
+          "zh": "我讀了這篇《大西洋月刊》的文章。"
+        },
+        {
+          "en": "This is all very unsettling.",
+          "zh": "這一切讓人非常不安。"
+        },
+        {
+          "en": "The last time I remotely felt this way was working at White House CEA in January/Feb 2020, when I knew before most people what was going down.",
+          "zh": "我上一次哪怕有一點點這種感覺，是在 2020 年 1、2 月於白宮經濟顧問委員會（CEA）工作時——當時我比大多數人更早知道即將發生什麼事。"
+        },
+        {
+          "en": "The price spikes we saw in Bloomberg Price Project of those essential items when people were hoarding during that week before Thanksgiving also gave me early Covid vibes.",
+          "zh": "我們在「彭博價格計畫」（Bloomberg Price Project）裡看到，感恩節前那一週大家囤貨時，那些民生必需品出現價格飆漲，這也給了我一股疫情初期的既視感。"
+        },
+        {
+          "en": "I’m no longer in the mix and have no idea to what extent these doomsday talk of RSI has merit.",
+          "zh": "我現在已經不在政策核心圈裡，也完全不知道這些關於「遞迴自我改進」（RSI）的末日論有多少根據。（註：原文 these doomsday talk 保留原樣。）"
+        },
+        {
+          "en": "Still, I think economists should treat this scenario seriously.",
+          "zh": "不過，我認為經濟學家還是應該嚴肅看待這種情境。"
+        }
+      ],
+      "quote": {
+        "label": "她引用的貼文（《大西洋月刊》報導連結）",
+        "by": "@Natsecjeff",
+        "url": "https://x.com/Natsecjeff/status/2134037999671529714",
+        "text": "The Atlantic: Is The AI Takeover Just Six Months Away?\n\nA report envisions an apocalyptic turn of events in 2027.",
+        "summary": "轉貼《大西洋月刊》文章〈AI 接管只剩六個月了嗎？〉，指一份報告描繪 2027 年可能出現災難性的局勢轉折。",
+        "note": "Anna Wong 引用這則貼文後，聯想到自己 2020 年初在白宮經濟顧問委員會（CEA）的經驗與彭博價格追蹤數據。"
+      },
+      "vocab": [
+        {
+          "w": "unsettling",
+          "pos": "adj.",
+          "ipa": "/ʌnˈsɛtlɪŋ/",
+          "zh": "令人不安的、心裡毛毛的",
+          "note": "常用來形容新聞、數據或市場訊號「讓人心裡不踏實、感覺不對勁」，語氣比 scary 委婉但更有警覺感。",
+          "ex": "This is all very unsettling.",
+          "ex_zh": "這一切讓人非常不安。"
+        },
+        {
+          "w": "price spikes",
+          "pos": "n. phr.",
+          "ipa": "/praɪs spaɪks/",
+          "zh": "價格飆漲、價格急升",
+          "note": "spike 原指尖刺，在財經與總經新聞中指物價、利率或波動率短時間內「急劇衝高」。",
+          "ex": "The price spikes we saw in Bloomberg Price Project of those essential items",
+          "ex_zh": "我們在彭博價格計畫中看到那些民生必需品的價格飆漲"
+        },
+        {
+          "w": "hoarding",
+          "pos": "v. / n.",
+          "ipa": "/ˈhɔrdɪŋ/",
+          "zh": "囤貨、搶購囤積",
+          "note": "指因恐慌或預期缺貨而大量買進並囤積物資（如必需品、原物料或現金），常在危機初期推升短期物價。",
+          "ex": "when people were hoarding during that week before Thanksgiving",
+          "ex_zh": "在感恩節前那一週大家囤貨的時候"
+        },
+        {
+          "w": "doomsday",
+          "pos": "n. / adj.",
+          "ipa": "/ˈdumzˌde/",
+          "zh": "末日的、世界末日（般的）",
+          "note": "財經與總經評論常用 doomsday talk / doomsday scenario 指「極端悲觀的末日論／最壞情境預測」。",
+          "ex": "have no idea to what extent these doomsday talk of RSI has merit.",
+          "ex_zh": "完全不知道這些關於 RSI 的末日論有多少根據。"
+        },
+        {
+          "w": "merit",
+          "pos": "n.",
+          "ipa": "/ˈmɛrɪt/",
+          "zh": "根據、道理、價值",
+          "note": "have merit 是高頻正式用法，意思是「有道理、站得住腳、值得採信」，在研究報告與法說會評論很常見。",
+          "ex": "have no idea to what extent these doomsday talk of RSI has merit.",
+          "ex_zh": "完全不知道這些關於 RSI 的末日論有多少根據。"
+        },
+        {
+          "w": "scenario",
+          "pos": "n.",
+          "ipa": "/səˈnɛrɪˌo/",
+          "zh": "情境、假設劇本",
+          "note": "總經與投資分析常講 base-case scenario（基準情境）、worst-case scenario（最壞情境），指對未來走向的推演。",
+          "ex": "Still, I think economists should treat this scenario seriously.",
+          "ex_zh": "不過，我認為經濟學家還是應該嚴肅看待這種情境。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "The last time + 子句 + was + V-ing / 名詞：「我上一次…是在…」",
+          "quote": "The last time I remotely felt this way was working at White House CEA in January/Feb 2020, when I knew before most people what was going down.",
+          "spoken": "我上一次哪怕有一點點這種感覺，是在 2020 年 1、2 月白宮經濟顧問委員會工作時。",
+          "align": [
+            {
+              "zh": "上一次",
+              "en": "The last time"
+            },
+            {
+              "zh": "我哪怕有一點點這種感覺",
+              "en": "I remotely felt this way"
+            },
+            {
+              "zh": "是在 2020 年 1、2 月白宮 CEA 工作時",
+              "en": "was working at White House CEA in January/Feb 2020"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "The last time I felt 【感受】 was 【過去某個時期或經歷】.",
+              "examples": [
+                {
+                  "en": "The last time I felt this cautious was during the early market sell-off.",
+                  "zh": "我上一次覺得這麼謹慎，是在市場下跌初期的時候。",
+                  "fills": [
+                    "this cautious",
+                    "during the early market sell-off"
+                  ]
+                },
+                {
+                  "en": "The last time I felt this uneasy was watching credit spreads widen rapidly.",
+                  "zh": "我上一次覺得這麼不安，是看著信用利差快速擴大的時候。",
+                  "fills": [
+                    "this uneasy",
+                    "watching credit spreads widen rapidly"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "sequence",
+            "from": {
+              "label": "過去經驗",
+              "text": "2020 年初在白宮 CEA 的警覺感"
+            },
+            "arrow": "→ 再次浮現",
+            "to": {
+              "label": "當下感受",
+              "text": "讀完《大西洋月刊》AI 2027 報導的不安"
+            }
+          },
+          "note": "The last time… was… 用來把「現在的感受」直接連結到「過去某次難忘的經驗」；加上 remotely（哪怕一丁點）能強調這段期間幾乎從未有過類似感覺。"
+        },
+        {
+          "title": "have no idea to what extent + 子句：「完全不知道…到什麼程度」",
+          "quote": "I’m no longer in the mix and have no idea to what extent these doomsday talk of RSI has merit.",
+          "spoken": "我已經不在核心圈裡，完全不知道這些關於 RSI 的末日論到底有多少根據。",
+          "align": [
+            {
+              "zh": "完全不知道",
+              "en": "have no idea"
+            },
+            {
+              "zh": "到什麼程度（有多少）",
+              "en": "to what extent"
+            },
+            {
+              "zh": "這些關於 RSI 的末日論",
+              "en": "these doomsday talk of RSI"
+            },
+            {
+              "zh": "站得住腳／有根據",
+              "en": "has merit."
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Analysts have no idea to what extent 【變數】 will 【影響】.",
+              "examples": [
+                {
+                  "en": "Analysts have no idea to what extent tariffs will lift consumer prices.",
+                  "zh": "分析師完全不知道關稅會把消費物價推高到什麼程度。",
+                  "fills": [
+                    "tariffs",
+                    "lift consumer prices"
+                  ]
+                },
+                {
+                  "en": "Analysts have no idea to what extent automation will reshape hiring.",
+                  "zh": "分析師完全不知道自動化會把招聘市場重塑到什麼程度。",
+                  "fills": [
+                    "automation",
+                    "reshape hiring"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "to what extent 是財經與經濟分析極常用的片語，意思是「在多大程度上」；搭配 have no idea 或 it is unclear，用來坦承目前無法量化影響幅度。"
+        },
+        {
+          "title": "Still, + 主句 + treat A seriously：「不過，還是應該嚴肅看待 A」",
+          "quote": "Still, I think economists should treat this scenario seriously.",
+          "spoken": "話雖如此，我還是覺得經濟學家應該認真看待這個情境。",
+          "align": [
+            {
+              "zh": "不過／話雖如此",
+              "en": "Still,"
+            },
+            {
+              "zh": "我認為經濟學家應該",
+              "en": "I think economists should"
+            },
+            {
+              "zh": "嚴肅看待這種情境",
+              "en": "treat this scenario seriously."
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Still, investors should treat 【風險或訊號】 seriously.",
+              "examples": [
+                {
+                  "en": "Still, investors should treat liquidity risks seriously.",
+                  "zh": "不過，投資人還是應該嚴肅看待流動性風險。",
+                  "fills": [
+                    "liquidity risks"
+                  ]
+                },
+                {
+                  "en": "Still, investors should treat early warning signs seriously.",
+                  "zh": "不過，投資人還是應該嚴肅看待早期警訊。",
+                  "fills": [
+                    "early warning signs"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "保留態度",
+              "text": "不確定 RSI 末日論有多少根據"
+            },
+            "arrow": "→ Still, 轉折",
+            "to": {
+              "label": "專業呼籲",
+              "text": "經濟學家仍應嚴肅看待這個情境"
+            }
+          },
+          "note": "句首放 Still, 比 However 更口語自然，用來承接前一句的保留或讓步，轉折帶出自己真正想強調的結論。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）於 2026-12-19 03:53 UTC（台北 2026-12-19 11:53）引用 @Natsecjeff 轉貼《大西洋月刊》（The Atlantic）關於「AI 2027」報告的文章連結。她在貼文中提到自己曾於 2020 年 1 至 2 月任職白宮經濟顧問委員會（CEA），並提到「彭博價格計畫」（Bloomberg Price Project）在感恩節前一週觀察到民眾囤貨期間部分民生必需品價格飆漲。貼文中的 RSI 通常指 AI 領域的「遞迴自我改進」（Recursive Self-Improvement）。",
+        "opinion": "她把讀完該篇報導後的不安感類比為 2020 年初在白宮 CEA 的感受，並將感恩節前必需品搶購漲價形容為「疫情初期的既視感」（early Covid vibes）；同時她坦言自己已不在政策核心圈，無法判斷這些 RSI 末日論有多少根據，但認為經濟學家仍應嚴肅看待這個情境——以上皆屬她個人的主觀感受、歷史類比與專業呼籲。",
+        "risk": "極端科技或總經情境（如末日論報告）容易引發市場恐慌或過度反應，但這類情境發生的機率與時間點高度不確定；單週的物價波動也可能受季節性或短期事件影響，不能直接等同於全面通膨或系統性危機。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
+      },
+      "audio": "annawong-audio/en_59a722e2272e048c.mp3"
+    },
+    {
       "id": "2133902263307399438",
       "url": "https://x.com/AnnaEconomist/status/2133902263307399438",
       "created_at": "2026-12-18T12:28:40Z",
@@ -515,252 +777,6 @@
         }
       ],
       "audio": "annawong-audio/en_ba0982b68170403f.mp3"
-    },
-    {
-      "id": "2133391602370396335",
-      "url": "https://x.com/AnnaEconomist/status/2133391602370396335",
-      "created_at": "2026-12-17T02:39:29Z",
-      "title": "工業生產數據令人失望：她說除了金融條件和房市，這是下一個對利率較敏感的領域，2026 年的製造業榮景預計在 2027 年放緩",
-      "kind": "original post（原創貼文）",
-      "text": "On the disappointment of industrial production data today — aside from financial conditions and housing, this is the next more sensitive area to interest rates.\n\nThe manufacturing boom that we experienced in 2026 is set to slow going into 2027. A feature of monetary policy tightening.",
-      "zh": "關於今天工業生產數據令人失望這件事──除了金融條件和房市之外，這是下一個對利率比較敏感的領域。\n\n我們在 2026 年經歷的製造業榮景，預計進入 2027 年時會放緩。這是貨幣政策緊縮的一個特徵。",
-      "paras": [
-        {
-          "en": "On the disappointment of industrial production data today — aside from financial conditions and housing, this is the next more sensitive area to interest rates.",
-          "zh": "關於今天工業生產數據令人失望這件事──除了金融條件和房市之外，這是下一個對利率比較敏感的領域。"
-        },
-        {
-          "en": "The manufacturing boom that we experienced in 2026 is set to slow going into 2027. A feature of monetary policy tightening.",
-          "zh": "我們在 2026 年經歷的製造業榮景，預計進入 2027 年時會放緩。這是貨幣政策緊縮的一個特徵。"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "disappointment",
-          "pos": "n.",
-          "ipa": "/ˌdɪsəˈpɔɪntmənt/",
-          "zh": "失望；令人失望的事（結果不如預期）",
-          "note": "動詞是 disappoint。市場上 the disappointment of the data 指數據不如預期，常造成相關資產價格波動。",
-          "ex": "On the disappointment of industrial production data today",
-          "ex_zh": "關於今天工業生產數據令人失望這件事"
-        },
-        {
-          "w": "sensitive",
-          "pos": "adj.",
-          "ipa": "/ˈsɛnsətɪv/",
-          "zh": "敏感的；容易受影響的",
-          "note": "sensitive to + 名詞 = 對…敏感。an area sensitive to interest rates = 容易受利率影響的領域，例如房市、製造業。",
-          "ex": "this is the next more sensitive area to interest rates",
-          "ex_zh": "這是下一個對利率比較敏感的領域"
-        },
-        {
-          "w": "boom",
-          "pos": "n.",
-          "ipa": "/bum/",
-          "zh": "繁榮、榮景；快速成長",
-          "note": "相反詞是 bust（蕭條、崩跌）。boom and bust = 繁榮與蕭條的循環。manufacturing boom = 製造業榮景。",
-          "ex": "The manufacturing boom that we experienced in 2026 is set to slow going into 2027.",
-          "ex_zh": "我們在 2026 年經歷的製造業榮景，預計進入 2027 年時會放緩。"
-        },
-        {
-          "w": "be set to",
-          "pos": "phr.",
-          "ipa": "/sɛt/",
-          "zh": "預計會…、即將…",
-          "form": "is set to",
-          "note": "be set to + 原形動詞，表示預期接下來會發生，新聞標題很常用，例如 is set to rise（預計上升）。",
-          "ex": "is set to slow going into 2027",
-          "ex_zh": "預計進入 2027 年時會放緩"
-        },
-        {
-          "w": "monetary policy tightening",
-          "pos": "n. phr.",
-          "ipa": "/ˈmʌnəˌtɛrɪ/",
-          "zh": "貨幣政策緊縮",
-          "note": "monetary（貨幣的）policy（政策）+ tightening（收緊）。央行升息或收回資金，讓借錢變貴，就是緊縮；相反是 easing（寬鬆）。",
-          "ex": "A feature of monetary policy tightening.",
-          "ex_zh": "這是貨幣政策緊縮的一個特徵。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "aside from A and B：「除了 A 和 B 之外」",
-          "quote": "aside from financial conditions and housing, this is the next more sensitive area to interest rates",
-          "spoken": "除了金融情勢和房市，下一個就是這裡。",
-          "align": [
-            {
-              "zh": "除了…之外",
-              "en": "aside from"
-            },
-            {
-              "zh": "金融條件和房市",
-              "en": "financial conditions and housing"
-            },
-            {
-              "zh": "這是下一個對利率比較敏感的領域",
-              "en": "this is the next more sensitive area to interest rates"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Aside from 【其他項目】, 【主題】 is 【描述】.",
-              "examples": [
-                {
-                  "en": "Aside from housing, manufacturing is sensitive to interest rates.",
-                  "zh": "除了房市，製造業也對利率敏感。",
-                  "fills": [
-                    "housing",
-                    "manufacturing",
-                    "sensitive to interest rates"
-                  ]
-                },
-                {
-                  "en": "Aside from the weather, the trip was great.",
-                  "zh": "除了天氣之外，這趟旅行很棒。",
-                  "fills": [
-                    "the weather",
-                    "the trip",
-                    "great"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "aside from = apart from = 除了…之外。句首的 aside from 片語後面通常加逗號。"
-        },
-        {
-          "title": "sensitive to + 名詞：「對…敏感」",
-          "quote": "the next more sensitive area to interest rates",
-          "spoken": "這個領域很容易受到利率影響。",
-          "align": [
-            {
-              "zh": "下一個",
-              "en": "the next"
-            },
-            {
-              "zh": "比較敏感的",
-              "en": "more sensitive"
-            },
-            {
-              "zh": "領域",
-              "en": "area"
-            },
-            {
-              "zh": "對利率",
-              "en": "to interest rates"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【某事物】 is sensitive to 【影響因素】.",
-              "examples": [
-                {
-                  "en": "Housing is sensitive to interest rates.",
-                  "zh": "房市對利率很敏感。",
-                  "fills": [
-                    "Housing",
-                    "interest rates"
-                  ]
-                },
-                {
-                  "en": "Tech stocks are sensitive to bond yields.",
-                  "zh": "科技股對債券殖利率很敏感。",
-                  "fills": [
-                    "Tech stocks",
-                    "bond yields"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "原文把 to interest rates 放到 area 後面：sensitive area to interest rates = 對利率敏感的領域。比較級 more sensitive = 比較敏感。"
-        },
-        {
-          "title": "be set to + 原形動詞：「預計會…」",
-          "quote": "The manufacturing boom that we experienced in 2026 is set to slow going into 2027.",
-          "spoken": "製造業的榮景預計明年會慢下來。",
-          "align": [
-            {
-              "zh": "製造業榮景",
-              "en": "The manufacturing boom"
-            },
-            {
-              "zh": "我們在 2026 年經歷的",
-              "en": "that we experienced in 2026"
-            },
-            {
-              "zh": "預計會",
-              "en": "is set to"
-            },
-            {
-              "zh": "放緩",
-              "en": "slow"
-            },
-            {
-              "zh": "進入 2027 年時",
-              "en": "going into 2027"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【主詞】 is set to 【原形動詞】 【時間】.",
-              "examples": [
-                {
-                  "en": "The manufacturing boom is set to slow next year.",
-                  "zh": "製造業榮景預計明年會放緩。",
-                  "fills": [
-                    "The manufacturing boom",
-                    "slow",
-                    "next year"
-                  ]
-                },
-                {
-                  "en": "The company is set to report earnings on Friday.",
-                  "zh": "這家公司預計星期五公布財報。",
-                  "fills": [
-                    "The company",
-                    "report earnings",
-                    "on Friday"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "sequence",
-            "from": {
-              "label": "2026",
-              "text": "製造業榮景"
-            },
-            "arrow": "→ 進入",
-            "to": {
-              "label": "2027",
-              "text": "預計放緩"
-            }
-          },
-          "note": "be set to + 原形動詞表示預期或安排好的事。that we experienced in 2026 是關係子句，修飾 boom。going into + 年份 = 進入那一年的時候。"
-        }
-      ],
-      "notes": {
-        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）這則原創貼文發在 2026-12-17 02:39 UTC（台北 12/17 10:39）；X 顯示這則經過編輯，這裡用的是最後一版。她寫道：關於今天工業生產數據令人失望這件事，除了金融條件和房市之外，這是下一個對利率比較敏感的領域；她們在 2026 年經歷的製造業榮景，預計進入 2027 年時會放緩；這是貨幣政策緊縮的一個特徵。貼文沒有附上工業生產的具體數字，本頁也不補。",
-        "opinion": "以下是她的看法：工業生產是繼金融條件和房市之後，下一個對利率比較敏感的領域；2026 年的製造業榮景預計在 2027 年放緩，而這是貨幣政策緊縮的特徵之一。",
-        "risk": "這是她對經濟數據的解讀和預期，不是預測保證，之後的數據可能不同。經濟數據和利率預期會影響股市與債市，波動可能加大。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
-      },
-      "units": [
-        {
-          "en": "On the disappointment of industrial production data today — aside from financial conditions and housing, this is the next more sensitive area to interest rates.",
-          "zh": "關於今天工業生產數據令人失望這件事──除了金融條件和房市之外，這是下一個對利率比較敏感的領域。"
-        },
-        {
-          "en": "The manufacturing boom that we experienced in 2026 is set to slow going into 2027.",
-          "zh": "我們在 2026 年經歷的製造業榮景，預計進入 2027 年時會放緩。"
-        },
-        {
-          "en": "A feature of monetary policy tightening.",
-          "zh": "這是貨幣政策緊縮的一個特徵。"
-        }
-      ],
-      "audio": "annawong-audio/en_8db0c30abb245e9b.mp3"
     }
   ]
 }

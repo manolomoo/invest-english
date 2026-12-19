@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-19 — v72：X 投資名人新增 Anna Wong 12/19 引用貼文（讀完《大西洋月刊》AI 2027 報導感到不安，呼籲經濟學家嚴肅看待）；每人只留最新 3 則
+- 原因：例行巡檢抓到 Anna Wong（@AnnaEconomist）2026-12-19 03:53 UTC（台北 11:53）引用貼文（id 2134134889871987036），提到白宮 CEA 2020 年初經驗、彭博價格計畫（Bloomberg Price Project）感恩節前必需品搶購漲價與 AI 2027／RSI 總經情境，具份量且與總體經濟風險相關，收錄至 X 投資名人專區。同輪另 3 則（一句話短評、純圖、純連結）略過不收。
+- 內容：依原文分 6 小段、中譯緊接各段下；精選 6 個單字（unsettling、price spikes、hoarding、doomsday、merit、scenario，含 KK 音標）；3 個 B+C+E 文法點（The last time… was…、have no idea to what extent…、Still, … treat A seriously）；事實／觀點／風險提醒分開。
+- 語音：以 edge-tts en-US-AndrewNeural 產生新課各段、全文、單字與文法例句音檔，並自動清除不再被引用的舊音檔。
+- 每人只留最新 3 則：Anna Wong 刪除最舊的 12/17 工業生產數據貼文（2133391602370396335）及其專用音檔，保留 2134134889871987036、2133902263307399438、2133646029899677773。
+- 全站 ?v= 與 PAGEVER 統一改 72。version.txt 71 → 72。
+
 ## 2026-12-18 — v71：X 投資名人新增 Mark Minervini（昨天大漲不算「跟進日」：成交量縮、廣度偏弱，以 1994–95 與 1998 年對照）
 - 原因：收錄 Mark Minervini（@markminervini）2026-12-18 14:24 UTC（台北 2026-12-18 22:24）的原創長文 2133931391763046578（給客戶的盤前筆記），分析大盤反彈雖亮眼但因 NYSE 與 Nasdaq 量縮而不構成跟進日（FTD）、市場廣度仍偏弱，並以 1994–95 年與 1998 年兩種歷史類比說明操作節奏。X 投資名人專區依既有授權，檢查通過後直接上線。
 - 內容：課文分 17 小段（約兩句一段、不納入純網址）、口語繁中翻譯緊接各段下面；精選單字 6 個（follow-through day、breadth、short covering、analog、distribution、proliferation，均含 KK 音標與交易情境說明）；文法 3 點（Should + S + V 倒裝條件句、no matter how + adj.、not every A ... but no B ... without one，B+C+E 格式）；事實／觀點／風險分開，貼文數字皆標明來源為作者引述，不構成投資建議。
