@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-20 — v73：X 投資名人新增 Bill Ackman 12/20 引用貼文（轉引 Master Investor 訪談 17 點整理：直呼持股低估堪比 2020 年 3 月）；每人只留最新 3 則
+- 原因：例行巡檢抓到 Bill Ackman（@BillAckman）2026-12-20 12:08 UTC（台北 20:08）引用貼文（id 2134621868585783344），短評「A very good summary.」並引用 @BoringBiz_ 整理的 17 點 Master Investor podcast 訪談重點；內容同時涵蓋投資估值、Fed、AI 顛覆，且明言 Pershing 最優質持股低估程度堪比 2020 年 3 月（符合收錄與 Ackman 喊便宜提醒條件）。同輪另一則（2134622922757050477，短評「Agreed.」引用巴菲特遺囑慈善討論）與投資無直接關聯，略過不收。
+- 內容：課文分 38 小段（約兩句一段）、中譯緊接各段下；精選 6 個單字（indexation、float、compress、impair、table stakes、re-rate，均含 KK 音標）；3 個 B+C+E 文法點（Either A or B, which ...、not because A, but because B、What + S + V + is + (to) V）；事實／觀點／風險分開，明確利益揭露並提醒過往喊便宜未經系統性驗證、不構成投資建議。
+- 語音：以 edge-tts en-US-AndrewNeural 產生新課各段、全文、單字與文法例句音檔，並自動清除不再被引用的舊音檔。
+- 每人只留最新 3 則：Ackman 刪除最舊的 12/06 Legora 貼文（2129622274537869643）及其專用音檔，保留 2134621868585783344、2133711280804389188、2131126660481393140。Minervini、Anna Wong 各 3 則未變動。
+- 全站 ?v= 與 PAGEVER 統一改 73。version.txt 72 → 73。
+
 ## 2026-12-19 — v72：X 投資名人新增 Anna Wong 12/19 引用貼文（讀完《大西洋月刊》AI 2027 報導感到不安，呼籲經濟學家嚴肅看待）；每人只留最新 3 則
 - 原因：例行巡檢抓到 Anna Wong（@AnnaEconomist）2026-12-19 03:53 UTC（台北 11:53）引用貼文（id 2134134889871987036），提到白宮 CEA 2020 年初經驗、彭博價格計畫（Bloomberg Price Project）感恩節前必需品搶購漲價與 AI 2027／RSI 總經情境，具份量且與總體經濟風險相關，收錄至 X 投資名人專區。同輪另 3 則（一句話短評、純圖、純連結）略過不收。
 - 內容：依原文分 6 小段、中譯緊接各段下；精選 6 個單字（unsettling、price spikes、hoarding、doomsday、merit、scenario，含 KK 音標）；3 個 B+C+E 文法點（The last time… was…、have no idea to what extent…、Still, … treat A seriously）；事實／觀點／風險提醒分開。
