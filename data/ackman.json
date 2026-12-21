@@ -8,6 +8,579 @@
   },
   "posts": [
     {
+      "id": "2134771986660561270",
+      "url": "https://x.com/BillAckman/status/2134771986660561270",
+      "created_at": "2026-12-20T22:04:38Z",
+      "title": "「為什麼要跟縱火犯買滅火器？」──Ackman 呼應微軟執行長，喊話 Anthropic 與 OpenAI 按成本價提供資安防禦模型",
+      "kind": "quote tweet（引用微軟執行長 Satya Nadella 的 X 長文）",
+      "text": "A thoughtful piece from @satyanadella on cyber and frontier labs. Among other points, he makes a compelling case that the frontier labs should provide access to their models at cost for cyber defense as the frontier AI companies have effectively enabled the cyber criminals that are attacking us. \n\nAs Jamie Dimon put it, why should we be buying fire extinguishers from the arsonists?\n\n@AnthropicAI and @OpenAI, what doth you say?\n\nWhich of you will do the right thing first?",
+      "zh": "微軟執行長 Satya Nadella（@satyanadella）針對資安與前沿 AI 實驗室寫了一篇很有深度的文章。除了其他觀點外，他提出了一個很有說服力的論點：前沿實驗室應該以「成本價」提供模型給資安防禦使用，因為這些前沿 AI 公司實際上已經助長了正在攻擊我們的網路罪犯。\n\n就像摩根大通執行長 Jamie Dimon 說的：我們為什麼要跟縱火犯買滅火器？\n\nAnthropic（@AnthropicAI）和 OpenAI（@OpenAI），你們怎麼說？\n\n你們哪一家要先做對的事？",
+      "paras": [
+        {
+          "en": "A thoughtful piece from @satyanadella on cyber and frontier labs. Among other points, he makes a compelling case that the frontier labs should provide access to their models at cost for cyber defense as the frontier AI companies have effectively enabled the cyber criminals that are attacking us.",
+          "zh": "微軟執行長 Satya Nadella（@satyanadella）針對資安與前沿 AI 實驗室寫了一篇很有深度的文章。除了其他觀點外，他提出了一個很有說服力的論點：前沿實驗室應該以「成本價」提供模型給資安防禦使用，因為這些前沿 AI 公司實際上已經助長了正在攻擊我們的網路罪犯。"
+        },
+        {
+          "en": "As Jamie Dimon put it, why should we be buying fire extinguishers from the arsonists?",
+          "zh": "就像摩根大通執行長 Jamie Dimon 說的：我們為什麼要跟縱火犯買滅火器？"
+        },
+        {
+          "en": "@AnthropicAI and @OpenAI, what doth you say?",
+          "zh": "Anthropic（@AnthropicAI）和 OpenAI（@OpenAI），你們怎麼說？"
+        },
+        {
+          "en": "Which of you will do the right thing first?",
+          "zh": "你們哪一家要先做對的事？"
+        }
+      ],
+      "quote": {
+        "label": "他引用的貼文（微軟執行長 Satya Nadella 的 X 長文）",
+        "by": "@satyanadella（微軟執行長 Satya Nadella）",
+        "url": "https://x.com/satyanadella/status/2134674194805731805",
+        "text": "The asymmetry of fire and new physics of cyber\n\nJamie Dimon recently compared paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.” I've been reflecting on that, and I understand his frustration…（引用，節錄）",
+        "summary": "微軟執行長 Satya Nadella 發表題為〈The asymmetry of fire and new physics of cyber〉的 X 長文，從摩根大通執行長 Jamie Dimon「向縱火犯買滅火器」的比喻切入，討論前沿 AI 實驗室與網路資安防禦的新局面。",
+        "note": "原貼文連結至 X 長文，Ackman 摘錄其中「以成本價提供資安防禦模型」的論點並點名 Anthropic 與 OpenAI 回應。"
+      },
+      "vocab": [
+        {
+          "w": "frontier",
+          "pos": "n./adj.",
+          "ipa": "/frʌnˈtɪr/",
+          "zh": "前沿（領域）、最尖端的",
+          "note": "科技與 AI 投資常見 frontier labs／frontier models，指開發最頂尖大型模型的 AI 實驗室或模型。",
+          "ex": "frontier labs should provide access to their models",
+          "ex_zh": "前沿實驗室應該開放模型使用權"
+        },
+        {
+          "w": "compelling",
+          "pos": "adj.",
+          "ipa": "/kəmˈpɛlɪŋ/",
+          "zh": "有說服力的、令人信服的",
+          "note": "財經與商業評論常用 make a compelling case，表示「提出很有說服力的論點或投資理由」。",
+          "ex": "he makes a compelling case",
+          "ex_zh": "他提出了一個很有說服力的論點"
+        },
+        {
+          "w": "at cost",
+          "pos": "phr.",
+          "ipa": "/kɔst/",
+          "zh": "按成本價、不加價（只收成本）",
+          "note": "商業定價常見用語，相對於 at a markup（加價賣）或 at a premium（溢價）。片語只標主要單字 cost。",
+          "ex": "provide access to their models at cost",
+          "ex_zh": "按成本價提供他們模型的使用權"
+        },
+        {
+          "w": "enable",
+          "pos": "v.",
+          "ipa": "/ɪnˈebəl/",
+          "zh": "助長、使…得以做到",
+          "note": "一般意思是「賦能、使能夠」，但在負面語境裡常譯為「變相助長、給了對方作惡的工具」。",
+          "ex": "have effectively enabled the cyber criminals",
+          "ex_zh": "實際上已經助長了網路罪犯"
+        },
+        {
+          "w": "arsonist",
+          "pos": "n.",
+          "ipa": "/ˈɑrsənɪst/",
+          "zh": "縱火犯",
+          "note": "比喻「自己製造麻煩或危機的人」；Jamie Dimon 用「跟縱火犯買滅火器」諷刺付高價向製造資安風險的 AI 公司買防禦工具。",
+          "ex": "buying fire extinguishers from the arsonists",
+          "ex_zh": "跟縱火犯買滅火器"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "make a compelling case that + 子句：「提出很有說服力的論點，主張…」",
+          "quote": "Among other points, he makes a compelling case that the frontier labs should provide access to their models at cost for cyber defense.",
+          "spoken": "他講得很有道理，說公司應該先把現金留著。",
+          "align": [
+            {
+              "zh": "除了其他觀點外",
+              "en": "Among other points,"
+            },
+            {
+              "zh": "他提出很有說服力的論點",
+              "en": "he makes a compelling case"
+            },
+            {
+              "zh": "主張前沿實驗室應該按成本價提供模型",
+              "en": "that the frontier labs should provide access to their models at cost"
+            },
+            {
+              "zh": "用於資安防禦",
+              "en": "for cyber defense"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【誰】 makes a compelling case that 【主張什麼】.",
+              "examples": [
+                {
+                  "en": "The analyst makes a compelling case that costs will fall.",
+                  "zh": "這位分析師很有說服力地指出成本將會下降。",
+                  "fills": [
+                    "The analyst",
+                    "costs will fall"
+                  ]
+                },
+                {
+                  "en": "She makes a compelling case that we should wait.",
+                  "zh": "她很有說服力地主張我們應該再等等。",
+                  "fills": [
+                    "She",
+                    "we should wait"
+                  ]
+                },
+                {
+                  "en": "The report makes a compelling case that demand is shifting.",
+                  "zh": "這份報告很有說服力地說明需求正在轉移。",
+                  "fills": [
+                    "The report",
+                    "demand is shifting"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "make a case that ... 是商業英文裡很常用的「提出論點主張…」，中間加 compelling（有說服力的）或 strong（強而有力的）就能表達你很認同對方的論述。"
+        },
+        {
+          "title": "... as + 原因子句：「…，因為…」",
+          "quote": "...should provide access to their models at cost for cyber defense as the frontier AI companies have effectively enabled the cyber criminals that are attacking us.",
+          "spoken": "我們提早出門，因為路上塞車。",
+          "align": [
+            {
+              "zh": "應該按成本價提供模型給資安防禦",
+              "en": "should provide access to their models at cost for cyber defense"
+            },
+            {
+              "zh": "因為",
+              "en": "as"
+            },
+            {
+              "zh": "前沿 AI 公司實際上已經助長了",
+              "en": "the frontier AI companies have effectively enabled"
+            },
+            {
+              "zh": "正在攻擊我們的網路罪犯",
+              "en": "the cyber criminals that are attacking us"
+            }
+          ],
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "原因（as）",
+              "text": "前沿 AI 公司實際上助長了網路罪犯"
+            },
+            "arrow": "→ 主張",
+            "to": {
+              "label": "應負責任",
+              "text": "應按成本價提供資安防禦模型"
+            }
+          },
+          "drills": [
+            {
+              "pattern": "【結果／做法】 as 【原因】.",
+              "examples": [
+                {
+                  "en": "We cut spending as sales slowed down.",
+                  "zh": "我們削減了支出，因為銷售放緩了。",
+                  "fills": [
+                    "We cut spending",
+                    "sales slowed down"
+                  ]
+                },
+                {
+                  "en": "The firm kept more cash as borrowing became expensive.",
+                  "zh": "公司留了更多現金，因為借錢變貴了。",
+                  "fills": [
+                    "The firm kept more cash",
+                    "borrowing became expensive"
+                  ]
+                },
+                {
+                  "en": "Investors stayed cautious as the rules remained unclear.",
+                  "zh": "投資人保持謹慎，因為規定還不明確。",
+                  "fills": [
+                    "Investors stayed cautious",
+                    "the rules remained unclear"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "as 放在兩個子句中間時常當「因為」用，語氣比 because 稍微書面、自然流暢，財經評論和商務書信非常常見。"
+        },
+        {
+          "title": "As + 某人 + put it, ...：「就像某人說的，…」",
+          "quote": "As Jamie Dimon put it, why should we be buying fire extinguishers from the arsonists?",
+          "spoken": "就像我爸常說的，便宜沒好貨。",
+          "align": [
+            {
+              "zh": "就像 Jamie Dimon 說的",
+              "en": "As Jamie Dimon put it,"
+            },
+            {
+              "zh": "我們為什麼要",
+              "en": "why should we be"
+            },
+            {
+              "zh": "跟縱火犯買滅火器？",
+              "en": "buying fire extinguishers from the arsonists?"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "As 【誰】 put it, 【引用的一句話】.",
+              "examples": [
+                {
+                  "en": "As Buffett put it, price is what you pay.",
+                  "zh": "就像巴菲特說的，價格是你付出去的東西。",
+                  "fills": [
+                    "Buffett",
+                    "price is what you pay"
+                  ]
+                },
+                {
+                  "en": "As the CEO put it, execution matters most.",
+                  "zh": "就像執行長說的，執行力最重要。",
+                  "fills": [
+                    "the CEO",
+                    "execution matters most"
+                  ]
+                },
+                {
+                  "en": "As my mentor put it, patience pays off.",
+                  "zh": "就像我的導師說的，耐心會有回報。",
+                  "fills": [
+                    "my mentor",
+                    "patience pays off"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "put it 在這裡不是「放」，而是「表達、這樣講」的意思；引用名人或同事的一句精闢說法時，用 As [某人] put it, 開頭非常道地。"
+        }
+      ],
+      "notes": {
+        "fact": "Ackman 這則是引用貼文，發於 2026-12-20 22:04 UTC（台北 12/21 06:04），引用微軟執行長 Satya Nadella 關於 AI 與資安的 X 長文〈The asymmetry of fire and new physics of cyber〉。貼文中提到的「跟縱火犯買滅火器」是轉述摩根大通執行長 Jamie Dimon 的比喻，並直接點名 Anthropic（@AnthropicAI）與 OpenAI（@OpenAI）回應。貼文未含具體財務數字。",
+        "opinion": "以下屬 Ackman 與其引述者的觀點：Ackman 認同 Nadella 的文章很有深度，並認為「前沿 AI 實驗室應按成本價提供資安防禦模型」的論點很有說服力，理由是前沿 AI 公司實際上助長了網路罪犯；他以「哪一家要先做對的事」施壓 Anthropic 與 OpenAI 表態。這代表特定商業與產業立場，並非 AI 業者的共識或現行定價政策。",
+        "risk": "AI 模型定價策略、資安成本結構與科技巨頭間的商業競爭瞬息萬變，這類公開喊話不一定會轉化為實際商業條款或法規。Ackman 所屬基金過去曾公開持股微軟等科技股，立場未必中立；本頁僅供學習投資與商業英文，不構成任何投資建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "A thoughtful piece from @satyanadella on cyber and frontier labs.",
+          "zh": "微軟執行長 Satya Nadella 針對資安與前沿 AI 實驗室寫了一篇很有深度的文章。"
+        },
+        {
+          "en": "Among other points, he makes a compelling case that the frontier labs should provide access to their models at cost for cyber defense as the frontier AI companies have effectively enabled the cyber criminals that are attacking us.",
+          "zh": "除了其他觀點外，他提出了一個很有說服力的論點：前沿實驗室應該以「成本價」提供模型給資安防禦使用，因為這些前沿 AI 公司實際上已經助長了正在攻擊我們的網路罪犯。"
+        },
+        {
+          "en": "As Jamie Dimon put it, why should we be buying fire extinguishers from the arsonists?",
+          "zh": "就像摩根大通執行長 Jamie Dimon 說的：我們為什麼要跟縱火犯買滅火器？"
+        },
+        {
+          "en": "@AnthropicAI and @OpenAI, what doth you say?",
+          "zh": "Anthropic 和 OpenAI，你們怎麼說？"
+        },
+        {
+          "en": "Which of you will do the right thing first?",
+          "zh": "你們哪一家要先做對的事？"
+        }
+      ],
+      "audio": "ackman-audio/en_c2f35ff3f9ea502c.mp3"
+    },
+    {
+      "id": "2134731363106640257",
+      "url": "https://x.com/BillAckman/status/2134731363106640257",
+      "created_at": "2026-12-20T19:23:13Z",
+      "title": "提議把政府持有的房利美與房地美股票注入「川普帳戶」──Ackman 估計 Q1 上市可創造逾 4,000 億美元市值",
+      "kind": "quote tweet（引用自己 2026-12-18 關於房利美與房地美的長文）",
+      "text": "Why not take a portion of the government's shares of  Fannie and Freddie and contribute them to the Trump accounts so the next generation has a head start on saving for their first home?  Assuming a Q1 listing, we estimate that more than $400 billion of share value will be created.\n\nWe need to make home ownership accessible for young people as it stabilizes society, promotes family formation, and provides an investment asset that can help one retire with greater savings.",
+      "zh": "何不把政府持有的房利美（Fannie Mae）和房地美（Freddie Mac）股票拿出一部分，注入「川普帳戶」，讓下一代在存人生第一間房的頭期款時能搶先起步？假設在第一季重新上市，我們估計將創造超過 4,000 億美元的股票價值。\n\n我們必須讓年輕人負擔得起買房，因為擁有房產能穩定社會、促進家庭組成，還能提供一項投資資產，幫助人們在退休時累積更多儲蓄。",
+      "paras": [
+        {
+          "en": "Why not take a portion of the government's shares of Fannie and Freddie and contribute them to the Trump accounts so the next generation has a head start on saving for their first home? Assuming a Q1 listing, we estimate that more than $400 billion of share value will be created.",
+          "zh": "何不把政府持有的房利美（Fannie Mae）和房地美（Freddie Mac）股票拿出一部分，注入「川普帳戶」，讓下一代在存人生第一間房的頭期款時能搶先起步？假設在第一季重新上市，我們估計將創造超過 4,000 億美元的股票價值。"
+        },
+        {
+          "en": "We need to make home ownership accessible for young people as it stabilizes society, promotes family formation, and provides an investment asset that can help one retire with greater savings.",
+          "zh": "我們必須讓年輕人負擔得起買房，因為擁有房產能穩定社會、促進家庭組成，還能提供一項投資資產，幫助人們在退休時累積更多儲蓄。"
+        }
+      ],
+      "quote": {
+        "label": "他引用的自己的貼文（2026-12-18 房利美與房地美長文）",
+        "by": "@BillAckman（Ackman 本人 2026-12-18）",
+        "url": "https://x.com/BillAckman/status/2133711280804389188",
+        "text": "Two years ago, we made the investment case for Fannie Mae and Freddie Mac (F2) in a public presentation entitled The Art of the Deal on @X... With no progress by yearend 2025 and with no apparent progress and no announcements from the President or his administration during 2026, F2's share prices have collapsed, down 67% year to date... we have maintained our more than 200 million share ownership of F2, and in fact have added 18 million additional shares this year…（引用，節錄）",
+        "summary": "Ackman 2026-12-18 的長文：說明房利美與房地美股價今年大跌 67%，但 Pershing Square 仍維持逾 2 億股持股並於今年再加碼 1,800 萬股，並提出三步驟重返 NYSE 上市、預期川普卸任前解除託管的論點。",
+        "note": "這則新貼文是 Ackman 針對自己前幾天發的 F2 長文，進一步提出把部分政府持股投入年輕人帳戶的政策建議。"
+      },
+      "vocab": [
+        {
+          "w": "portion",
+          "pos": "n.",
+          "ipa": "/ˈpɔrʃən/",
+          "zh": "一部分、份額",
+          "note": "金融與財經文件常用 a portion of ... 表示整體資產、持股或資金中的「一部分」。",
+          "ex": "take a portion of the government's shares",
+          "ex_zh": "拿出政府持股中的一部分"
+        },
+        {
+          "w": "contribute",
+          "pos": "v.",
+          "ipa": "/kənˈtrɪbjut/",
+          "zh": "投入、注入（資金或資產）",
+          "note": "在退休帳戶或投資帳戶語境裡，contribute 特別指「把錢或股票存進／注入帳戶」（名詞 contribution）。",
+          "ex": "contribute them to the Trump accounts",
+          "ex_zh": "把它們注入川普帳戶"
+        },
+        {
+          "w": "head start",
+          "pos": "n.",
+          "ipa": "/hɛd stɑrt/",
+          "zh": "搶先起步、領先優勢",
+          "note": "口語和商業都很常用 have a head start on ...，表示比別人早一步開始、贏在起跑點。片語只標 head 與 start。",
+          "ex": "has a head start on saving for their first home",
+          "ex_zh": "在存第一間房的錢時能搶先起步"
+        },
+        {
+          "w": "listing",
+          "pos": "n.",
+          "ipa": "/ˈlɪstɪŋ/",
+          "zh": "上市、掛牌交易",
+          "note": "資本市場核心字，指公司股票在交易所（如 NYSE、Nasdaq）掛牌；Q1 listing 即「第一季上市」。",
+          "ex": "Assuming a Q1 listing",
+          "ex_zh": "假設在第一季上市"
+        },
+        {
+          "w": "accessible",
+          "pos": "adj.",
+          "ipa": "/ækˈsɛsəbəl/",
+          "zh": "負擔得起的、容易取得的",
+          "note": "除了「容易進入／無障礙」，在房市或金融語境裡 make ... accessible 常指「讓一般人也買得起、用得到」。",
+          "ex": "make home ownership accessible for young people",
+          "ex_zh": "讓年輕人也能負擔得起買房"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Why not + 原形動詞 ... so + 子句：「何不…，好讓…」",
+          "quote": "Why not take a portion of the government's shares of Fannie and Freddie and contribute them to the Trump accounts so the next generation has a head start on saving for their first home?",
+          "spoken": "何不早點訂票，好讓我們省點錢？",
+          "align": [
+            {
+              "zh": "何不拿出政府的一部分持股",
+              "en": "Why not take a portion of the government's shares"
+            },
+            {
+              "zh": "並把它們注入川普帳戶",
+              "en": "and contribute them to the Trump accounts"
+            },
+            {
+              "zh": "好讓下一代",
+              "en": "so the next generation"
+            },
+            {
+              "zh": "在存第一間房時搶先起步？",
+              "en": "has a head start on saving for their first home?"
+            }
+          ],
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "提議（Why not）",
+              "text": "把部分政府持股注入年輕人帳戶"
+            },
+            "arrow": "→ 目的（so）",
+            "to": {
+              "label": "預期效果",
+              "text": "讓下一代存買房錢能搶先起步"
+            }
+          },
+          "drills": [
+            {
+              "pattern": "Why not 【提議做什麼】 so 【達到什麼效果】?",
+              "examples": [
+                {
+                  "en": "Why not book early so we can save money?",
+                  "zh": "何不早點訂，好讓我們省錢？",
+                  "fills": [
+                    "book early",
+                    "we can save money"
+                  ]
+                },
+                {
+                  "en": "Why not automate savings so you never forget?",
+                  "zh": "何不設定自動存錢，好讓你永遠不會忘記？",
+                  "fills": [
+                    "automate savings",
+                    "you never forget"
+                  ]
+                },
+                {
+                  "en": "Why not simplify the report so everyone understands it?",
+                  "zh": "何不把報告簡化，好讓每個人都看得懂？",
+                  "fills": [
+                    "simplify the report",
+                    "everyone understands it"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "Why not＋原形動詞用來拋出建議，後面直接接 so＋子句說明「這樣做的好處或目的」，口語跟政策提案都非常常用。"
+        },
+        {
+          "title": "Assuming + 名詞／子句, 主句：「假設…，那麼…」",
+          "quote": "Assuming a Q1 listing, we estimate that more than $400 billion of share value will be created.",
+          "spoken": "假設營收照計畫成長，今年應該能轉虧為盈。",
+          "align": [
+            {
+              "zh": "假設第一季上市",
+              "en": "Assuming a Q1 listing,"
+            },
+            {
+              "zh": "我們估計",
+              "en": "we estimate that"
+            },
+            {
+              "zh": "超過 4,000 億美元的股票價值",
+              "en": "more than $400 billion of share value"
+            },
+            {
+              "zh": "將被創造出來",
+              "en": "will be created."
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "前提（Assuming）",
+              "text": "假設第一季順利上市"
+            },
+            "arrow": "→ 估算",
+            "to": {
+              "label": "推估結果",
+              "text": "創造逾 4,000 億美元股票價值"
+            }
+          },
+          "drills": [
+            {
+              "pattern": "Assuming 【前提／條件】, 【結果或推估】.",
+              "examples": [
+                {
+                  "en": "Assuming steady growth, profits should rise next year.",
+                  "zh": "假設成長穩定，明年獲利應該會上升。",
+                  "fills": [
+                    "steady growth",
+                    "profits should rise next year"
+                  ]
+                },
+                {
+                  "en": "Assuming rates stay flat, borrowing costs will remain stable.",
+                  "zh": "假設利率不變，借貸成本就會維持穩定。",
+                  "fills": [
+                    "rates stay flat",
+                    "borrowing costs will remain stable"
+                  ]
+                },
+                {
+                  "en": "Assuming the deal closes on time, we will launch in spring.",
+                  "zh": "假設交易如期完成，我們就會在春天推出。",
+                  "fills": [
+                    "the deal closes on time",
+                    "we will launch in spring"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "在投資簡報和估值分析裡，很常用 Assuming ... 開頭把「前提假設」講在前面，比 If we assume ... 更精簡俐落。"
+        },
+        {
+          "title": "三個並列動詞：V1, V2, and V3（一口氣列舉三個好處）",
+          "quote": "...as it stabilizes society, promotes family formation, and provides an investment asset that can help one retire with greater savings.",
+          "spoken": "每天運動能紓解壓力、改善睡眠，還能提升專注力。",
+          "align": [
+            {
+              "zh": "因為它能穩定社會",
+              "en": "as it stabilizes society,"
+            },
+            {
+              "zh": "促進家庭組成",
+              "en": "promotes family formation,"
+            },
+            {
+              "zh": "並提供一項投資資產",
+              "en": "and provides an investment asset"
+            },
+            {
+              "zh": "能幫助人在退休時累積更多儲蓄",
+              "en": "that can help one retire with greater savings."
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "It 【好處一】, 【好處二】, and 【好處三】.",
+              "examples": [
+                {
+                  "en": "It lowers risk, saves time, and improves accuracy.",
+                  "zh": "它能降低風險、節省時間，並提高準確度。",
+                  "fills": [
+                    "lowers risk",
+                    "saves time",
+                    "improves accuracy"
+                  ]
+                },
+                {
+                  "en": "It cuts costs, boosts margins, and strengthens cash flow.",
+                  "zh": "它能削減成本、拉高利潤率，並強化現金流。",
+                  "fills": [
+                    "cuts costs",
+                    "boosts margins",
+                    "strengthens cash flow"
+                  ]
+                },
+                {
+                  "en": "It builds trust, attracts talent, and supports long-term growth.",
+                  "zh": "它能建立信任、吸引人才，並支撐長期成長。",
+                  "fills": [
+                    "builds trust",
+                    "attracts talent",
+                    "supports long-term growth"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "英文寫作常把三個同詞性、同時態的動詞排在一起（這裡全是第三人稱單數現在式 stabilizes / promotes / provides），讀起來很有節奏感與說服力。"
+        }
+      ],
+      "notes": {
+        "fact": "Ackman 這則是引用貼文，發於 2026-12-20 19:23 UTC（台北 12/21 03:23），引用他自己 2026-12-18 關於房利美（Fannie Mae）與房地美（Freddie Mac）的長文。貼文中「超過 4,000 億美元的股票價值（more than $400 billion of share value）」是 Ackman 團隊在「假設第一季上市」前提下的自行估計數字，並非官方財測或已實現市值。",
+        "opinion": "以下屬 Ackman 的政策提議與個人觀點：他提議把政府持有的部分房利美與房地美股票注入「川普帳戶」，讓下一代買房能搶先起步；他估計若 Q1 上市可創造逾 4,000 億美元股票價值；他也主張應該讓年輕人負擔得起買房，認為擁房能穩定社會、促進成家並提供退休儲蓄資產。",
+        "risk": "房利美與房地美是否重返上市、時程（是否真的在 Q1）與政府持股處置都高度取決於美國政府與監管政策，存在極大不確定性，估計市值不代表實際結果。特別留意利益揭露：Ackman 自己在被引用的長文中明言持有超過 2 億股房利美與房地美股票，且 2026 年還加碼 1,800 萬股，他的公開提議與自身持股利益高度相關。本頁僅供學英文，不構成任何投資建議，投資有風險。"
+      },
+      "units": [
+        {
+          "en": "Why not take a portion of the government's shares of Fannie and Freddie and contribute them to the Trump accounts so the next generation has a head start on saving for their first home?",
+          "zh": "何不把政府持有的房利美和房地美股票拿出一部分，注入「川普帳戶」，讓下一代在存人生第一間房的頭期款時能搶先起步？"
+        },
+        {
+          "en": "Assuming a Q1 listing, we estimate that more than $400 billion of share value will be created.",
+          "zh": "假設在第一季重新上市，我們估計將創造超過 4,000 億美元的股票價值。"
+        },
+        {
+          "en": "We need to make home ownership accessible for young people as it stabilizes society, promotes family formation, and provides an investment asset that can help one retire with greater savings.",
+          "zh": "我們必須讓年輕人負擔得起買房，因為擁有房產能穩定社會、促進家庭組成，還能提供一項投資資產，幫助人們在退休時累積更多儲蓄。"
+        }
+      ],
+      "audio": "ackman-audio/en_8ae59b6bf748c817.mp3"
+    },
+    {
       "id": "2134621868585783344",
       "url": "https://x.com/BillAckman/status/2134621868585783344",
       "created_at": "2026-12-20T12:08:07Z",
@@ -400,969 +973,6 @@
         "risk": "利益揭露與風險提醒：Ackman 及其掌管的 Pershing Square 直接持有或關係密切於文中提到的多檔標的（如 Uber、微軟、Netflix、Restaurant Brands、房利美與房地美、Pershing Square〔PS〕、Howard Hughes 等），立場與自身部位高度相關。此外，他過去喊股票或市場便宜是否真的多在低點，並沒有被系統性驗證。本文內容僅供投資英文學習，不構成任何投資建議；股票與衍生性商品投資均有風險，不保證獲利。"
       },
       "audio": "ackman-audio/en_0aaf66484491b2e2.mp3"
-    },
-    {
-      "id": "2133711280804389188",
-      "url": "https://x.com/BillAckman/status/2133711280804389188",
-      "created_at": "2026-12-17T23:49:46Z",
-      "title": "房利美與房地美今年大跌 67%，Ackman 反加碼 1,800 萬股：仍預期川普卸任前重新上市並解除託管",
-      "kind": "original post（長文／Note）",
-      "text": "Two years ago, we made the investment case for Fannie Mae and Freddie Mac (F2) in a public presentation entitled The Art of the Deal on @X:\n\nhttps://t.co/AmCHb4b2qM\n\nThereafter, over the course of 2025, President Trump made a series of posts -- on May 21st, May 27th, August 9th, and on October 11th, 2025 -- on TruthSocial and X, confirming plans for F2 to return to the public markets, which he explained would generate hundreds of billions, and potentially a trillion or more, dollars of value for the American taxpayer. \n\nThe President’s posts had the effect of driving Fannie and Freddie shares to successive new highs as millions of small investors and large institutions bought shares inspired by the President’s posts.\n\nF2 stock increased approximately eight-fold beginning with President Trump’s election up until their highs on September 11th, 2025.  \n\nBoth stocks hit decade-plus highs of more than $15 per share on September 11, 2025 in response to Secretary Howard Lutnick’s appearance that day on CNBC when he said:\n\n“It could well be a this-year thing. Now, do we want to sell a lot? No, no. What we want to do is show a mark to market, right? That the President shows these are assets that we, the American taxpayers, own, and look how much they’re worth, look how well they do.”\n\nOn November 17th, 2025, we updated our work on F2 with a presentation entitled: “Promises Made, Promises Kept” \n\nhttps://t.co/I0oM1a5evg\n\nin which we proposed that the lowest-risk, highest-reward approach for the release of F2 was to execute three simple steps that would enable the relisting of both companies on the NYSE. These three steps could be accomplished immediately by executive order of the President without the need to release F2 from conservatorship.\n\nStep One would be for the Treasury and FHFA to account for the $301 billion that has been repaid by F2 on the government’s $191 billion of outstanding Senior Preferred Stock (SPS), more than $25 billion more than what was contractually owed under the SPS’s original terms.\n\nStep Two would be the exercise of Treasury’s 79.9% warrants on both companies, and\n\nStep Three would be a relisting of both companies on the NYSE, which would both then meet all required NYSE listing standards.\n\nAfter executing these three steps, the President would expedite the process for F2’s release from conservatorship by tasking Treasury Secretary Bessent and FHFA Director Pulte with the finalization of the capital rule and certain other technical actions.\n\nF2's Share Prices Have Collapsed this Year\n\nWith no progress by yearend 2025 and with no apparent progress and no announcements from the President or his administration during 2026, F2's share prices have collapsed, down 67% year to date, causing massive losses for those who purchased shares inspired by the President’s F2 posts.  These losses have been compounded by yearend tax-loss selling.\n\nDespite the eight-fold increase in price of F2 and the recent collapse, we have maintained our more than 200 million share ownership of F2, and in fact have added 18 million additional shares this year.  \n\nWe believe.\n\nAs the largest shareholders of Fannie Mae and Freddie Mac, we have taken responsibility for advocating on behalf of the millions of small shareholders and the large institutional shareholders of F2. To that end we have periodically engaged with President Trump and his administration on resolving their future.\n\nWe Believe F2 Will Be Relisted and Released from Conservatorship Before the End of the Trump Administration\n\nBased on everything we now know, we expect that the President and his administration will resolve the future of F2 before the end of his term in office.  \n\nAs Treasury Secretary Bessent said in an interview on October 20, 2026: “I would imagine that next year, the year after, we will be tackling the [F2’s] ownership structure.”\n\nWe believe that F2 will be released from conservatorship before the end of the Trump administration for the following reasons:\n\n1. It is imperative for Republicans that F2 exit conservatorship prior to the end of the Trump administration.  As articulated by a member of the administration, “We can’t take the risk of the Communists taking control of Fannie and Freddie.”\n\nExiting F2 from conservatorship prevents the transfer of control of one of the most important levers of the nation’s housing finance system to the Democrat party, a tool that can be used to advance the Party's political power. \n\nFor example, during the Biden administration, F2 implemented certain Special Purpose Credit Programs that reduced fees and mortgage rates for borrowers in certain geographies, and borrowers with lower credit scores and/or lower down payments, while raising fees for higher credit score and higher down payment borrowers, an approach criticized by Republicans as designed to favor groups more likely to vote for Democrats and punishing those more likely to vote for Republicans.\n\nImportantly, F2 ended up in conservatorship because of pressures from the Democratic Party prior to the financial crisis for it to guarantee higher-risk, lower credit quality mortgages. Mortgage spreads have remained wide in part because of concerns about the future governance and control of F2 and the implications for the long-term creditworthiness of its guarantee portfolio.\n\n2. The President and the country would benefit greatly from a domestic economic policy win. In light of the midterm Blue Wave, the President’s hands are largely tied with respect to major changes in economic and tax policy. Importantly, resolution of F2 does not require any vote or involvement of the Congress so it presents an opportunity for a major domestic economic win for the President and the country that can be executed immediately.\n\n3. The relisting and release of F2 from conservatorship will create at least $500 billion of value for taxpayers and long-suffering shareholders of the two companies.\n\n4. Troubled financial institutions have not been able to raise rescue capital from private investors since the financial crisis (See Signature, First Republic and Silicon Valley Bank failures) in large part due to concerns about the precedent created by the 18-year F2 conservatorships. \n\nInvestors need to know that the hierarchy of claims and corporate contractual arrangements will be respected in conservatorship if they are to take the risk of investing in undercapitalized financial institutions. \n\nUntil the Net Worth Sweep precedent is reversed with proper accounting for the SPS repayment, the uncertainty created has effectively eliminated the possibility of private sector resolutions of large troubled financial institutions, which has led to increased bank consolidation and further increases in scale for systemically important financial institutions.\n\n5. F2 have rebuilt their capital with retained earnings to levels well in excess of fortress balance sheets since Secretary Mnuchin halted the Net Worth Sweeps. As of year end, F2 will have more than $208 billion of capital on hand and more than $42 billion of annually recurring guarantee fees providing massive additional claims-paying resources.  \n\nThese fortress capital levels are enhanced by $445 billion of SPS backstop capital which would be available to be drawn providing an unprecedented level of belt and suspenders for MBS investors.  We believe the backstop should be paid for with an appropriate annual fee which we have factored into our projections for the two companies.  As a result, after their release from conservatorship, F2 will have explicit and implicit government support that will be properly paid for.\n\nOn the Risk of the SPS Being Converted into Common Stock\n\nThe extra-contractual conversion of the SPS achieves little for the government in terms of incremental ownership in light of the government's 79.9% existing ownership while it violates the contractual rights of shareholders.  \n\nWe believe a conversion would permanently impair the trading value of F2's common shares so the government's greater ownership would lead to less taxpayer value as a greater percentage of lower-valued companyies would yield less value for taxpayers. \n\nAs importantly, operating outside of the contractual rights would lead to shareholder litigation increasing the risk of completing the exit from conservatorship over the next two years.\n\nLastly, Secretary Lutnick has said to me numerous times, \"Bill, we are not going to screw the shareholders of Fannie and Freddie.\"\n\nTiming\n\nWe would expect the administration to focus its attention on F2 beginning early next year as time is of the essence to ensure their release from conservatorship before the end of the President's term.\n\nAs always, I welcome your feedback.",
-      "zh": "兩年前，我們在 X 上發表了一場公開簡報，題目叫《交易的藝術》（The Art of the Deal），說明投資房利美與房地美（F2，簡稱兩房）的理由：\n\n之後在 2025 年一整年間，川普總統在 TruthSocial 和 X 上連發了幾篇貼文──分別在 2025 年 5 月 21 日、5 月 27 日、8 月 9 日與 10 月 11 日──證實讓兩房重返公開市場的計畫；他解釋說，這將為美國納稅人創造數千億美元、甚至可能高達一兆美元以上的價值。\n\n總統的這些貼文把房利美和房地美的股價一路推向接連新高，因為數百萬散戶和大型機構受到總統貼文的鼓舞而進場買股。\n\n從川普總統當選算起，一直到 2025 年 9 月 11 日的高點，兩房股價大約漲了八倍。\n\n兩檔股票在 2025 年 9 月 11 日雙雙創下十多年新高、每股突破 15 美元，原因是商務部長 Howard Lutnick 當天上 CNBC 節目時說：\n\n「這很可能今年就會發生。那我們想賣掉很多股份嗎？不、不是。我們想做的是呈現一個按市價計值（mark to market）的價格，對吧？讓總統展示這些是我們美國納稅人擁有的資產，看看它們值多少錢、表現有多好。」\n\n2025 年 11 月 17 日，我們更新了兩房的研究，發表了一份題為《說到做到》（Promises Made, Promises Kept）的簡報，\n\n我們在簡報中提出，讓兩房解除託管風險最低、回報最高的做法，是執行三個簡單步驟，讓兩家公司重新在紐約證交所（NYSE）上市。這三步可以由總統直接發行政命令立刻完成，還不需要先解除兩房的託管狀態。\n\n第一步，是讓財政部與聯邦住房金融局（FHFA）把兩房已經償還政府的 3,010 億美元正式入帳，沖抵政府手上 1,910 億美元的優先特別股（SPS）；這比當初 SPS 原始合約規定應還的金額，還多出了 250 億美元以上。\n\n第二步，是財政部行使對兩家公司 79.9% 的認股權證；以及\n\n第三步，是讓兩家公司重新在紐約證交所上市，屆時兩家公司都將符合所有 NYSE 上市標準。\n\n完成這三步之後，總統可以指示財政部長 Bessent 與 FHFA 局長 Pulte 敲定資本規範和其他技術性作業，加快兩房解除託管的進程。\n\n兩房股價今年崩跌\n\n由於 2025 年底前毫無進展，到了 2026 年總統和政府也沒有明顯動作或任何宣布，兩房股價一路崩跌，今年以來跌了 67%，讓當初受總統貼文鼓舞而進場的投資人慘賠。年底的節稅賣壓（tax-loss selling）更讓跌勢雪上加霜。\n\n儘管兩房股價先前漲了八倍、最近又暴跌，我們依然守著手上超過 2 億股的持股，事實上今年還加碼了 1,800 萬股。\n\n我們相信這件事會成。\n\n身為房利美和房地美的最大股東，我們扛起責任，替數百萬小股東和大型機構股東發聲。為此，我們也定期與川普總統及其政府溝通，推動解決兩房的未來。\n\n我們相信，在川普任期結束前，兩房會重新上市並解除託管\n\n根據我們目前掌握的一切資訊，我們預期總統與他的團隊會在任期結束前，解決兩房的未來。\n\n就像財政部長 Bessent 在 2026 年 10 月 20 日受訪時說的：「我想明年、後年，我們就會著手處理（兩房的）股權結構。」\n\n我們認為兩房會在川普任期結束前解除託管，理由如下：\n\n一、對共和黨來說，讓兩房在川普任期結束前退出託管刻不容緩。正如一位政府官員所說的：「我們不能冒這個風險，讓共產黨（指極左派）接管房利美和房地美。」\n\n讓兩房退出託管，可以避免美國房貸金融體系最重要的槓桿之一落入民主黨手中，成為用來擴張政黨政治權力的工具。\n\n舉例來說，拜登政府時期，兩房推行了某些「特殊目的信用計畫」，調降特定地區、信用分數較低或頭期款較低借款人的費用與房貸利率，卻提高信用分數較高、頭期款較高借款人的費用；共和黨批評這種做法根本是為了討好較可能投給民主黨的族群、懲罰較可能投給共和黨的人。\n\n更重要的是，兩房當初之所以落到被託管的下場，正是因為金融危機前民主黨施壓，要求它們為風險較高、信用較差的房貸作擔保。房貸利差之所以一直維持在高檔，部分原因就是市場擔心兩房未來的治理與控制權，以及這對其擔保資產組合長期信用體質的影響。\n\n二、總統和國家都需要一場國內經濟政策的勝利。考量到期中選舉出現「藍色浪潮」（民主黨大勝），總統在重大經濟與稅改政策上幾乎綁手綁腳。\n\n關鍵在於，解決兩房問題完全不需要國會投票或介入，所以這給了總統和國家一個可以立刻執行的重大國內經濟政績機會。\n\n三、讓兩房重新上市並解除託管，將為納稅人以及苦等已久的兩家公司股東，創造至少 5,000 億美元的價值。\n\n四、自金融危機以來，陷入困境的金融機構一直無法向民間投資人募得救援資金（看看 Signature、第一共和銀行與矽谷銀行的倒閉就知道了），很大一部分原因，就是投資人擔心兩房長達 18 年託管所創下的先例。\n\n投資人如果要冒險投資資本不足的金融機構，他們必須確定：一旦進入託管，債權與股權的清償順位以及公司合約安排會受到尊重。\n\n在「淨值沒收（Net Worth Sweep）」的先例還沒被推翻、SPS 還款還沒被正確入帳之前，這種不確定性等於把「由民間出資解決大型問題金融機構」的可能性徹底抹掉，進而導致銀行越來越集中、系統性重要金融機構規模越滾越大。\n\n五、自從前財長 Mnuchin 停止「淨值沒收」以來，兩房靠著保留盈餘（retained earnings）把資本重建到遠超「堡壘級資產負債表」的水準。截至年底，兩房手頭將有超過 2,080 億美元的資本，外加每年超過 420 億美元的經常性擔保費收入，提供龐大的額外理賠緩衝。\n\n這層堡壘級的資本，再加上 4,450 億美元可隨時動用的 SPS 備援資金，等於為房貸抵押證券（MBS）投資人提供史無前例的「雙重保險」。我們認為這項備援機制應該支付合理的年費，這點我們也已經算進兩家公司的財務預測裡。\n\n如此一來，兩房解除託管之後，將同時擁有明示與隱性的政府支持，而且是付了合理對價的。\n\n關於 SPS 被轉換成普通股的風險\n\n考慮到政府本來就已經握有 79.9% 的持股，在合約之外硬把 SPS 轉成普通股，對政府增加的持股比例微乎其微，卻會侵犯股東的合約權利。\n\n我們認為，強制轉換會永久損害兩房普通股的市場交易價值；就算政府持股比例變高，但一家市值縮水的公司乘上較高比例，最後帶給納稅人的總價值反而更少。（註：原文 companies 拼作 companyies，這裡保留原文。）\n\n同樣重要的是，跳脫合約權利行事會引來股東訴訟，反而提高未來兩年內無法順利完成退出託管的風險。\n\n最後，Lutnick 部長已經跟我說過很多次：「Bill，我們不會坑殺房利美和房地美的股東。」\n\n時間點\n\n我們預期政府明年初就會開始把注意力放到兩房身上，因為時間非常緊迫，必須確保在總統任期結束前讓兩房解除託管。\n\n一如往常，歡迎大家提供意見回饋。",
-      "paras": [
-        {
-          "en": "Two years ago, we made the investment case for Fannie Mae and Freddie Mac (F2) in a public presentation entitled The Art of the Deal on @X:",
-          "zh": "兩年前，我們在 X 上發表了一場公開簡報，題目叫《交易的藝術》（The Art of the Deal），說明投資房利美與房地美（F2，簡稱兩房）的理由："
-        },
-        {
-          "en": "Thereafter, over the course of 2025, President Trump made a series of posts -- on May 21st, May 27th, August 9th, and on October 11th, 2025 -- on TruthSocial and X, confirming plans for F2 to return to the public markets, which he explained would generate hundreds of billions, and potentially a trillion or more, dollars of value for the American taxpayer.",
-          "zh": "之後在 2025 年一整年間，川普總統在 TruthSocial 和 X 上連發了幾篇貼文──分別在 2025 年 5 月 21 日、5 月 27 日、8 月 9 日與 10 月 11 日──證實讓兩房重返公開市場的計畫；他解釋說，這將為美國納稅人創造數千億美元、甚至可能高達一兆美元以上的價值。"
-        },
-        {
-          "en": "The President’s posts had the effect of driving Fannie and Freddie shares to successive new highs as millions of small investors and large institutions bought shares inspired by the President’s posts.",
-          "zh": "總統的這些貼文把房利美和房地美的股價一路推向接連新高，因為數百萬散戶和大型機構受到總統貼文的鼓舞而進場買股。"
-        },
-        {
-          "en": "F2 stock increased approximately eight-fold beginning with President Trump’s election up until their highs on September 11th, 2025.",
-          "zh": "從川普總統當選算起，一直到 2025 年 9 月 11 日的高點，兩房股價大約漲了八倍。"
-        },
-        {
-          "en": "Both stocks hit decade-plus highs of more than $15 per share on September 11, 2025 in response to Secretary Howard Lutnick’s appearance that day on CNBC when he said:",
-          "zh": "兩檔股票在 2025 年 9 月 11 日雙雙創下十多年新高、每股突破 15 美元，原因是商務部長 Howard Lutnick 當天上 CNBC 節目時說："
-        },
-        {
-          "en": "“It could well be a this-year thing. Now, do we want to sell a lot? No, no. What we want to do is show a mark to market, right? That the President shows these are assets that we, the American taxpayers, own, and look how much they’re worth, look how well they do.”",
-          "zh": "「這很可能今年就會發生。那我們想賣掉很多股份嗎？不、不是。我們想做的是呈現一個按市價計值（mark to market）的價格，對吧？讓總統展示這些是我們美國納稅人擁有的資產，看看它們值多少錢、表現有多好。」"
-        },
-        {
-          "en": "On November 17th, 2025, we updated our work on F2 with a presentation entitled: “Promises Made, Promises Kept”",
-          "zh": "2025 年 11 月 17 日，我們更新了兩房的研究，發表了一份題為《說到做到》（Promises Made, Promises Kept）的簡報，"
-        },
-        {
-          "en": "in which we proposed that the lowest-risk, highest-reward approach for the release of F2 was to execute three simple steps that would enable the relisting of both companies on the NYSE. These three steps could be accomplished immediately by executive order of the President without the need to release F2 from conservatorship.",
-          "zh": "我們在簡報中提出，讓兩房解除託管風險最低、回報最高的做法，是執行三個簡單步驟，讓兩家公司重新在紐約證交所（NYSE）上市。這三步可以由總統直接發行政命令立刻完成，還不需要先解除兩房的託管狀態。"
-        },
-        {
-          "en": "Step One would be for the Treasury and FHFA to account for the $301 billion that has been repaid by F2 on the government’s $191 billion of outstanding Senior Preferred Stock (SPS), more than $25 billion more than what was contractually owed under the SPS’s original terms.",
-          "zh": "第一步，是讓財政部與聯邦住房金融局（FHFA）把兩房已經償還政府的 3,010 億美元正式入帳，沖抵政府手上 1,910 億美元的優先特別股（SPS）；這比當初 SPS 原始合約規定應還的金額，還多出了 250 億美元以上。"
-        },
-        {
-          "en": "Step Two would be the exercise of Treasury’s 79.9% warrants on both companies, and",
-          "zh": "第二步，是財政部行使對兩家公司 79.9% 的認股權證；以及"
-        },
-        {
-          "en": "Step Three would be a relisting of both companies on the NYSE, which would both then meet all required NYSE listing standards.",
-          "zh": "第三步，是讓兩家公司重新在紐約證交所上市，屆時兩家公司都將符合所有 NYSE 上市標準。"
-        },
-        {
-          "en": "After executing these three steps, the President would expedite the process for F2’s release from conservatorship by tasking Treasury Secretary Bessent and FHFA Director Pulte with the finalization of the capital rule and certain other technical actions.",
-          "zh": "完成這三步之後，總統可以指示財政部長 Bessent 與 FHFA 局長 Pulte 敲定資本規範和其他技術性作業，加快兩房解除託管的進程。"
-        },
-        {
-          "en": "F2's Share Prices Have Collapsed this Year",
-          "zh": "兩房股價今年崩跌"
-        },
-        {
-          "en": "With no progress by yearend 2025 and with no apparent progress and no announcements from the President or his administration during 2026, F2's share prices have collapsed, down 67% year to date, causing massive losses for those who purchased shares inspired by the President’s F2 posts. These losses have been compounded by yearend tax-loss selling.",
-          "zh": "由於 2025 年底前毫無進展，到了 2026 年總統和政府也沒有明顯動作或任何宣布，兩房股價一路崩跌，今年以來跌了 67%，讓當初受總統貼文鼓舞而進場的投資人慘賠。年底的節稅賣壓（tax-loss selling）更讓跌勢雪上加霜。"
-        },
-        {
-          "en": "Despite the eight-fold increase in price of F2 and the recent collapse, we have maintained our more than 200 million share ownership of F2, and in fact have added 18 million additional shares this year.",
-          "zh": "儘管兩房股價先前漲了八倍、最近又暴跌，我們依然守著手上超過 2 億股的持股，事實上今年還加碼了 1,800 萬股。"
-        },
-        {
-          "en": "We believe.",
-          "zh": "我們相信這件事會成。"
-        },
-        {
-          "en": "As the largest shareholders of Fannie Mae and Freddie Mac, we have taken responsibility for advocating on behalf of the millions of small shareholders and the large institutional shareholders of F2. To that end we have periodically engaged with President Trump and his administration on resolving their future.",
-          "zh": "身為房利美和房地美的最大股東，我們扛起責任，替數百萬小股東和大型機構股東發聲。為此，我們也定期與川普總統及其政府溝通，推動解決兩房的未來。"
-        },
-        {
-          "en": "We Believe F2 Will Be Relisted and Released from Conservatorship Before the End of the Trump Administration",
-          "zh": "我們相信，在川普任期結束前，兩房會重新上市並解除託管"
-        },
-        {
-          "en": "Based on everything we now know, we expect that the President and his administration will resolve the future of F2 before the end of his term in office.",
-          "zh": "根據我們目前掌握的一切資訊，我們預期總統與他的團隊會在任期結束前，解決兩房的未來。"
-        },
-        {
-          "en": "As Treasury Secretary Bessent said in an interview on October 20, 2026: “I would imagine that next year, the year after, we will be tackling the [F2’s] ownership structure.”",
-          "zh": "就像財政部長 Bessent 在 2026 年 10 月 20 日受訪時說的：「我想明年、後年，我們就會著手處理（兩房的）股權結構。」"
-        },
-        {
-          "en": "We believe that F2 will be released from conservatorship before the end of the Trump administration for the following reasons:",
-          "zh": "我們認為兩房會在川普任期結束前解除託管，理由如下："
-        },
-        {
-          "en": "1. It is imperative for Republicans that F2 exit conservatorship prior to the end of the Trump administration. As articulated by a member of the administration, “We can’t take the risk of the Communists taking control of Fannie and Freddie.”",
-          "zh": "一、對共和黨來說，讓兩房在川普任期結束前退出託管刻不容緩。正如一位政府官員所說的：「我們不能冒這個風險，讓共產黨（指極左派）接管房利美和房地美。」"
-        },
-        {
-          "en": "Exiting F2 from conservatorship prevents the transfer of control of one of the most important levers of the nation’s housing finance system to the Democrat party, a tool that can be used to advance the Party's political power.",
-          "zh": "讓兩房退出託管，可以避免美國房貸金融體系最重要的槓桿之一落入民主黨手中，成為用來擴張政黨政治權力的工具。"
-        },
-        {
-          "en": "For example, during the Biden administration, F2 implemented certain Special Purpose Credit Programs that reduced fees and mortgage rates for borrowers in certain geographies, and borrowers with lower credit scores and/or lower down payments, while raising fees for higher credit score and higher down payment borrowers, an approach criticized by Republicans as designed to favor groups more likely to vote for Democrats and punishing those more likely to vote for Republicans.",
-          "zh": "舉例來說，拜登政府時期，兩房推行了某些「特殊目的信用計畫」，調降特定地區、信用分數較低或頭期款較低借款人的費用與房貸利率，卻提高信用分數較高、頭期款較高借款人的費用；共和黨批評這種做法根本是為了討好較可能投給民主黨的族群、懲罰較可能投給共和黨的人。"
-        },
-        {
-          "en": "Importantly, F2 ended up in conservatorship because of pressures from the Democratic Party prior to the financial crisis for it to guarantee higher-risk, lower credit quality mortgages. Mortgage spreads have remained wide in part because of concerns about the future governance and control of F2 and the implications for the long-term creditworthiness of its guarantee portfolio.",
-          "zh": "更重要的是，兩房當初之所以落到被託管的下場，正是因為金融危機前民主黨施壓，要求它們為風險較高、信用較差的房貸作擔保。房貸利差之所以一直維持在高檔，部分原因就是市場擔心兩房未來的治理與控制權，以及這對其擔保資產組合長期信用體質的影響。"
-        },
-        {
-          "en": "2. The President and the country would benefit greatly from a domestic economic policy win. In light of the midterm Blue Wave, the President’s hands are largely tied with respect to major changes in economic and tax policy.",
-          "zh": "二、總統和國家都需要一場國內經濟政策的勝利。考量到期中選舉出現「藍色浪潮」（民主黨大勝），總統在重大經濟與稅改政策上幾乎綁手綁腳。"
-        },
-        {
-          "en": "Importantly, resolution of F2 does not require any vote or involvement of the Congress so it presents an opportunity for a major domestic economic win for the President and the country that can be executed immediately.",
-          "zh": "關鍵在於，解決兩房問題完全不需要國會投票或介入，所以這給了總統和國家一個可以立刻執行的重大國內經濟政績機會。"
-        },
-        {
-          "en": "3. The relisting and release of F2 from conservatorship will create at least $500 billion of value for taxpayers and long-suffering shareholders of the two companies.",
-          "zh": "三、讓兩房重新上市並解除託管，將為納稅人以及苦等已久的兩家公司股東，創造至少 5,000 億美元的價值。"
-        },
-        {
-          "en": "4. Troubled financial institutions have not been able to raise rescue capital from private investors since the financial crisis (See Signature, First Republic and Silicon Valley Bank failures) in large part due to concerns about the precedent created by the 18-year F2 conservatorships.",
-          "zh": "四、自金融危機以來，陷入困境的金融機構一直無法向民間投資人募得救援資金（看看 Signature、第一共和銀行與矽谷銀行的倒閉就知道了），很大一部分原因，就是投資人擔心兩房長達 18 年託管所創下的先例。"
-        },
-        {
-          "en": "Investors need to know that the hierarchy of claims and corporate contractual arrangements will be respected in conservatorship if they are to take the risk of investing in undercapitalized financial institutions.",
-          "zh": "投資人如果要冒險投資資本不足的金融機構，他們必須確定：一旦進入託管，債權與股權的清償順位以及公司合約安排會受到尊重。"
-        },
-        {
-          "en": "Until the Net Worth Sweep precedent is reversed with proper accounting for the SPS repayment, the uncertainty created has effectively eliminated the possibility of private sector resolutions of large troubled financial institutions, which has led to increased bank consolidation and further increases in scale for systemically important financial institutions.",
-          "zh": "在「淨值沒收（Net Worth Sweep）」的先例還沒被推翻、SPS 還款還沒被正確入帳之前，這種不確定性等於把「由民間出資解決大型問題金融機構」的可能性徹底抹掉，進而導致銀行越來越集中、系統性重要金融機構規模越滾越大。"
-        },
-        {
-          "en": "5. F2 have rebuilt their capital with retained earnings to levels well in excess of fortress balance sheets since Secretary Mnuchin halted the Net Worth Sweeps. As of year end, F2 will have more than $208 billion of capital on hand and more than $42 billion of annually recurring guarantee fees providing massive additional claims-paying resources.",
-          "zh": "五、自從前財長 Mnuchin 停止「淨值沒收」以來，兩房靠著保留盈餘（retained earnings）把資本重建到遠超「堡壘級資產負債表」的水準。截至年底，兩房手頭將有超過 2,080 億美元的資本，外加每年超過 420 億美元的經常性擔保費收入，提供龐大的額外理賠緩衝。"
-        },
-        {
-          "en": "These fortress capital levels are enhanced by $445 billion of SPS backstop capital which would be available to be drawn providing an unprecedented level of belt and suspenders for MBS investors. We believe the backstop should be paid for with an appropriate annual fee which we have factored into our projections for the two companies.",
-          "zh": "這層堡壘級的資本，再加上 4,450 億美元可隨時動用的 SPS 備援資金，等於為房貸抵押證券（MBS）投資人提供史無前例的「雙重保險」。我們認為這項備援機制應該支付合理的年費，這點我們也已經算進兩家公司的財務預測裡。"
-        },
-        {
-          "en": "As a result, after their release from conservatorship, F2 will have explicit and implicit government support that will be properly paid for.",
-          "zh": "如此一來，兩房解除託管之後，將同時擁有明示與隱性的政府支持，而且是付了合理對價的。"
-        },
-        {
-          "en": "On the Risk of the SPS Being Converted into Common Stock",
-          "zh": "關於 SPS 被轉換成普通股的風險"
-        },
-        {
-          "en": "The extra-contractual conversion of the SPS achieves little for the government in terms of incremental ownership in light of the government's 79.9% existing ownership while it violates the contractual rights of shareholders.",
-          "zh": "考慮到政府本來就已經握有 79.9% 的持股，在合約之外硬把 SPS 轉成普通股，對政府增加的持股比例微乎其微，卻會侵犯股東的合約權利。"
-        },
-        {
-          "en": "We believe a conversion would permanently impair the trading value of F2's common shares so the government's greater ownership would lead to less taxpayer value as a greater percentage of lower-valued companyies would yield less value for taxpayers.",
-          "zh": "我們認為，強制轉換會永久損害兩房普通股的市場交易價值；就算政府持股比例變高，但一家市值縮水的公司乘上較高比例，最後帶給納稅人的總價值反而更少。（註：原文 companies 拼作 companyies，這裡保留原文。）"
-        },
-        {
-          "en": "As importantly, operating outside of the contractual rights would lead to shareholder litigation increasing the risk of completing the exit from conservatorship over the next two years.",
-          "zh": "同樣重要的是，跳脫合約權利行事會引來股東訴訟，反而提高未來兩年內無法順利完成退出託管的風險。"
-        },
-        {
-          "en": "Lastly, Secretary Lutnick has said to me numerous times, \"Bill, we are not going to screw the shareholders of Fannie and Freddie.\"",
-          "zh": "最後，Lutnick 部長已經跟我說過很多次：「Bill，我們不會坑殺房利美和房地美的股東。」"
-        },
-        {
-          "en": "Timing",
-          "zh": "時間點"
-        },
-        {
-          "en": "We would expect the administration to focus its attention on F2 beginning early next year as time is of the essence to ensure their release from conservatorship before the end of the President's term.",
-          "zh": "我們預期政府明年初就會開始把注意力放到兩房身上，因為時間非常緊迫，必須確保在總統任期結束前讓兩房解除託管。"
-        },
-        {
-          "en": "As always, I welcome your feedback.",
-          "zh": "一如往常，歡迎大家提供意見回饋。"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "mark to market",
-          "pos": "n. phr.",
-          "ipa": "/mɑrk/",
-          "zh": "按市價計值（依目前市場價格重估資產價值）",
-          "note": "會計與金融常用詞，指不看歷史帳面成本，而是用現在市場上實際交易價格來算資產值多少錢。片語只標主要單字 mark。",
-          "ex": "What we want to do is show a mark to market, right?",
-          "ex_zh": "我們想做的是呈現一個按市價計值的價格，對吧？"
-        },
-        {
-          "w": "conservatorship",
-          "pos": "n.",
-          "ipa": "/kənˈsɝvətɚˌʃɪp/",
-          "zh": "託管（由政府或法院指派監管人接管經營）",
-          "note": "2008 年金融海嘯時，美國政府將房利美與房地美（F2）納入託管至今。release from conservatorship＝解除託管。",
-          "ex": "without the need to release F2 from conservatorship.",
-          "ex_zh": "還不需要先解除兩房的託管狀態。"
-        },
-        {
-          "w": "tax-loss selling",
-          "pos": "n. phr.",
-          "ipa": "/tæks/",
-          "zh": "節稅賣壓（年底賣出虧損持股以抵稅）",
-          "note": "美國投資人常在年底賣掉賠錢的股票，用實現的資本虧損去抵銷其他獲利的稅負，常讓弱勢股在年底跌更深。片語只標主要單字 tax。",
-          "ex": "These losses have been compounded by yearend tax-loss selling.",
-          "ex_zh": "年底的節稅賣壓更讓這些虧損雪上加霜。"
-        },
-        {
-          "w": "imperative",
-          "pos": "adj.",
-          "ipa": "/ɪmˈpɛrətɪv/",
-          "zh": "刻不容緩的、極其重要的",
-          "note": "語氣比 important 強烈得多，常用句型 It is imperative (for A) that S + 原形動詞。",
-          "ex": "It is imperative for Republicans that F2 exit conservatorship prior to the end of the Trump administration.",
-          "ex_zh": "對共和黨來說，讓兩房在川普任期結束前退出託管刻不容緩。"
-        },
-        {
-          "w": "retained earnings",
-          "pos": "n. phr.",
-          "ipa": "/rɪˈtend/",
-          "zh": "保留盈餘（公司賺到後留下來未發股利的利潤）",
-          "note": "公司把獲利留在帳上累積資本、而不是配息發出去，就是 retained earnings。片語只標主要單字 retained。",
-          "ex": "F2 have rebuilt their capital with retained earnings",
-          "ex_zh": "兩房靠著保留盈餘重建了它們的資本"
-        },
-        {
-          "w": "impair",
-          "pos": "v.",
-          "ipa": "/ɪmˈpɛr/",
-          "zh": "損害、削弱（價值或能力）",
-          "note": "財報上的 impairment（減損）就是它的名詞；impair the value＝損害價值。",
-          "ex": "We believe a conversion would permanently impair the trading value of F2's common shares",
-          "ex_zh": "我們認為，強制轉換會永久損害兩房普通股的市場交易價值"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "Despite + 名詞, S + V：「儘管…，仍然…」",
-          "quote": "Despite the eight-fold increase in price of F2 and the recent collapse, we have maintained our more than 200 million share ownership of F2",
-          "spoken": "不管前面漲成那樣、最近又跌這麼慘，我們手上的股票還是緊緊抱著。",
-          "align": [
-            {
-              "zh": "儘管…",
-              "en": "Despite"
-            },
-            {
-              "zh": "兩房股價大漲八倍又最近崩跌",
-              "en": "the eight-fold increase in price of F2 and the recent collapse,"
-            },
-            {
-              "zh": "我們仍然維持超過兩億股的持股",
-              "en": "we have maintained our more than 200 million share ownership of F2"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Despite 【不利或對比的情況】, 【主詞】 【仍然做的事】.",
-              "examples": [
-                {
-                  "en": "Despite the sharp pullback, the fund kept its core position.",
-                  "zh": "儘管出現大幅回檔，這檔基金仍保留核心持股。",
-                  "fills": [
-                    "the sharp pullback",
-                    "the fund",
-                    "kept its core position"
-                  ]
-                },
-                {
-                  "en": "Despite weak revenue growth, the company raised its dividend.",
-                  "zh": "儘管營收成長疲弱，這家公司還是調高了股利。",
-                  "fills": [
-                    "weak revenue growth",
-                    "the company",
-                    "raised its dividend"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "外在變化",
-              "text": "股價先漲八倍後崩跌"
-            },
-            "arrow": "↛ 轉折",
-            "to": {
-              "label": "實際行動",
-              "text": "持股不賣反加碼"
-            }
-          },
-          "note": "despite 是介系詞，後面只能接名詞或動名詞，不能直接接完整子句，也不要寫成 despite of。"
-        },
-        {
-          "title": "It is imperative for A that + S + 原形動詞：「對 A 來說，…刻不容緩」",
-          "quote": "It is imperative for Republicans that F2 exit conservatorship prior to the end of the Trump administration.",
-          "spoken": "對共和黨來說，在任期結束前讓兩房解除託管，是非做不可的事。",
-          "align": [
-            {
-              "zh": "對共和黨來說刻不容緩的是",
-              "en": "It is imperative for Republicans"
-            },
-            {
-              "zh": "兩房退出託管",
-              "en": "that F2 exit conservatorship"
-            },
-            {
-              "zh": "在川普任期結束之前",
-              "en": "prior to the end of the Trump administration."
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "It is imperative for 【對象】 that 【主詞】 【原形動詞片語】.",
-              "examples": [
-                {
-                  "en": "It is imperative for investors that the bank protect its balance sheet.",
-                  "zh": "對投資人來說，這家銀行守住資產負債表刻不容緩。",
-                  "fills": [
-                    "investors",
-                    "the bank",
-                    "protect its balance sheet"
-                  ]
-                },
-                {
-                  "en": "It is imperative for management that the company cut costs quickly.",
-                  "zh": "對經營層來說，公司盡快削減成本至關重要。",
-                  "fills": [
-                    "management",
-                    "the company",
-                    "cut costs quickly"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "imperative、essential、important 後面接 that 子句時，動詞常省略 should、直接用原形動詞（像句中 F2 exit，不加 s）。"
-        },
-        {
-          "title": "In light of + 名詞：「鑑於…、考量到…」",
-          "quote": "In light of the midterm Blue Wave, the President’s hands are largely tied with respect to major changes in economic and tax policy.",
-          "spoken": "考量到期中選舉民主黨大勝，總統在重大經濟與稅改政策上幾乎綁手綁腳。",
-          "align": [
-            {
-              "zh": "考量到…",
-              "en": "In light of"
-            },
-            {
-              "zh": "期中選舉的藍色浪潮",
-              "en": "the midterm Blue Wave,"
-            },
-            {
-              "zh": "總統幾乎綁手綁腳",
-              "en": "the President’s hands are largely tied"
-            },
-            {
-              "zh": "在重大經濟與稅改政策方面",
-              "en": "with respect to major changes in economic and tax policy."
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "In light of 【背景事實】, 【主詞】 【採取的行動或結果】.",
-              "examples": [
-                {
-                  "en": "In light of rising borrowing costs, the company delayed its expansion.",
-                  "zh": "考量到借貸成本上升，這家公司延後了擴張計畫。",
-                  "fills": [
-                    "rising borrowing costs",
-                    "the company",
-                    "delayed its expansion"
-                  ]
-                },
-                {
-                  "en": "In light of the new rule, banks adjusted their capital plans.",
-                  "zh": "鑑於這項新規定，各家銀行調整了資本規劃。",
-                  "fills": [
-                    "the new rule",
-                    "banks",
-                    "adjusted their capital plans"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "背景",
-              "text": "期中選舉結果"
-            },
-            "arrow": "→ 導致",
-            "to": {
-              "label": "限制",
-              "text": "國會重大修法受阻"
-            }
-          },
-          "note": "in light of 是正式書面與財經評論常用的介系詞片語，意思是「鑑於、考慮到某件剛發生或已知的事實」，後面一樣接名詞。"
-        }
-      ],
-      "notes": {
-        "fact": "Bill Ackman（@BillAckman）於 2026-12-17 23:49 UTC（台北 2026-12-18 07:49）發出這篇長文，談他對房利美與房地美（F2）的投資與政策追蹤。文中他回顧自己兩年前與 2025/11/17 的簡報，並引述川普 2025 年多篇貼文、Lutnick 2025/09/11 在 CNBC 的發言，以及 Bessent 2026/10/20 的受訪內容。文中列出的數字（皆為 Ackman 貼文所述）包含：兩房股價自川普當選至 2025/09/11 約漲八倍、突破 15 美元；今年以來（YTD）大跌 67%；他維持超過 2 億股持股且今年再加碼 1,800 萬股；兩房已償還 3,010 億美元於 1,910 億美元 SPS、政府握有 79.9% 認股權證；年底帳上資本逾 2,080 億美元、年經常性擔保費逾 420 億美元，外加 4,450 億美元 SPS 備援資金。",
-        "opinion": "以下是 Ackman 的個人觀點與推估：他認為兩房會在川普任期結束前重新上市並解除託管，且能透過總統行政命令先執行三步驟、不需國會投票；他主張此舉可創造至少 5,000 億美元價值，並反對將 SPS 強制轉為普通股（認為會永久損害普通股價值並引發訴訟）；他預期政府最快明年初就會著手處理。",
-        "risk": "利益揭露提醒：Ackman 在文中明言自己持有超過 2 億股、為兩房最大股東之一，發言立場與自身部位高度相關。兩房是否解除託管涉及美國白宮、財政部、FHFA 政策與潛在訴訟風險，變數極大；股價本身也具高度波動（文中即提到先大漲約八倍、今年又大跌 67%）。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
-      },
-      "units": [
-        {
-          "en": "Two years ago, we made the investment case for Fannie Mae and Freddie Mac (F2) in a public presentation entitled The Art of the Deal on @X:",
-          "zh": "兩年前，我們在 X 上發表了一場公開簡報，題目叫《交易的藝術》（The Art of the Deal），說明投資房利美與房地美（F2，簡稱兩房）的理由："
-        },
-        {
-          "en": "Thereafter, over the course of 2025, President Trump made a series of posts -- on May 21st, May 27th, August 9th, and on October 11th, 2025 -- on TruthSocial and X, confirming plans for F2 to return to the public markets, which he explained would generate hundreds of billions, and potentially a trillion or more, dollars of value for the American taxpayer.",
-          "zh": "之後在 2025 年一整年間，川普總統在 TruthSocial 和 X 上連發了幾篇貼文──分別在 2025 年 5 月 21 日、5 月 27 日、8 月 9 日與 10 月 11 日──證實讓兩房重返公開市場的計畫；他解釋說，這將為美國納稅人創造數千億美元、甚至可能高達一兆美元以上的價值。"
-        },
-        {
-          "en": "The President’s posts had the effect of driving Fannie and Freddie shares to successive new highs as millions of small investors and large institutions bought shares inspired by the President’s posts.",
-          "zh": "總統的這些貼文把房利美和房地美的股價一路推向接連新高，因為數百萬散戶和大型機構受到總統貼文的鼓舞而進場買股。"
-        },
-        {
-          "en": "F2 stock increased approximately eight-fold beginning with President Trump’s election up until their highs on September 11th, 2025.",
-          "zh": "從川普總統當選算起，一直到 2025 年 9 月 11 日的高點，兩房股價大約漲了八倍。"
-        },
-        {
-          "en": "Both stocks hit decade-plus highs of more than $15 per share on September 11, 2025 in response to Secretary Howard Lutnick’s appearance that day on CNBC when he said:",
-          "zh": "兩檔股票在 2025 年 9 月 11 日雙雙創下十多年新高、每股突破 15 美元，原因是商務部長 Howard Lutnick 當天上 CNBC 節目時說："
-        },
-        {
-          "en": "“It could well be a this-year thing. Now, do we want to sell a lot? No, no. What we want to do is show a mark to market, right? That the President shows these are assets that we, the American taxpayers, own, and look how much they’re worth, look how well they do.”",
-          "zh": "「這很可能今年就會發生。那我們想賣掉很多股份嗎？不、不是。我們想做的是呈現一個按市價計值（mark to market）的價格，對吧？讓總統展示這些是我們美國納稅人擁有的資產，看看它們值多少錢、表現有多好。」"
-        },
-        {
-          "en": "On November 17th, 2025, we updated our work on F2 with a presentation entitled: “Promises Made, Promises Kept”",
-          "zh": "2025 年 11 月 17 日，我們更新了兩房的研究，發表了一份題為《說到做到》（Promises Made, Promises Kept）的簡報，"
-        },
-        {
-          "en": "in which we proposed that the lowest-risk, highest-reward approach for the release of F2 was to execute three simple steps that would enable the relisting of both companies on the NYSE. These three steps could be accomplished immediately by executive order of the President without the need to release F2 from conservatorship.",
-          "zh": "我們在簡報中提出，讓兩房解除託管風險最低、回報最高的做法，是執行三個簡單步驟，讓兩家公司重新在紐約證交所（NYSE）上市。這三步可以由總統直接發行政命令立刻完成，還不需要先解除兩房的託管狀態。"
-        },
-        {
-          "en": "Step One would be for the Treasury and FHFA to account for the $301 billion that has been repaid by F2 on the government’s $191 billion of outstanding Senior Preferred Stock (SPS), more than $25 billion more than what was contractually owed under the SPS’s original terms.",
-          "zh": "第一步，是讓財政部與聯邦住房金融局（FHFA）把兩房已經償還政府的 3,010 億美元正式入帳，沖抵政府手上 1,910 億美元的優先特別股（SPS）；這比當初 SPS 原始合約規定應還的金額，還多出了 250 億美元以上。"
-        },
-        {
-          "en": "Step Two would be the exercise of Treasury’s 79.9% warrants on both companies, and",
-          "zh": "第二步，是財政部行使對兩家公司 79.9% 的認股權證；以及"
-        },
-        {
-          "en": "Step Three would be a relisting of both companies on the NYSE, which would both then meet all required NYSE listing standards.",
-          "zh": "第三步，是讓兩家公司重新在紐約證交所上市，屆時兩家公司都將符合所有 NYSE 上市標準。"
-        },
-        {
-          "en": "After executing these three steps, the President would expedite the process for F2’s release from conservatorship by tasking Treasury Secretary Bessent and FHFA Director Pulte with the finalization of the capital rule and certain other technical actions.",
-          "zh": "完成這三步之後，總統可以指示財政部長 Bessent 與 FHFA 局長 Pulte 敲定資本規範和其他技術性作業，加快兩房解除託管的進程。"
-        },
-        {
-          "en": "F2's Share Prices Have Collapsed this Year",
-          "zh": "兩房股價今年崩跌"
-        },
-        {
-          "en": "With no progress by yearend 2025 and with no apparent progress and no announcements from the President or his administration during 2026, F2's share prices have collapsed, down 67% year to date, causing massive losses for those who purchased shares inspired by the President’s F2 posts. These losses have been compounded by yearend tax-loss selling.",
-          "zh": "由於 2025 年底前毫無進展，到了 2026 年總統和政府也沒有明顯動作或任何宣布，兩房股價一路崩跌，今年以來跌了 67%，讓當初受總統貼文鼓舞而進場的投資人慘賠。年底的節稅賣壓（tax-loss selling）更讓跌勢雪上加霜。"
-        },
-        {
-          "en": "Despite the eight-fold increase in price of F2 and the recent collapse, we have maintained our more than 200 million share ownership of F2, and in fact have added 18 million additional shares this year.",
-          "zh": "儘管兩房股價先前漲了八倍、最近又暴跌，我們依然守著手上超過 2 億股的持股，事實上今年還加碼了 1,800 萬股。"
-        },
-        {
-          "en": "We believe.",
-          "zh": "我們相信這件事會成。"
-        },
-        {
-          "en": "As the largest shareholders of Fannie Mae and Freddie Mac, we have taken responsibility for advocating on behalf of the millions of small shareholders and the large institutional shareholders of F2. To that end we have periodically engaged with President Trump and his administration on resolving their future.",
-          "zh": "身為房利美和房地美的最大股東，我們扛起責任，替數百萬小股東和大型機構股東發聲。為此，我們也定期與川普總統及其政府溝通，推動解決兩房的未來。"
-        },
-        {
-          "en": "We Believe F2 Will Be Relisted and Released from Conservatorship Before the End of the Trump Administration",
-          "zh": "我們相信，在川普任期結束前，兩房會重新上市並解除託管"
-        },
-        {
-          "en": "Based on everything we now know, we expect that the President and his administration will resolve the future of F2 before the end of his term in office.",
-          "zh": "根據我們目前掌握的一切資訊，我們預期總統與他的團隊會在任期結束前，解決兩房的未來。"
-        },
-        {
-          "en": "As Treasury Secretary Bessent said in an interview on October 20, 2026: “I would imagine that next year, the year after, we will be tackling the [F2’s] ownership structure.”",
-          "zh": "就像財政部長 Bessent 在 2026 年 10 月 20 日受訪時說的：「我想明年、後年，我們就會著手處理（兩房的）股權結構。」"
-        },
-        {
-          "en": "We believe that F2 will be released from conservatorship before the end of the Trump administration for the following reasons:",
-          "zh": "我們認為兩房會在川普任期結束前解除託管，理由如下："
-        },
-        {
-          "en": "1. It is imperative for Republicans that F2 exit conservatorship prior to the end of the Trump administration. As articulated by a member of the administration, “We can’t take the risk of the Communists taking control of Fannie and Freddie.”",
-          "zh": "一、對共和黨來說，讓兩房在川普任期結束前退出託管刻不容緩。正如一位政府官員所說的：「我們不能冒這個風險，讓共產黨（指極左派）接管房利美和房地美。」"
-        },
-        {
-          "en": "Exiting F2 from conservatorship prevents the transfer of control of one of the most important levers of the nation’s housing finance system to the Democrat party, a tool that can be used to advance the Party's political power.",
-          "zh": "讓兩房退出託管，可以避免美國房貸金融體系最重要的槓桿之一落入民主黨手中，成為用來擴張政黨政治權力的工具。"
-        },
-        {
-          "en": "For example, during the Biden administration, F2 implemented certain Special Purpose Credit Programs that reduced fees and mortgage rates for borrowers in certain geographies, and borrowers with lower credit scores and/or lower down payments, while raising fees for higher credit score and higher down payment borrowers, an approach criticized by Republicans as designed to favor groups more likely to vote for Democrats and punishing those more likely to vote for Republicans.",
-          "zh": "舉例來說，拜登政府時期，兩房推行了某些「特殊目的信用計畫」，調降特定地區、信用分數較低或頭期款較低借款人的費用與房貸利率，卻提高信用分數較高、頭期款較高借款人的費用；共和黨批評這種做法根本是為了討好較可能投給民主黨的族群、懲罰較可能投給共和黨的人。"
-        },
-        {
-          "en": "Importantly, F2 ended up in conservatorship because of pressures from the Democratic Party prior to the financial crisis for it to guarantee higher-risk, lower credit quality mortgages. Mortgage spreads have remained wide in part because of concerns about the future governance and control of F2 and the implications for the long-term creditworthiness of its guarantee portfolio.",
-          "zh": "更重要的是，兩房當初之所以落到被託管的下場，正是因為金融危機前民主黨施壓，要求它們為風險較高、信用較差的房貸作擔保。房貸利差之所以一直維持在高檔，部分原因就是市場擔心兩房未來的治理與控制權，以及這對其擔保資產組合長期信用體質的影響。"
-        },
-        {
-          "en": "2. The President and the country would benefit greatly from a domestic economic policy win. In light of the midterm Blue Wave, the President’s hands are largely tied with respect to major changes in economic and tax policy.",
-          "zh": "二、總統和國家都需要一場國內經濟政策的勝利。考量到期中選舉出現「藍色浪潮」（民主黨大勝），總統在重大經濟與稅改政策上幾乎綁手綁腳。"
-        },
-        {
-          "en": "Importantly, resolution of F2 does not require any vote or involvement of the Congress so it presents an opportunity for a major domestic economic win for the President and the country that can be executed immediately.",
-          "zh": "關鍵在於，解決兩房問題完全不需要國會投票或介入，所以這給了總統和國家一個可以立刻執行的重大國內經濟政績機會。"
-        },
-        {
-          "en": "3. The relisting and release of F2 from conservatorship will create at least $500 billion of value for taxpayers and long-suffering shareholders of the two companies.",
-          "zh": "三、讓兩房重新上市並解除託管，將為納稅人以及苦等已久的兩家公司股東，創造至少 5,000 億美元的價值。"
-        },
-        {
-          "en": "4. Troubled financial institutions have not been able to raise rescue capital from private investors since the financial crisis (See Signature, First Republic and Silicon Valley Bank failures) in large part due to concerns about the precedent created by the 18-year F2 conservatorships.",
-          "zh": "四、自金融危機以來，陷入困境的金融機構一直無法向民間投資人募得救援資金（看看 Signature、第一共和銀行與矽谷銀行的倒閉就知道了），很大一部分原因，就是投資人擔心兩房長達 18 年託管所創下的先例。"
-        },
-        {
-          "en": "Investors need to know that the hierarchy of claims and corporate contractual arrangements will be respected in conservatorship if they are to take the risk of investing in undercapitalized financial institutions.",
-          "zh": "投資人如果要冒險投資資本不足的金融機構，他們必須確定：一旦進入託管，債權與股權的清償順位以及公司合約安排會受到尊重。"
-        },
-        {
-          "en": "Until the Net Worth Sweep precedent is reversed with proper accounting for the SPS repayment, the uncertainty created has effectively eliminated the possibility of private sector resolutions of large troubled financial institutions, which has led to increased bank consolidation and further increases in scale for systemically important financial institutions.",
-          "zh": "在「淨值沒收（Net Worth Sweep）」的先例還沒被推翻、SPS 還款還沒被正確入帳之前，這種不確定性等於把「由民間出資解決大型問題金融機構」的可能性徹底抹掉，進而導致銀行越來越集中、系統性重要金融機構規模越滾越大。"
-        },
-        {
-          "en": "5. F2 have rebuilt their capital with retained earnings to levels well in excess of fortress balance sheets since Secretary Mnuchin halted the Net Worth Sweeps. As of year end, F2 will have more than $208 billion of capital on hand and more than $42 billion of annually recurring guarantee fees providing massive additional claims-paying resources.",
-          "zh": "五、自從前財長 Mnuchin 停止「淨值沒收」以來，兩房靠著保留盈餘（retained earnings）把資本重建到遠超「堡壘級資產負債表」的水準。截至年底，兩房手頭將有超過 2,080 億美元的資本，外加每年超過 420 億美元的經常性擔保費收入，提供龐大的額外理賠緩衝。"
-        },
-        {
-          "en": "These fortress capital levels are enhanced by $445 billion of SPS backstop capital which would be available to be drawn providing an unprecedented level of belt and suspenders for MBS investors. We believe the backstop should be paid for with an appropriate annual fee which we have factored into our projections for the two companies.",
-          "zh": "這層堡壘級的資本，再加上 4,450 億美元可隨時動用的 SPS 備援資金，等於為房貸抵押證券（MBS）投資人提供史無前例的「雙重保險」。我們認為這項備援機制應該支付合理的年費，這點我們也已經算進兩家公司的財務預測裡。"
-        },
-        {
-          "en": "As a result, after their release from conservatorship, F2 will have explicit and implicit government support that will be properly paid for.",
-          "zh": "如此一來，兩房解除託管之後，將同時擁有明示與隱性的政府支持，而且是付了合理對價的。"
-        },
-        {
-          "en": "On the Risk of the SPS Being Converted into Common Stock",
-          "zh": "關於 SPS 被轉換成普通股的風險"
-        },
-        {
-          "en": "The extra-contractual conversion of the SPS achieves little for the government in terms of incremental ownership in light of the government's 79.9% existing ownership while it violates the contractual rights of shareholders.",
-          "zh": "考慮到政府本來就已經握有 79.9% 的持股，在合約之外硬把 SPS 轉成普通股，對政府增加的持股比例微乎其微，卻會侵犯股東的合約權利。"
-        },
-        {
-          "en": "We believe a conversion would permanently impair the trading value of F2's common shares so the government's greater ownership would lead to less taxpayer value as a greater percentage of lower-valued companyies would yield less value for taxpayers.",
-          "zh": "我們認為，強制轉換會永久損害兩房普通股的市場交易價值；就算政府持股比例變高，但一家市值縮水的公司乘上較高比例，最後帶給納稅人的總價值反而更少。（註：原文 companies 拼作 companyies，這裡保留原文。）"
-        },
-        {
-          "en": "As importantly, operating outside of the contractual rights would lead to shareholder litigation increasing the risk of completing the exit from conservatorship over the next two years.",
-          "zh": "同樣重要的是，跳脫合約權利行事會引來股東訴訟，反而提高未來兩年內無法順利完成退出託管的風險。"
-        },
-        {
-          "en": "Lastly, Secretary Lutnick has said to me numerous times, \"Bill, we are not going to screw the shareholders of Fannie and Freddie.\"",
-          "zh": "最後，Lutnick 部長已經跟我說過很多次：「Bill，我們不會坑殺房利美和房地美的股東。」"
-        },
-        {
-          "en": "Timing",
-          "zh": "時間點"
-        },
-        {
-          "en": "We would expect the administration to focus its attention on F2 beginning early next year as time is of the essence to ensure their release from conservatorship before the end of the President's term.",
-          "zh": "我們預期政府明年初就會開始把注意力放到兩房身上，因為時間非常緊迫，必須確保在總統任期結束前讓兩房解除託管。"
-        },
-        {
-          "en": "As always, I welcome your feedback.",
-          "zh": "一如往常，歡迎大家提供意見回饋。"
-        }
-      ],
-      "audio": "ackman-audio/en_575e0a56d809ca14.mp3"
-    },
-    {
-      "id": "2131126660481393140",
-      "url": "https://x.com/BillAckman/status/2131126660481393140",
-      "created_at": "2026-12-10T20:39:24Z",
-      "title": "「市場認為 Fed 犯了政策錯誤」──Ackman 重提 11 月的警告：2% 通膨目標錯了，3% 才實際",
-      "kind": "quote tweet（引用自己 2026-11-22 的貼文；課文主體為被引用內容）",
-      "text": "The market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession. See below:\n\nI think the Fed is about to make another mistake on December 9th. Financial conditions have tightened massively. For example, @SpaceX, an investment grade company, just raised secured debt financing at an 8.259% interest rate versus below 6% for its unsecured bond offering at the time of its IPO. \n\nThe cost of equity capital has also increased materially with the recent substantial decline in the stock market. \n\nThe Fed’s 2% inflation ambition is misguided. Geopolitical risk and the required investment in global military spending, de globalization and tariffs, and the massive AI infrastructure and related energy investment are features of the world that did not exist when the 2% target was set. 3% inflation is a more realistic ambition in the new world. \n\nThe Fed will put the U.S. and world in recession if it continues to raise rates in a failed attempt to drive inflation to 2%. \n\nTell me why I am wrong.",
-      "zh": "市場認為 Fed（聯準會）已經犯了政策錯誤，而這個錯誤會把美國經濟推進衰退。請看下面：\n\n我認為 Fed 在 12 月 9 日又要犯另一個錯誤了。金融環境已經大幅緊縮。舉例來說，SpaceX（@SpaceX）這家投資等級的公司，最近才以 8.259% 的利率做了有擔保的債務融資；相比之下，它在 IPO 時發行的無擔保債券，利率還不到 6%。\n\n隨著最近股市大幅下跌，股權資金的成本也明顯上升了。\n\nFed 把通膨目標放在 2%，這個方向是錯的。地緣政治風險、全球軍事支出所需要的投資、去全球化和關稅，還有龐大的 AI 基礎建設與相關能源投資，這些都是當初訂下 2% 目標時還不存在的世界樣貌。在新的世界裡，3% 的通膨才是比較實際的目標。\n\n如果 Fed 為了把通膨壓到 2% 而繼續升息，結果只會白費力氣，還會讓美國和全世界陷入衰退。\n\n告訴我，我哪裡錯了。",
-      "paras": [
-        {
-          "en": "The market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession. See below:",
-          "zh": "市場認為 Fed（聯準會）已經犯了政策錯誤，而這個錯誤會把美國經濟推進衰退。請看下面："
-        },
-        {
-          "en": "I think the Fed is about to make another mistake on December 9th. Financial conditions have tightened massively.",
-          "zh": "我認為 Fed 在 12 月 9 日又要犯另一個錯誤了。金融環境已經大幅緊縮。"
-        },
-        {
-          "en": "For example, @SpaceX, an investment grade company, just raised secured debt financing at an 8.259% interest rate versus below 6% for its unsecured bond offering at the time of its IPO.",
-          "zh": "舉例來說，SpaceX（@SpaceX）這家投資等級的公司，最近才以 8.259% 的利率做了有擔保的債務融資；相比之下，它在 IPO 時發行的無擔保債券，利率還不到 6%。"
-        },
-        {
-          "en": "The cost of equity capital has also increased materially with the recent substantial decline in the stock market.",
-          "zh": "隨著最近股市大幅下跌，股權資金的成本也明顯上升了。"
-        },
-        {
-          "en": "The Fed’s 2% inflation ambition is misguided. Geopolitical risk and the required investment in global military spending, de globalization and tariffs, and the massive AI infrastructure and related energy investment are features of the world that did not exist when the 2% target was set.",
-          "zh": "Fed 把通膨目標放在 2%，這個方向是錯的。地緣政治風險、全球軍事支出所需要的投資、去全球化和關稅，還有龐大的 AI 基礎建設與相關能源投資，這些都是當初訂下 2% 目標時還不存在的世界樣貌。"
-        },
-        {
-          "en": "3% inflation is a more realistic ambition in the new world.",
-          "zh": "在新的世界裡，3% 的通膨才是比較實際的目標。"
-        },
-        {
-          "en": "The Fed will put the U.S. and world in recession if it continues to raise rates in a failed attempt to drive inflation to 2%.",
-          "zh": "如果 Fed 為了把通膨壓到 2% 而繼續升息，結果只會白費力氣，還會讓美國和全世界陷入衰退。"
-        },
-        {
-          "en": "Tell me why I am wrong.",
-          "zh": "告訴我，我哪裡錯了。"
-        }
-      ],
-      "quote": {
-        "label": "他引用的自己的貼文（課文主體，第 2 段起）",
-        "by": "@BillAckman（Ackman 本人 2026-11-22）",
-        "url": "https://x.com/BillAckman/status/2124629409105944729",
-        "text": "I think the Fed is about to make another mistake on December 9th. Financial conditions have tightened massively. For example, @SpaceX, an investment grade company, just raised secured debt financing at an 8.259% interest rate versus below 6% for its unsecured bond offering at the time of its IPO. \n\nThe cost of equity capital has also increased materially with the recent substantial decline in…（引用，節錄）",
-        "summary": "Ackman 2026-11-22 的貼文：他認為 Fed 12 月 9 日又要犯錯；金融環境大幅緊縮，舉 SpaceX 有擔保融資利率 8.259%、IPO 時無擔保債券不到 6% 為例；股市下跌也讓股權資金變貴；他認為 2% 通膨目標錯了、3% 更實際，若繼續升息會讓美國與全球陷入衰退，並請大家反駁他。",
-        "note": "第 2 段起是 Ackman 自己 2026-11-22 22:21 UTC（台北 11/23 06:21）的舊貼文；12/10 這則他只加了一句短評。"
-      },
-      "vocab": [
-        {
-          "w": "policy mistake",
-          "pos": "n.",
-          "ipa": "/ˈpɑləsɪ/",
-          "zh": "政策錯誤（央行或政府決策失誤）",
-          "note": "財經新聞常見說法，多指央行升息或降息的時機、幅度判斷錯了。片語只標主要單字 policy。",
-          "ex": "the Fed has made a policy mistake",
-          "ex_zh": "Fed 已經犯了政策錯誤"
-        },
-        {
-          "w": "tip into",
-          "form": "tip",
-          "pos": "v. phr.",
-          "ipa": "/tɪp/",
-          "zh": "把…推入（某種壞狀態）",
-          "note": "tip A into B＝讓 A 傾倒、跌進 B，常見 tip the economy into a recession（把經濟推入衰退）。",
-          "ex": "tip the U.S. economy into a recession",
-          "ex_zh": "把美國經濟推進衰退"
-        },
-        {
-          "w": "financial conditions",
-          "pos": "n.",
-          "ipa": "/faɪˈnænʃəl/",
-          "zh": "金融環境（借錢、籌資的難易與成本）",
-          "note": "tighten＝收緊、變難借錢；loosen / ease＝放寬。片語只標主要單字 financial。",
-          "ex": "Financial conditions have tightened massively.",
-          "ex_zh": "金融環境已經大幅緊縮。"
-        },
-        {
-          "w": "secured",
-          "pos": "adj.",
-          "ipa": "/sɪˈkjʊrd/",
-          "zh": "有擔保的（以資產作抵押）",
-          "note": "secured debt＝有抵押品的債務；反義 unsecured（無擔保）。文中 investment grade＝投資等級（信用評等較高）。",
-          "ex": "just raised secured debt financing at an 8.259% interest rate",
-          "ex_zh": "最近才以 8.259% 的利率做了有擔保的債務融資"
-        },
-        {
-          "w": "cost of equity capital",
-          "pos": "n.",
-          "ipa": "/ˈɛkwətɪ/",
-          "zh": "股權資金成本（公司靠發股票籌錢的代價）",
-          "note": "equity＝股權、股本。股價下跌時，同樣籌一筆錢要賣出更多股份，所以成本變高。片語只標主要單字 equity。",
-          "ex": "The cost of equity capital has also increased materially",
-          "ex_zh": "股權資金的成本也明顯上升了"
-        },
-        {
-          "w": "misguided",
-          "pos": "adj.",
-          "ipa": "/mɪsˈgaɪdɪd/",
-          "zh": "方向錯誤的、判斷失當的",
-          "note": "指出發點或判斷有誤，語氣比 wrong 正式。",
-          "ex": "The Fed’s 2% inflation ambition is misguided.",
-          "ex_zh": "Fed 把通膨目標放在 2%，這個方向是錯的。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "be about to＋動詞：「就快要…了」",
-          "quote": "I think the Fed is about to make another mistake on December 9th.",
-          "spoken": "電影快開始了，手機快沒電了。",
-          "align": [
-            {
-              "zh": "我認為",
-              "en": "I think"
-            },
-            {
-              "zh": "Fed 就快要",
-              "en": "the Fed is about to"
-            },
-            {
-              "zh": "再犯一個錯",
-              "en": "make another mistake"
-            },
-            {
-              "zh": "在 12 月 9 日",
-              "en": "on December 9th"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【誰／什麼】 is about to 【做什麼】.",
-              "examples": [
-                {
-                  "en": "The movie is about to start.",
-                  "zh": "電影快要開始了。",
-                  "fills": [
-                    "The movie",
-                    "start"
-                  ]
-                },
-                {
-                  "en": "My phone is about to die.",
-                  "zh": "我的手機快沒電了。",
-                  "fills": [
-                    "My phone",
-                    "die"
-                  ]
-                },
-                {
-                  "en": "The store is about to close.",
-                  "zh": "店快要關門了。",
-                  "fills": [
-                    "The store",
-                    "close"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "be about to＋原形動詞＝馬上就要發生，比 will 更「近在眼前」。"
-        },
-        {
-          "title": "同位語：「SpaceX，一家投資等級的公司，……」",
-          "quote": "For example, @SpaceX, an investment grade company, just raised secured debt financing",
-          "spoken": "我鄰居，一個退休老師，剛開了一家麵包店。",
-          "align": [
-            {
-              "zh": "SpaceX",
-              "en": "@SpaceX"
-            },
-            {
-              "zh": "一家投資等級的公司（補充說明它是誰）",
-              "en": ", an investment grade company,"
-            },
-            {
-              "zh": "最近才做了有擔保的債務融資",
-              "en": "just raised secured debt financing"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【人／公司】, 【身分說明】, just 【做了什麼】.",
-              "examples": [
-                {
-                  "en": "My neighbor, a retired teacher, just opened a bakery.",
-                  "zh": "我鄰居，一位退休老師，剛開了一家麵包店。",
-                  "fills": [
-                    "My neighbor",
-                    "a retired teacher",
-                    "opened a bakery"
-                  ]
-                },
-                {
-                  "en": "Our landlord, a very busy man, just fixed the roof.",
-                  "zh": "我們房東，一個大忙人，剛把屋頂修好了。",
-                  "fills": [
-                    "Our landlord",
-                    "a very busy man",
-                    "fixed the roof"
-                  ]
-                },
-                {
-                  "en": "My cousin, a new driver, just bought a car.",
-                  "zh": "我表哥，一個新手駕駛，剛買了車。",
-                  "fills": [
-                    "My cousin",
-                    "a new driver",
-                    "bought a car"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "兩個逗號中間夾一個名詞片語，用來補充前面那個人或公司「是誰」，拿掉句子照樣成立。"
-        },
-        {
-          "title": "A will＋結果 if B continues to＋動詞：「如果繼續…就會…」",
-          "quote": "The Fed will put the U.S. and world in recession if it continues to raise rates in a failed attempt to drive inflation to 2%.",
-          "spoken": "你再每個週末都加班，一定會累垮。",
-          "align": [
-            {
-              "zh": "Fed 會讓美國和全世界陷入衰退",
-              "en": "The Fed will put the U.S. and world in recession"
-            },
-            {
-              "zh": "如果它繼續升息",
-              "en": "if it continues to raise rates"
-            },
-            {
-              "zh": "想把通膨壓到 2% 卻白費力氣",
-              "en": "in a failed attempt to drive inflation to 2%"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "You will 【結果】 if you continue to 【做什麼】.",
-              "examples": [
-                {
-                  "en": "You will burn out if you continue to work every weekend.",
-                  "zh": "你再每個週末都加班，會累垮的。",
-                  "fills": [
-                    "burn out",
-                    "work every weekend"
-                  ]
-                },
-                {
-                  "en": "You will lose money if you continue to chase hot tips.",
-                  "zh": "你再一直追明牌，會賠錢的。",
-                  "fills": [
-                    "lose money",
-                    "chase hot tips"
-                  ]
-                },
-                {
-                  "en": "You will miss the bus if you continue to sleep in.",
-                  "zh": "你再一直賴床，會趕不上公車的。",
-                  "fills": [
-                    "miss the bus",
-                    "sleep in"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "condition",
-            "from": {
-              "label": "條件",
-              "text": "if it continues to raise rates"
-            },
-            "arrow": "→",
-            "to": {
-              "label": "他預測的結果",
-              "text": "put the U.S. and world in recession"
-            }
-          },
-          "note": "if 子句用現在式（continues），主句用 will 講結果；這是他的預測，不是已發生的事。"
-        },
-        {
-          "title": "Tell me why＋直述句：間接問句不倒裝",
-          "quote": "Tell me why I am wrong.",
-          "spoken": "告訴我你為什麼遲到。",
-          "align": [
-            {
-              "zh": "告訴我",
-              "en": "Tell me"
-            },
-            {
-              "zh": "為什麼",
-              "en": "why"
-            },
-            {
-              "zh": "我錯了",
-              "en": "I am wrong"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Tell me why 【誰】 【怎麼了】.",
-              "examples": [
-                {
-                  "en": "Tell me why I am wrong.",
-                  "zh": "告訴我我哪裡錯了。",
-                  "fills": [
-                    "I",
-                    "am wrong"
-                  ]
-                },
-                {
-                  "en": "Tell me why you are late.",
-                  "zh": "告訴我你為什麼遲到。",
-                  "fills": [
-                    "you",
-                    "are late"
-                  ]
-                },
-                {
-                  "en": "Tell me why the plan failed.",
-                  "zh": "告訴我這個計畫為什麼失敗。",
-                  "fills": [
-                    "the plan",
-                    "failed"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "why 放在句子中間當受詞時，後面用一般語序（I am），不是問句的 am I。"
-        }
-      ],
-      "notes": {
-        "fact": "Ackman 這則是引用貼文，發於 2026-12-10 20:39 UTC（台北 12/11 04:39），本人只寫一句：The market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession. See below:；被引用的是他自己 2026-11-22 22:21 UTC（台北 11/23 06:21）的貼文，當時預告的是 Fed 12 月 9 日的決策。舊文中的數字都是 Ackman 寫的：SpaceX 最近有擔保債務融資的利率 8.259%、IPO 時無擔保債券利率低於 6%；2% 是 Fed 的通膨目標，3% 是他提議的目標。本頁未另行查證這些融資數字。兩則都沒有圖片或連結。",
-        "opinion": "以下都是 Ackman 的看法：他認為市場相信 Fed 已犯政策錯誤、會把美國推入衰退（這是他對市場的解讀，不是市場官方說法）；他在 11/22 說 Fed 12/9 會再犯錯；他認為金融環境已大幅緊縮、股市大跌讓股權資金成本明顯上升；他認為 2% 通膨目標方向錯誤，因為地緣政治、軍費投資、去全球化與關稅、AI 基礎建設與能源投資都是訂目標時沒有的；他主張 3% 更實際；他預測 Fed 若繼續升息想壓到 2%，會讓美國和全球陷入衰退；最後他歡迎大家反駁。",
-        "risk": "這是 Ackman 個人對貨幣政策的看法，「Fed 犯錯、經濟會衰退」是預測不是事實，央行決策和景氣走向都可能和他說的不同；他經營的基金也可能有部位，觀點未必中立。不要只因名人預測衰退或升息就買賣股票、債券；本頁不提供任何保證獲利的建議，只供學英文，投資有風險。"
-      },
-      "units": [
-        {
-          "en": "The market believes the Fed has made a policy mistake that will tip the U.S. economy into a recession.",
-          "zh": "市場認為 Fed（聯準會）已經犯了政策錯誤，而這個錯誤會把美國經濟推進衰退。",
-          "heading": "Ackman 本人的短評（台北 12/11）"
-        },
-        {
-          "en": "See below:",
-          "zh": "請看下面："
-        },
-        {
-          "en": "I think the Fed is about to make another mistake on December 9th.",
-          "zh": "我認為 Fed 在 12 月 9 日又要犯另一個錯誤了。",
-          "heading": "他引用的自己舊貼文（2026-11-22 UTC，台北 11/23）──課文主體"
-        },
-        {
-          "en": "Financial conditions have tightened massively.",
-          "zh": "金融環境已經大幅緊縮。"
-        },
-        {
-          "en": "For example, @SpaceX, an investment grade company, just raised secured debt financing at an 8.259% interest rate versus below 6% for its unsecured bond offering at the time of its IPO.",
-          "zh": "舉例來說，SpaceX（@SpaceX）這家投資等級的公司，最近才以 8.259% 的利率做了有擔保的債務融資；相比之下，它在 IPO 時發行的無擔保債券，利率還不到 6%。"
-        },
-        {
-          "en": "The cost of equity capital has also increased materially with the recent substantial decline in the stock market.",
-          "zh": "隨著最近股市大幅下跌，股權資金的成本也明顯上升了。"
-        },
-        {
-          "en": "The Fed’s 2% inflation ambition is misguided.",
-          "zh": "Fed 把通膨目標放在 2%，這個方向是錯的。"
-        },
-        {
-          "en": "Geopolitical risk and the required investment in global military spending, de globalization and tariffs, and the massive AI infrastructure and related energy investment are features of the world that did not exist when the 2% target was set.",
-          "zh": "地緣政治風險、全球軍事支出所需要的投資、去全球化和關稅，還有龐大的 AI 基礎建設與相關能源投資，這些都是當初訂下 2% 目標時還不存在的世界樣貌。"
-        },
-        {
-          "en": "3% inflation is a more realistic ambition in the new world.",
-          "zh": "在新的世界裡，3% 的通膨才是比較實際的目標。"
-        },
-        {
-          "en": "The Fed will put the U.S. and world in recession if it continues to raise rates in a failed attempt to drive inflation to 2%.",
-          "zh": "如果 Fed 為了把通膨壓到 2% 而繼續升息，結果只會白費力氣，還會讓美國和全世界陷入衰退。"
-        },
-        {
-          "en": "Tell me why I am wrong.",
-          "zh": "告訴我，我哪裡錯了。"
-        }
-      ],
-      "audio": "ackman-audio/en_3f7ecaec896a95e5.mp3"
     }
   ]
 }
