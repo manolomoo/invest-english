@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-22 — v76：X 投資名人新增 Anna Wong 12/22 原創貼文（從兩股 SPCX 談讓孩子對投資感興趣）；每人只留最新 3 則
+- 原因：例行巡檢抓到 Anna Wong（@AnnaEconomist）4 則新貼文（Minervini 與 Ackman 本輪無新貼文），收錄其中 1 則有份量且與投資教育／稅務規則相關的原創貼文（2026-12-22 05:34 UTC，台北 13:34，id 2135247692208976210）：她分享給兒子看川普帳戶裡的兩股 SPCX 股票讓孩子非常興奮，並談到比起一般所得稅率與提前提領罰金，更大的價值是讓孩子對投資有熱情、開始關注日常圈以外的世界。同串另 3 則簡短補充／道謝回覆略過不收。
+- 內容：課文分 2 小段、中譯緊接各段下；精選 6 個單字（shares、have the heart to、ordinary income、early withdrawal penalty、aside from、immediate，皆含 KK 音標）；3 個 B+C+E 文法點（not have the heart to + V、aside from ..., the main point is that ...、get + 人 + adj. / make + 人 + V）；事實／觀點／風險分開。
+- 語音：以 edge-tts en-US-AndrewNeural 產生新課各段、全文、單字與文法例句音檔，並自動清除不再被引用的舊音檔。
+- 每人只留最新 3 則：Anna Wong 刪除最舊的 12/18 財經圖表貼文（2133902263307399438）及其專用音檔，保留 2135247692208976210、2134835531720605750、2134134889871987036。Minervini、Ackman 各 3 則未變動。
+- 全站 ?v= 與 PAGEVER 統一改 76。version.txt 75 → 76.
+
 ## 2026-12-21 — v75：X 投資名人新增 Anna Wong 12/21 引用貼文（轉引中國 10 年期公債殖利率跌破 1.5% 長文分析）；每人只留最新 3 則
 - 原因：例行巡檢抓到 Anna Wong（@AnnaEconomist）4 則新貼文（Minervini 與 Ackman 本輪無新貼文），收錄其中 1 則有份量且與總體經濟／債市相關的引用貼文（2026-12-21 02:17 UTC，台北 10:17，id 2134835531720605750）：她將 @mnicoletos 分析中國 10 年期公債殖利率首度跌破 1.5% 的 5 點長文列為當日 X 財經圈爆紅圖表第一名，連同被引用全文一起收錄作課。同輪另 3 則（一句話金屬關稅評論、引用參議員 AI 政治短評、一句話中美供應鏈隨想）略過不收。
 - 內容：課文分 20 小段（約兩句一段）、中譯緊接各段下；精選 6 個單字（government bond yield、bps、lost decade、safe harbor、provisions、capital controls，皆含 KK 音標）；3 個 B+C+E 文法點（Over time, S tends to follow…、A is not X. It is Y.、With + O + 補語）；事實／觀點／風險分開並標明數字出處。

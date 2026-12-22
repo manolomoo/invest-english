@@ -9,6 +9,270 @@
   },
   "posts": [
     {
+      "id": "2135247692208976210",
+      "url": "https://x.com/AnnaEconomist/status/2135247692208976210",
+      "created_at": "2026-12-22T05:34:55Z",
+      "title": "讓孩子從兩股 SPCX 開始對投資感興趣：比起稅率與提前提領罰金，更重要的是培養關注世界的習慣",
+      "kind": "original post（原創貼文）",
+      "text": "I showed my son the two SPCX shares today from his Trump account and he got very excited.\n\nI did not have the heart to tell him about the ordinary income tax rate and early withdrawal penalty, but I think the main point here (aside from the fact it is free money) is that it gets a kid excited about investing, and makes him pay attention to the world outside of his immediate day to day. He will from now on follow the development of SPCX for sure.",
+      "zh": "我今天給兒子看了他川普帳戶裡的兩股 SPCX 股票，他興奮極了。\n\n我不忍心跟他講一般所得稅率和提前提領罰金這些事，但我覺得這裡的重點（撇開這是免費拿到的錢不說）在於它能讓孩子對投資產生熱情，並促使他去關注自己日常生活圈以外的世界。從今以後，他肯定會持續追蹤 SPCX 的發展。",
+      "paras": [
+        {
+          "en": "I showed my son the two SPCX shares today from his Trump account and he got very excited.",
+          "zh": "我今天給兒子看了他川普帳戶裡的兩股 SPCX 股票，他興奮極了。"
+        },
+        {
+          "en": "I did not have the heart to tell him about the ordinary income tax rate and early withdrawal penalty, but I think the main point here (aside from the fact it is free money) is that it gets a kid excited about investing, and makes him pay attention to the world outside of his immediate day to day. He will from now on follow the development of SPCX for sure.",
+          "zh": "我不忍心跟他講一般所得稅率和提前提領罰金這些事，但我覺得這裡的重點（撇開這是免費拿到的錢不說）在於它能讓孩子對投資產生熱情，並促使他去關注自己日常生活圈以外的世界。從今以後，他肯定會持續追蹤 SPCX 的發展。"
+        }
+      ],
+      "units": [
+        {
+          "en": "I showed my son the two SPCX shares today from his Trump account and he got very excited.",
+          "zh": "我今天給兒子看了他川普帳戶裡的兩股 SPCX 股票，他興奮極了。"
+        },
+        {
+          "en": "I did not have the heart to tell him about the ordinary income tax rate and early withdrawal penalty, but I think the main point here (aside from the fact it is free money) is that it gets a kid excited about investing, and makes him pay attention to the world outside of his immediate day to day.",
+          "zh": "我不忍心跟他講一般所得稅率和提前提領罰金這些事，但我覺得這裡的重點（撇開這是免費拿到的錢不說）在於它能讓孩子對投資產生熱情，並促使他去關注自己日常生活圈以外的世界。"
+        },
+        {
+          "en": "He will from now on follow the development of SPCX for sure.",
+          "zh": "從今以後，他肯定會持續追蹤 SPCX 的發展。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "shares",
+          "pos": "n.",
+          "ipa": "/ʃɛrz/",
+          "zh": "股份、股票（複數形）",
+          "note": "美股裡說持有某公司的幾股股票常用 shares（單數 share），例如 two SPCX shares。",
+          "ex": "She bought ten shares of the index fund for her retirement account.",
+          "ex_zh": "她為自己的退休帳戶買了十股指數基金。"
+        },
+        {
+          "w": "have the heart to",
+          "pos": "phr.",
+          "ipa": "/hæv ðə hɑrt tu/",
+          "zh": "忍心（做某事）；常用否定 not have the heart to（不忍心）",
+          "note": "口語與財經評論都很常見的片語，表達「實在不忍心潑冷水或說出掃興的現實」。",
+          "ex": "I did not have the heart to tell him that the dividend was taxed.",
+          "ex_zh": "我不忍心告訴他那筆股息是要課稅的。"
+        },
+        {
+          "w": "ordinary income",
+          "pos": "n. phr.",
+          "ipa": "/ˈɔrdnˌɛri ˈɪnkʌm/",
+          "zh": "一般所得（相對於資本利得）",
+          "note": "美國稅法裡，薪資、利息與某些帳戶提領會按一般所得稅率（ordinary income tax rate）課稅，通常高於長期資本利得稅率。",
+          "ex": "Short-term trading gains are usually taxed as ordinary income.",
+          "ex_zh": "短期交易獲利通常會被視為一般所得來課稅。"
+        },
+        {
+          "w": "early withdrawal penalty",
+          "pos": "n. phr.",
+          "ipa": "/ˈɝli wɪðˈdrɔəl ˈpɛnlti/",
+          "zh": "提前提領罰金",
+          "note": "美國退休或稅務優惠帳戶（如 401(k)、IRA 等）若在規定年齡或條件前把錢領出來，除補稅外還可能面臨罰金。",
+          "ex": "Taking money out before the required age can trigger an early withdrawal penalty.",
+          "ex_zh": "在規定年齡前把錢領出來，可能會觸發提前提領罰金。"
+        },
+        {
+          "w": "aside from",
+          "pos": "prep. phr.",
+          "ipa": "/əˈsaɪd frʌm/",
+          "zh": "撇開……不談、除了……之外",
+          "note": "用來先把一個明顯或次要的因素放一邊，把焦點拉到真正想強調的重點（aside from the fact...）。",
+          "ex": "Aside from the low fees, the ETF is easy for beginners to track.",
+          "ex_zh": "撇開低手續費不談，這檔 ETF 對新手來說也很容易追蹤。"
+        },
+        {
+          "w": "immediate",
+          "pos": "adj.",
+          "ipa": "/ɪˈmidiət/",
+          "zh": "眼前的、切身的、直接周遭的",
+          "note": "這裡的 immediate day to day 指「眼前切身的日常生活」；在市場分析裡也常用來指「立即的、短期的」（如 immediate impact）。",
+          "ex": "Good investors look beyond their immediate surroundings to spot long-term trends.",
+          "ex_zh": "優秀的投資人會把眼光放遠，不只看眼前周遭，去發掘長期趨勢。"
+        }
+      ],
+      "grammar": [
+        {
+          "quote": "I did not have the heart to tell him about the ordinary income tax rate and early withdrawal penalty",
+          "spoken": "我實在不忍心跟他說那些掃興的稅率和罰金。",
+          "align": [
+            {
+              "zh": "我實在不忍心",
+              "en": "I did not have the heart"
+            },
+            {
+              "zh": "去告訴他",
+              "en": "to tell him"
+            },
+            {
+              "zh": "關於稅率與罰金的事",
+              "en": "about the ordinary income tax rate and early withdrawal penalty"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "I did not have the heart to 【原形動詞片語】.",
+              "examples": [
+                {
+                  "en": "I did not have the heart to remind him about the fees.",
+                  "zh": "我實在不忍心提醒他手續費的事。",
+                  "fills": [
+                    "remind him about the fees"
+                  ]
+                },
+                {
+                  "en": "I did not have the heart to point out the risk right away.",
+                  "zh": "我實在不忍心馬上點出那個風險。",
+                  "fills": [
+                    "point out the risk right away"
+                  ]
+                },
+                {
+                  "en": "I did not have the heart to turn down his request.",
+                  "zh": "我實在不忍心拒絕他的請求。",
+                  "fills": [
+                    "turn down his request"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "have the heart to + 原形動詞幾乎都用否定形（didn't / don't have the heart to），語氣溫暖帶點幽默，意思是「不想潑人冷水」。"
+        },
+        {
+          "quote": "I think the main point here (aside from the fact it is free money) is that it gets a kid excited about investing",
+          "spoken": "撇開這是免費的錢不說，這裡的重點是它能讓孩子對投資有興趣。",
+          "align": [
+            {
+              "zh": "撇開這是免費的錢不說",
+              "en": "aside from the fact it is free money"
+            },
+            {
+              "zh": "我覺得這裡的重點是",
+              "en": "I think the main point here is that"
+            },
+            {
+              "zh": "它讓孩子對投資感到興奮",
+              "en": "it gets a kid excited about investing"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Aside from 【先放一邊的因素】, the main point is that 【真正想強調的結論】.",
+              "examples": [
+                {
+                  "en": "Aside from the tax benefit, the main point is that you start saving early.",
+                  "zh": "撇開稅務優惠不談，重點是你提早開始儲蓄。",
+                  "fills": [
+                    "the tax benefit",
+                    "you start saving early"
+                  ]
+                },
+                {
+                  "en": "Aside from short-term volatility, the main point is that the business keeps growing.",
+                  "zh": "撇開短期波動不談，重點是這家公司持續成長。",
+                  "fills": [
+                    "short-term volatility",
+                    "the business keeps growing"
+                  ]
+                },
+                {
+                  "en": "Aside from the headline number, the main point is that demand remains strong.",
+                  "zh": "撇開標題數字不談，重點是需求依然強勁。",
+                  "fills": [
+                    "the headline number",
+                    "demand remains strong"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "先放一邊",
+              "text": "免費的錢／表面好處"
+            },
+            "arrow": "→ 聚焦核心",
+            "to": {
+              "label": "真正重點",
+              "text": "激發孩子對投資的興趣"
+            }
+          },
+          "note": "評論政策或投資標的時，先用 aside from 把次要或顯而易見的點帶過，再用 the main point is that 拉出核心論點，邏輯會非常清楚。"
+        },
+        {
+          "quote": "it gets a kid excited about investing, and makes him pay attention to the world outside of his immediate day to day",
+          "spoken": "它讓孩子對投資感到興奮，也促使他去關注日常生活以外的世界。",
+          "align": [
+            {
+              "zh": "它讓孩子對投資感到興奮",
+              "en": "it gets a kid excited about investing"
+            },
+            {
+              "zh": "並且促使他去關注",
+              "en": "and makes him pay attention to"
+            },
+            {
+              "zh": "切身日常以外的世界",
+              "en": "the world outside of his immediate day to day"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "It gets 【對象】 【狀態／形容詞】, and makes 【代名詞】 【原形動詞片語】.",
+              "examples": [
+                {
+                  "en": "It gets beginners interested in markets, and makes them read financial news.",
+                  "zh": "這讓新手對市場產生興趣，並促使他們閱讀財經新聞。",
+                  "fills": [
+                    "beginners",
+                    "interested in markets",
+                    "them",
+                    "read financial news"
+                  ]
+                },
+                {
+                  "en": "It gets investors focused on cash flow, and makes them avoid hype.",
+                  "zh": "這讓投資人專注在現金流，並促使他們避開炒作。",
+                  "fills": [
+                    "investors",
+                    "focused on cash flow",
+                    "them",
+                    "avoid hype"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "起點",
+              "text": "持有兩股 SPCX 股票"
+            },
+            "arrow": "→ 帶動行為",
+            "to": {
+              "label": "結果",
+              "text": "主動關注投資與外部世界"
+            }
+          },
+          "note": "get + 人 + 形容詞（如 excited）強調「讓對方進入某種狀態」；make + 人 + 原形動詞（如 pay attention）強調「促使對方做出某個動作」，兩者並用非常有說服力。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）於 2026-12-22 05:34 UTC（台北 2026-12-22 13:34）發文分享，她當天讓兒子看了他川普帳戶裡的兩股 SPCX 股票，兒子非常興奮。貼文也提到一般所得稅率（ordinary income tax rate）與提前提領罰金（early withdrawal penalty）等稅務規則概念。本則未引用額外市場價格或報酬數字。",
+        "opinion": "她認為這類帳戶最大的價值（撇開免費資金不談）在於能讓孩子對投資產生興趣、促使他關注日常生活圈以外的世界，並推測兒子從今以後肯定會持續追蹤 SPCX 的發展；這些都屬於她的個人育兒與投資教育觀察。",
+        "risk": "稅務優惠帳戶的課稅規則（如一般所得稅率、提前提領罰金）與單一個股／標的波動風險因法規與市場而異，實際開戶或投資前應查證最新官方規定與自身風險承受度。本頁只供學習投資英文，不構成任何投資、開戶或稅務建議，投資有風險，亦不保證獲利。"
+      },
+      "audio": "annawong-audio/en_5a8c9899a1e3167b.mp3"
+    },
+    {
       "id": "2134835531720605750",
       "url": "https://x.com/AnnaEconomist/status/2134835531720605750",
       "created_at": "2026-12-21T02:17:08Z",
@@ -633,282 +897,6 @@
         "risk": "極端科技或總經情境（如末日論報告）容易引發市場恐慌或過度反應，但這類情境發生的機率與時間點高度不確定；單週的物價波動也可能受季節性或短期事件影響，不能直接等同於全面通膨或系統性危機。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
       },
       "audio": "annawong-audio/en_59a722e2272e048c.mp3"
-    },
-    {
-      "id": "2133902263307399438",
-      "url": "https://x.com/AnnaEconomist/status/2133902263307399438",
-      "created_at": "2026-12-18T12:28:40Z",
-      "title": "過去 24 小時 X 上最火的三張財經圖：摩根士丹利造市商 Gamma 倉位、Anthropic 生物 AI 曲線、標普兩日滾動報酬",
-      "kind": "original post（原創貼文，附圖）",
-      "text": "The most viral fintwit chart in thee past 24 hrs, according to my daily round up is one posted by Morgan Stanley derivative desk on dealer gamma positioning. \n\nRunners up are @AndrewCurran_ on  a curve from Anthropic's paper on AI-generated biology conjectures plotting top-rated leads per billion output tokens against a capability index for six Claude models, rising from near zero for Opus 5 to about 300 for the unreleased Model 7.\n\nAnd @biancoresearch on thr S&P 500 since 2021 with its rolling two-day return beneath, pointing out that a surge this large off a low usually marks the end of a significant decline.",
-      "zh": "根據我的每日重點彙整，過去 24 小時 X 財經圈最瘋傳的一張圖，是摩根士丹利衍生品交易部門發的「造市商（dealer）Gamma 倉位配置」圖表。（註：原文 thee 為 the 的筆誤，這裡保留原文。）\n\n緊追在後的兩張，一張是 @AndrewCurran_ 分享 Anthropic 論文裡的曲線圖──主題是 AI 生成的生物學猜想，以六款 Claude 模型的能力指標為橫軸、每十億輸出 token 產出的高評分研究線索數為縱軸，從 Opus 5 的接近零，一路攀升到尚未發布的 Model 7 約 300 個。\n\n另一張是 @biancoresearch 畫的 2021 年以來標普 500 指數，下方附上兩日滾動報酬率，並指出從低點出現這麼大的急漲，通常代表一段明顯跌勢的尾聲。（註：原文 thr 為 the 的筆誤，這裡保留原文。）",
-      "paras": [
-        {
-          "en": "The most viral fintwit chart in thee past 24 hrs, according to my daily round up is one posted by Morgan Stanley derivative desk on dealer gamma positioning.",
-          "zh": "根據我的每日重點彙整，過去 24 小時 X 財經圈最瘋傳的一張圖，是摩根士丹利衍生品交易部門發的「造市商（dealer）Gamma 倉位配置」圖表。（註：原文 thee 為 the 的筆誤，這裡保留原文。）"
-        },
-        {
-          "en": "Runners up are @AndrewCurran_ on a curve from Anthropic's paper on AI-generated biology conjectures plotting top-rated leads per billion output tokens against a capability index for six Claude models, rising from near zero for Opus 5 to about 300 for the unreleased Model 7.",
-          "zh": "緊追在後的兩張，一張是 @AndrewCurran_ 分享 Anthropic 論文裡的曲線圖──主題是 AI 生成的生物學猜想，以六款 Claude 模型的能力指標為橫軸、每十億輸出 token 產出的高評分研究線索數為縱軸，從 Opus 5 的接近零，一路攀升到尚未發布的 Model 7 約 300 個。"
-        },
-        {
-          "en": "And @biancoresearch on thr S&P 500 since 2021 with its rolling two-day return beneath, pointing out that a surge this large off a low usually marks the end of a significant decline.",
-          "zh": "另一張是 @biancoresearch 畫的 2021 年以來標普 500 指數，下方附上兩日滾動報酬率，並指出從低點出現這麼大的急漲，通常代表一段明顯跌勢的尾聲。（註：原文 thr 為 the 的筆誤，這裡保留原文。）"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "derivative",
-          "pos": "n. / adj.",
-          "ipa": "/dəˈrɪvətɪv/",
-          "zh": "衍生性金融商品；衍生的",
-          "note": "金融業常說 derivatives（衍生品，如選擇權、期貨）或 derivative desk（衍生品交易部門），其價值「衍生」自標的資產（如股票、指數）。",
-          "ex": "one posted by Morgan Stanley derivative desk on dealer gamma positioning.",
-          "ex_zh": "摩根士丹利衍生品交易部門發的一張關於造市商 Gamma 倉位的圖。"
-        },
-        {
-          "w": "positioning",
-          "pos": "n.",
-          "ipa": "/pəˈzɪʃənɪŋ/",
-          "zh": "倉位配置、部位分布（市場參與者的持倉狀態）",
-          "note": "position 是個別的「部位／倉位」，positioning 則指整個市場或造市商（dealers）的持倉結構，常影響短線波動方向。",
-          "ex": "dealer gamma positioning.",
-          "ex_zh": "造市商的 Gamma 倉位配置。"
-        },
-        {
-          "w": "runner-up",
-          "form": "Runners up",
-          "pos": "n.",
-          "ipa": "/ˌrʌnɚˈʌp/",
-          "zh": "亞軍、緊追在後者（複數 runners-up）",
-          "note": "複數是 runners-up（社群貼文常省去連字號寫成 runners up），用來列舉排行榜裡排在第一名之後的項目。",
-          "ex": "Runners up are @AndrewCurran_ on a curve from Anthropic's paper",
-          "ex_zh": "排在後面的是 @AndrewCurran_ 分享 Anthropic 論文裡的一張曲線圖"
-        },
-        {
-          "w": "conjecture",
-          "form": "conjectures",
-          "pos": "n.",
-          "ipa": "/kənˈdʒɛktʃɚ/",
-          "zh": "猜想、推測、未經證實的假設",
-          "note": "在科學與研究裡指「有根據但尚未完全證實的猜想或假說」，比純粹的 guess 更偏專業推論；也可當動詞「推測」。",
-          "ex": "Anthropic's paper on AI-generated biology conjectures",
-          "ex_zh": "Anthropic 關於 AI 生成生物學猜想的論文"
-        },
-        {
-          "w": "rolling",
-          "pos": "adj.",
-          "ipa": "/ˈrolɪŋ/",
-          "zh": "滾動式的、隨時間推移連續計算的",
-          "note": "財經圖表常見詞，rolling return（滾動報酬）或 rolling average（移動平均）指固定視窗長度（如兩天、一年），每天往後滑動一格重新計算。",
-          "ex": "with its rolling two-day return beneath",
-          "ex_zh": "下方配上它的兩日滾動報酬率"
-        },
-        {
-          "w": "surge",
-          "pos": "n.",
-          "ipa": "/sɝdʒ/",
-          "zh": "急漲、猛增、湧現",
-          "note": "財經新聞常用來形容股價、成交量或通膨在短時間內突然大幅飆升，語氣比 rise 強很多；也可當動詞用（如 stocks surged）。",
-          "ex": "a surge this large off a low usually marks the end of a significant decline.",
-          "ex_zh": "從低點出現這麼大的急漲，通常代表一段明顯跌勢的尾聲。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "plot A against B：「以 B 為橫軸、A 為縱軸畫出圖表（把 A 對照 B 繪圖）」",
-          "quote": "plotting top-rated leads per billion output tokens against a capability index for six Claude models",
-          "spoken": "把六款模型的「高評分線索數」對照「能力指標」畫成曲線圖。",
-          "align": [
-            {
-              "zh": "把…畫上圖",
-              "en": "plotting"
-            },
-            {
-              "zh": "每十億輸出 token 的高評分線索數",
-              "en": "top-rated leads per billion output tokens"
-            },
-            {
-              "zh": "對照（以…為橫軸）",
-              "en": "against"
-            },
-            {
-              "zh": "六款 Claude 模型的能力指標",
-              "en": "a capability index for six Claude models"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "The chart plots 【縱軸指標】 against 【橫軸指標】.",
-              "examples": [
-                {
-                  "en": "The chart plots stock returns against bond yields.",
-                  "zh": "這張圖把股票報酬對照債券殖利率畫在一起。",
-                  "fills": [
-                    "stock returns",
-                    "bond yields"
-                  ]
-                },
-                {
-                  "en": "The chart plots wage growth against the unemployment rate.",
-                  "zh": "這張圖把薪資成長對照失業率畫在一起。",
-                  "fills": [
-                    "wage growth",
-                    "the unemployment rate"
-                  ]
-                },
-                {
-                  "en": "The chart plots valuation against earnings growth.",
-                  "zh": "這張圖把估值對照獲利成長畫在一起。",
-                  "fills": [
-                    "valuation",
-                    "earnings growth"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "英文解讀圖表時，plot A against B 固定指「把 A（縱軸 Y）對照 B（橫軸 X）畫出來」，這裡的 against 不是「反對」，而是「拿來對照」。"
-        },
-        {
-          "title": "rising from A to B（現在分詞片語補充趨勢）：「從 A 一路攀升到 B」",
-          "quote": "rising from near zero for Opus 5 to about 300 for the unreleased Model 7.",
-          "spoken": "數值從 Opus 5 的接近零，一路爬升到還沒推出的 Model 7 約 300。",
-          "align": [
-            {
-              "zh": "一路攀升",
-              "en": "rising"
-            },
-            {
-              "zh": "從 Opus 5 的接近零",
-              "en": "from near zero for Opus 5"
-            },
-            {
-              "zh": "到尚未發布的 Model 7 約 300",
-              "en": "to about 300 for the unreleased Model 7."
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【指標】 climbed steadily, rising from 【起點】 to 【終點】.",
-              "examples": [
-                {
-                  "en": "Trading volume climbed steadily, rising from quiet levels to a new peak.",
-                  "zh": "成交量穩定爬升，從清淡水準一路升到新高。",
-                  "fills": [
-                    "Trading volume",
-                    "quiet levels",
-                    "a new peak"
-                  ]
-                },
-                {
-                  "en": "Demand climbed steadily, rising from early adopters to mainstream buyers.",
-                  "zh": "需求穩定爬升，從早期採用者一路擴大到主流買家。",
-                  "fills": [
-                    "Demand",
-                    "early adopters",
-                    "mainstream buyers"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "sequence",
-            "from": {
-              "label": "起點",
-              "text": "Opus 5（接近零）"
-            },
-            "arrow": "→ 攀升到",
-            "to": {
-              "label": "終點",
-              "text": "未發布的 Model 7（約 300）"
-            }
-          },
-          "note": "逗號後直接接 rising from A to B（現在分詞片語），不必重寫主詞和動詞，就能順著前一句補充數據的變化幅度，財經與研究報告很常用。"
-        },
-        {
-          "title": "a + 名詞 + this + 形容詞 + off a low：「從低點出現這麼…的…」",
-          "quote": "pointing out that a surge this large off a low usually marks the end of a significant decline.",
-          "spoken": "他指出，從低點拉出這麼大一根急漲，通常代表一大段跌勢要結束了。",
-          "align": [
-            {
-              "zh": "並指出",
-              "en": "pointing out that"
-            },
-            {
-              "zh": "這麼大的急漲",
-              "en": "a surge this large"
-            },
-            {
-              "zh": "從低點出發",
-              "en": "off a low"
-            },
-            {
-              "zh": "通常代表一段明顯跌勢的尾聲",
-              "en": "usually marks the end of a significant decline."
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "A 【名詞】 this 【形容詞】 usually marks 【結果】.",
-              "examples": [
-                {
-                  "en": "A rebound this sharp usually marks a shift in sentiment.",
-                  "zh": "這麼急的反彈通常代表市場情緒出現轉向。",
-                  "fills": [
-                    "rebound",
-                    "sharp",
-                    "a shift in sentiment"
-                  ]
-                },
-                {
-                  "en": "A drop this sudden usually marks forced selling.",
-                  "zh": "這麼突然的急跌通常代表出現被迫賣出。",
-                  "fills": [
-                    "drop",
-                    "sudden",
-                    "forced selling"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "盤面訊號",
-              "text": "從低點出現這麼大的急漲"
-            },
-            "arrow": "→ 通常代表",
-            "to": {
-              "label": "歷史意義",
-              "text": "一段明顯跌勢的尾聲"
-            }
-          },
-          "note": "口語和財經評論常把「this + 形容詞」放在名詞後面（a surge this large＝such a large surge），語氣更有現場感；off a low 是股市慣用語，指「從低點起算／反彈」。"
-        }
-      ],
-      "notes": {
-        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）於 2026-12-18 12:28 UTC（台北 2026-12-18 20:28）發出這則原創貼文，整理過去 24 小時 X 財經圈最瘋傳的三張圖並附上 4 張截圖。圖一與圖二取自 Feline Briefing（12/18），標題指摩根士丹利（Morgan Stanley QDS）估計標普 500 選擇權造市商的空頭 Gamma（short gamma）為至少 2010 年以來最深，附圖顯示 2010/01 至 2026 的估算造市商 Gamma 倉位，文字說明指出標普 500 於 12/17 跳漲 3.19% 至 7,196.60 且當天為季度選擇權到期日。圖三為 @AndrewCurran_ 分享的 Anthropic 曲線圖，橫軸為 capability index（170 至 185 以上）、縱軸為 top-rated leads per billion tokens（0 至 300 以上），標示六款模型（Opus 5、Mythos 5.1、Opus 5.5、Mythos 5.2、Model 4、Model 7），從 Opus 5 接近零升至 Model 7 約 300。圖四為 @biancoresearch（Bianco Research，資料來源 Bloomberg）自 2021 年以來的標普 500 指數與下方兩日滾動報酬圖（標示 17-Dec-26 收 7,197、兩日滾動報酬 4.40%，以及過去幾次大漲如 09-Apr-25 的 7.80%、11-Nov-22 的 6.52% 等；以上數字皆照附圖原樣轉述，未經獨立查證）。",
-        "opinion": "這則貼文本身主要是 Anna Wong 的每日社群熱度整理；她轉述附圖來源的解讀——例如部分帳號把摩根士丹利造市商空頭 Gamma 圖解讀為股市可能轉趨劇烈波動的警訊，以及 @biancoresearch 認為從低點出現這麼大的兩日急漲通常代表一段明顯跌勢的尾聲——這些都屬於市場觀點與歷史統計推論，而非必然結果。",
-        "risk": "社群上瘋傳的圖表反映當下市場討論熱度，不代表後續走勢一定照歷史規律發展。造市商 Gamma 倉位屬模型估算，選擇權到期後可能迅速改變；AI 論文中的未發布模型基準表現也不等於商業化或股價表現；歷史上「急漲見底」同樣可能遇到熊市反彈（假訊號）。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
-      },
-      "units": [
-        {
-          "en": "The most viral fintwit chart in thee past 24 hrs, according to my daily round up is one posted by Morgan Stanley derivative desk on dealer gamma positioning.",
-          "zh": "根據我的每日重點彙整，過去 24 小時 X 財經圈最瘋傳的一張圖，是摩根士丹利衍生品交易部門發的「造市商（dealer）Gamma 倉位配置」圖表。（註：原文 thee 為 the 的筆誤，這裡保留原文。）"
-        },
-        {
-          "en": "Runners up are @AndrewCurran_ on a curve from Anthropic's paper on AI-generated biology conjectures plotting top-rated leads per billion output tokens against a capability index for six Claude models, rising from near zero for Opus 5 to about 300 for the unreleased Model 7.",
-          "zh": "緊追在後的兩張，一張是 @AndrewCurran_ 分享 Anthropic 論文裡的曲線圖──主題是 AI 生成的生物學猜想，以六款 Claude 模型的能力指標為橫軸、每十億輸出 token 產出的高評分研究線索數為縱軸，從 Opus 5 的接近零，一路攀升到尚未發布的 Model 7 約 300 個。"
-        },
-        {
-          "en": "And @biancoresearch on thr S&P 500 since 2021 with its rolling two-day return beneath, pointing out that a surge this large off a low usually marks the end of a significant decline.",
-          "zh": "另一張是 @biancoresearch 畫的 2021 年以來標普 500 指數，下方附上兩日滾動報酬率，並指出從低點出現這麼大的急漲，通常代表一段明顯跌勢的尾聲。（註：原文 thr 為 the 的筆誤，這裡保留原文。）"
-        }
-      ],
-      "audio": "annawong-audio/en_84a532882a7aab9e.mp3"
     }
   ]
 }
