@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-23 — v78：X 投資名人新增 Anna Wong（@AnnaEconomist）引用貼文（中國在美國資料中心建設的附加價值與晶片原料風險）；每人只留最新 3 則
+- 原因：例行巡檢抓到 Anna Wong（@AnnaEconomist）2026-12-23 04:51 UTC（台北 12:51）引用貼文（id 2135599260632600927），短評「China’s value added in US data construction」並引用同事 @geoeconjennie（Jennifer Doshi Welch）的 Bloomberg 經濟研究摘要，連同被引用主文一起收錄為新課（Minervini 與 Ackman 本輪無新貼文）。
+- 內容：課文分 4 小段、中譯緊接各段下；精選 6 個單字（value added、integral、leverage、account for、understate、jeopardize，皆含 KK 音標）；3 個 B+C+E 文法點（more + adj. + than ... suggest(s)、account for just A, but B、Even A understate(s) B — C could jeopardize ...）；事實／觀點／風險分開。
+- 語音：以 edge-tts en-US-AndrewNeural 產生新課各段、全文、單字與文法例句音檔，並自動清除不再被引用的舊音檔。
+- 每人只留最新 3 則：Anna Wong 移除最舊一則（2134134889871987036）與其專用音檔，保留 2135599260632600927、2135247692208976210、2134835531720605750。Minervini、Ackman 各 3 則未變動。
+- 全站 ?v= 與 PAGEVER 統一改 78。version.txt 77 → 78.
+
 ## 2026-12-23 — v77：X 投資名人新增 Bill Ackman（@BillAckman）引用 @SnowballlNotes 的 Uber vs. Tesla 長文精讀；每人只留最新 3 則
 - 原因：例行巡檢抓到 Bill Ackman（@BillAckman）2026-12-22 15:57 UTC（台北 23:57）引用貼文（id 2135404283097166132），短評「An excellent @Uber versus @Tesla summary.」並引用 @SnowballlNotes 的 Uber vs. Tesla 長文分析，收錄為新課。
 - 內容：課文分 44 小段（約兩句一段）、中譯緊接各段下；精選 6 個單字（rebuttal、monopoly、downgrade、utilization、bull case、optimize，皆含 KK 音標）；3 個 B+C+E 文法點（For A to do B, there have to be ...：「要讓 A 做到 B，就必須有足夠的…」、Even when A, B — not C：「就算 A，大部分還是來自 B，而不是 C」、No matter how + 副詞/形容詞 + 主詞 + 動詞, ...：「不管你把…做到多極致，還是…」）；事實／觀點／風險分開。

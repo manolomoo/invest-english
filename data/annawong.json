@@ -9,6 +9,323 @@
   },
   "posts": [
     {
+      "id": "2135599260632600927",
+      "url": "https://x.com/AnnaEconomist/status/2135599260632600927",
+      "created_at": "2026-12-23T04:51:55Z",
+      "title": "轉引中國在美國資料中心建設的附加價值分析：直接進口僅佔 3%、附加價值達 16%，揭露晶片原料的「關鍵螺絲釘」風險",
+      "kind": "quote post（引用 @geoeconjennie 的 Bloomberg 經濟研究摘要；課文主體為被引用內容）",
+      "text": "China’s value added in US data construction\n\nNew analysis from my colleagues @NicoleGorton and Michael Deng shows that China is more integral to US data-center construction than direct trade figures suggest — giving Beijing another potential source of leverage as AI becomes a central contributor to US growth.\n\nTheir analysis shows China accounted for just 3% of US imports of data-center-related goods in recent months, but 16% of their value added. That includes critical raw materials used by chipmakers in Korea and Taiwan — supplies Beijing previously has threatened to restrict — as well as other construction goods required for the buildout.\n\nEven those figures understate the “golden screw” role of Chinese inputs in chipmaking — supply disruptions could jeopardize a far larger share of chip output than China’s value-added share suggests.",
+      "zh": "中國在美國資料中心建設中的附加價值\n\n我同事 @NicoleGorton 和 Michael Deng 的最新分析顯示，中國在美國資料中心建設裡扮演的角色，比直接貿易數字看起來還要關鍵——隨著 AI 成為美國經濟成長的核心推手，這給了北京另一項潛在的談判籌碼。\n\n他們的分析顯示，近幾個月來，美國進口的資料中心相關商品中，直接來自中國的只佔 3%，但背後附加價值卻高達 16%。這包括南韓與台灣晶片製造商使用的關鍵原物料（北京過去曾威脅限制出口），以及其他建設所需的建材與設備。\n\n就連這些數字都還低估了中國投入原料在晶片製造中的「關鍵螺絲釘」角色——一旦供應中斷，可能危及的晶片產出比重，遠超過中國在附加價值裡的佔比。",
+      "paras": [
+        {
+          "en": "China’s value added in US data construction",
+          "zh": "中國在美國資料中心建設中的附加價值"
+        },
+        {
+          "en": "New analysis from my colleagues @NicoleGorton and Michael Deng shows that China is more integral to US data-center construction than direct trade figures suggest — giving Beijing another potential source of leverage as AI becomes a central contributor to US growth.",
+          "zh": "我同事 @NicoleGorton 和 Michael Deng 的最新分析顯示，中國在美國資料中心建設裡扮演的角色，比直接貿易數字看起來還要關鍵——隨著 AI 成為美國經濟成長的核心推手，這給了北京另一項潛在的談判籌碼。"
+        },
+        {
+          "en": "Their analysis shows China accounted for just 3% of US imports of data-center-related goods in recent months, but 16% of their value added. That includes critical raw materials used by chipmakers in Korea and Taiwan — supplies Beijing previously has threatened to restrict — as well as other construction goods required for the buildout.",
+          "zh": "他們的分析顯示，近幾個月來，美國進口的資料中心相關商品中，直接來自中國的只佔 3%，但背後附加價值卻高達 16%。這包括南韓與台灣晶片製造商使用的關鍵原物料（北京過去曾威脅限制出口），以及其他建設所需的建材與設備。"
+        },
+        {
+          "en": "Even those figures understate the “golden screw” role of Chinese inputs in chipmaking — supply disruptions could jeopardize a far larger share of chip output than China’s value-added share suggests.",
+          "zh": "就連這些數字都還低估了中國投入原料在晶片製造中的「關鍵螺絲釘」角色——一旦供應中斷，可能危及的晶片產出比重，遠超過中國在附加價值裡的佔比。"
+        }
+      ],
+      "quote": {
+        "label": "她引用的研究摘要（課文主體，第 2 段起）",
+        "by": "@geoeconjennie（Jennifer Doshi Welch）",
+        "url": "https://x.com/geoeconjennie/status/2135387131467960677",
+        "text": "New analysis from my colleagues @NicoleGorton and Michael Deng shows that China is more integral to US data-center construction than direct trade figures suggest — giving Beijing another potential source of leverage as AI becomes a central contributor to US growth. Their analysis shows China accounted for just 3% of US imports of data-center-related goods in recent months, but 16% of their value added…（引用，節錄）",
+        "summary": "Jennifer Doshi Welch 引述同事 Nicole Gorton 與 Michael Deng 的分析：近幾個月美國資料中心相關商品進口中，中國直接佔比僅 3%，但附加價值佔比達 16%，涵蓋台韓晶片廠所需的關鍵原物料與其他建設物資；且因「關鍵螺絲釘」瓶頸效應，若供應中斷，受威脅的晶片產出比重恐遠高於 16%。",
+        "note": "第 2 段起為 @geoeconjennie 原文主體（略去文末 Bloomberg Terminal 連結）；Anna Wong 於 2026-12-23 04:51 UTC（台北 12:51）以短評引用分享。"
+      },
+      "units": [
+        {
+          "en": "China’s value added in US data construction",
+          "zh": "中國在美國資料中心建設中的附加價值"
+        },
+        {
+          "en": "New analysis from my colleagues @NicoleGorton and Michael Deng shows that China is more integral to US data-center construction than direct trade figures suggest — giving Beijing another potential source of leverage as AI becomes a central contributor to US growth.",
+          "zh": "我同事 @NicoleGorton 和 Michael Deng 的最新分析顯示，中國在美國資料中心建設裡扮演的角色，比直接貿易數字看起來還要關鍵——隨著 AI 成為美國經濟成長的核心推手，這給了北京另一項潛在的談判籌碼。"
+        },
+        {
+          "en": "Their analysis shows China accounted for just 3% of US imports of data-center-related goods in recent months, but 16% of their value added.",
+          "zh": "他們的分析顯示，近幾個月來，美國進口的資料中心相關商品中，直接來自中國的只佔 3%，但背後附加價值卻高達 16%。"
+        },
+        {
+          "en": "That includes critical raw materials used by chipmakers in Korea and Taiwan — supplies Beijing previously has threatened to restrict — as well as other construction goods required for the buildout.",
+          "zh": "這包括南韓與台灣晶片製造商使用的關鍵原物料（北京過去曾威脅限制出口），以及其他建設所需的建材與設備。"
+        },
+        {
+          "en": "Even those figures understate the “golden screw” role of Chinese inputs in chipmaking — supply disruptions could jeopardize a far larger share of chip output than China’s value-added share suggests.",
+          "zh": "就連這些數字都還低估了中國投入原料在晶片製造中的「關鍵螺絲釘」角色——一旦供應中斷，可能危及的晶片產出比重，遠超過中國在附加價值裡的佔比。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "value added",
+          "pos": "n. phr.",
+          "ipa": "/ˈvælju ˈædɪd/",
+          "zh": "附加價值",
+          "note": "總經與供應鏈分析常用詞，指商品從原料到成品過程中，某個國家或環節實際貢獻的淨價值，常比「直接進出口額」更能看出真實依賴度。",
+          "ex": "China accounted for just 3% of direct imports, but 16% of their value added.",
+          "ex_zh": "中國只佔直接進口額的 3%，卻佔了這些商品附加價值的 16%。"
+        },
+        {
+          "w": "integral",
+          "pos": "adj.",
+          "ipa": "/ˈɪntəɡrəl/",
+          "zh": "不可或缺的、至關重要的",
+          "note": "比 important 更有「少了它整個系統就運轉不了」的語氣，常見搭配是 be integral to + 名詞。",
+          "ex": "China is more integral to US data-center construction than direct trade figures suggest.",
+          "ex_zh": "中國對美國資料中心建設的關鍵程度，比直接貿易數字所呈現的還高。"
+        },
+        {
+          "w": "leverage",
+          "pos": "n.",
+          "ipa": "/ˈlɛvərɪdʒ/",
+          "zh": "談判籌碼、槓桿優勢",
+          "note": "在金融裡常指「財務槓桿」（借錢放大部位），在總經與地緣政治分析中則常指「制衡對方的籌碼或影響力」。",
+          "ex": "Control over critical raw materials gives a supplier significant leverage in trade talks.",
+          "ex_zh": "掌握關鍵原物料，能讓供應方在貿易談判中握有可觀籌碼。"
+        },
+        {
+          "w": "account for",
+          "form": "accounted for",
+          "pos": "v. phr.",
+          "ipa": "/əˈkaʊnt fɔr/",
+          "zh": "佔（某比例）；解釋（原因）",
+          "note": "財報與總經報告最高頻片語之一，後面直接接百分比或數字，表示「佔了多少份額」。",
+          "ex": "Data-center-related goods accounted for a growing share of capital spending.",
+          "ex_zh": "資料中心相關商品在資本支出中所佔的比重越來越高。"
+        },
+        {
+          "w": "understate",
+          "pos": "v.",
+          "ipa": "/ˌʌndɚˈstet/",
+          "zh": "低估、輕描淡寫",
+          "note": "字首 under-（不足）加 state（陳述），相反詞是 overstate（高估、誇大），常用來指出表面數據沒反映出真實風險。",
+          "ex": "Headline trade numbers can understate how deeply two supply chains are linked.",
+          "ex_zh": "表面的貿易總額數字，可能會低估兩條供應鏈之間連結得有多深。"
+        },
+        {
+          "w": "jeopardize",
+          "pos": "v.",
+          "ipa": "/ˈdʒɛpɚˌdaɪz/",
+          "zh": "危及、使陷入風險",
+          "note": "比 hurt 或 affect 更強烈，強調「讓原本能達成的產出、計畫或安全處於險境」。",
+          "ex": "Supply disruptions could jeopardize a far larger share of chip output.",
+          "ex_zh": "供應中斷可能會危及遠更大比例的晶片產出。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "more + 形容詞 + than ... suggest(s)：「比表面數字顯示的還要…」",
+          "quote": "China is more integral to US data-center construction than direct trade figures suggest",
+          "spoken": "中國對美國資料中心建設的關鍵程度，比直接貿易數字看起來還要高。",
+          "align": [
+            {
+              "zh": "中國",
+              "en": "China"
+            },
+            {
+              "zh": "對美國資料中心建設更不可或缺",
+              "en": "is more integral to US data-center construction"
+            },
+            {
+              "zh": "比…還要",
+              "en": "than"
+            },
+            {
+              "zh": "直接貿易數字所暗示的",
+              "en": "direct trade figures suggest"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【對象】 is more 【形容詞】 than 【表面指標】 suggest.",
+              "examples": [
+                {
+                  "en": "Inflation is more persistent than headline numbers suggest.",
+                  "zh": "通膨比表面數據看起來還要頑固。",
+                  "fills": [
+                    "Inflation",
+                    "persistent",
+                    "headline numbers"
+                  ]
+                },
+                {
+                  "en": "The supply chain is more fragile than quarterly reports suggest.",
+                  "zh": "這條供應鏈比季報看起來還要脆弱。",
+                  "fills": [
+                    "The supply chain",
+                    "fragile",
+                    "quarterly reports"
+                  ]
+                },
+                {
+                  "en": "Credit risk is more widespread than default rates suggest.",
+                  "zh": "信用風險比違約率數字顯示的還要普遍。",
+                  "fills": [
+                    "Credit risk",
+                    "widespread",
+                    "default rates"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "表面數字",
+              "text": "直接貿易額只看得到一小塊"
+            },
+            "arrow": "≠ 實際程度",
+            "to": {
+              "label": "真實依賴",
+              "text": "供應鏈深層環節更為關鍵"
+            }
+          },
+          "note": "「more + adj. + than + 數據 + suggest(s)」是財經評論用來反轉第一印象的經典句型，意思是「別只看表面指標，實際情況更嚴重或更重要」。"
+        },
+        {
+          "title": "account for just A, but B：「直接佔比只有 A，但實際佔比高達 B」",
+          "quote": "China accounted for just 3% of US imports of data-center-related goods in recent months, but 16% of their value added.",
+          "spoken": "中國只佔直接進口的 3%，但卻佔了附加價值的 16%。",
+          "align": [
+            {
+              "zh": "中國佔了",
+              "en": "China accounted for"
+            },
+            {
+              "zh": "僅僅 3% 的美國資料中心相關商品進口",
+              "en": "just 3% of US imports of data-center-related goods"
+            },
+            {
+              "zh": "但卻佔了 16% 的附加價值",
+              "en": "but 16% of their value added."
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【主體】 accounted for just 【較小項目】, but 【較大項目】.",
+              "examples": [
+                {
+                  "en": "Top clients accounted for just a small share of accounts, but most of the revenue.",
+                  "zh": "大客戶只佔總帳戶數的一小部分，卻貢獻了大部分營收。",
+                  "fills": [
+                    "Top clients",
+                    "a small share of accounts",
+                    "most of the revenue"
+                  ]
+                },
+                {
+                  "en": "Energy stocks accounted for just a sliver of the index, but a large share of dividend payouts.",
+                  "zh": "能源股只佔指數的一小塊，卻佔了很大一部分股利發放。",
+                  "fills": [
+                    "Energy stocks",
+                    "a sliver of the index",
+                    "a large share of dividend payouts"
+                  ]
+                },
+                {
+                  "en": "Emerging markets accounted for just a minor slice of sales, but most of the new growth.",
+                  "zh": "新興市場只佔銷售額的一小部分，卻帶來了大部分的新成長。",
+                  "fills": [
+                    "Emerging markets",
+                    "a minor slice of sales",
+                    "most of the new growth"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "表層比例",
+              "text": "just 3% 直接進口"
+            },
+            "arrow": "vs. 深層比例",
+            "to": {
+              "label": "核心貢獻",
+              "text": "16% 附加價值"
+            }
+          },
+          "note": "用 just 刻意壓低前一個數字，再以 but 帶出後一個更大的數字，不需要複雜修辭就能做出強烈的反差感。"
+        },
+        {
+          "title": "Even A understate(s) B — C could jeopardize ...：「連 A 都還低估了 B——一旦 C 發生，可能危及…」",
+          "quote": "Even those figures understate the “golden screw” role of Chinese inputs in chipmaking — supply disruptions could jeopardize a far larger share of chip output than China’s value-added share suggests.",
+          "spoken": "就連這些數字都還低估了中國原料的關鍵地位——一旦供應中斷，危及的晶片產出會遠大於佔比數字。",
+          "align": [
+            {
+              "zh": "就連那些數字都還低估了",
+              "en": "Even those figures understate"
+            },
+            {
+              "zh": "中國原料在晶片製造中的關鍵螺絲釘角色",
+              "en": "the “golden screw” role of Chinese inputs in chipmaking"
+            },
+            {
+              "zh": "——供應中斷可能危及遠更大比例的晶片產出",
+              "en": "— supply disruptions could jeopardize a far larger share of chip output"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Even 【現有指標】 understate 【潛在風險】 — 【觸發事件】 could jeopardize 【核心結果】.",
+              "examples": [
+                {
+                  "en": "Even official estimates understate the liquidity crunch — a sudden rate hike could jeopardize regional banks.",
+                  "zh": "就連官方估計都還低估了流動性吃緊——突然升息可能會危及區域銀行。",
+                  "fills": [
+                    "official estimates",
+                    "the liquidity crunch",
+                    "a sudden rate hike",
+                    "regional banks"
+                  ]
+                },
+                {
+                  "en": "Even stress tests understate the contagion risk — a major default could jeopardize market confidence.",
+                  "zh": "就連壓力測試都還低估了連鎖擴散風險——一場大型違約可能會危及市場信心。",
+                  "fills": [
+                    "stress tests",
+                    "the contagion risk",
+                    "a major default",
+                    "market confidence"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "關鍵瓶頸斷鏈",
+              "text": "中國原物料供應中斷（golden screw）"
+            },
+            "arrow": "→ 放大衝擊",
+            "to": {
+              "label": "產出受創",
+              "text": "遠大於 16% 佔比的晶片產出受威脅"
+            }
+          },
+          "note": "破折號（—）後面常接「進一步解釋或推論結果」；搭配 could 表示「尚未發生、但風險確實存在」的謹慎分析語氣。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）於 2026-12-23 04:51 UTC（台北 2026-12-23 12:51）以短評「China’s value added in US data construction」引用同事 Jennifer Doshi Welch（@geoeconjennie）2026-12-22 14:49 UTC 的貼文。被引用貼文引述 Nicole Gorton 與 Michael Deng 的研究：近幾個月美國進口的資料中心相關商品中，中國佔直接進口的 3%，但佔其附加價值的 16%，涵蓋南韓與台灣晶片製造商使用的關鍵原物料（北京過去曾威脅限制出口）及其他建設所需商品。",
+        "opinion": "認為這項依賴「給了北京另一項潛在談判籌碼」、以及指出即使 16% 附加價值仍低估了中國原料在晶片製造中的「關鍵螺絲釘（golden screw）」角色、供應中斷恐危及遠更大比重晶片產出，均屬被引用分析團隊的推論與風險評估；Anna Wong 轉引聚焦此議題亦屬她個人關注的總經與供應鏈視角。",
+        "risk": "供應鏈附加價值估算仰賴投入產出模型與貿易分類口徑，不同機構的估算結果可能有所差異；地緣政治與出口管制政策的走向也具高度不確定性，供應商亦可能透過替代來源與庫存調整降低衝擊。本頁只供學習總經與供應鏈英文，不構成任何對半導體、AI 或資料中心類股的投資建議，投資有風險，亦不保證獲利。"
+      },
+      "audio": "annawong-audio/en_46e0f876f84c1f4e.mp3"
+    },
+    {
       "id": "2135247692208976210",
       "url": "https://x.com/AnnaEconomist/status/2135247692208976210",
       "created_at": "2026-12-22T05:34:55Z",
@@ -635,268 +952,6 @@
         "risk": "總體經濟與主權債市、匯率走勢受政策干預、流動性與統計口徑差異影響極大，社群媒體上的單一分析與估計數字可能與官方或其他機構口徑不同，亦不代表市場必然依該情境演變。本頁只供學習投資與總經英文，不構成任何投資或匯率操作建議，投資有風險，亦不保證獲利。"
       },
       "audio": "annawong-audio/en_defa71d984ec7b44.mp3"
-    },
-    {
-      "id": "2134134889871987036",
-      "url": "https://x.com/AnnaEconomist/status/2134134889871987036",
-      "created_at": "2026-12-19T03:53:02Z",
-      "title": "讀完《大西洋月刊》AI 2027 報導感到不安：聯想到 2020 年初白宮 CEA 與疫情前搶購潮，呼籲經濟學家嚴肅看待",
-      "kind": "quote post（引用貼文）",
-      "text": "I read this Atlantic article. \n\nThis is all very unsettling. \n\nThe last time I remotely felt this way was working at White House CEA in January/Feb 2020, when I knew before most people what was going down. \n\nThe price spikes we saw in Bloomberg Price Project of those essential items when people were hoarding during that week before Thanksgiving also gave me early Covid vibes. \n\nI’m no longer in the mix and have no idea to what extent these doomsday talk of RSI has merit.\n\nStill, I think economists should treat this scenario seriously.",
-      "zh": "我讀了這篇《大西洋月刊》的文章。\n\n這一切讓人非常不安。\n\n我上一次哪怕有一點點這種感覺，是在 2020 年 1、2 月於白宮經濟顧問委員會（CEA）工作時——當時我比大多數人更早知道即將發生什麼事。\n\n我們在「彭博價格計畫」（Bloomberg Price Project）裡看到，感恩節前那一週大家囤貨時，那些民生必需品出現價格飆漲，這也給了我一股疫情初期的既視感。\n\n我現在已經不在政策核心圈裡，也完全不知道這些關於「遞迴自我改進」（RSI）的末日論有多少根據。（註：原文 these doomsday talk 保留原樣。）\n\n不過，我認為經濟學家還是應該嚴肅看待這種情境。",
-      "paras": [
-        {
-          "en": "I read this Atlantic article.",
-          "zh": "我讀了這篇《大西洋月刊》的文章。"
-        },
-        {
-          "en": "This is all very unsettling.",
-          "zh": "這一切讓人非常不安。"
-        },
-        {
-          "en": "The last time I remotely felt this way was working at White House CEA in January/Feb 2020, when I knew before most people what was going down.",
-          "zh": "我上一次哪怕有一點點這種感覺，是在 2020 年 1、2 月於白宮經濟顧問委員會（CEA）工作時——當時我比大多數人更早知道即將發生什麼事。"
-        },
-        {
-          "en": "The price spikes we saw in Bloomberg Price Project of those essential items when people were hoarding during that week before Thanksgiving also gave me early Covid vibes.",
-          "zh": "我們在「彭博價格計畫」（Bloomberg Price Project）裡看到，感恩節前那一週大家囤貨時，那些民生必需品出現價格飆漲，這也給了我一股疫情初期的既視感。"
-        },
-        {
-          "en": "I’m no longer in the mix and have no idea to what extent these doomsday talk of RSI has merit.",
-          "zh": "我現在已經不在政策核心圈裡，也完全不知道這些關於「遞迴自我改進」（RSI）的末日論有多少根據。（註：原文 these doomsday talk 保留原樣。）"
-        },
-        {
-          "en": "Still, I think economists should treat this scenario seriously.",
-          "zh": "不過，我認為經濟學家還是應該嚴肅看待這種情境。"
-        }
-      ],
-      "quote": {
-        "label": "她引用的貼文（《大西洋月刊》報導連結）",
-        "by": "@Natsecjeff",
-        "url": "https://x.com/Natsecjeff/status/2134037999671529714",
-        "text": "The Atlantic: Is The AI Takeover Just Six Months Away?\n\nA report envisions an apocalyptic turn of events in 2027.",
-        "summary": "轉貼《大西洋月刊》文章〈AI 接管只剩六個月了嗎？〉，指一份報告描繪 2027 年可能出現災難性的局勢轉折。",
-        "note": "Anna Wong 引用這則貼文後，聯想到自己 2020 年初在白宮經濟顧問委員會（CEA）的經驗與彭博價格追蹤數據。"
-      },
-      "vocab": [
-        {
-          "w": "unsettling",
-          "pos": "adj.",
-          "ipa": "/ʌnˈsɛtlɪŋ/",
-          "zh": "令人不安的、心裡毛毛的",
-          "note": "常用來形容新聞、數據或市場訊號「讓人心裡不踏實、感覺不對勁」，語氣比 scary 委婉但更有警覺感。",
-          "ex": "This is all very unsettling.",
-          "ex_zh": "這一切讓人非常不安。"
-        },
-        {
-          "w": "price spikes",
-          "pos": "n. phr.",
-          "ipa": "/praɪs spaɪks/",
-          "zh": "價格飆漲、價格急升",
-          "note": "spike 原指尖刺，在財經與總經新聞中指物價、利率或波動率短時間內「急劇衝高」。",
-          "ex": "The price spikes we saw in Bloomberg Price Project of those essential items",
-          "ex_zh": "我們在彭博價格計畫中看到那些民生必需品的價格飆漲"
-        },
-        {
-          "w": "hoarding",
-          "pos": "v. / n.",
-          "ipa": "/ˈhɔrdɪŋ/",
-          "zh": "囤貨、搶購囤積",
-          "note": "指因恐慌或預期缺貨而大量買進並囤積物資（如必需品、原物料或現金），常在危機初期推升短期物價。",
-          "ex": "when people were hoarding during that week before Thanksgiving",
-          "ex_zh": "在感恩節前那一週大家囤貨的時候"
-        },
-        {
-          "w": "doomsday",
-          "pos": "n. / adj.",
-          "ipa": "/ˈdumzˌde/",
-          "zh": "末日的、世界末日（般的）",
-          "note": "財經與總經評論常用 doomsday talk / doomsday scenario 指「極端悲觀的末日論／最壞情境預測」。",
-          "ex": "have no idea to what extent these doomsday talk of RSI has merit.",
-          "ex_zh": "完全不知道這些關於 RSI 的末日論有多少根據。"
-        },
-        {
-          "w": "merit",
-          "pos": "n.",
-          "ipa": "/ˈmɛrɪt/",
-          "zh": "根據、道理、價值",
-          "note": "have merit 是高頻正式用法，意思是「有道理、站得住腳、值得採信」，在研究報告與法說會評論很常見。",
-          "ex": "have no idea to what extent these doomsday talk of RSI has merit.",
-          "ex_zh": "完全不知道這些關於 RSI 的末日論有多少根據。"
-        },
-        {
-          "w": "scenario",
-          "pos": "n.",
-          "ipa": "/səˈnɛrɪˌo/",
-          "zh": "情境、假設劇本",
-          "note": "總經與投資分析常講 base-case scenario（基準情境）、worst-case scenario（最壞情境），指對未來走向的推演。",
-          "ex": "Still, I think economists should treat this scenario seriously.",
-          "ex_zh": "不過，我認為經濟學家還是應該嚴肅看待這種情境。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "The last time + 子句 + was + V-ing / 名詞：「我上一次…是在…」",
-          "quote": "The last time I remotely felt this way was working at White House CEA in January/Feb 2020, when I knew before most people what was going down.",
-          "spoken": "我上一次哪怕有一點點這種感覺，是在 2020 年 1、2 月白宮經濟顧問委員會工作時。",
-          "align": [
-            {
-              "zh": "上一次",
-              "en": "The last time"
-            },
-            {
-              "zh": "我哪怕有一點點這種感覺",
-              "en": "I remotely felt this way"
-            },
-            {
-              "zh": "是在 2020 年 1、2 月白宮 CEA 工作時",
-              "en": "was working at White House CEA in January/Feb 2020"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "The last time I felt 【感受】 was 【過去某個時期或經歷】.",
-              "examples": [
-                {
-                  "en": "The last time I felt this cautious was during the early market sell-off.",
-                  "zh": "我上一次覺得這麼謹慎，是在市場下跌初期的時候。",
-                  "fills": [
-                    "this cautious",
-                    "during the early market sell-off"
-                  ]
-                },
-                {
-                  "en": "The last time I felt this uneasy was watching credit spreads widen rapidly.",
-                  "zh": "我上一次覺得這麼不安，是看著信用利差快速擴大的時候。",
-                  "fills": [
-                    "this uneasy",
-                    "watching credit spreads widen rapidly"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "sequence",
-            "from": {
-              "label": "過去經驗",
-              "text": "2020 年初在白宮 CEA 的警覺感"
-            },
-            "arrow": "→ 再次浮現",
-            "to": {
-              "label": "當下感受",
-              "text": "讀完《大西洋月刊》AI 2027 報導的不安"
-            }
-          },
-          "note": "The last time… was… 用來把「現在的感受」直接連結到「過去某次難忘的經驗」；加上 remotely（哪怕一丁點）能強調這段期間幾乎從未有過類似感覺。"
-        },
-        {
-          "title": "have no idea to what extent + 子句：「完全不知道…到什麼程度」",
-          "quote": "I’m no longer in the mix and have no idea to what extent these doomsday talk of RSI has merit.",
-          "spoken": "我已經不在核心圈裡，完全不知道這些關於 RSI 的末日論到底有多少根據。",
-          "align": [
-            {
-              "zh": "完全不知道",
-              "en": "have no idea"
-            },
-            {
-              "zh": "到什麼程度（有多少）",
-              "en": "to what extent"
-            },
-            {
-              "zh": "這些關於 RSI 的末日論",
-              "en": "these doomsday talk of RSI"
-            },
-            {
-              "zh": "站得住腳／有根據",
-              "en": "has merit."
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Analysts have no idea to what extent 【變數】 will 【影響】.",
-              "examples": [
-                {
-                  "en": "Analysts have no idea to what extent tariffs will lift consumer prices.",
-                  "zh": "分析師完全不知道關稅會把消費物價推高到什麼程度。",
-                  "fills": [
-                    "tariffs",
-                    "lift consumer prices"
-                  ]
-                },
-                {
-                  "en": "Analysts have no idea to what extent automation will reshape hiring.",
-                  "zh": "分析師完全不知道自動化會把招聘市場重塑到什麼程度。",
-                  "fills": [
-                    "automation",
-                    "reshape hiring"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "to what extent 是財經與經濟分析極常用的片語，意思是「在多大程度上」；搭配 have no idea 或 it is unclear，用來坦承目前無法量化影響幅度。"
-        },
-        {
-          "title": "Still, + 主句 + treat A seriously：「不過，還是應該嚴肅看待 A」",
-          "quote": "Still, I think economists should treat this scenario seriously.",
-          "spoken": "話雖如此，我還是覺得經濟學家應該認真看待這個情境。",
-          "align": [
-            {
-              "zh": "不過／話雖如此",
-              "en": "Still,"
-            },
-            {
-              "zh": "我認為經濟學家應該",
-              "en": "I think economists should"
-            },
-            {
-              "zh": "嚴肅看待這種情境",
-              "en": "treat this scenario seriously."
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Still, investors should treat 【風險或訊號】 seriously.",
-              "examples": [
-                {
-                  "en": "Still, investors should treat liquidity risks seriously.",
-                  "zh": "不過，投資人還是應該嚴肅看待流動性風險。",
-                  "fills": [
-                    "liquidity risks"
-                  ]
-                },
-                {
-                  "en": "Still, investors should treat early warning signs seriously.",
-                  "zh": "不過，投資人還是應該嚴肅看待早期警訊。",
-                  "fills": [
-                    "early warning signs"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "保留態度",
-              "text": "不確定 RSI 末日論有多少根據"
-            },
-            "arrow": "→ Still, 轉折",
-            "to": {
-              "label": "專業呼籲",
-              "text": "經濟學家仍應嚴肅看待這個情境"
-            }
-          },
-          "note": "句首放 Still, 比 However 更口語自然，用來承接前一句的保留或讓步，轉折帶出自己真正想強調的結論。"
-        }
-      ],
-      "notes": {
-        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）於 2026-12-19 03:53 UTC（台北 2026-12-19 11:53）引用 @Natsecjeff 轉貼《大西洋月刊》（The Atlantic）關於「AI 2027」報告的文章連結。她在貼文中提到自己曾於 2020 年 1 至 2 月任職白宮經濟顧問委員會（CEA），並提到「彭博價格計畫」（Bloomberg Price Project）在感恩節前一週觀察到民眾囤貨期間部分民生必需品價格飆漲。貼文中的 RSI 通常指 AI 領域的「遞迴自我改進」（Recursive Self-Improvement）。",
-        "opinion": "她把讀完該篇報導後的不安感類比為 2020 年初在白宮 CEA 的感受，並將感恩節前必需品搶購漲價形容為「疫情初期的既視感」（early Covid vibes）；同時她坦言自己已不在政策核心圈，無法判斷這些 RSI 末日論有多少根據，但認為經濟學家仍應嚴肅看待這個情境——以上皆屬她個人的主觀感受、歷史類比與專業呼籲。",
-        "risk": "極端科技或總經情境（如末日論報告）容易引發市場恐慌或過度反應，但這類情境發生的機率與時間點高度不確定；單週的物價波動也可能受季節性或短期事件影響，不能直接等同於全面通膨或系統性危機。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
-      },
-      "audio": "annawong-audio/en_59a722e2272e048c.mp3"
     }
   ]
 }
