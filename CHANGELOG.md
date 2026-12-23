@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-23 — v77：X 投資名人新增 Bill Ackman（@BillAckman）引用 @SnowballlNotes 的 Uber vs. Tesla 長文精讀；每人只留最新 3 則
+- 原因：例行巡檢抓到 Bill Ackman（@BillAckman）2026-12-22 15:57 UTC（台北 23:57）引用貼文（id 2135404283097166132），短評「An excellent @Uber versus @Tesla summary.」並引用 @SnowballlNotes 的 Uber vs. Tesla 長文分析，收錄為新課。
+- 內容：課文分 44 小段（約兩句一段）、中譯緊接各段下；精選 6 個單字（rebuttal、monopoly、downgrade、utilization、bull case、optimize，皆含 KK 音標）；3 個 B+C+E 文法點（For A to do B, there have to be ...：「要讓 A 做到 B，就必須有足夠的…」、Even when A, B — not C：「就算 A，大部分還是來自 B，而不是 C」、No matter how + 副詞/形容詞 + 主詞 + 動詞, ...：「不管你把…做到多極致，還是…」）；事實／觀點／風險分開。
+- 語音：以 edge-tts en-US-AndrewNeural 產生新課各段、全文、單字與文法例句音檔；長文全文音檔由各小段音檔串接而成。
+- 每人只留最新 3 則：Ackman 移除最舊一則（2134621868585783344）與其不再使用的音檔，保留 2135404283097166132、2134771986660561270、2134731363106640257。Minervini、Anna Wong 各 3 則未變動。
+- 全站 ?v= 與 PAGEVER 統一改 77。version.txt 76 → 77.
+
 ## 2026-12-22 — v76：X 投資名人新增 Anna Wong 12/22 原創貼文（從兩股 SPCX 談讓孩子對投資感興趣）；每人只留最新 3 則
 - 原因：例行巡檢抓到 Anna Wong（@AnnaEconomist）4 則新貼文（Minervini 與 Ackman 本輪無新貼文），收錄其中 1 則有份量且與投資教育／稅務規則相關的原創貼文（2026-12-22 05:34 UTC，台北 13:34，id 2135247692208976210）：她分享給兒子看川普帳戶裡的兩股 SPCX 股票讓孩子非常興奮，並談到比起一般所得稅率與提前提領罰金，更大的價值是讓孩子對投資有熱情、開始關注日常圈以外的世界。同串另 3 則簡短補充／道謝回覆略過不收。
 - 內容：課文分 2 小段、中譯緊接各段下；精選 6 個單字（shares、have the heart to、ordinary income、early withdrawal penalty、aside from、immediate，皆含 KK 音標）；3 個 B+C+E 文法點（not have the heart to + V、aside from ..., the main point is that ...、get + 人 + adj. / make + 人 + V）；事實／觀點／風險分開。

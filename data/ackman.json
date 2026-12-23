@@ -8,6 +8,442 @@
   },
   "posts": [
     {
+      "id": "2135404283097166132",
+      "url": "https://x.com/BillAckman/status/2135404283097166132",
+      "created_at": "2026-12-22T15:57:09Z",
+      "title": "「Uber 對決 Tesla 的絕佳摘要」──Ackman 轉引 @SnowballlNotes 長文：為何 Tesla 光靠每英里成本打不倒 Uber，關鍵在供需與載客率",
+      "kind": "quote tweet（引用 @SnowballlNotes 的 Uber vs. Tesla 長文分析；課文主體為被引用內容）",
+      "text": "An excellent @Uber versus @Tesla summary.\n\n$UBER $TSLA\n\nI don't think Tesla can sink Uber on cost per mile alone.\n\nEvery Uber post I write brings Tesla investors into the replies with a rebuttal, and I do read them all.\nI can't answer each one individually, so I've put my thoughts together here.\n\nFor the record, and I've said this many times, I support Elon Musk and Tesla.\nBut I find it hard to agree that Tesla will own everything and end up with a monopoly.\n\n1) A recap of my earlier posts, and where I stand\n\n- COVID rewired our food delivery habits. The way people see ridesharing can change too.\n- The turning point is the moment a ride costs you less than keeping your own car.\n- That shift starts with your second car. What Uber is really up against is the car in your driveway, not Tesla.\n- Tesla can take share from Uber, and the two can still grow along with the market.\n- I find it hard to agree with the claim that Tesla takes everything.\n\nIf anything, my view is that Uber and Tesla will grow side by side as ridesharing accelerates.\nTesla investors, though, seem to believe Tesla will sink Uber within the next 5 to 10 years.\n\n2) Tesla's cost per mile won't make Uber disappear that easily.\n\nBefore you get to cost per mile, look at supply and demand in the market they're competing for, and at how much of Uber's profit is actually exposed.\n\nFor Uber to disappear because someone else is cheaper, there have to be enough of those cheap cars to carry every rider.\nWhat this market is short of right now is supply, not demand.\n\nIn a CNBC interview in November, Uber CEO Dara Khosrowshahi said, \"We have more demand than we have supply.\"\nOn the earnings call that same day, the CFO also said supply is what's holding Uber back.\n\nCheck it against the numbers.\n\nAs of Q3, Uber had 215 million monthly users worldwide, and 10.8 million drivers and couriers to move them and their orders. That's about 20 to 1, or one person serving every 20 users.\nSpeaking at a Morgan Stanley event in November, the CFO said millions of new drivers have to be brought in every single year.\n\nThe US takes about 5 billion ride-hailing trips a year.\nEven combined, Waymo and Tesla still count their driverless robotaxis in the thousands, and as of this summer they were handling around 1% of those trips.\n\nEven Wells Fargo, which downgraded Uber this month, has Tesla carrying 17% of US ride-hailing in 2030.\nAdd Waymo's 10%, and that still leaves 73% for someone else to carry.\n\nTo monopolize every market, Tesla needs enough supply to cover all of that demand.\nBut it doesn't have the factories to turn out that many cars, and it's also spending on AI compute, Optimus robots, solar, battery materials and more.\n\nThe US ridesharing market is projected to grow at a 10.6% CAGR through 2035.\nDemand is growing that fast, while Tesla's supply is limited.\n\nCould the cars of existing Tesla owners fill the gap? Don't those people have to get to work?\n\nIf Tesla ramps up supply quickly, it may well take a lot of Uber's share in several big US cities within a few years.\n\nBut look at San Francisco, which is close to perfect for robotaxis (a small area, high trip density, wealthy residents and tourists, mild weather, slow driving speeds). Even there, Khosrowshahi said Uber's trips haven't declined. Growth has actually picked up, and Uber's share in markets like this is higher than it was a year ago.\n\nOn top of that, Uber's top 20 US cities put together make up 25% of its US profits. By my estimate, that's around 10 to 11% of the whole company's.\n\nPeople can exaggerate. Data doesn't lie.\n\nSo before you argue cost per mile, start with supply and demand, and with how much of Uber's profit is really within reach.\n\n3) Do the math yourself. For cost per mile, utilization matters more than manufacturing.\n\nThe argument goes, \"Tesla's cost per mile is so low that it doesn't need high utilization.\"\n\nIt's exactly the other way around. Even when the car is cheap, most of the cost comes from running it, not from buying it.\nSo in the end, the winner is whoever drives fewer empty miles, which means whoever is better at keeping riders in the car.\n\nOne Tesla bull case I saw in the replies had 67 cents per mile with 40% empty miles.\n\nIf a car drives 10 miles and 4 of them are empty, only 6 miles bring in money, but you pay for charging and maintenance on all 10.\nSay a Cybercab costs about $30,000 and lasts 300,000 miles. The car itself comes to about 10 cents per mile, or about 17 cents once you count the empty miles.\nAgainst the 67-cent total in that bull case, the car is about a quarter of the cost.\n\nThat means the other three quarters goes to keeping the car on the road: charging, cleaning, insurance, maintenance.\nSo no matter how cheaply you build the car, one quarter is all you can cut.\n\nBring empty miles down from 40% to 25%, and the same car's cost per paid mile drops 20%.\n\nSo who can cut those empty miles?\nTesla has the autonomy and the manufacturing. Uber has the technology for raising utilization.\n\nTo cut empty miles, you need to know in advance when the next rider will appear, and on which street.\nCameras show you the road in front of you. Where a rider will be 10 minutes from now is something you learn from the riders you've already carried.\n\nUber connects about 16 billion rides and deliveries a year, more than 40 million a day.\nWhere people requested, how long they waited, what they paid, where they got off: that record has been building for more than 10 years.\n\nOn the Q3 call, Khosrowshahi explained that algorithms decide even whether an incentive dollar goes to a driver in Brazil or a rider in India, and that those algorithms were trained on billions of trips.\n\nThen add the Uber Eats data.\nIt shows which neighborhoods get flooded with orders at lunch and which restaurant streets are packed on a Friday night. A company that only moves people will have a hard time getting that.\n\nThe result shows up in utilization.\nKhosrowshahi said robotaxis on Uber's network see a utilization premium of about 30%. If a car that did 10 trips a day does 13, the fixed cost each trip has to carry falls by about 23%.\nThis is why robotaxis need Uber's network.\n\nAnd in the other three quarters (charging, cleaning, insurance, maintenance), Uber has strengths too, not just Tesla.\nThose costs depend on when and where you park the car.\n\nIf the charger is far from where the riders are, every drive to it and back is empty miles.\nIf you clean or service a car on a Saturday evening, it's parked during the most profitable hours of the week.\nYou can only price insurance properly if you know which roads and which hours produce accidents.\nAll of these are costs you can only optimize with real matching and trip data.\n\nUber is already moving.\nAt a Goldman Sachs conference in September, Khosrowshahi said Uber is building maintenance and charging depots ahead of the markets it expects to open, and will have several autonomous partners share a single depot to spread the cost.\nIn February, it also launched a business that offers autonomous vehicle companies insurance, cleaning, towing, remote assistance and vehicle financing.\n\nOn the Q3 call, the CFO named charging, maintenance and fleet facilities shared across multiple partners as a long-term advantage for Uber.\nThe comparison was the cloud, shared by many customers, versus a data center that serves a single company.\n\nTesla cuts the car's quarter of the cost better than anyone, and I fully acknowledge that.\nBut in the other three quarters, Uber's data and network for bringing those costs down aren't far behind Tesla's, and in some areas they're stronger.\n\nSo please, explain to me how Tesla is going to put Uber out of business in the next 5 to 10 years.\n\nPersonal notes, not financial advice.",
+      "zh": "這是一份非常出色的 Uber 對決 Tesla 摘要。\n\n$UBER $TSLA：我不認為 Tesla 光靠「每英里成本」就能擊垮 Uber。\n\n我每次寫到 Uber，留言區總會湧進一堆 Tesla 投資人來反駁，而且我每一則都有看。我沒辦法逐一回覆，所以把想法一次整理在這裡。\n\n先說清楚，這點我也講過很多次了：我支持 Elon Musk 和 Tesla。但我很難認同 Tesla 會通吃一切、最後形成壟斷。\n\n1）回顧我之前的貼文，以及我的立場\n\n疫情徹底重塑了我們叫外送的習慣。人們對共享乘車的看法也一樣會改變。\n\n轉折點在於叫車比自己養車還便宜的那一刻。這股轉變會從家裡的第二台車開始；Uber 真正要競爭的對手，是你停在車道上的私家車，而不是 Tesla。\n\nTesla 可以從 Uber 手上搶走市占，但兩家公司依然能跟著大餅一起成長。我很難認同「Tesla 全拿」的說法。\n\n真要說的話，我認為隨著共享乘車加速普及，Uber 和 Tesla 會並肩成長。不過 Tesla 投資人似乎相信，Tesla 會在未來 5 到 10 年內把 Uber 擊垮。\n\n2）Tesla 的每英里成本，沒那麼容易讓 Uber 消失。\n\n在討論每英里成本之前，先看看兩家競爭市場的供給與需求，以及 Uber 究竟有多少獲利真正暴露在威脅之下。\n\n要讓 Uber 因為對手更便宜而消失，對方必須有足夠多的便宜車子載得動每一位乘客。這個市場現在缺的是供給，不是需求。\n\nUber 執行長 Dara Khosrowshahi 在 11 月接受 CNBC 專訪時說：「我們的需求大於供給。」同一天的財報電話會議上，財務長也表示，限制 Uber 成長的正是供給。\n\n拿數字來對照一下。截至第三季，Uber 全球有 2.15 億名月活躍用戶，以及 1,080 萬名司機與外送員負責載客和送單。\n\n比例大約是 20 比 1，也就是每 20 位用戶由 1 個人服務。財務長在 11 月的摩根士丹利活動上指出，Uber 每年都必須招募數百萬名新司機。\n\n美國一年大約有 50 億趟叫車行程。Waymo 和 Tesla 加起來，無人計程車的數量仍然只有幾千輛，截至今年夏天大約只消化了其中 1% 的行程。\n\n連這個月才下調 Uber 評級的富國銀行（Wells Fargo），都預估 Tesla 到 2030 年在美國叫車市場的占比是 17%。就算加上 Waymo 的 10%，還是有 73% 的市場留給其他人去載。\n\n想要壟斷每一個市場，Tesla 需要夠大的供給來吃下所有需求。但它沒有足夠的工廠能生出那麼多車，而且它同時還得砸錢在 AI 算力、Optimus 機器人、太陽能、電池材料等領域。\n\n美國共享乘車市場預計到 2035 年將以 10.6% 的年複合成長率擴張。需求長得這麼快，但 Tesla 的供給卻有限。\n\n現有 Tesla 車主的車能補上這個缺口嗎？難道那些車主自己不用開車上班嗎？如果 Tesla 快速拉高供給，幾年內確實可能在美國幾個大城市搶走 Uber 不少市占。\n\n但看看舊金山吧，這裡對無人計程車來說幾乎是完美環境（面積小、行程密度高、居民和觀光客消費力強、氣候溫和、車速偏慢）。即使在那裡，Khosrowshahi 仍表示 Uber 的趟次並沒有下滑；成長反而加快了，而且 Uber 在這類市場的市占還比一年前更高。\n\n更重要的是，Uber 美國前 20 大城市加起來，只占它美國獲利的 25%。照我的估算，這大概只占整家公司獲利的 10% 到 11%。\n\n人會誇大其詞，數據不會說謊。所以在爭論每英里成本之前，先從供需看起，也看看 Uber 到底有多少獲利真的在對手射程內。\n\n3）自己算算這筆帳：論每英里成本，載客率比造車成本更關鍵。\n\n有一種說法是：「Tesla 的每英里成本低到根本不需要高載客率。」事實正好完全相反。\n\n就算車子很便宜，大部分成本還是來自「營運它」，而不是「買下它」。所以最後勝出的，是空車里程跑得比較少的那一方——也就是更擅長讓車上一直有乘客的人。\n\n我在留言裡看過一個 Tesla 多頭情境假設：每英里成本 67 美分、空車率 40%。如果一輛車跑 10 英里、其中 4 英里是空車，只有 6 英里有收入，但 10 英里的充電和保養費你全部都得付。\n\n假設一台 Cybercab 造價約 3 萬美元、壽命 30 萬英里。車體本身攤下來大約每英里 10 美分，算進空車率後大約是 17 美分。對照那個多頭情境的總成本 67 美分，車子本身只占大約四分之一。\n\n這代表另外四分之三的錢，全花在讓車持續上路營運：充電、清潔、保險、保養。所以不管你把車造得多便宜，你能砍的最多也就那四分之一。\n\n只要把空車率從 40% 降到 25%，同一台車的「每付費英里成本」就能直接下降 20%。那麼，誰有辦法壓低空車里程？\n\nTesla 手上有自駕技術與製造能力；Uber 手上則有拉高載客率的技術。\n\n想壓低空車里程，你得提前知道下一位乘客什麼時候、會出現在哪一條街上。鏡頭只能讓你知道眼前路況；但 10 分鐘後乘客會在哪裡出現，這得從你過去載過的乘客資料裡學出來。\n\nUber 一年媒合約 160 億趟乘車與外送，平均每天超過 4,000 萬趟。人們在哪裡叫車、等了多久、付了多少錢、在哪裡下車——這份紀錄已經累積超過 10 年。\n\n在第三季財報電話會議上，Khosrowshahi 解釋，連一塊錢補貼要給巴西司機還是印度乘客，都是由演算法決定，而這些演算法是用數十億趟行程訓練出來的。\n\n再加上 Uber Eats 的資料。它能看出哪些社區中午會被訂單塞爆、哪些餐廳街週五晚上人潮爆滿。一家只做載客的公司，很難拿到這種數據。\n\n結果就體現在載客率上。Khosrowshahi 表示，接入 Uber 平台的無人計程車，載客率大約高出 30%。如果一台原本一天跑 10 趟的車變成跑 13 趟，每一趟要分攤的固定成本就會下降約 23%。這就是為什麼無人計程車需要 Uber 的網路。\n\n而在另外四分之三的成本（充電、清潔、保險、保養）上，不是只有 Tesla 有優勢，Uber 同樣有強項。這些成本取決於你在什麼時間、把車停在哪裡。\n\n如果充電站離乘客聚集區很遠，來回開去充電全都是空車里程。如果你選在週六晚上清潔或保養車子，等於在一週最賺錢的尖峰時段把車停著不動。\n\n你必須知道哪些路段、哪些時段最容易出事故，才能把保險定價算準。這些全都是必須靠真實媒合與行程資料，才有辦法最佳化的成本。\n\nUber 已經開始動作了。Khosrowshahi 在 9 月的高盛論壇上說，Uber 正提前在預計開放的市場建置保養與充電場站，並讓多家自駕合作夥伴共用同一座場站，以分攤成本。\n\n它在 2 月還推出了一項新業務，為自駕車公司提供保險、清潔、拖吊、遠端支援以及車輛融資。\n\n在第三季財報電話會議上，財務長點名「多家夥伴共用的充電、保養與車隊設施」是 Uber 的長期優勢。他用的比喻是：由眾多客戶共享的雲端服務，對比只服務單一公司的自建資料中心。\n\nTesla 在砍掉車體那四分之一成本上比任何人都強，這點我完全承認。但在另外四分之三的成本上，Uber 靠資料和網路壓低成本的能力並不輸 Tesla，在某些領域甚至更強。\n\n所以拜託跟我解釋一下，Tesla 到底要怎麼在未來 5 到 10 年內把 Uber 搞到關門大吉？以上為個人筆記，不構成財務建議。",
+      "paras": [
+        {
+          "en": "An excellent @Uber versus @Tesla summary.",
+          "zh": "這是一份非常出色的 Uber 對決 Tesla 摘要。"
+        },
+        {
+          "en": "$UBER $TSLA\nI don't think Tesla can sink Uber on cost per mile alone.",
+          "zh": "$UBER $TSLA：我不認為 Tesla 光靠「每英里成本」就能擊垮 Uber。"
+        },
+        {
+          "en": "Every Uber post I write brings Tesla investors into the replies with a rebuttal, and I do read them all. I can't answer each one individually, so I've put my thoughts together here.",
+          "zh": "我每次寫到 Uber，留言區總會湧進一堆 Tesla 投資人來反駁，而且我每一則都有看。我沒辦法逐一回覆，所以把想法一次整理在這裡。"
+        },
+        {
+          "en": "For the record, and I've said this many times, I support Elon Musk and Tesla. But I find it hard to agree that Tesla will own everything and end up with a monopoly.",
+          "zh": "先說清楚，這點我也講過很多次了：我支持 Elon Musk 和 Tesla。但我很難認同 Tesla 會通吃一切、最後形成壟斷。"
+        },
+        {
+          "en": "1) A recap of my earlier posts, and where I stand",
+          "zh": "1）回顧我之前的貼文，以及我的立場"
+        },
+        {
+          "en": "COVID rewired our food delivery habits. The way people see ridesharing can change too.",
+          "zh": "疫情徹底重塑了我們叫外送的習慣。人們對共享乘車的看法也一樣會改變。"
+        },
+        {
+          "en": "The turning point is the moment a ride costs you less than keeping your own car. That shift starts with your second car. What Uber is really up against is the car in your driveway, not Tesla.",
+          "zh": "轉折點在於叫車比自己養車還便宜的那一刻。這股轉變會從家裡的第二台車開始；Uber 真正要競爭的對手，是你停在車道上的私家車，而不是 Tesla。"
+        },
+        {
+          "en": "Tesla can take share from Uber, and the two can still grow along with the market. I find it hard to agree with the claim that Tesla takes everything.",
+          "zh": "Tesla 可以從 Uber 手上搶走市占，但兩家公司依然能跟著大餅一起成長。我很難認同「Tesla 全拿」的說法。"
+        },
+        {
+          "en": "If anything, my view is that Uber and Tesla will grow side by side as ridesharing accelerates. Tesla investors, though, seem to believe Tesla will sink Uber within the next 5 to 10 years.",
+          "zh": "真要說的話，我認為隨著共享乘車加速普及，Uber 和 Tesla 會並肩成長。不過 Tesla 投資人似乎相信，Tesla 會在未來 5 到 10 年內把 Uber 擊垮。"
+        },
+        {
+          "en": "2) Tesla's cost per mile won't make Uber disappear that easily.",
+          "zh": "2）Tesla 的每英里成本，沒那麼容易讓 Uber 消失。"
+        },
+        {
+          "en": "Before you get to cost per mile, look at supply and demand in the market they're competing for, and at how much of Uber's profit is actually exposed.",
+          "zh": "在討論每英里成本之前，先看看兩家競爭市場的供給與需求，以及 Uber 究竟有多少獲利真正暴露在威脅之下。"
+        },
+        {
+          "en": "For Uber to disappear because someone else is cheaper, there have to be enough of those cheap cars to carry every rider. What this market is short of right now is supply, not demand.",
+          "zh": "要讓 Uber 因為對手更便宜而消失，對方必須有足夠多的便宜車子載得動每一位乘客。這個市場現在缺的是供給，不是需求。"
+        },
+        {
+          "en": "In a CNBC interview in November, Uber CEO Dara Khosrowshahi said, \"We have more demand than we have supply.\" On the earnings call that same day, the CFO also said supply is what's holding Uber back.",
+          "zh": "Uber 執行長 Dara Khosrowshahi 在 11 月接受 CNBC 專訪時說：「我們的需求大於供給。」同一天的財報電話會議上，財務長也表示，限制 Uber 成長的正是供給。"
+        },
+        {
+          "en": "Check it against the numbers. As of Q3, Uber had 215 million monthly users worldwide, and 10.8 million drivers and couriers to move them and their orders.",
+          "zh": "拿數字來對照一下。截至第三季，Uber 全球有 2.15 億名月活躍用戶，以及 1,080 萬名司機與外送員負責載客和送單。"
+        },
+        {
+          "en": "That's about 20 to 1, or one person serving every 20 users. Speaking at a Morgan Stanley event in November, the CFO said millions of new drivers have to be brought in every single year.",
+          "zh": "比例大約是 20 比 1，也就是每 20 位用戶由 1 個人服務。財務長在 11 月的摩根士丹利活動上指出，Uber 每年都必須招募數百萬名新司機。"
+        },
+        {
+          "en": "The US takes about 5 billion ride-hailing trips a year. Even combined, Waymo and Tesla still count their driverless robotaxis in the thousands, and as of this summer they were handling around 1% of those trips.",
+          "zh": "美國一年大約有 50 億趟叫車行程。Waymo 和 Tesla 加起來，無人計程車的數量仍然只有幾千輛，截至今年夏天大約只消化了其中 1% 的行程。"
+        },
+        {
+          "en": "Even Wells Fargo, which downgraded Uber this month, has Tesla carrying 17% of US ride-hailing in 2030. Add Waymo's 10%, and that still leaves 73% for someone else to carry.",
+          "zh": "連這個月才下調 Uber 評級的富國銀行（Wells Fargo），都預估 Tesla 到 2030 年在美國叫車市場的占比是 17%。就算加上 Waymo 的 10%，還是有 73% 的市場留給其他人去載。"
+        },
+        {
+          "en": "To monopolize every market, Tesla needs enough supply to cover all of that demand. But it doesn't have the factories to turn out that many cars, and it's also spending on AI compute, Optimus robots, solar, battery materials and more.",
+          "zh": "想要壟斷每一個市場，Tesla 需要夠大的供給來吃下所有需求。但它沒有足夠的工廠能生出那麼多車，而且它同時還得砸錢在 AI 算力、Optimus 機器人、太陽能、電池材料等領域。"
+        },
+        {
+          "en": "The US ridesharing market is projected to grow at a 10.6% CAGR through 2035. Demand is growing that fast, while Tesla's supply is limited.",
+          "zh": "美國共享乘車市場預計到 2035 年將以 10.6% 的年複合成長率擴張。需求長得這麼快，但 Tesla 的供給卻有限。"
+        },
+        {
+          "en": "Could the cars of existing Tesla owners fill the gap? Don't those people have to get to work? If Tesla ramps up supply quickly, it may well take a lot of Uber's share in several big US cities within a few years.",
+          "zh": "現有 Tesla 車主的車能補上這個缺口嗎？難道那些車主自己不用開車上班嗎？如果 Tesla 快速拉高供給，幾年內確實可能在美國幾個大城市搶走 Uber 不少市占。"
+        },
+        {
+          "en": "But look at San Francisco, which is close to perfect for robotaxis (a small area, high trip density, wealthy residents and tourists, mild weather, slow driving speeds). Even there, Khosrowshahi said Uber's trips haven't declined. Growth has actually picked up, and Uber's share in markets like this is higher than it was a year ago.",
+          "zh": "但看看舊金山吧，這裡對無人計程車來說幾乎是完美環境（面積小、行程密度高、居民和觀光客消費力強、氣候溫和、車速偏慢）。即使在那裡，Khosrowshahi 仍表示 Uber 的趟次並沒有下滑；成長反而加快了，而且 Uber 在這類市場的市占還比一年前更高。"
+        },
+        {
+          "en": "On top of that, Uber's top 20 US cities put together make up 25% of its US profits. By my estimate, that's around 10 to 11% of the whole company's.",
+          "zh": "更重要的是，Uber 美國前 20 大城市加起來，只占它美國獲利的 25%。照我的估算，這大概只占整家公司獲利的 10% 到 11%。"
+        },
+        {
+          "en": "People can exaggerate. Data doesn't lie. So before you argue cost per mile, start with supply and demand, and with how much of Uber's profit is really within reach.",
+          "zh": "人會誇大其詞，數據不會說謊。所以在爭論每英里成本之前，先從供需看起，也看看 Uber 到底有多少獲利真的在對手射程內。"
+        },
+        {
+          "en": "3) Do the math yourself. For cost per mile, utilization matters more than manufacturing.",
+          "zh": "3）自己算算這筆帳：論每英里成本，載客率比造車成本更關鍵。"
+        },
+        {
+          "en": "The argument goes, \"Tesla's cost per mile is so low that it doesn't need high utilization.\" It's exactly the other way around.",
+          "zh": "有一種說法是：「Tesla 的每英里成本低到根本不需要高載客率。」事實正好完全相反。"
+        },
+        {
+          "en": "Even when the car is cheap, most of the cost comes from running it, not from buying it. So in the end, the winner is whoever drives fewer empty miles, which means whoever is better at keeping riders in the car.",
+          "zh": "就算車子很便宜，大部分成本還是來自「營運它」，而不是「買下它」。所以最後勝出的，是空車里程跑得比較少的那一方——也就是更擅長讓車上一直有乘客的人。"
+        },
+        {
+          "en": "One Tesla bull case I saw in the replies had 67 cents per mile with 40% empty miles. If a car drives 10 miles and 4 of them are empty, only 6 miles bring in money, but you pay for charging and maintenance on all 10.",
+          "zh": "我在留言裡看過一個 Tesla 多頭情境假設：每英里成本 67 美分、空車率 40%。如果一輛車跑 10 英里、其中 4 英里是空車，只有 6 英里有收入，但 10 英里的充電和保養費你全部都得付。"
+        },
+        {
+          "en": "Say a Cybercab costs about $30,000 and lasts 300,000 miles. The car itself comes to about 10 cents per mile, or about 17 cents once you count the empty miles. Against the 67-cent total in that bull case, the car is about a quarter of the cost.",
+          "zh": "假設一台 Cybercab 造價約 3 萬美元、壽命 30 萬英里。車體本身攤下來大約每英里 10 美分，算進空車率後大約是 17 美分。對照那個多頭情境的總成本 67 美分，車子本身只占大約四分之一。"
+        },
+        {
+          "en": "That means the other three quarters goes to keeping the car on the road: charging, cleaning, insurance, maintenance. So no matter how cheaply you build the car, one quarter is all you can cut.",
+          "zh": "這代表另外四分之三的錢，全花在讓車持續上路營運：充電、清潔、保險、保養。所以不管你把車造得多便宜，你能砍的最多也就那四分之一。"
+        },
+        {
+          "en": "Bring empty miles down from 40% to 25%, and the same car's cost per paid mile drops 20%. So who can cut those empty miles?",
+          "zh": "只要把空車率從 40% 降到 25%，同一台車的「每付費英里成本」就能直接下降 20%。那麼，誰有辦法壓低空車里程？"
+        },
+        {
+          "en": "Tesla has the autonomy and the manufacturing. Uber has the technology for raising utilization.",
+          "zh": "Tesla 手上有自駕技術與製造能力；Uber 手上則有拉高載客率的技術。"
+        },
+        {
+          "en": "To cut empty miles, you need to know in advance when the next rider will appear, and on which street. Cameras show you the road in front of you. Where a rider will be 10 minutes from now is something you learn from the riders you've already carried.",
+          "zh": "想壓低空車里程，你得提前知道下一位乘客什麼時候、會出現在哪一條街上。鏡頭只能讓你知道眼前路況；但 10 分鐘後乘客會在哪裡出現，這得從你過去載過的乘客資料裡學出來。"
+        },
+        {
+          "en": "Uber connects about 16 billion rides and deliveries a year, more than 40 million a day. Where people requested, how long they waited, what they paid, where they got off: that record has been building for more than 10 years.",
+          "zh": "Uber 一年媒合約 160 億趟乘車與外送，平均每天超過 4,000 萬趟。人們在哪裡叫車、等了多久、付了多少錢、在哪裡下車——這份紀錄已經累積超過 10 年。"
+        },
+        {
+          "en": "On the Q3 call, Khosrowshahi explained that algorithms decide even whether an incentive dollar goes to a driver in Brazil or a rider in India, and that those algorithms were trained on billions of trips.",
+          "zh": "在第三季財報電話會議上，Khosrowshahi 解釋，連一塊錢補貼要給巴西司機還是印度乘客，都是由演算法決定，而這些演算法是用數十億趟行程訓練出來的。"
+        },
+        {
+          "en": "Then add the Uber Eats data. It shows which neighborhoods get flooded with orders at lunch and which restaurant streets are packed on a Friday night. A company that only moves people will have a hard time getting that.",
+          "zh": "再加上 Uber Eats 的資料。它能看出哪些社區中午會被訂單塞爆、哪些餐廳街週五晚上人潮爆滿。一家只做載客的公司，很難拿到這種數據。"
+        },
+        {
+          "en": "The result shows up in utilization. Khosrowshahi said robotaxis on Uber's network see a utilization premium of about 30%. If a car that did 10 trips a day does 13, the fixed cost each trip has to carry falls by about 23%. This is why robotaxis need Uber's network.",
+          "zh": "結果就體現在載客率上。Khosrowshahi 表示，接入 Uber 平台的無人計程車，載客率大約高出 30%。如果一台原本一天跑 10 趟的車變成跑 13 趟，每一趟要分攤的固定成本就會下降約 23%。這就是為什麼無人計程車需要 Uber 的網路。"
+        },
+        {
+          "en": "And in the other three quarters (charging, cleaning, insurance, maintenance), Uber has strengths too, not just Tesla. Those costs depend on when and where you park the car.",
+          "zh": "而在另外四分之三的成本（充電、清潔、保險、保養）上，不是只有 Tesla 有優勢，Uber 同樣有強項。這些成本取決於你在什麼時間、把車停在哪裡。"
+        },
+        {
+          "en": "If the charger is far from where the riders are, every drive to it and back is empty miles. If you clean or service a car on a Saturday evening, it's parked during the most profitable hours of the week.",
+          "zh": "如果充電站離乘客聚集區很遠，來回開去充電全都是空車里程。如果你選在週六晚上清潔或保養車子，等於在一週最賺錢的尖峰時段把車停著不動。"
+        },
+        {
+          "en": "You can only price insurance properly if you know which roads and which hours produce accidents. All of these are costs you can only optimize with real matching and trip data.",
+          "zh": "你必須知道哪些路段、哪些時段最容易出事故，才能把保險定價算準。這些全都是必須靠真實媒合與行程資料，才有辦法最佳化的成本。"
+        },
+        {
+          "en": "Uber is already moving. At a Goldman Sachs conference in September, Khosrowshahi said Uber is building maintenance and charging depots ahead of the markets it expects to open, and will have several autonomous partners share a single depot to spread the cost.",
+          "zh": "Uber 已經開始動作了。Khosrowshahi 在 9 月的高盛論壇上說，Uber 正提前在預計開放的市場建置保養與充電場站，並讓多家自駕合作夥伴共用同一座場站，以分攤成本。"
+        },
+        {
+          "en": "In February, it also launched a business that offers autonomous vehicle companies insurance, cleaning, towing, remote assistance and vehicle financing.",
+          "zh": "它在 2 月還推出了一項新業務，為自駕車公司提供保險、清潔、拖吊、遠端支援以及車輛融資。"
+        },
+        {
+          "en": "On the Q3 call, the CFO named charging, maintenance and fleet facilities shared across multiple partners as a long-term advantage for Uber. The comparison was the cloud, shared by many customers, versus a data center that serves a single company.",
+          "zh": "在第三季財報電話會議上，財務長點名「多家夥伴共用的充電、保養與車隊設施」是 Uber 的長期優勢。他用的比喻是：由眾多客戶共享的雲端服務，對比只服務單一公司的自建資料中心。"
+        },
+        {
+          "en": "Tesla cuts the car's quarter of the cost better than anyone, and I fully acknowledge that. But in the other three quarters, Uber's data and network for bringing those costs down aren't far behind Tesla's, and in some areas they're stronger.",
+          "zh": "Tesla 在砍掉車體那四分之一成本上比任何人都強，這點我完全承認。但在另外四分之三的成本上，Uber 靠資料和網路壓低成本的能力並不輸 Tesla，在某些領域甚至更強。"
+        },
+        {
+          "en": "So please, explain to me how Tesla is going to put Uber out of business in the next 5 to 10 years. Personal notes, not financial advice.",
+          "zh": "所以拜託跟我解釋一下，Tesla 到底要怎麼在未來 5 到 10 年內把 Uber 搞到關門大吉？以上為個人筆記，不構成財務建議。"
+        }
+      ],
+      "quote": {
+        "label": "他引用的 Uber vs. Tesla 長文分析（課文主體，第 2 段起）",
+        "by": "@SnowballlNotes（2026-12-22 發布的 $UBER $TSLA 分析長文）",
+        "url": "https://x.com/SnowballlNotes/status/2135352153833394557",
+        "text": "$UBER $TSLA\n\nI don't think Tesla can sink Uber on cost per mile alone.\n\nEvery Uber post I write brings Tesla investors into the replies with a rebuttal, and I do read them all.\nI can't answer each one individually, so I've put my thoughts together here.\n\nFor the record, and I've said this many times, I support Elon Musk and Tesla.\nBut I find it hard to agree that Tesla will own everythin…（引用，節錄）",
+        "summary": "@SnowballlNotes 針對「Tesla 是否會靠更低的每英里成本擊垮 Uber」提出三層反駁：(1) 兩者未必零和，Uber 真正的對手是家裡的第二台私家車；(2) 叫車市場現在缺的是供給而非需求，Tesla 受限於產能與多線資本支出，連降評 Uber 的富國銀行都只預估 Tesla 2030 年占美國叫車 17%；(3) 每英里成本裡車體折舊只占約 1/4，另外 3/4 是充電、清潔、保險、保養等營運成本，真正拉開差距的是靠龐大行程與 Uber Eats 數據壓低空車率、提高載客率（utilization），以及共用保養充電場站的規模優勢。",
+        "note": "第 2 段起是 @SnowballlNotes 於 2026-12-22 12:30 UTC（台北 20:30）發出的長文；Bill Ackman 於同日 15:57 UTC（台北 23:57）引用並短評「An excellent @Uber versus @Tesla summary.」。"
+      },
+      "vocab": [
+        {
+          "w": "rebuttal",
+          "pos": "n.",
+          "ipa": "/rɪˈbʌtəl/",
+          "zh": "反駁、反論",
+          "note": "投資討論與多空辯論常用字，指針對某個論點提出有理有據的反面說法。",
+          "ex": "Every Uber post I write brings Tesla investors into the replies with a rebuttal.",
+          "ex_zh": "我每次寫到 Uber，留言區總會湧進 Tesla 投資人來反駁。"
+        },
+        {
+          "w": "monopoly",
+          "pos": "n.",
+          "ipa": "/məˈnɑpəlɪ/",
+          "zh": "壟斷、獨占",
+          "note": "商業與反托拉斯分析核心詞，指單一企業掌控幾乎整個市場、幾乎沒有競爭對手；動詞為 monopolize（壟斷）。",
+          "ex": "I find it hard to agree that Tesla will own everything and end up with a monopoly.",
+          "ex_zh": "我很難認同 Tesla 會通吃一切、最後形成壟斷。"
+        },
+        {
+          "w": "downgrade",
+          "pos": "v./n.",
+          "ipa": "/ˈdaʊnˌɡred/",
+          "zh": "下調評級、降評",
+          "note": "華爾街分析師常用詞，指調降股票的投資評等或目標價；反義詞是 upgrade（上調評級）。",
+          "ex": "Even Wells Fargo, which downgraded Uber this month, has Tesla carrying 17% of US ride-hailing in 2030.",
+          "ex_zh": "連這個月才下調 Uber 評級的富國銀行，都預估 Tesla 在 2030 年占美國叫車市場 17%。"
+        },
+        {
+          "w": "utilization",
+          "pos": "n.",
+          "ipa": "/ˌjutəlɪˈzeʃən/",
+          "zh": "利用率、稼動率、載客率",
+          "note": "重資產與平台產業（車隊、晶圓廠、航空、飯店）關鍵指標，利用率越高，每單位產出分攤的固定成本就越低。",
+          "ex": "For cost per mile, utilization matters more than manufacturing.",
+          "ex_zh": "論每英里成本，載客率比造車成本更關鍵。"
+        },
+        {
+          "w": "bull case",
+          "pos": "phr.",
+          "ipa": "/bʊl/",
+          "zh": "多頭情境、樂觀假設",
+          "note": "投資分析常把預估分成 bull case（多頭情境）、base case（基準情境）與 bear case（空頭情境）。片語只標主要單字 bull。",
+          "ex": "One Tesla bull case I saw in the replies had 67 cents per mile with 40% empty miles.",
+          "ex_zh": "我在留言裡看過一個 Tesla 多頭情境假設：每英里成本 67 美分、空車率 40%。"
+        },
+        {
+          "w": "optimize",
+          "pos": "v.",
+          "ipa": "/ˈɑptəˌmaɪz/",
+          "zh": "最佳化、優化",
+          "note": "營運與演算法分析高頻字，指在現有條件下把效率拉到最高、把浪費或成本壓到最低。",
+          "ex": "All of these are costs you can only optimize with real matching and trip data.",
+          "ex_zh": "這些全都是必須靠真實媒合與行程資料，才有辦法最佳化的成本。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "For A to do B, there have to be ...：「要讓 A 做到 B，就必須有足夠的…」",
+          "quote": "For Uber to disappear because someone else is cheaper, there have to be enough of those cheap cars to carry every rider.",
+          "spoken": "要讓 Uber 因為對手比較便宜就消失，市面上必須先有夠多那種便宜車子，載得動所有乘客才行。",
+          "align": [
+            {
+              "zh": "要讓 Uber 消失",
+              "en": "For Uber to disappear"
+            },
+            {
+              "zh": "因為對手更便宜",
+              "en": "because someone else is cheaper,"
+            },
+            {
+              "zh": "就必須有足夠的便宜車子",
+              "en": "there have to be enough of those cheap cars"
+            },
+            {
+              "zh": "來載運每一位乘客",
+              "en": "to carry every rider."
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "For 【目標對象】 to 【達成結果】, there have to be 【必要條件】.",
+              "examples": [
+                {
+                  "en": "For the company to double revenue, there have to be enough new stores in key cities.",
+                  "zh": "要讓這家公司營收翻倍，關鍵城市必須先有足夠多的新門市。",
+                  "fills": [
+                    "the company",
+                    "double revenue",
+                    "enough new stores in key cities"
+                  ]
+                },
+                {
+                  "en": "For the stock to rebound, there have to be clear signs of margin recovery.",
+                  "zh": "要讓這檔股票反彈，必須先有明確的毛利率回溫跡象。",
+                  "fills": [
+                    "the stock",
+                    "rebound",
+                    "clear signs of margin recovery"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "想達成的結果",
+              "text": "Uber 因為對手更便宜而消失"
+            },
+            "arrow": "⇐ 必要前提",
+            "to": {
+              "label": "必須先滿足",
+              "text": "便宜車子的供給量夠載所有乘客"
+            }
+          },
+          "note": "For + 人/公司 + to V 放在句首，表示「為了讓某對象發生某結果」，後面用 there have to be 點出不可或缺的前提條件，在拆解投資論點是否成立時超好用。"
+        },
+        {
+          "title": "Even when A, B — not C：「就算 A，大部分還是來自 B，而不是 C」",
+          "quote": "Even when the car is cheap, most of the cost comes from running it, not from buying it.",
+          "spoken": "就算車子本身很便宜，大部分成本還是花在「營運它」，而不是花在「買下它」。",
+          "align": [
+            {
+              "zh": "就算車子很便宜",
+              "en": "Even when the car is cheap,"
+            },
+            {
+              "zh": "大部分成本來自營運它",
+              "en": "most of the cost comes from running it,"
+            },
+            {
+              "zh": "而不是來自買下它",
+              "en": "not from buying it."
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Even when 【讓步條件】, most of 【核心項目】 comes from 【真正關鍵】, not from 【次要因素】.",
+              "examples": [
+                {
+                  "en": "Even when hardware is cheap, most of the value comes from software, not from parts.",
+                  "zh": "就算硬體很便宜，大部分價值還是來自軟體，而不是來自零件。",
+                  "fills": [
+                    "hardware is cheap",
+                    "the value",
+                    "software",
+                    "parts"
+                  ]
+                },
+                {
+                  "en": "Even when fees are low, most of the return comes from discipline, not from timing.",
+                  "zh": "就算手續費很低，大部分報酬還是來自紀律，而不是來自猜時機。",
+                  "fills": [
+                    "fees are low",
+                    "the return",
+                    "discipline",
+                    "timing"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "大家以為的重點",
+              "text": "買車／造車成本（只占約 1/4）"
+            },
+            "arrow": "vs. 真正主因",
+            "to": {
+              "label": "真正占大宗",
+              "text": "日常營運成本（充電、清潔、保險、保養）"
+            }
+          },
+          "note": "先用 Even when 退一步承認對方的假設，再用 comes from B, not from C 直接對比出真正的成本或價值來源，論證力道很強。"
+        },
+        {
+          "title": "No matter how + 副詞/形容詞 + 主詞 + 動詞, ...：「不管你把…做到多極致，還是…」",
+          "quote": "So no matter how cheaply you build the car, one quarter is all you can cut.",
+          "spoken": "所以不管你把車造得多便宜，你能砍掉的最多也就那四分之一。",
+          "align": [
+            {
+              "zh": "所以不管多便宜",
+              "en": "So no matter how cheaply"
+            },
+            {
+              "zh": "你造出這台車",
+              "en": "you build the car,"
+            },
+            {
+              "zh": "四分之一就是你能砍的全部上限",
+              "en": "one quarter is all you can cut."
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "No matter how 【副詞/形容詞】 【主詞＋動詞】, 【無法改變的上限或事實】.",
+              "examples": [
+                {
+                  "en": "No matter how fast you grow sales, cash flow still sets the limit.",
+                  "zh": "不管你把營收衝得多快，現金流依然決定上限。",
+                  "fills": [
+                    "fast",
+                    "you grow sales",
+                    "cash flow still sets the limit"
+                  ]
+                },
+                {
+                  "en": "No matter how strong a brand is, high debt can still hurt shareholders.",
+                  "zh": "不管品牌有多強，高負債依然可能傷到股東。",
+                  "fills": [
+                    "strong",
+                    "a brand is",
+                    "high debt can still hurt shareholders"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "極端假設",
+              "text": "車體造價壓到再便宜"
+            },
+            "arrow": "⇒ 仍受限於",
+            "to": {
+              "label": "結構上限",
+              "text": "最多只能省下總成本的 1/4"
+            }
+          },
+          "note": "No matter how 後面緊接形容詞或副詞（cheaply、fast、strong），用來封死極端情境，強調背後有結構性的上限無法突破。"
+        }
+      ],
+      "notes": {
+        "fact": "Bill Ackman（@BillAckman）於 2026-12-22 15:57 UTC（台北 2026-12-22 23:57）引用 @SnowballlNotes 於同日 12:30 UTC（台北 20:30）發出的 $UBER $TSLA 長文，並短評「An excellent @Uber versus @Tesla summary.」。被引用貼文列舉的數據來源包括：Uber CEO Dara Khosrowshahi 11 月 CNBC 專訪稱需求大於供給；Uber 第三季（Q3）月活躍用戶 2.15 億、司機與外送員 1,080 萬（約 20:1）；美國年叫車約 50 億趟，Waymo 與 Tesla 截至該年夏天合計約占 1%；富國銀行（Wells Fargo）預估 2030 年美國叫車市占 Tesla 17%、Waymo 10%（其餘 73%）；美國共享乘車市場預估至 2035 年 CAGR 10.6%；Uber 美國前 20 大城市占美國獲利 25%；Uber 年媒合約 160 億趟（日均逾 4,000 萬趟）；Khosrowshahi 稱接入 Uber 網路的無人計程車載客率溢價約 30%，以及 Uber 9 月高盛論壇提到建置共用保養充電場站、2 月推出自駕車營運支援業務（保險、清潔、拖吊、遠端支援、融資）。",
+        "opinion": "以下是 @SnowballlNotes 提出、且獲 Ackman 稱讚為「絕佳摘要」的觀點與推估：作者認為 Uber 與 Tesla 較可能並肩成長而非 Tesla 壟斷通吃；推估美國前 20 大城市約占 Uber 全公司獲利的 10–11%；以 Cybercab 約 3 萬美元／30 萬英里壽命及 67 美分多頭假設推算，車體僅占每英里成本約 1/4、其餘 3/4 為營運成本，把空車率從 40% 降到 25% 可讓每付費英里成本下降約 20%；認為 Uber 在拉高載客率、掌握餐點與乘車雙重數據及共用車隊場站（類比雲端 vs. 單一企業機房）上具備長期優勢，因此質疑 Tesla 無法在未來 5–10 年讓 Uber 出局。",
+        "risk": "利益揭露與風險提醒：Bill Ackman 及其掌管的 Pershing Square 為 Uber 重要股東，轉引看好 Uber 護城河的分析與其自身部位立場一致；@SnowballlNotes 原文末亦註明「Personal notes, not financial advice.」。文中多項比例與情境試算（如 2030 年市占、Cybercab 成本結構、空車率降幅）皆屬分析師或作者假設，實際自駕技術進度、法規與競爭格局仍充滿變數。本文僅供投資英文學習，不構成任何投資建議，投資有風險，不保證獲利。"
+      },
+      "audio": "ackman-audio/en_1d78bf444d5614c1.mp3"
+    },
+    {
       "id": "2134771986660561270",
       "url": "https://x.com/BillAckman/status/2134771986660561270",
       "created_at": "2026-12-20T22:04:38Z",
@@ -579,400 +1015,6 @@
         }
       ],
       "audio": "ackman-audio/en_8ae59b6bf748c817.mp3"
-    },
-    {
-      "id": "2134621868585783344",
-      "url": "https://x.com/BillAckman/status/2134621868585783344",
-      "created_at": "2026-12-20T12:08:07Z",
-      "title": "「非常好的摘要」──Ackman 轉引 Master Investor 訪談 17 點整理：直呼持股低估堪比 2020 年 3 月，談 Uber、微軟、Netflix 與 AI 顛覆",
-      "kind": "quote tweet（引用 @BoringBiz_ 整理的 Master Investor 訪談摘要；課文主體為被引用內容）",
-      "text": "A very good summary.\n\nJust finished listening to Bill Ackman on the Master Investor podcast. Highly recommend giving it a listen.\n\nReally fascinating discussion on some topical stocks, including Fannie Mae, Microsoft, Netflix, Starbucks, Anthropic, Amazon, and others\n\nSome of my takeaways from the conversation\n\n1. Markets have changed in a pretty profound way. Indexation keeps shrinking the effective public float of companies. Multi-manager pods at firms like Millennium and Citadel run huge pools of leveraged capital, get paid on short term performance and have almost no tolerance for volatility. The result is far more stock price volatility, which Ackman sees as a big opportunity for anyone who can hold a stock for more than a few months\n\n2. He thought the Fed's latest quarter point hike made sense, but signaling more hikes is probably a mistake. The cost of debt and equity capital is up materially, financial conditions are tightening and the market is already slowing the economy. If the Fed follows through, recession is very possible\n\n3. Outside the brief window in March 2020, he can't remember a time when the best businesses Pershing owns traded this far below what they're worth. Uber is the example. Pershing bought it at 24x earnings, it now trades under 16x with the stock not far from their cost, and he expects earnings to be 30-35% higher a year from now. Either the stock goes up or the multiple compresses to 12x, which he views as very unlikely\n\n4. When Wuhan shut down, Ackman concluded the world was headed for a global economic shutdown and bought credit protection on investment grade companies, betting that spreads would widen. After selling the hedge, he put the money into stocks that were 30-50% cheaper. About ten months later he had an inflation thesis: zero rates, $7 trillion of stimulus, and reopening demand hitting broken supply chains. He ran it by the chair of Harvard's economics department and put on a rate hedge. Today that worry is cyber risk. They have a small hedge on but won't say how it works until the next shareholder letter\n\n5. A great business is one you'd be comfortable owning if the stock market shut for a decade. Two Stanford dropouts in a garage can't displace it, it doesn't depend on constant access to capital, and a pandemic, a rate shock or a commodity swing won't impair it long term. He thinks only about 15% of the S&P 500 is truly great, and some of those are too expensive\n\n6. Being concentrated and long-term means meaningful stretches of underperformance, and this year has been one. The biggest drag was Fannie and Freddie, which cost roughly nine percentage points. He called it a very good year for the underlying businesses. In his experience underperformance has usually been followed by outperformance, so he's bullish on Pershing for 2027\n\n7. Pershing couldn't find 50 businesses that clear the bar. Fewer positions means you know each company better, you aren't catching up on 40 earnings reports a quarter, and you're often one of the largest shareholders, which brings influence. They sold Hilton not because anything went wrong but because the expected return from there fell below the alternatives, and he'd buy it back at the right price.\n\n8. AI disruption is now all they talk about internally. The biggest risk to a long-term investor is a competitor disrupting the company you own. Anthropic became one of the most valuable companies in the world in an incredibly short time, and there are more Anthropics on the way. Intelligence used to be a huge competitive advantage, but with Chinese models offering very high intelligence at very low cost it's becoming a commodity. What models still can't do is be creative\n\n9. OpenAI having to raise tens of billions of dollars to execute its plan is a major risk factor, and a down round at a leading company sends a very negative message. He thinks Anthropic was smart to go public first and get close to cash flow breakeven, so it can pull back spending if capital markets tighten. Anthropic is clearly the leading model company, but he isn't sure anyone can stay in front for long. Of the three, he called SpaceX the most differentiated business and wouldn't bet against Elon on any of it\n\n10. The Microsoft thesis has two legs. Cloud is a way to be long compute, with layers of software and services on top. Microsoft 365 is table stakes for nearly every business and costs less than its parts bought separately. They bought around 20x earnings, it re-rated to about 25x within months, and he still thinks 24x is fair given how fast earnings should grow. They would have trimmed meaningfully at 32x\n\n11. Token maxing is part of the Microsoft case. Claude tends to default you to a high-powered model, so you can end up asking Fable 5 where to go for dinner, and Anthropic makes a fortune on that. Microsoft's role is helping enterprises route usage efficiently across open-weight and frontier models, with security on top. His team's read of the Anthropic prospectus is that close to half its revenue comes through the hyperscalers' marketplaces\n\n12. Ackman doesn't accept that hyperscalers going cash flow negative is a bad thing. Offer Buffett a couple hundred billion dollars of high-return investment that makes Berkshire cash flow negative for three years and Warren would be skipping to work. AAA-rated, effectively debt-free Microsoft building gigawatts of capacity because customers are asking for it is a hugely favorable setup. If the neoclouds hit real distress, enterprises buy compute from Microsoft or Amazon instead, and the neoclouds could end up acquired for their capacity\n\n13. Nvidia doesn't make the cut even at a much lower multiple. Forecasting its gross margin over the next five years is too hard. Amazon, Google and well-funded startups are designing their own chips, there are open questions about GPUs reaching China, and nobody wants to depend on a near monopoly. Pershing wants cash flows that work like a bond whose coupon isn't fixed and grows over time. \n\n14. On Netflix: the first time, they built a roughly 100-page deck and presented it to management, then got blindsided weeks later by subscriber declines and a pivot to advertising. The range of outcomes got too wide, so they sold and moved into Alphabet, which did about 3.5-4x. Now Netflix is down more than half from its highs on engagement fears. He puts the drop in time spent down to more sports viewers, who come for the game instead of bingeing, plus a shift toward international users. Renewal rates are still very high, about $20 a month costs less than one movie ticket, and he calls it one of the cheapest stocks they own\n\n15. Restaurant Brands goes back to 2012, when Pershing took Burger King public through a SPAC merger. The appeal is the pure franchise model: an inflation protected 5% royalty on sales that grows with every same-store sales gain and every new box. It trades around 16x earnings with roughly a 4% dividend, double-digit earnings growth and no real AI disruption risk. Starbucks went in the too-hard pile. It wasn't cheap the day after Brian Niccol joined, $5-6 coffee leaves little room to raise prices, and mobile ordering wore down the barista relationship\n\n16. Buffett, who died earlier this month, is the person Bill has studied most. In 1969 Buffett walked away from a partnership where he took 25% of the profits on about $100 million. He left to run a $40 million market cap company in a bad industry that he'd gotten into by accident. The only thing he gained was permanent capital, and nobody used it better. Getting there fast was Bill's goal from day one, because you can only be a long-term investor if your investors let you be one\n\n17. If he could buy one asset for the next decade, it would be Pershing Square itself, ticker PS. The stock got really cheap over the last month and a half and was just added to the Russell index, which he expects to bring long-term index buying. Howard Hughes is becoming a modern-day Berkshire. It bought the insurer Vantage and recruited what he thinks is the best management team, which he called a Michael Jordan and Scottie Pippen dream team",
-      "zh": "這是一份非常好的摘要。\n\n剛聽完 Bill Ackman 上 Master Investor podcast 的訪談。強烈推薦大家去聽。\n\n這場對談聊了許多熱門標的，非常精彩，包括房利美、微軟、Netflix、星巴克、Anthropic、亞馬遜等等。以下是我整理的心得重點：\n\n1. 市場已經出現相當深遠的結構改變。指數化投資不斷壓縮公司在公開市場上實際可交易的流通股數。\n\n像 Millennium、Citadel 這類機構的多經理人平台（multi-manager pods）掌管龐大的槓桿資金，薪酬看的是短期績效，幾乎無法容忍波動。結果就是股價波動大增；在 Ackman 看來，這對任何能把股票抱超過幾個月的人來說都是大好機會。\n\n2. 他認為 Fed 最近一次升息一碼（0.25%）還算合理，但釋出還要繼續升息的訊號恐怕是個錯誤。債務與股權的資金成本都已大幅攀升，金融環境正在緊縮，市場本身就已經在讓經濟降溫。\n\n如果 Fed 真的照著繼續升息，經濟衰退非常有可能發生。\n\n3. 除了 2020 年 3 月那個短暫的窗口之外，他想不起還有哪個時候，Pershing 手上最優質的企業股價會低於內在價值這麼多。Uber 就是例子。\n\nPershing 當初用 24 倍本益比買進，現在股價離他們成本不遠，但本益比已降到 16 倍以下，而且他預期一年後盈餘還會再成長 30–35%。接下來要嘛股價上漲，要嘛本益比被壓縮到 12 倍，而他認為後者非常不可能發生。\n\n4. 當年武漢封城時，Ackman 判斷全球即將面臨經濟停擺，於是買進投資等級企業的信用保護，押注信用利差會擴大。把避險部位獲利了結後，他把資金投入跌了 30–50% 的股票。\n\n大約十個月後，他形成通膨論點：零利率、7 兆美元刺激方案，加上解封需求撞上斷裂的供應鏈。他把想法拿去跟哈佛經濟系主任討論後，便建立了利率避險部位。\n\n今天他擔心的是資安風險。他們已經放了一個小規模避險部位，但要等到下一封股東信才會說明怎麼操作。\n\n5. 好企業是指就算股市關門十年，你依然能安心持有的公司。兩個在車庫創業的史丹佛輟學生取代不了它，它不需要不斷靠市場籌資，而且疫情、利率衝擊或原物料波動都不會對它造成長期損害。\n\n他認為標普 500 裡面大概只有 15% 稱得上真正偉大，而其中還有一部分太貴了。\n\n6. 採取集中且長期的投資策略，代表一定會遇到明顯落後大盤的時期，而今年就是如此。最大的拖累是房利美與房地美，大約拉低了九個百分點的績效。\n\n他形容今年對旗下企業的底層基本面來說其實是非常好的一年。照他的經驗，績效落後之後通常會迎來超額報酬，因此他看好 Pershing 在 2027 年的表現。\n\n7. Pershing 根本找不到 50 家跨過門檻的企業。持股檔數少，代表你對每家公司了解更深、不用每季追著看 40 份財報，而且常常是最大股東之一，自然就有影響力。\n\n他們賣掉希爾頓不是因為公司出了什麼問題，而是從那個價位算起，預期報酬已經低於其他替代標的；只要價格合適，他還是願意買回來。\n\n8. 現在他們團隊內部滿口聊的都是 AI 帶來的顛覆。對長期投資人來說，最大的風險就是出現競爭對手顛覆你手上的公司。\n\nAnthropic 在極短時間內就成為全球最有價值的公司之一，後面還會有更多像 Anthropic 這樣的公司出現。過去「智慧」曾是巨大的競爭優勢，但隨著中國模型以極低成本提供極高的智慧水準，它正逐漸變成大宗商品。模型至今還做不到的事，是「創造力」。\n\n9. OpenAI 必須籌資數百億美元才能執行計畫，這是一大風險因素，而領先企業一旦出現估值下調融資（down round），會釋出非常負面的訊號。他認為 Anthropic 很聰明，率先上市並接近現金流損益兩平，這樣資本市場一旦緊縮就能縮減支出。\n\nAnthropic 顯然是目前領先的模型公司，但他不確定有誰能長期保持領先。在三家之中，他認為 SpaceX 是差異化程度最高的企業，而且在這些領域上他都不會跟 Elon 對作。\n\n10. 投資微軟的論點有兩條主軸。雲端業務是做多算力的方式，上面還疊加了一層層軟體與服務。\n\nMicrosoft 365 幾乎是每家企業的基本門檻，而且整套買比拆開單買還便宜。他們在約 20 倍本益比時買進，幾個月內估值重估到約 25 倍；考量盈餘應有的成長速度，他仍覺得 24 倍算合理，但如果漲到 32 倍他們就會大幅減碼。\n\n11. Token 消耗最大化（token maxing）也是看好微軟的理由之一。Claude 預設常幫你接上高階模型，結果你可能只是問晚餐吃什麼卻動用到 Fable 5，Anthropic 靠這點賺翻了。\n\n微軟的角色則是幫企業在開源權重模型與最前沿模型之間有效率地分流用量，同時加上資安防護。他團隊解讀 Anthropic 公開說明書後認為，Anthropic 近半營收來自大型雲端巨頭（hyperscalers）的市集平台。\n\n12. Ackman 不認同雲端巨頭現金流轉負就是壞事。如果給巴菲特一筆幾千億美元、高報酬的投資機會，代價是讓波克夏連續三年現金流為負，華倫（巴菲特）只會高興得蹦蹦跳跳去上班。\n\n擁有 AAA 評級、幾乎零負債的微軟，是因為客戶有需求才去蓋以十億瓦（gigawatt）計的算力產能，這是一個極為有利的局面。如果新興雲端業者（neoclouds）真的陷入財務困境，企業就會改向微軟或亞馬遜買算力，而這些 neoclouds 最後還可能為了產能被收購。\n\n13. 就算本益比低得多，輝達（Nvidia）還是沒過他的門檻。要預測它未來五年的毛利率實在太難了。\n\n亞馬遜、Google 和資金雄厚的新創都在自研晶片，GPU 流向中國也還有未解疑問，而且沒人想依賴一家近乎壟斷的供應商。Pershing 想要的是像債券一樣穩健、但票息不是固定而是會隨時間成長的現金流。\n\n14. 談到 Netflix：第一次投資時，他們做了約 100 頁的簡報向經營層提案，結果幾週後就被訂戶下滑與轉向廣告方案殺得措手不及。當時結果的可能區間變得太寬，所以他們賣出並轉進 Alphabet，後來賺了約 3.5 到 4 倍。\n\n現在 Netflix 因市場擔心用戶黏著度而從高點腰斬逾半。他把觀看時數下滑歸因於體育賽事觀眾增加（看完比賽就走，不會連看追劇），加上用戶結構轉向國際市場。續訂率依然很高，每月約 20 美元比一張電影票還便宜，他直稱這是他們手上最便宜的股票之一。\n\n15. 投資 Restaurant Brands 可追溯到 2012 年，當時 Pershing 透過 SPAC 合併把漢堡王帶上市。它的魅力在於純加盟模式：對營收抽 5% 且抗通膨的權利金，只要同店銷售成長或每多開一家新店就會跟著增加。\n\n它目前本益比約 16 倍、股息殖利率約 4%，有雙位數盈餘成長，而且幾乎沒有被 AI 顛覆的風險。至於星巴克，他放進了「太難判斷」那疊：Brian Niccol 加入隔天股價就不便宜了，一杯 5–6 美元的咖啡漲價空間有限，而手機點餐也沖淡了顧客與咖啡師之間的互動關係。\n\n16. 本月稍早辭世的巴菲特，是 Bill 研究最深的人物。1969 年巴菲特放棄了一檔規模約 1 億美元、讓他能抽 25% 獲利的合夥基金。\n\n他轉而去經營一家市值 4,000 萬美元、身處夕陽產業、當初是誤打誤撞買進的公司。他唯一換到的就是「永久資本」，而沒人比他用得更好。盡快擁有永久資本從第一天起就是 Bill 的目標，因為只有當你的投資人願意讓你做長期投資人時，你才真正做得到。\n\n17. 如果未來十年只能買一樣資產，他會選 Pershing Square 本身（代號 PS）。這檔股票過去一個半月跌到非常便宜，而且剛被納入羅素指數，他預期這會帶來長期的指數買盤。\n\nHoward Hughes 正在變成現代版的波克夏。它收購了保險公司 Vantage，並延攬了他心目中最頂尖的經營團隊，他稱之為「麥可喬丹配史考提皮朋」的夢幻組合。",
-      "paras": [
-        {
-          "en": "A very good summary.",
-          "zh": "這是一份非常好的摘要。"
-        },
-        {
-          "en": "Just finished listening to Bill Ackman on the Master Investor podcast. Highly recommend giving it a listen.",
-          "zh": "剛聽完 Bill Ackman 上 Master Investor podcast 的訪談。強烈推薦大家去聽。"
-        },
-        {
-          "en": "Really fascinating discussion on some topical stocks, including Fannie Mae, Microsoft, Netflix, Starbucks, Anthropic, Amazon, and others. Some of my takeaways from the conversation:",
-          "zh": "這場對談聊了許多熱門標的，非常精彩，包括房利美、微軟、Netflix、星巴克、Anthropic、亞馬遜等等。以下是我整理的心得重點："
-        },
-        {
-          "en": "1. Markets have changed in a pretty profound way. Indexation keeps shrinking the effective public float of companies.",
-          "zh": "1. 市場已經出現相當深遠的結構改變。指數化投資不斷壓縮公司在公開市場上實際可交易的流通股數。"
-        },
-        {
-          "en": "Multi-manager pods at firms like Millennium and Citadel run huge pools of leveraged capital, get paid on short term performance and have almost no tolerance for volatility. The result is far more stock price volatility, which Ackman sees as a big opportunity for anyone who can hold a stock for more than a few months.",
-          "zh": "像 Millennium、Citadel 這類機構的多經理人平台（multi-manager pods）掌管龐大的槓桿資金，薪酬看的是短期績效，幾乎無法容忍波動。結果就是股價波動大增；在 Ackman 看來，這對任何能把股票抱超過幾個月的人來說都是大好機會。"
-        },
-        {
-          "en": "2. He thought the Fed's latest quarter point hike made sense, but signaling more hikes is probably a mistake. The cost of debt and equity capital is up materially, financial conditions are tightening and the market is already slowing the economy.",
-          "zh": "2. 他認為 Fed 最近一次升息一碼（0.25%）還算合理，但釋出還要繼續升息的訊號恐怕是個錯誤。債務與股權的資金成本都已大幅攀升，金融環境正在緊縮，市場本身就已經在讓經濟降溫。"
-        },
-        {
-          "en": "If the Fed follows through, recession is very possible.",
-          "zh": "如果 Fed 真的照著繼續升息，經濟衰退非常有可能發生。"
-        },
-        {
-          "en": "3. Outside the brief window in March 2020, he can't remember a time when the best businesses Pershing owns traded this far below what they're worth. Uber is the example.",
-          "zh": "3. 除了 2020 年 3 月那個短暫的窗口之外，他想不起還有哪個時候，Pershing 手上最優質的企業股價會低於內在價值這麼多。Uber 就是例子。"
-        },
-        {
-          "en": "Pershing bought it at 24x earnings, it now trades under 16x with the stock not far from their cost, and he expects earnings to be 30-35% higher a year from now. Either the stock goes up or the multiple compresses to 12x, which he views as very unlikely.",
-          "zh": "Pershing 當初用 24 倍本益比買進，現在股價離他們成本不遠，但本益比已降到 16 倍以下，而且他預期一年後盈餘還會再成長 30–35%。接下來要嘛股價上漲，要嘛本益比被壓縮到 12 倍，而他認為後者非常不可能發生。"
-        },
-        {
-          "en": "4. When Wuhan shut down, Ackman concluded the world was headed for a global economic shutdown and bought credit protection on investment grade companies, betting that spreads would widen. After selling the hedge, he put the money into stocks that were 30-50% cheaper.",
-          "zh": "4. 當年武漢封城時，Ackman 判斷全球即將面臨經濟停擺，於是買進投資等級企業的信用保護，押注信用利差會擴大。把避險部位獲利了結後，他把資金投入跌了 30–50% 的股票。"
-        },
-        {
-          "en": "About ten months later he had an inflation thesis: zero rates, $7 trillion of stimulus, and reopening demand hitting broken supply chains. He ran it by the chair of Harvard's economics department and put on a rate hedge.",
-          "zh": "大約十個月後，他形成通膨論點：零利率、7 兆美元刺激方案，加上解封需求撞上斷裂的供應鏈。他把想法拿去跟哈佛經濟系主任討論後，便建立了利率避險部位。"
-        },
-        {
-          "en": "Today that worry is cyber risk. They have a small hedge on but won't say how it works until the next shareholder letter.",
-          "zh": "今天他擔心的是資安風險。他們已經放了一個小規模避險部位，但要等到下一封股東信才會說明怎麼操作。"
-        },
-        {
-          "en": "5. A great business is one you'd be comfortable owning if the stock market shut for a decade. Two Stanford dropouts in a garage can't displace it, it doesn't depend on constant access to capital, and a pandemic, a rate shock or a commodity swing won't impair it long term.",
-          "zh": "5. 好企業是指就算股市關門十年，你依然能安心持有的公司。兩個在車庫創業的史丹佛輟學生取代不了它，它不需要不斷靠市場籌資，而且疫情、利率衝擊或原物料波動都不會對它造成長期損害。"
-        },
-        {
-          "en": "He thinks only about 15% of the S&P 500 is truly great, and some of those are too expensive.",
-          "zh": "他認為標普 500 裡面大概只有 15% 稱得上真正偉大，而其中還有一部分太貴了。"
-        },
-        {
-          "en": "6. Being concentrated and long-term means meaningful stretches of underperformance, and this year has been one. The biggest drag was Fannie and Freddie, which cost roughly nine percentage points.",
-          "zh": "6. 採取集中且長期的投資策略，代表一定會遇到明顯落後大盤的時期，而今年就是如此。最大的拖累是房利美與房地美，大約拉低了九個百分點的績效。"
-        },
-        {
-          "en": "He called it a very good year for the underlying businesses. In his experience underperformance has usually been followed by outperformance, so he's bullish on Pershing for 2027.",
-          "zh": "他形容今年對旗下企業的底層基本面來說其實是非常好的一年。照他的經驗，績效落後之後通常會迎來超額報酬，因此他看好 Pershing 在 2027 年的表現。"
-        },
-        {
-          "en": "7. Pershing couldn't find 50 businesses that clear the bar. Fewer positions means you know each company better, you aren't catching up on 40 earnings reports a quarter, and you're often one of the largest shareholders, which brings influence.",
-          "zh": "7. Pershing 根本找不到 50 家跨過門檻的企業。持股檔數少，代表你對每家公司了解更深、不用每季追著看 40 份財報，而且常常是最大股東之一，自然就有影響力。"
-        },
-        {
-          "en": "They sold Hilton not because anything went wrong but because the expected return from there fell below the alternatives, and he'd buy it back at the right price.",
-          "zh": "他們賣掉希爾頓不是因為公司出了什麼問題，而是從那個價位算起，預期報酬已經低於其他替代標的；只要價格合適，他還是願意買回來。"
-        },
-        {
-          "en": "8. AI disruption is now all they talk about internally. The biggest risk to a long-term investor is a competitor disrupting the company you own.",
-          "zh": "8. 現在他們團隊內部滿口聊的都是 AI 帶來的顛覆。對長期投資人來說，最大的風險就是出現競爭對手顛覆你手上的公司。"
-        },
-        {
-          "en": "Anthropic became one of the most valuable companies in the world in an incredibly short time, and there are more Anthropics on the way. Intelligence used to be a huge competitive advantage, but with Chinese models offering very high intelligence at very low cost it's becoming a commodity. What models still can't do is be creative.",
-          "zh": "Anthropic 在極短時間內就成為全球最有價值的公司之一，後面還會有更多像 Anthropic 這樣的公司出現。過去「智慧」曾是巨大的競爭優勢，但隨著中國模型以極低成本提供極高的智慧水準，它正逐漸變成大宗商品。模型至今還做不到的事，是「創造力」。"
-        },
-        {
-          "en": "9. OpenAI having to raise tens of billions of dollars to execute its plan is a major risk factor, and a down round at a leading company sends a very negative message. He thinks Anthropic was smart to go public first and get close to cash flow breakeven, so it can pull back spending if capital markets tighten.",
-          "zh": "9. OpenAI 必須籌資數百億美元才能執行計畫，這是一大風險因素，而領先企業一旦出現估值下調融資（down round），會釋出非常負面的訊號。他認為 Anthropic 很聰明，率先上市並接近現金流損益兩平，這樣資本市場一旦緊縮就能縮減支出。"
-        },
-        {
-          "en": "Anthropic is clearly the leading model company, but he isn't sure anyone can stay in front for long. Of the three, he called SpaceX the most differentiated business and wouldn't bet against Elon on any of it.",
-          "zh": "Anthropic 顯然是目前領先的模型公司，但他不確定有誰能長期保持領先。在三家之中，他認為 SpaceX 是差異化程度最高的企業，而且在這些領域上他都不會跟 Elon 對作。"
-        },
-        {
-          "en": "10. The Microsoft thesis has two legs. Cloud is a way to be long compute, with layers of software and services on top.",
-          "zh": "10. 投資微軟的論點有兩條主軸。雲端業務是做多算力的方式，上面還疊加了一層層軟體與服務。"
-        },
-        {
-          "en": "Microsoft 365 is table stakes for nearly every business and costs less than its parts bought separately. They bought around 20x earnings, it re-rated to about 25x within months, and he still thinks 24x is fair given how fast earnings should grow. They would have trimmed meaningfully at 32x.",
-          "zh": "Microsoft 365 幾乎是每家企業的基本門檻，而且整套買比拆開單買還便宜。他們在約 20 倍本益比時買進，幾個月內估值重估到約 25 倍；考量盈餘應有的成長速度，他仍覺得 24 倍算合理，但如果漲到 32 倍他們就會大幅減碼。"
-        },
-        {
-          "en": "11. Token maxing is part of the Microsoft case. Claude tends to default you to a high-powered model, so you can end up asking Fable 5 where to go for dinner, and Anthropic makes a fortune on that.",
-          "zh": "11. Token 消耗最大化（token maxing）也是看好微軟的理由之一。Claude 預設常幫你接上高階模型，結果你可能只是問晚餐吃什麼卻動用到 Fable 5，Anthropic 靠這點賺翻了。"
-        },
-        {
-          "en": "Microsoft's role is helping enterprises route usage efficiently across open-weight and frontier models, with security on top. His team's read of the Anthropic prospectus is that close to half its revenue comes through the hyperscalers' marketplaces.",
-          "zh": "微軟的角色則是幫企業在開源權重模型與最前沿模型之間有效率地分流用量，同時加上資安防護。他團隊解讀 Anthropic 公開說明書後認為，Anthropic 近半營收來自大型雲端巨頭（hyperscalers）的市集平台。"
-        },
-        {
-          "en": "12. Ackman doesn't accept that hyperscalers going cash flow negative is a bad thing. Offer Buffett a couple hundred billion dollars of high-return investment that makes Berkshire cash flow negative for three years and Warren would be skipping to work.",
-          "zh": "12. Ackman 不認同雲端巨頭現金流轉負就是壞事。如果給巴菲特一筆幾千億美元、高報酬的投資機會，代價是讓波克夏連續三年現金流為負，華倫（巴菲特）只會高興得蹦蹦跳跳去上班。"
-        },
-        {
-          "en": "AAA-rated, effectively debt-free Microsoft building gigawatts of capacity because customers are asking for it is a hugely favorable setup. If the neoclouds hit real distress, enterprises buy compute from Microsoft or Amazon instead, and the neoclouds could end up acquired for their capacity.",
-          "zh": "擁有 AAA 評級、幾乎零負債的微軟，是因為客戶有需求才去蓋以十億瓦（gigawatt）計的算力產能，這是一個極為有利的局面。如果新興雲端業者（neoclouds）真的陷入財務困境，企業就會改向微軟或亞馬遜買算力，而這些 neoclouds 最後還可能為了產能被收購。"
-        },
-        {
-          "en": "13. Nvidia doesn't make the cut even at a much lower multiple. Forecasting its gross margin over the next five years is too hard.",
-          "zh": "13. 就算本益比低得多，輝達（Nvidia）還是沒過他的門檻。要預測它未來五年的毛利率實在太難了。"
-        },
-        {
-          "en": "Amazon, Google and well-funded startups are designing their own chips, there are open questions about GPUs reaching China, and nobody wants to depend on a near monopoly. Pershing wants cash flows that work like a bond whose coupon isn't fixed and grows over time.",
-          "zh": "亞馬遜、Google 和資金雄厚的新創都在自研晶片，GPU 流向中國也還有未解疑問，而且沒人想依賴一家近乎壟斷的供應商。Pershing 想要的是像債券一樣穩健、但票息不是固定而是會隨時間成長的現金流。"
-        },
-        {
-          "en": "14. On Netflix: the first time, they built a roughly 100-page deck and presented it to management, then got blindsided weeks later by subscriber declines and a pivot to advertising. The range of outcomes got too wide, so they sold and moved into Alphabet, which did about 3.5-4x.",
-          "zh": "14. 談到 Netflix：第一次投資時，他們做了約 100 頁的簡報向經營層提案，結果幾週後就被訂戶下滑與轉向廣告方案殺得措手不及。當時結果的可能區間變得太寬，所以他們賣出並轉進 Alphabet，後來賺了約 3.5 到 4 倍。"
-        },
-        {
-          "en": "Now Netflix is down more than half from its highs on engagement fears. He puts the drop in time spent down to more sports viewers, who come for the game instead of bingeing, plus a shift toward international users. Renewal rates are still very high, about $20 a month costs less than one movie ticket, and he calls it one of the cheapest stocks they own.",
-          "zh": "現在 Netflix 因市場擔心用戶黏著度而從高點腰斬逾半。他把觀看時數下滑歸因於體育賽事觀眾增加（看完比賽就走，不會連看追劇），加上用戶結構轉向國際市場。續訂率依然很高，每月約 20 美元比一張電影票還便宜，他直稱這是他們手上最便宜的股票之一。"
-        },
-        {
-          "en": "15. Restaurant Brands goes back to 2012, when Pershing took Burger King public through a SPAC merger. The appeal is the pure franchise model: an inflation protected 5% royalty on sales that grows with every same-store sales gain and every new box.",
-          "zh": "15. 投資 Restaurant Brands 可追溯到 2012 年，當時 Pershing 透過 SPAC 合併把漢堡王帶上市。它的魅力在於純加盟模式：對營收抽 5% 且抗通膨的權利金，只要同店銷售成長或每多開一家新店就會跟著增加。"
-        },
-        {
-          "en": "It trades around 16x earnings with roughly a 4% dividend, double-digit earnings growth and no real AI disruption risk. Starbucks went in the too-hard pile. It wasn't cheap the day after Brian Niccol joined, $5-6 coffee leaves little room to raise prices, and mobile ordering wore down the barista relationship.",
-          "zh": "它目前本益比約 16 倍、股息殖利率約 4%，有雙位數盈餘成長，而且幾乎沒有被 AI 顛覆的風險。至於星巴克，他放進了「太難判斷」那疊：Brian Niccol 加入隔天股價就不便宜了，一杯 5–6 美元的咖啡漲價空間有限，而手機點餐也沖淡了顧客與咖啡師之間的互動關係。"
-        },
-        {
-          "en": "16. Buffett, who died earlier this month, is the person Bill has studied most. In 1969 Buffett walked away from a partnership where he took 25% of the profits on about $100 million.",
-          "zh": "16. 本月稍早辭世的巴菲特，是 Bill 研究最深的人物。1969 年巴菲特放棄了一檔規模約 1 億美元、讓他能抽 25% 獲利的合夥基金。"
-        },
-        {
-          "en": "He left to run a $40 million market cap company in a bad industry that he'd gotten into by accident. The only thing he gained was permanent capital, and nobody used it better. Getting there fast was Bill's goal from day one, because you can only be a long-term investor if your investors let you be one.",
-          "zh": "他轉而去經營一家市值 4,000 萬美元、身處夕陽產業、當初是誤打誤撞買進的公司。他唯一換到的就是「永久資本」，而沒人比他用得更好。盡快擁有永久資本從第一天起就是 Bill 的目標，因為只有當你的投資人願意讓你做長期投資人時，你才真正做得到。"
-        },
-        {
-          "en": "17. If he could buy one asset for the next decade, it would be Pershing Square itself, ticker PS. The stock got really cheap over the last month and a half and was just added to the Russell index, which he expects to bring long-term index buying.",
-          "zh": "17. 如果未來十年只能買一樣資產，他會選 Pershing Square 本身（代號 PS）。這檔股票過去一個半月跌到非常便宜，而且剛被納入羅素指數，他預期這會帶來長期的指數買盤。"
-        },
-        {
-          "en": "Howard Hughes is becoming a modern-day Berkshire. It bought the insurer Vantage and recruited what he thinks is the best management team, which he called a Michael Jordan and Scottie Pippen dream team.",
-          "zh": "Howard Hughes 正在變成現代版的波克夏。它收購了保險公司 Vantage，並延攬了他心目中最頂尖的經營團隊，他稱之為「麥可喬丹配史考提皮朋」的夢幻組合。"
-        }
-      ],
-      "quote": {
-        "label": "他引用的訪談摘要（課文主體，第 2 段起）",
-        "by": "@BoringBiz_（2026-12-20 整理 Ackman 上 Master Investor podcast 的內容）",
-        "url": "https://x.com/BoringBiz_/status/2134496281770721572",
-        "text": "Just finished listening to Bill Ackman on the Master Investor podcast. Highly recommend giving it a listen.\n\nReally fascinating discussion on some topical stocks, including Fannie Mae, Microsoft, Netflix, Starbucks, Anthropic, Amazon, and others\n\nSome of my takeaways from the conversation\n\n1. Markets have changed in a pretty profound way. Indexation keeps shrinking the effectiv…（引用，節錄）",
-        "summary": "@BoringBiz_ 聽完 Bill Ackman 上 Master Investor podcast 後整理的 17 點重點：涵蓋指數化與多經理人平台放大波動、Fed 若再升息恐致衰退、Pershing 優質持股估值低到堪比 2020 年 3 月（舉 Uber、Netflix、PS 為例）、AI 顛覆（Anthropic、OpenAI、SpaceX、微軟、為何不買輝達）、Restaurant Brands 與星巴克，以及巴菲特的永久資本。",
-        "note": "第 2 段起是 @BoringBiz_ 於 2026-12-20 03:49 UTC（台北 11:49）發出的 17 點訪談整理；Ackman 於台北 20:08 引用並短評「A very good summary.」。"
-      },
-      "vocab": [
-        {
-          "w": "indexation",
-          "pos": "n.",
-          "ipa": "/ˌɪndɛkˈseʃən/",
-          "zh": "指數化投資（資金大量流向被動追蹤指數的基金或 ETF）",
-          "note": "投資市場結構常用詞，指越來越多資金被動買進指數成份股，鎖住籌碼，讓市場上實際流通的籌碼變少。",
-          "ex": "Indexation keeps shrinking the effective public float of companies.",
-          "ex_zh": "指數化投資不斷壓縮公司在公開市場上實際可交易的流通股數。"
-        },
-        {
-          "w": "float",
-          "pos": "n.",
-          "ipa": "/flot/",
-          "zh": "流通股數（在公開市場上可自由買賣的股票數量）",
-          "note": "股市術語 public float / free float，扣除內部人、大股東或被動基金長期鎖住的股份後，實際在外交易的籌碼；流通股少時股價更容易劇烈波動。",
-          "ex": "A smaller public float can amplify short-term price swings.",
-          "ex_zh": "較小的公開流通股數可能會放大短線的股價波動。"
-        },
-        {
-          "w": "compress",
-          "pos": "v.",
-          "ipa": "/kəmˈprɛs/",
-          "zh": "壓縮、收斂（估值上指本益比等倍數往下掉）",
-          "note": "投資常見搭配 multiple compression（估值倍數壓縮），意思是就算公司獲利沒掉甚至成長，市場願意給的本益比卻往下修。",
-          "ex": "Either the stock goes up or the multiple compresses to 12x, which he views as very unlikely.",
-          "ex_zh": "要嘛股價上漲，要嘛本益比被壓縮到 12 倍，而他認為後者非常不可能發生。"
-        },
-        {
-          "w": "impair",
-          "pos": "v.",
-          "ipa": "/ɪmˈpɛr/",
-          "zh": "損害、減損（對基本面或資產價值造成長期破壞）",
-          "note": "財報裡常見 impairment（資產減損）；在價值投資語境中，常指競爭力或長期獲利能力受到永久傷害，而不只是短線股價下跌。",
-          "ex": "A rate shock or a commodity swing won't impair it long term.",
-          "ex_zh": "利率衝擊或原物料波動都不會對它造成長期損害。"
-        },
-        {
-          "w": "table stakes",
-          "pos": "n. phr.",
-          "ipa": "/ˈtebəl/",
-          "zh": "基本門檻、入場必備條件",
-          "note": "原本是撲克牌術語（上牌桌的最低籌碼），商業與投資英文用來形容想留在市場裡競爭就非具備不可的基本配備。片語只標主要單字 table。",
-          "ex": "Microsoft 365 is table stakes for nearly every business and costs less than its parts bought separately.",
-          "ex_zh": "Microsoft 365 幾乎是每家企業的基本門檻，而且整套買比拆開單買還便宜。"
-        },
-        {
-          "w": "re-rate",
-          "pos": "v.",
-          "ipa": "/ˌriˈret/",
-          "zh": "重新評價、估值重估（市場改變給予公司的本益比）",
-          "note": "股市常用詞，常以被動或過去式 re-rated 出現，指市場對一家公司的前景改觀，願意給更高的估值倍數（向上重估）或更低的倍數（向下重估）。",
-          "ex": "They bought around 20x earnings, and it re-rated to about 25x within months.",
-          "ex_zh": "他們在約 20 倍本益比時買進，幾個月內估值就重估到約 25 倍。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "Either A or B, which ...：「要嘛 A，要嘛 B，而這件事…」",
-          "quote": "Either the stock goes up or the multiple compresses to 12x, which he views as very unlikely.",
-          "spoken": "接下來就兩條路：不是股價漲上去，就是本益比跌到 12 倍，但他覺得後者幾乎不可能。",
-          "align": [
-            {
-              "zh": "要嘛股價上漲",
-              "en": "Either the stock goes up"
-            },
-            {
-              "zh": "要嘛本益比壓縮到 12 倍",
-              "en": "or the multiple compresses to 12x,"
-            },
-            {
-              "zh": "而他認為這非常不可能",
-              "en": "which he views as very unlikely."
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Either 【結果 A】 or 【結果 B】, which 【對後者或整件事的評價】.",
-              "examples": [
-                {
-                  "en": "Either earnings recover or margins stay under pressure, which investors view as a major risk.",
-                  "zh": "要嘛盈餘回溫，要嘛利潤率持續承壓，而投資人視此為重大風險。",
-                  "fills": [
-                    "earnings recover",
-                    "margins stay under pressure",
-                    "investors view as a major risk"
-                  ]
-                },
-                {
-                  "en": "Either demand picks up or the company cuts spending, which seems more likely this quarter.",
-                  "zh": "要嘛需求回升，要嘛公司縮減支出，而本季看起來後者比較有可能。",
-                  "fills": [
-                    "demand picks up",
-                    "the company cuts spending",
-                    "seems more likely this quarter"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "兩種可能",
-              "text": "股價上漲 vs. 本益比壓到 12 倍"
-            },
-            "arrow": "⇒ 判斷",
-            "to": {
-              "label": "作者評估",
-              "text": "後者非常不可能發生"
-            }
-          },
-          "note": "Either A or B 把局勢收斂成二選一；後面加逗號再接 which，用來對前面剛講完的選項補上一句評價或推論。"
-        },
-        {
-          "title": "not because A, but because B：「不是因為 A，而是因為 B」",
-          "quote": "They sold Hilton not because anything went wrong but because the expected return from there fell below the alternatives",
-          "spoken": "他們賣掉希爾頓不是公司出包，而是從那個價位算起，別的標的報酬更有吸引力。",
-          "align": [
-            {
-              "zh": "他們賣掉希爾頓",
-              "en": "They sold Hilton"
-            },
-            {
-              "zh": "不是因為出了什麼問題",
-              "en": "not because anything went wrong"
-            },
-            {
-              "zh": "而是因為從那裡算起的預期報酬低於替代選項",
-              "en": "but because the expected return from there fell below the alternatives"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【主詞與動作】 not because 【排除的原因】 but because 【真正的原因】.",
-              "examples": [
-                {
-                  "en": "We trimmed the position not because fundamentals weakened but because the valuation got stretched.",
-                  "zh": "我們減碼不是因為基本面轉弱，而是因為估值變得太貴。",
-                  "fills": [
-                    "We trimmed the position",
-                    "fundamentals weakened",
-                    "the valuation got stretched"
-                  ]
-                },
-                {
-                  "en": "The stock fell not because revenue missed but because management lowered full-year guidance.",
-                  "zh": "這檔股票下跌不是因為營收沒達標，而是因為經營層下修全年財測。",
-                  "fills": [
-                    "The stock fell",
-                    "revenue missed",
-                    "management lowered full-year guidance"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "先排除誤解",
-              "text": "不是公司出問題"
-            },
-            "arrow": "↛ 真正原因",
-            "to": {
-              "label": "核心動機",
-              "text": "機會成本：別的標的預期報酬更高"
-            }
-          },
-          "note": "投資人解釋操作理由時超常用這個句型：先否認大家最容易猜錯的原因，再點出真正考量。"
-        },
-        {
-          "title": "What + S + V + is + (to) V：「…還做不到的事，是…」",
-          "quote": "What models still can't do is be creative.",
-          "spoken": "模型到現在還是辦不到的，就是有創造力。",
-          "align": [
-            {
-              "zh": "模型至今還做不到的事",
-              "en": "What models still can't do"
-            },
-            {
-              "zh": "就是",
-              "en": "is"
-            },
-            {
-              "zh": "具備創造力",
-              "en": "be creative."
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "What 【主詞】 【動詞片語】 is 【強調的重點】.",
-              "examples": [
-                {
-                  "en": "What long-term investors want is predictable cash flow.",
-                  "zh": "長期投資人要的，是可預測的現金流。",
-                  "fills": [
-                    "long-term investors",
-                    "want",
-                    "predictable cash flow"
-                  ]
-                },
-                {
-                  "en": "What the market hates most is sudden policy uncertainty.",
-                  "zh": "市場最討厭的，就是突如其來的政策不確定性。",
-                  "fills": [
-                    "the market",
-                    "hates most",
-                    "sudden policy uncertainty"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "把 What 開頭的子句當主詞放前面，可以先把焦點拉出來，再在 is 後面丟出最關鍵的答案；口語和財經評論裡，is 後面常直接接原形動詞（省略 to）。"
-        }
-      ],
-      "notes": {
-        "fact": "Bill Ackman（@BillAckman）於 2026-12-20 12:08 UTC（台北 2026-12-20 20:08）引用 @BoringBiz_ 於同日 03:49 UTC（台北 11:49）發出的 17 點 Master Investor podcast 訪談整理，並短評「A very good summary.」。文中出現的數字皆來自 @BoringBiz_ 對 Ackman 訪談的摘要轉述，包括：Uber 當初買進約 24 倍本益比、現低於 16 倍、預期一年後盈餘成長 30–35%；房利美與房地美今年拖累績效約 9 個百分點；微軟約 20 倍買進、重估至約 25 倍、32 倍會大幅減碼；Alphabet 獲利約 3.5–4 倍；Netflix 自高點下跌逾半、月費約 20 美元；Restaurant Brands 抽取 5% 銷售權利金、本益比約 16 倍、股息率約 4%；巴菲特 1969 年離開約 1 億美元、抽成 25% 獲利的合夥基金，轉進市值約 4,000 萬美元公司。另據 Yahoo Finance，貼文前最近一個交易日（2026-12-18 週五）收盤：S&P 500（SPX）7,301.33、Nasdaq-100（NDX）27,826.76。",
-        "opinion": "以下是訪談摘要所轉述的 Ackman 個人觀點與推估：他認為除了 2020 年 3 月短暫窗口外，想不起還有何時 Pershing 最優質持股如此低於內在價值，並稱 Netflix 是旗下最便宜的股票之一、Pershing Square（PS）過去一個半月也變得很便宜；他認為 Fed 釋出更多升息訊號恐成錯誤、可能引發衰退；他看好 Pershing 2027 年表現；他認為智慧正在商品化、OpenAI 籌資風險高、SpaceX 最具差異化、輝達未來五年毛利率太難預測而不符門檻，以及 Howard Hughes 正成為現代版波克夏。",
-        "risk": "利益揭露與風險提醒：Ackman 及其掌管的 Pershing Square 直接持有或關係密切於文中提到的多檔標的（如 Uber、微軟、Netflix、Restaurant Brands、房利美與房地美、Pershing Square〔PS〕、Howard Hughes 等），立場與自身部位高度相關。此外，他過去喊股票或市場便宜是否真的多在低點，並沒有被系統性驗證。本文內容僅供投資英文學習，不構成任何投資建議；股票與衍生性商品投資均有風險，不保證獲利。"
-      },
-      "audio": "ackman-audio/en_0aaf66484491b2e2.mp3"
     }
   ]
 }
