@@ -9,6 +9,311 @@
   },
   "posts": [
     {
+      "id": "2135995753973629029",
+      "url": "https://x.com/AnnaEconomist/status/2135995753973629029",
+      "created_at": "2026-12-24T07:07:27Z",
+      "title": "記憶體價格似乎正在回落：DRAM／NAND 現貨走跌與三星七年長約並存，供給趨緩偏向通用型而非 HBM",
+      "kind": "original post（原創短評＋引述每日摘要中的 TrendForce 與 456X Research 市場整理）",
+      "text": "Memory prices appear to be easing. I am seeing things like this in my daily wrap for several consecutive days now.\n\n“DRAM and NAND spot prices are falling while long-term contracts lengthen — TrendForce says DDR5 2Gx8 spot prices are down 16% since early December and 512Gb TLC NAND wafers have fallen from $22 to about $9, with signs of a bottom. Its first-quarter 2027 outlook says contract price momentum is slowing. Against that, 456X Research relays Korean media reports that Samsung is signing seven-year supply agreements through 2033. A Dec. 22 Polymarket Money post on Sandisk's share drop drew 1,800 likes. Cuts toward easing supply in commodity memory, not in HBM (TrendForce, 456X Research).”",
+      "zh": "記憶體價格似乎正在回落。我這幾天在每日摘要裡，已經連續好幾天看到這類訊息了。\n\n「DRAM 和 NAND 現貨價正在下跌，但長約期限卻拉長了——集邦科技（TrendForce）指出，DDR5 2Gx8 現貨價自 12 月初以來已跌了 16%，512Gb TLC NAND 晶圓價格也從 22 美元跌到約 9 美元，並出現觸底跡象。集邦對 2027 年第一季的展望指出，合約價漲勢正在放緩。與此形成對比的是，456X Research 轉述南韓媒體報導指出，三星正在簽訂一路延續到 2033 年的七年期供貨協議。12 月 22 日 Polymarket Money 一則關於 Sandisk 股價下跌的貼文，也獲得了 1,800 個讚。整體指向通用型記憶體的供給正在趨緩，而不是高頻寬記憶體 HBM（資料來源：TrendForce、456X Research）。」",
+      "paras": [
+        {
+          "en": "Memory prices appear to be easing. I am seeing things like this in my daily wrap for several consecutive days now.",
+          "zh": "記憶體價格似乎正在回落。我這幾天在每日摘要裡，已經連續好幾天看到這類訊息了。"
+        },
+        {
+          "en": "“DRAM and NAND spot prices are falling while long-term contracts lengthen — TrendForce says DDR5 2Gx8 spot prices are down 16% since early December and 512Gb TLC NAND wafers have fallen from $22 to about $9, with signs of a bottom. Its first-quarter 2027 outlook says contract price momentum is slowing.",
+          "zh": "「DRAM 和 NAND 現貨價正在下跌，但長約期限卻拉長了——集邦科技（TrendForce）指出，DDR5 2Gx8 現貨價自 12 月初以來已跌了 16%，512Gb TLC NAND 晶圓價格也從 22 美元跌到約 9 美元，並出現觸底跡象。集邦對 2027 年第一季的展望指出，合約價漲勢正在放緩。"
+        },
+        {
+          "en": "Against that, 456X Research relays Korean media reports that Samsung is signing seven-year supply agreements through 2033. A Dec. 22 Polymarket Money post on Sandisk's share drop drew 1,800 likes.",
+          "zh": "與此形成對比的是，456X Research 轉述南韓媒體報導指出，三星正在簽訂一路延續到 2033 年的七年期供貨協議。12 月 22 日 Polymarket Money 一則關於 Sandisk 股價下跌的貼文，也獲得了 1,800 個讚。"
+        },
+        {
+          "en": "Cuts toward easing supply in commodity memory, not in HBM (TrendForce, 456X Research).”",
+          "zh": "整體指向通用型記憶體的供給正在趨緩，而不是高頻寬記憶體 HBM（資料來源：TrendForce、456X Research）。」"
+        }
+      ],
+      "units": [
+        {
+          "en": "Memory prices appear to be easing.",
+          "zh": "記憶體價格似乎正在回落。"
+        },
+        {
+          "en": "I am seeing things like this in my daily wrap for several consecutive days now.",
+          "zh": "我這幾天在每日摘要裡，已經連續好幾天看到這類訊息了。"
+        },
+        {
+          "en": "“DRAM and NAND spot prices are falling while long-term contracts lengthen — TrendForce says DDR5 2Gx8 spot prices are down 16% since early December and 512Gb TLC NAND wafers have fallen from $22 to about $9, with signs of a bottom.",
+          "zh": "「DRAM 和 NAND 現貨價正在下跌，但長約期限卻拉長了——集邦科技（TrendForce）指出，DDR5 2Gx8 現貨價自 12 月初以來已跌了 16%，512Gb TLC NAND 晶圓價格也從 22 美元跌到約 9 美元，並出現觸底跡象。"
+        },
+        {
+          "en": "Its first-quarter 2027 outlook says contract price momentum is slowing.",
+          "zh": "集邦對 2027 年第一季的展望指出，合約價漲勢正在放緩。"
+        },
+        {
+          "en": "Against that, 456X Research relays Korean media reports that Samsung is signing seven-year supply agreements through 2033.",
+          "zh": "與此形成對比的是，456X Research 轉述南韓媒體報導指出，三星正在簽訂一路延續到 2033 年的七年期供貨協議。"
+        },
+        {
+          "en": "A Dec. 22 Polymarket Money post on Sandisk's share drop drew 1,800 likes.",
+          "zh": "12 月 22 日 Polymarket Money 一則關於 Sandisk 股價下跌的貼文，也獲得了 1,800 個讚。"
+        },
+        {
+          "en": "Cuts toward easing supply in commodity memory, not in HBM (TrendForce, 456X Research).”",
+          "zh": "整體指向通用型記憶體的供給正在趨緩，而不是高頻寬記憶體 HBM（資料來源：TrendForce、456X Research）。」"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "ease",
+          "form": "easing",
+          "pos": "v.",
+          "ipa": "/iz/",
+          "zh": "趨緩、回落、減輕",
+          "note": "財經與總經新聞高頻動詞，指價格漲勢、通膨壓力或供給吃緊緩和下來，不像 crash（崩盤）那麼劇烈。",
+          "ex": "Supply bottlenecks are starting to ease across several hardware categories.",
+          "ex_zh": "多個硬體類別的供應瓶頸正開始趨緩。"
+        },
+        {
+          "w": "consecutive",
+          "pos": "adj.",
+          "ipa": "/kənˈsɛkjətɪv/",
+          "zh": "連續的、接連不斷的",
+          "note": "常用來描述連續幾個交易日、幾季或幾個月的走勢，例如 consecutive quarters（連續幾季）。",
+          "ex": "The index posted gains for five consecutive sessions before pulling back.",
+          "ex_zh": "指數在回檔之前，連續五個交易日收紅。"
+        },
+        {
+          "w": "spot price",
+          "form": "spot prices",
+          "pos": "n. phr.",
+          "ipa": "/spɑt praɪs/",
+          "zh": "現貨價格",
+          "note": "指當下立刻交割買賣的市場價格，反應供需最快；常和 contract price（合約價）對比。",
+          "ex": "Spot prices often turn lower before quarterly contract prices adjust.",
+          "ex_zh": "現貨價通常會比季度合約價更早轉跌。"
+        },
+        {
+          "w": "momentum",
+          "pos": "n.",
+          "ipa": "/moˈmɛntəm/",
+          "zh": "動能、漲勢力道",
+          "note": "原本是物理學的「動量」，在市場分析裡用來形容價格、營收或經濟數據延續既有方向的力道。",
+          "ex": "Earnings momentum tends to cool when end-market demand softens.",
+          "ex_zh": "當終端需求轉弱時，獲利動能往往也會降溫。"
+        },
+        {
+          "w": "relay",
+          "form": "relays",
+          "pos": "v.",
+          "ipa": "/rɪˈle/",
+          "zh": "轉述、傳達",
+          "note": "本意是接力傳遞，在研究摘要或新聞裡表示轉述他方報導，同時暗示消息來自二手來源、尚未獨立證實。",
+          "ex": "The analyst note relays local press reports about a potential factory expansion.",
+          "ex_zh": "這份分析師報告轉述了當地媒體關於可能擴廠的報導。"
+        },
+        {
+          "w": "commodity",
+          "pos": "n. / adj.",
+          "ipa": "/kəˈmɑdətɪ/",
+          "zh": "大宗商品；通用型（無差異化）的",
+          "note": "除了指原油、銅等大宗商品，在科技業修飾產品（如 commodity memory）時，代表標準化、價格易隨供需波動的通用產品，用來對比高門檻的 HBM。",
+          "ex": "Margins in commodity chips are far more cyclical than in specialized AI hardware.",
+          "ex_zh": "通用型晶片的毛利率，週期性遠高於專用的 AI 硬體。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "appear to be + V-ing：「看起來似乎正在…」",
+          "quote": "Memory prices appear to be easing.",
+          "spoken": "記憶體價格看起來好像正在回落（保留一點觀察空間，不把話說死）。",
+          "align": [
+            {
+              "zh": "記憶體價格",
+              "en": "Memory prices"
+            },
+            {
+              "zh": "似乎正在",
+              "en": "appear to be"
+            },
+            {
+              "zh": "回落、趨緩",
+              "en": "easing"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【指標或市場】 appear to be 【正在發生的變化】.",
+              "examples": [
+                {
+                  "en": "Freight rates appear to be cooling.",
+                  "zh": "運價似乎正在降溫。",
+                  "fills": [
+                    "Freight rates",
+                    "cooling"
+                  ]
+                },
+                {
+                  "en": "Consumer spending trends appear to be stabilizing.",
+                  "zh": "消費支出趨勢似乎正在回穩。",
+                  "fills": [
+                    "Consumer spending trends",
+                    "stabilizing"
+                  ]
+                },
+                {
+                  "en": "Wage pressures appear to be moderating.",
+                  "zh": "薪資壓力似乎正在緩和。",
+                  "fills": [
+                    "Wage pressures",
+                    "moderating"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "經濟學家與分析師很常用「appear to be + V-ing」來表達「目前跡象偏向如此，但還不敢下定論」，比直接說 are easing 更謹慎。"
+        },
+        {
+          "title": "A while B：「一邊是 A，同時另一邊卻 B（對比兩股力量）」",
+          "quote": "DRAM and NAND spot prices are falling while long-term contracts lengthen",
+          "spoken": "現貨價一邊在跌，但長約期限卻反過來拉長。",
+          "align": [
+            {
+              "zh": "DRAM 和 NAND 現貨價正在下跌",
+              "en": "DRAM and NAND spot prices are falling"
+            },
+            {
+              "zh": "而同時／相較之下",
+              "en": "while"
+            },
+            {
+              "zh": "長約期限拉長",
+              "en": "long-term contracts lengthen"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【現象 A】 while 【形成對比的現象 B】.",
+              "examples": [
+                {
+                  "en": "Short-term yields are falling while long-term yields stay elevated.",
+                  "zh": "短天期殖利率正在下滑，長天期殖利率卻仍維持高檔。",
+                  "fills": [
+                    "Short-term yields are falling",
+                    "long-term yields stay elevated"
+                  ]
+                },
+                {
+                  "en": "Retail orders are slowing while enterprise demand holds firm.",
+                  "zh": "零售端訂單正在放緩，企業端需求卻依然穩健。",
+                  "fills": [
+                    "Retail orders are slowing",
+                    "enterprise demand holds firm"
+                  ]
+                },
+                {
+                  "en": "Headline inflation is easing while services costs remain sticky.",
+                  "zh": "整體通膨正在回落，服務業成本卻依然黏著。",
+                  "fills": [
+                    "Headline inflation is easing",
+                    "services costs remain sticky"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "短期現貨",
+              "text": "現貨價格下滑、反映即期供給偏鬆"
+            },
+            "arrow": "vs. 同時對比",
+            "to": {
+              "label": "長期合約",
+              "text": "長約年限拉長、鎖定未來產能"
+            }
+          },
+          "note": "這裡的 while 不是「當…的時候」，而是用來對比兩個同時發生的分歧現象，形容市場雙軌走勢非常順手。"
+        },
+        {
+          "title": "Against that, ...：「與此形成對比的是…（轉折引出反向訊號）」",
+          "quote": "Against that, 456X Research relays Korean media reports that Samsung is signing seven-year supply agreements through 2033.",
+          "spoken": "不過對照前面講的跌價消息，另一邊卻傳出三星正在簽一路到 2033 年的七年長約。",
+          "align": [
+            {
+              "zh": "對照前面這件事（與此相反）",
+              "en": "Against that,"
+            },
+            {
+              "zh": "456X Research 轉述南韓媒體報導",
+              "en": "456X Research relays Korean media reports"
+            },
+            {
+              "zh": "指出三星正在簽訂七年期供貨協議",
+              "en": "that Samsung is signing seven-year supply agreements"
+            },
+            {
+              "zh": "一路到 2033 年",
+              "en": "through 2033"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Against that, 【另一個消息來源】 points to 【反向的市場訊號】.",
+              "examples": [
+                {
+                  "en": "Against that, industry surveys point to steady capital expenditure.",
+                  "zh": "與此相對，產業調查卻指向資本支出依然穩健。",
+                  "fills": [
+                    "industry surveys",
+                    "steady capital expenditure"
+                  ]
+                },
+                {
+                  "en": "Against that, shipping data points to a rebound in export volumes.",
+                  "zh": "對照之下，航運數據卻顯示出口量正在反彈。",
+                  "fills": [
+                    "shipping data",
+                    "a rebound in export volumes"
+                  ]
+                },
+                {
+                  "en": "Against that, management guidance points to tighter margins next year.",
+                  "zh": "相較之下，管理層財測卻暗示明年毛利率會收窄。",
+                  "fills": [
+                    "management guidance",
+                    "tighter margins next year"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "前文背景",
+              "text": "現貨價走跌、合約價動能放緩"
+            },
+            "arrow": "Against that 轉折",
+            "to": {
+              "label": "反向訊號",
+              "text": "大廠簽訂超長供貨協議、結構分化"
+            }
+          },
+          "note": "「Against that, ...」是簡報與研究報告裡很俐落的轉折語，直接把前一段的趨勢當背景，帶出另一面的證據。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）於 2026-12-24 07:07 UTC（台北 2026-12-24 15:07）發文，表示她已連續多日在每日摘要中看到記憶體價格相關訊息，並引述一段標註來源為 TrendForce 與 456X Research 的摘要：TrendForce 指出 DDR5 2Gx8 現貨價自 12 月初以來下跌 16%，512Gb TLC NAND 晶圓價格從 22 美元跌至約 9 美元，且其 2027 年第一季展望提到合約價動能放緩；456X Research 轉述南韓媒體報導稱三星正簽署至 2033 年的七年期供貨協議；12 月 22 日 Polymarket Money 關於 Sandisk 股價下跌的貼文獲得 1,800 個讚。",
+        "opinion": "Anna Wong 寫道「記憶體價格似乎正在回落（appear to be easing）」，以及摘要中判斷 NAND 出現「觸底跡象（signs of a bottom）」、將這些訊號解讀為「指向通用型記憶體供給趨緩，而非 HBM」，皆屬於作者與研究摘要對市場訊號的綜合判讀與觀點，且南韓媒體關於七年長約的報導屬轉述消息。",
+        "risk": "記憶體屬於高週期性產業，現貨價波動往往大於合約價，單月現貨跌幅未必代表長期景氣反轉，通用型 DRAM/NAND 與 AI 用 HBM 的供需結構也可能持續分歧；此外，轉述媒體的長約消息仍待企業正式揭露確認。本頁僅供學習投資與總經英文，不構成任何對記憶體或半導體個股的投資建議，投資有風險，亦不保證獲利。"
+      },
+      "audio": "annawong-audio/en_b5dd1dd581d40f66.mp3"
+    },
+    {
       "id": "2135599260632600927",
       "url": "https://x.com/AnnaEconomist/status/2135599260632600927",
       "created_at": "2026-12-23T04:51:55Z",
@@ -588,370 +893,6 @@
         "risk": "稅務優惠帳戶的課稅規則（如一般所得稅率、提前提領罰金）與單一個股／標的波動風險因法規與市場而異，實際開戶或投資前應查證最新官方規定與自身風險承受度。本頁只供學習投資英文，不構成任何投資、開戶或稅務建議，投資有風險，亦不保證獲利。"
       },
       "audio": "annawong-audio/en_5a8c9899a1e3167b.mp3"
-    },
-    {
-      "id": "2134835531720605750",
-      "url": "https://x.com/AnnaEconomist/status/2134835531720605750",
-      "created_at": "2026-12-21T02:17:08Z",
-      "title": "轉引中國 10 年期公債殖利率跌破 1.5% 長文：為何低殖利率不是「安全感」，而是成長疲弱與資本出不去的定價",
-      "kind": "quote post（引用 @mnicoletos 的中國十年期公債殖利率長文分析；課文主體為被引用內容）",
-      "text": "This was the top chart from my viral fintwit chart of X daily round up today. Not about US or AI for a start.\n\n#China's 10 year government bond yield has fallen below 1.5% for the first time on record. China now borrows for less than Japan, and 340 bps less than the United States.\n\nMost people will read this chart as a sign of strength: a government so trusted that lenders accept almost nothing to lend to it. In this case, however, it means the opposite.\n\n1. A low yield measures weak growth, not safety.\n\nOver time, a 10 year yield tends to follow how fast an economy grows in money terms. At 1.49%, the market is pricing a decade of very little growth and almost no inflation. Japan's yields fell the same way through the 1990s, a period now known as the lost decade, and nobody saw that as a vote of confidence. China's yields are now below Japan's.\n\n2. The buyers have nowhere else to go.\n\nCommercial banks hold about 70% of China's government bonds. In the first 11 months of the year, new bank loans to the real economy came to $1.65 trillion, almost $600 billion less than a year earlier, while governments raised a net $1.9 trillion through bonds. Households repaid $270 billion more than they borrowed, yet their deposits grew by about $1.5 trillion. M2, the broadest measure of money in the economy, keeps rising: it reached about $54 trillion at the end of November, roughly 258% of GDP, after growing 7.1% in a year, while bank loans to the real economy grew only 4.5%. There are too few borrowers worth lending to, so the money goes to the state. That borrowing lands on government debt of 68% of GDP on the official count; however, if one looks a bit more carefully, the ratio is closer to 127% on the IMF's full count.\n\n3. The banks are the weak point, not the safe harbor.\n\nThe official bad loan ratio is 1.54%. Small rural banks report 2.8%, and last year their number fell by a record 670 as regulators folded weak lenders into larger ones. By my estimate, losses across the financial system exceed provisions by about $6.6 trillion, roughly 32% of GDP. Every fall in yields hands the banks paper gains on their bonds, a small cushion against losses they have not yet recognized.\n\n4. The rest of the world is not buying.\n\nForeigners owned 11% of Chinese government bonds in 2021 and 5% at the end of 2025. Across all yuan debt they hold $615 billion, about 2% of a $28 trillion market. In the United States they hold $9.3 trillion of Treasuries, roughly a third of the market. The BIS points to capital controls, thin hedging tools and uncertainty over getting money back out.\n\n5. Those who can are reaching for dollars.\n\nForeign currency deposits in Chinese banks reached $1.24 trillion in November, up 17% in a year. With the US 10 year close to 4.9% and the Fed still raising rates, a gap of 340 bps is a standing reason to hold dollars. Capital controls stop most Chinese savers from taking advantage of it.\n\nThus, the 1.49% yield is not the price of safety. It is the price of capital that cannot leave, sitting in the one asset the central bank will always stand behind, inside an economy that may be 11% to 34% smaller than reported and cannot grow fast enough to carry its debts.\n\nWhere does the risk lie? The Currency.",
-      "zh": "這是我今天整理的「X 財經圈爆紅圖表每日精選」第一名。難得一開頭講的不是美國，也不是 AI。\n\n中國 10 年期政府公債殖利率有史以來首度跌破 1.5%。如今中國的借貸成本比日本還低，也比美國低了 340 個基點（3.4%）。\n\n大多數人看這張圖會以為是強勢的象徵：政府備受信賴，債權人幾乎不要求利息就願意借錢給它。但放在這裡，意思正好相反。\n\n1. 低殖利率反映的是成長疲弱，不是安全。長期來看，10 年期公債殖利率往往會跟著一個經濟體的名目成長速度走。\n\n1.49% 代表市場正在為「未來十年幾乎沒有成長、也幾乎沒有通膨」定價。日本公債殖利率在 1990 年代也曾以同樣方式一路下滑，那段時期現在被稱為「失落的十年」，當時沒人把那當作信任投票。\n\n而現在，中國的公債殖利率甚至已經低於日本。\n\n2. 買家根本無處可去。商業銀行持有大約 70% 的中國政府公債。\n\n今年前 11 個月，銀行對實體經濟的新增貸款為 1.65 兆美元，比前一年少了將近 6,000 億美元；同一時間，政府透過發債淨籌資 1.9 兆美元。家庭還掉的錢比借的錢多出 2,700 億美元，但存款卻增加了約 1.5 兆美元。\n\n衡量經濟體最廣義貨幣供給的 M2 持續攀升：11 月底來到約 54 兆美元，約為 GDP 的 258%，年增 7.1%，但銀行對實體經濟的貸款卻只成長了 4.5%。值得放款的借款人太少，資金只好流向政府。\n\n這些舉債在官方口徑下算起來，政府債務占 GDP 比重是 68%；但如果看得更仔細一點，按照 IMF 的完整統計口徑，這個比率更接近 127%。\n\n3. 銀行體系本身就是弱點，而不是避風港。官方的不良貸款率是 1.54%。\n\n小型農村銀行申報的不良率為 2.8%，而且去年隨著監管機構把體質脆弱的銀行併入大型機構，農村銀行家數創紀錄地減少了 670 家。依我的估計，整個金融體系的損失超出備抵呆帳約 6.6 兆美元，約占 GDP 的 32%。\n\n殖利率每往下掉一次，就替銀行在手上的公債帶來一筆帳面獲利，成了對抗尚未認列虧損的一層小小緩衝墊。\n\n4. 世界其他地方根本沒在買單。外資在 2021 年持有 11% 的中國公債，到 2025 年底已降到 5%。\n\n在所有人民幣債券中，外資僅持有 6,150 億美元，在這個 28 兆美元的市場裡只占約 2%。相較之下，外資在美國持有 9.3 兆美元的美國公債，大約占市場的三分之一。\n\n國際清算銀行（BIS）點出的原因包括：資本管制、避險工具不足，以及資金能否順利匯出的不確定性。\n\n5. 有辦法的人都在搶美元。中國銀行體系的外幣存款在 11 月達到 1.24 兆美元，一年內大增 17%。\n\n在美國 10 年期公債殖利率逼近 4.9%、聯準會又還在升息的情況下，340 個基點的利差本身就是長期持有美元的理由。只是資本管制讓大多數中國儲戶無法善用這個利差。\n\n因此，1.49% 的殖利率並不是安全的代價。它是「離不開的資金」所付出的代價——停泊在央行永遠會兜底的唯一資產裡，處在一個實際規模可能比官方數字小 11% 到 34%、且成長速度撐不起債務的經濟體中。\n\n那麼風險最終會落在哪裡？匯率。",
-      "paras": [
-        {
-          "en": "This was the top chart from my viral fintwit chart of X daily round up today. Not about US or AI for a start.",
-          "zh": "這是我今天整理的「X 財經圈爆紅圖表每日精選」第一名。難得一開頭講的不是美國，也不是 AI。"
-        },
-        {
-          "en": "#China's 10 year government bond yield has fallen below 1.5% for the first time on record. China now borrows for less than Japan, and 340 bps less than the United States.",
-          "zh": "中國 10 年期政府公債殖利率有史以來首度跌破 1.5%。如今中國的借貸成本比日本還低，也比美國低了 340 個基點（3.4%）。"
-        },
-        {
-          "en": "Most people will read this chart as a sign of strength: a government so trusted that lenders accept almost nothing to lend to it. In this case, however, it means the opposite.",
-          "zh": "大多數人看這張圖會以為是強勢的象徵：政府備受信賴，債權人幾乎不要求利息就願意借錢給它。但放在這裡，意思正好相反。"
-        },
-        {
-          "en": "1. A low yield measures weak growth, not safety. Over time, a 10 year yield tends to follow how fast an economy grows in money terms.",
-          "zh": "1. 低殖利率反映的是成長疲弱，不是安全。長期來看，10 年期公債殖利率往往會跟著一個經濟體的名目成長速度走。"
-        },
-        {
-          "en": "At 1.49%, the market is pricing a decade of very little growth and almost no inflation. Japan's yields fell the same way through the 1990s, a period now known as the lost decade, and nobody saw that as a vote of confidence.",
-          "zh": "1.49% 代表市場正在為「未來十年幾乎沒有成長、也幾乎沒有通膨」定價。日本公債殖利率在 1990 年代也曾以同樣方式一路下滑，那段時期現在被稱為「失落的十年」，當時沒人把那當作信任投票。"
-        },
-        {
-          "en": "China's yields are now below Japan's.",
-          "zh": "而現在，中國的公債殖利率甚至已經低於日本。"
-        },
-        {
-          "en": "2. The buyers have nowhere else to go. Commercial banks hold about 70% of China's government bonds.",
-          "zh": "2. 買家根本無處可去。商業銀行持有大約 70% 的中國政府公債。"
-        },
-        {
-          "en": "In the first 11 months of the year, new bank loans to the real economy came to $1.65 trillion, almost $600 billion less than a year earlier, while governments raised a net $1.9 trillion through bonds. Households repaid $270 billion more than they borrowed, yet their deposits grew by about $1.5 trillion.",
-          "zh": "今年前 11 個月，銀行對實體經濟的新增貸款為 1.65 兆美元，比前一年少了將近 6,000 億美元；同一時間，政府透過發債淨籌資 1.9 兆美元。家庭還掉的錢比借的錢多出 2,700 億美元，但存款卻增加了約 1.5 兆美元。"
-        },
-        {
-          "en": "M2, the broadest measure of money in the economy, keeps rising: it reached about $54 trillion at the end of November, roughly 258% of GDP, after growing 7.1% in a year, while bank loans to the real economy grew only 4.5%. There are too few borrowers worth lending to, so the money goes to the state.",
-          "zh": "衡量經濟體最廣義貨幣供給的 M2 持續攀升：11 月底來到約 54 兆美元，約為 GDP 的 258%，年增 7.1%，但銀行對實體經濟的貸款卻只成長了 4.5%。值得放款的借款人太少，資金只好流向政府。"
-        },
-        {
-          "en": "That borrowing lands on government debt of 68% of GDP on the official count; however, if one looks a bit more carefully, the ratio is closer to 127% on the IMF's full count.",
-          "zh": "這些舉債在官方口徑下算起來，政府債務占 GDP 比重是 68%；但如果看得更仔細一點，按照 IMF 的完整統計口徑，這個比率更接近 127%。"
-        },
-        {
-          "en": "3. The banks are the weak point, not the safe harbor. The official bad loan ratio is 1.54%.",
-          "zh": "3. 銀行體系本身就是弱點，而不是避風港。官方的不良貸款率是 1.54%。"
-        },
-        {
-          "en": "Small rural banks report 2.8%, and last year their number fell by a record 670 as regulators folded weak lenders into larger ones. By my estimate, losses across the financial system exceed provisions by about $6.6 trillion, roughly 32% of GDP.",
-          "zh": "小型農村銀行申報的不良率為 2.8%，而且去年隨著監管機構把體質脆弱的銀行併入大型機構，農村銀行家數創紀錄地減少了 670 家。依我的估計，整個金融體系的損失超出備抵呆帳約 6.6 兆美元，約占 GDP 的 32%。"
-        },
-        {
-          "en": "Every fall in yields hands the banks paper gains on their bonds, a small cushion against losses they have not yet recognized.",
-          "zh": "殖利率每往下掉一次，就替銀行在手上的公債帶來一筆帳面獲利，成了對抗尚未認列虧損的一層小小緩衝墊。"
-        },
-        {
-          "en": "4. The rest of the world is not buying. Foreigners owned 11% of Chinese government bonds in 2021 and 5% at the end of 2025.",
-          "zh": "4. 世界其他地方根本沒在買單。外資在 2021 年持有 11% 的中國公債，到 2025 年底已降到 5%。"
-        },
-        {
-          "en": "Across all yuan debt they hold $615 billion, about 2% of a $28 trillion market. In the United States they hold $9.3 trillion of Treasuries, roughly a third of the market.",
-          "zh": "在所有人民幣債券中，外資僅持有 6,150 億美元，在這個 28 兆美元的市場裡只占約 2%。相較之下，外資在美國持有 9.3 兆美元的美國公債，大約占市場的三分之一。"
-        },
-        {
-          "en": "The BIS points to capital controls, thin hedging tools and uncertainty over getting money back out.",
-          "zh": "國際清算銀行（BIS）點出的原因包括：資本管制、避險工具不足，以及資金能否順利匯出的不確定性。"
-        },
-        {
-          "en": "5. Those who can are reaching for dollars. Foreign currency deposits in Chinese banks reached $1.24 trillion in November, up 17% in a year.",
-          "zh": "5. 有辦法的人都在搶美元。中國銀行體系的外幣存款在 11 月達到 1.24 兆美元，一年內大增 17%。"
-        },
-        {
-          "en": "With the US 10 year close to 4.9% and the Fed still raising rates, a gap of 340 bps is a standing reason to hold dollars. Capital controls stop most Chinese savers from taking advantage of it.",
-          "zh": "在美國 10 年期公債殖利率逼近 4.9%、聯準會又還在升息的情況下，340 個基點的利差本身就是長期持有美元的理由。只是資本管制讓大多數中國儲戶無法善用這個利差。"
-        },
-        {
-          "en": "Thus, the 1.49% yield is not the price of safety. It is the price of capital that cannot leave, sitting in the one asset the central bank will always stand behind, inside an economy that may be 11% to 34% smaller than reported and cannot grow fast enough to carry its debts.",
-          "zh": "因此，1.49% 的殖利率並不是安全的代價。它是「離不開的資金」所付出的代價——停泊在央行永遠會兜底的唯一資產裡，處在一個實際規模可能比官方數字小 11% 到 34%、且成長速度撐不起債務的經濟體中。"
-        },
-        {
-          "en": "Where does the risk lie? The Currency.",
-          "zh": "那麼風險最終會落在哪裡？匯率。"
-        }
-      ],
-      "quote": {
-        "label": "她引用的長文分析（課文主體，第 2 段起）",
-        "by": "@mnicoletos（Michael Nicoletos）",
-        "url": "https://x.com/mnicoletos/status/2134278388286169327",
-        "text": "#China's 10 year government bond yield has fallen below 1.5% for the first time on record. China now borrows for less than Japan, and 340 bps less than the United States.\n\nMost people will read this chart as a sign of strength: a government so trusted that lenders accept almost nothing to lend to it. In this case, however, it means the opposite.\n\n1. A low yield measures weak growth, not safety…（引用，節錄）",
-        "summary": "Michael Nicoletos 分析中國 10 年期公債殖利率首度跌破 1.5%（低於日本、比美債低 340 bps）背後的 5 個結構原因：名目成長疲弱類似日本失落的十年、商業銀行無處放款只能買債、銀行壞帳與帳面債券獲利緩衝、外資大幅撤出、國內資金想換美元卻受資本管制，結論指向匯率風險。",
-        "note": "第 2 段起為 @mnicoletos 原文全文；Anna Wong 於 2026-12-21 02:17 UTC（台北 10:17）將它列為今日 X 財經圈最火圖表第一名並引用分享。"
-      },
-      "vocab": [
-        {
-          "w": "government bond yield",
-          "pos": "n. phr.",
-          "ipa": "/ˈɡʌvɚnmənt bɑnd jild/",
-          "zh": "政府公債殖利率",
-          "note": "債券價格與殖利率呈反向關係；在總經分析中，10 年期公債殖利率常被用來觀察市場對未來成長與通膨的長期預期。",
-          "ex": "China's 10 year government bond yield has fallen below 1.5% for the first time on record.",
-          "ex_zh": "中國 10 年期政府公債殖利率有史以來首度跌破 1.5%。"
-        },
-        {
-          "w": "bps",
-          "pos": "n. (abbr.)",
-          "ipa": "/ˈbesɪs pɔɪnts/",
-          "zh": "基點（basis points，100 bps = 1%）",
-          "note": "債市與央行利率討論最常用的單位，口語常唸成「bips」或完整唸 basis points；340 bps 就是 3.40 個百分點。",
-          "ex": "China now borrows for less than Japan, and 340 bps less than the United States.",
-          "ex_zh": "如今中國的借貸成本比日本還低，也比美國低了 340 個基點。"
-        },
-        {
-          "w": "lost decade",
-          "pos": "n. phr.",
-          "ipa": "/lɔst ˈdɛked/",
-          "zh": "失落的十年",
-          "note": "原指日本 1990 年代泡沫破裂後長期的低成長與通縮階段，現在常被總經學者拿來比喻債務去化緩慢、需求疲弱的經濟停滯期。",
-          "ex": "Japan's yields fell the same way through the 1990s, a period now known as the lost decade.",
-          "ex_zh": "日本公債殖利率在 1990 年代也曾以同樣方式一路下滑，那段時期現在被稱為「失落的十年」。"
-        },
-        {
-          "w": "safe harbor",
-          "pos": "n. phr.",
-          "ipa": "/sef ˈhɑrbɚ/",
-          "zh": "避風港、安全避險去處",
-          "note": "市場動盪時資金停泊的防禦型資產或機構；在法律與財經語境裡也常指「免責保護區」，這裡強調銀行其實不是安全港。",
-          "ex": "The banks are the weak point, not the safe harbor.",
-          "ex_zh": "銀行體系本身就是弱點，而不是避風港。"
-        },
-        {
-          "w": "provisions",
-          "pos": "n. (pl.)",
-          "ipa": "/prəˈvɪʒənz/",
-          "zh": "備抵呆帳、風險準備金",
-          "note": "銀行財報中為了應對未來可能收不回來的貸款，提前從獲利裡提撥出來的準備金（loan-loss provisions）；損失若超過 provisions 就會侵蝕資本。",
-          "ex": "By my estimate, losses across the financial system exceed provisions by about $6.6 trillion.",
-          "ex_zh": "依我的估計，整個金融體系的損失超出備抵呆帳約 6.6 兆美元。"
-        },
-        {
-          "w": "capital controls",
-          "pos": "n. phr.",
-          "ipa": "/ˈkæpətəl kənˈtrolz/",
-          "zh": "資本管制",
-          "note": "政府對資金跨境進出、換匯額度或海外投資設下的限制；常見目的是穩住匯率與外匯存底，但也會降低外資進場意願。",
-          "ex": "Capital controls stop most Chinese savers from taking advantage of it.",
-          "ex_zh": "資本管制讓大多數中國儲戶無法善用這個利差。"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "Over time, S tends to follow + 因素：「長期來看，…往往會跟著…走」",
-          "quote": "Over time, a 10 year yield tends to follow how fast an economy grows in money terms.",
-          "spoken": "長期來看，十年期公債殖利率往往會跟著經濟的名目成長速度走。",
-          "align": [
-            {
-              "zh": "長期來看",
-              "en": "Over time,"
-            },
-            {
-              "zh": "十年期公債殖利率",
-              "en": "a 10 year yield"
-            },
-            {
-              "zh": "往往會跟著…走",
-              "en": "tends to follow"
-            },
-            {
-              "zh": "經濟名目成長有多快",
-              "en": "how fast an economy grows in money terms."
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Over time, 【指標】 tends to follow 【基本面因素】.",
-              "examples": [
-                {
-                  "en": "Over time, a stock price tends to follow earnings growth.",
-                  "zh": "長期來看，股價往往會跟著獲利成長走。",
-                  "fills": [
-                    "a stock price",
-                    "earnings growth"
-                  ]
-                },
-                {
-                  "en": "Over time, a currency tends to follow interest rate differentials.",
-                  "zh": "長期來看，匯率往往會跟著利差走。",
-                  "fills": [
-                    "a currency",
-                    "interest rate differentials"
-                  ]
-                },
-                {
-                  "en": "Over time, consumer spending tends to follow real wage growth.",
-                  "zh": "長期來看，消費支出往往會跟著實質薪資成長走。",
-                  "fills": [
-                    "consumer spending",
-                    "real wage growth"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "基本面驅動",
-              "text": "經濟體的名目成長速度"
-            },
-            "arrow": "→ 長期牽動",
-            "to": {
-              "label": "市場定價",
-              "text": "10 年期公債殖利率走勢"
-            }
-          },
-          "note": "tend to + 原形動詞用來描述「非絕對、但長期統計上常出現的規律」，比 always 或 will 更符合總經與投資分析的精準語氣。"
-        },
-        {
-          "title": "A is not X. It is Y.：「…不是 X，而是 Y」（先破迷思再點出本質）",
-          "quote": "Thus, the 1.49% yield is not the price of safety. It is the price of capital that cannot leave...",
-          "spoken": "所以，1.49% 的殖利率不是安全的代價，而是資金離不開的代價。",
-          "align": [
-            {
-              "zh": "因此，1.49% 的殖利率",
-              "en": "Thus, the 1.49% yield"
-            },
-            {
-              "zh": "並不是安全的代價。",
-              "en": "is not the price of safety."
-            },
-            {
-              "zh": "它是…的代價",
-              "en": "It is the price of"
-            },
-            {
-              "zh": "離不開的資金",
-              "en": "capital that cannot leave"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "A low yield is not 【表面誤解】. It is 【真正本質】.",
-              "examples": [
-                {
-                  "en": "A low yield is not a sign of strength. It is a warning of weak growth.",
-                  "zh": "低殖利率不是強勢的象徵，而是成長疲弱的警訊。",
-                  "fills": [
-                    "a sign of strength",
-                    "a warning of weak growth"
-                  ]
-                },
-                {
-                  "en": "A low yield is not a vote of confidence. It is a reflection of trapped capital.",
-                  "zh": "低殖利率不是信任投票，而是受困資金的反映。",
-                  "fills": [
-                    "a vote of confidence",
-                    "a reflection of trapped capital"
-                  ]
-                },
-                {
-                  "en": "A low yield is not a free lunch. It is a signal of deflation risk.",
-                  "zh": "低殖利率不是免費午餐，而是通縮風險的訊號。",
-                  "fills": [
-                    "a free lunch",
-                    "a signal of deflation risk"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "常見誤解",
-              "text": "政府很受信任的安全定價"
-            },
-            "arrow": "⇄ 真正本質",
-            "to": {
-              "label": "作者觀點",
-              "text": "受資本管制困住的資金定價"
-            }
-          },
-          "note": "投資評論很愛用「拆成兩句」的 not X. It is Y. 來翻轉直覺，節奏比單句 not X but Y 更重、更有下結論的力道。"
-        },
-        {
-          "title": "With + O + 補語, 主句：「在…的背景下，…」",
-          "quote": "With the US 10 year close to 4.9% and the Fed still raising rates, a gap of 340 bps is a standing reason to hold dollars.",
-          "spoken": "在美債逼近 4.9%、聯準會還在升息的背景下，340 個基點的利差就是持有美元的長期理由。",
-          "align": [
-            {
-              "zh": "在…的背景下",
-              "en": "With"
-            },
-            {
-              "zh": "美國 10 年期公債逼近 4.9%",
-              "en": "the US 10 year close to 4.9%"
-            },
-            {
-              "zh": "且聯準會還在升息",
-              "en": "and the Fed still raising rates,"
-            },
-            {
-              "zh": "340 基點利差是持有美元的長期理由",
-              "en": "a gap of 340 bps is a standing reason to hold dollars."
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "With 【市場背景條件】, 【結果或市場反應】.",
-              "examples": [
-                {
-                  "en": "With US rates staying high, global capital keeps flowing into dollars.",
-                  "zh": "在美國利率維持高檔的背景下，全球資金持續流向美元。",
-                  "fills": [
-                    "US rates staying high",
-                    "global capital keeps flowing into dollars"
-                  ]
-                },
-                {
-                  "en": "With inflation cooling slowly, the central bank has little room to cut.",
-                  "zh": "在通膨降溫緩慢的背景下，央行降息空間有限。",
-                  "fills": [
-                    "inflation cooling slowly",
-                    "the central bank has little room to cut"
-                  ]
-                },
-                {
-                  "en": "With credit demand still weak, banks keep buying government bonds.",
-                  "zh": "在信貸需求依然疲弱的背景下，銀行持續買進政府公債。",
-                  "fills": [
-                    "credit demand still weak",
-                    "banks keep buying government bonds"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "condition",
-            "from": {
-              "label": "總經背景",
-              "text": "美債近 4.9% 且 Fed 維持緊縮"
-            },
-            "arrow": "→ 形成誘因",
-            "to": {
-              "label": "資金動向",
-              "text": "340 bps 利差吸引資金偏向美元"
-            }
-          },
-          "note": "With + 受詞 + 形容詞片語／現在分詞（V-ing）是財經報導最精簡的開頭句型，用來在逗號前交代完市場大環境，再直接切入結論。"
-        }
-      ],
-      "notes": {
-        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）於 2026-12-21 02:17 UTC（台北 2026-12-21 10:17）發文表示，這張圖是她當日整理的「X 財經圈爆紅圖表每日精選」第一名，且難得不是關於美國或 AI，並引用 @mnicoletos（Michael Nicoletos）針對中國 10 年期公債殖利率跌破 1.5% 的長文。課文中出現的各項總經與債市數據（包括 1.49% 殖利率、340 bps 利差、銀行持債比例 70%、M2、IMF 債務口徑、外資持股比例、外幣存款等）皆為被引用貼文 @mnicoletos 所列數字，本頁忠實呈現原文，未另行獨立稽核。",
-        "opinion": "將中國低公債殖利率解讀為「成長疲弱、類似日本失落的十年、資金受資本管制所困」、估計金融體系未認列虧損超出備抵呆帳約 6.6 兆美元（原文標註 By my estimate）、以及認為最終風險落在匯率（The Currency），均屬被引用作者 Michael Nicoletos 的個人分析與推論；Anna Wong 將其選為當日爆紅財經圖表榜首，亦屬她個人整理與關注焦點。",
-        "risk": "總體經濟與主權債市、匯率走勢受政策干預、流動性與統計口徑差異影響極大，社群媒體上的單一分析與估計數字可能與官方或其他機構口徑不同，亦不代表市場必然依該情境演變。本頁只供學習投資與總經英文，不構成任何投資或匯率操作建議，投資有風險，亦不保證獲利。"
-      },
-      "audio": "annawong-audio/en_defa71d984ec7b44.mp3"
     }
   ]
 }
