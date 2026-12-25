@@ -9,6 +9,359 @@
   },
   "posts": [
     {
+      "id": "2136170331698331862",
+      "url": "https://x.com/AnnaEconomist/status/2136170331698331862",
+      "created_at": "2026-12-24T18:41:09Z",
+      "title": "AI 實驗室每週 200 萬個代理人 vs. 5,300 名員工：Anthropic 與 METR 規模對比圖為何引爆市場討論，以及「週累計 vs. 即時快照」的反駁",
+      "kind": "quote thread（引用 @jonasgeiping 圖表＋4 則連發短文整理：圖表內容、爆紅原因與反駁觀點）",
+      "text": "This is my X chart of the day.\n\nWhat it shows:\nTwo network diagrams drawn to a one-week scale: Anthropic’s internal fleet at roughly 2 million AI agents a week under about 5,300 employees, beside the roughly 1,000 agents a week that the evaluator METR ran with four people. Geiping is correcting a misreading: a swarm picture that went viral on Monday was, in his words, “this is METR’s swarm, not Anthropic’s”. His argument is that the real thing is orders of magnitude larger, and that readers should conclude human oversight is spread far thinner than the first picture suggested. The scale is his own estimate, flagged with an asterisk on the chart and described in the post as roughly based on METR’s report.\n\nWhy it is spreading:\nMETR published two assessments of Anthropic’s internal agents on December 22, and the story sits in X’s Today’s News list with about 48,000 posts. The picture compresses a long technical report into one image that makes the ratio of machines to people visible at a glance. It also lands on a live market question: how much work at an AI lab is already done without humans.\n\nThe pushback:\nThe most-liked objection in the replies is that a cumulative weekly picture will look chaotic for almost any organisation, and that a snapshot of one moment would be fairer. That reply points to a correction from another account saying the number of agents running at any one time is in the tens of thousands, even if millions are active over a week. Geiping agreed that showing the dynamics over time is the harder and more interesting problem.",
+      "zh": "這是我今天的「X 每日精選圖表」。\n\n這張圖呈現了什麼：\n兩張統一換算成「一週尺度」的網路關聯圖：一邊是 Anthropic 內部大約 5,300 名員工底下、每週約 200 萬個 AI 代理人的規模，旁邊則是評估機構 METR 用 4 個人跑出的每週約 1,000 個代理人。Geiping 是在糾正一個誤讀——週一爆紅的那張群集圖，用他的話說，「那是 METR 的群集，不是 Anthropic 的」。他的論點是，Anthropic 真實的規模要大上好幾個數量級，讀者應該看出來，人類的監督力量其實比第一張圖讓人以為的還要稀釋得多。不過這個規模是他自己的估算，圖上打了星號標註，貼文裡也寫明是「大致根據 METR 報告」推估的。\n\n為什麼這張圖會爆紅：\nMETR 在 12 月 22 日發表了兩份針對 Anthropic 內部 AI 代理人的評估報告，這則話題登上 X「今日新聞」榜單、累積約 48,000 則貼文。這張圖把冗長的技術報告濃縮成一張視覺畫面，讓人一眼就看出機器與人類之間的比例。它也正好切中市場當下最關心的問題：AI 實驗室裡，究竟已經有多少工作是在沒有人類介入下完成的。\n\n留言區的反駁：\n回覆裡按讚數最高的質疑指出，只要把一週的活動全部累加起來畫成一張圖，幾乎任何組織看起來都會很混亂，改用「單一時間點的快照」會更公平。那則回覆也引述另一個帳號的更正：雖然一整週累計活躍的代理人有數百萬個，但同一時間真正在運行的數量其實是數萬個。Geiping 本人也同意，如何呈現隨時間演變的動態，才是更困難、也更值得探討的問題。",
+      "paras": [
+        {
+          "en": "This is my X chart of the day.",
+          "zh": "這是我今天的「X 每日精選圖表」。"
+        },
+        {
+          "en": "What it shows:\nTwo network diagrams drawn to a one-week scale: Anthropic’s internal fleet at roughly 2 million AI agents a week under about 5,300 employees, beside the roughly 1,000 agents a week that the evaluator METR ran with four people. Geiping is correcting a misreading: a swarm picture that went viral on Monday was, in his words, “this is METR’s swarm, not Anthropic’s”.",
+          "zh": "這張圖呈現了什麼：\n兩張統一換算成「一週尺度」的網路關聯圖：一邊是 Anthropic 內部大約 5,300 名員工底下、每週約 200 萬個 AI 代理人的規模，旁邊則是評估機構 METR 用 4 個人跑出的每週約 1,000 個代理人。Geiping 是在糾正一個誤讀——週一爆紅的那張群集圖，用他的話說，「那是 METR 的群集，不是 Anthropic 的」。"
+        },
+        {
+          "en": "His argument is that the real thing is orders of magnitude larger, and that readers should conclude human oversight is spread far thinner than the first picture suggested. The scale is his own estimate, flagged with an asterisk on the chart and described in the post as roughly based on METR’s report.",
+          "zh": "他的論點是，Anthropic 真實的規模要大上好幾個數量級，讀者應該看出來，人類的監督力量其實比第一張圖讓人以為的還要稀釋得多。不過這個規模是他自己的估算，圖上打了星號標註，貼文裡也寫明是「大致根據 METR 報告」推估的。"
+        },
+        {
+          "en": "Why it is spreading:\nMETR published two assessments of Anthropic’s internal agents on December 22, and the story sits in X’s Today’s News list with about 48,000 posts. The picture compresses a long technical report into one image that makes the ratio of machines to people visible at a glance.",
+          "zh": "為什麼這張圖會爆紅：\nMETR 在 12 月 22 日發表了兩份針對 Anthropic 內部 AI 代理人的評估報告，這則話題登上 X「今日新聞」榜單、累積約 48,000 則貼文。這張圖把冗長的技術報告濃縮成一張視覺畫面，讓人一眼就看出機器與人類之間的比例。"
+        },
+        {
+          "en": "It also lands on a live market question: how much work at an AI lab is already done without humans.",
+          "zh": "它也正好切中市場當下最關心的問題：AI 實驗室裡，究竟已經有多少工作是在沒有人類介入下完成的。"
+        },
+        {
+          "en": "The pushback:\nThe most-liked objection in the replies is that a cumulative weekly picture will look chaotic for almost any organisation, and that a snapshot of one moment would be fairer. That reply points to a correction from another account saying the number of agents running at any one time is in the tens of thousands, even if millions are active over a week.",
+          "zh": "留言區的反駁：\n回覆裡按讚數最高的質疑指出，只要把一週的活動全部累加起來畫成一張圖，幾乎任何組織看起來都會很混亂，改用「單一時間點的快照」會更公平。那則回覆也引述另一個帳號的更正：雖然一整週累計活躍的代理人有數百萬個，但同一時間真正在運行的數量其實是數萬個。"
+        },
+        {
+          "en": "Geiping agreed that showing the dynamics over time is the harder and more interesting problem.",
+          "zh": "Geiping 本人也同意，如何呈現隨時間演變的動態，才是更困難、也更值得探討的問題。"
+        }
+      ],
+      "quote": {
+        "label": "她引用的圖表貼文（@jonasgeiping）",
+        "by": "@jonasgeiping（Jonas Geiping）",
+        "url": "https://x.com/jonasgeiping/status/2135713631870341146",
+        "text": "I've seen a bunch of reactions to this picture that miss that\na) this is METR's swarm, not Anthropic's\nb) each dot is a whole ensemble of agents\n\nRoughly based on the report, the Anthropic swarm would look like this vs METR, each normalized in size to a period of one week:（引用）",
+        "summary": "Jonas Geiping 指出許多人誤解了週一爆紅的 AI 代理人群集圖：原圖其實是評估機構 METR 的群集而非 Anthropic，且每個點代表一整組代理人。他大致依據 METR 報告，繪製兩者統一換算為一週尺度的對比圖。",
+        "note": "Anna Wong 於 2026-12-24 18:41–18:43 UTC（台北 2026-12-25 02:41–02:43）連發 4 則貼文（2136170331698331862、2136170784745980095、2136170876944994737、2136170942552227845），依序拆解圖表內容、發酵原因與留言區反駁。"
+      },
+      "units": [
+        {
+          "en": "This is my X chart of the day.",
+          "zh": "這是我今天的「X 每日精選圖表」。"
+        },
+        {
+          "heading": "What it shows",
+          "en": "Two network diagrams drawn to a one-week scale: Anthropic’s internal fleet at roughly 2 million AI agents a week under about 5,300 employees, beside the roughly 1,000 agents a week that the evaluator METR ran with four people.",
+          "zh": "兩張統一換算成一週尺度的網路關聯圖：一邊是 Anthropic 內部約 5,300 名員工底下、每週約 200 萬個 AI 代理人的規模，旁邊則是評估機構 METR 用 4 個人跑出的每週約 1,000 個代理人。"
+        },
+        {
+          "en": "Geiping is correcting a misreading: a swarm picture that went viral on Monday was, in his words, “this is METR’s swarm, not Anthropic’s”.",
+          "zh": "Geiping 是在糾正一個誤讀：週一爆紅的那張群集圖，用他的話說，「那是 METR 的群集，不是 Anthropic 的」。"
+        },
+        {
+          "en": "His argument is that the real thing is orders of magnitude larger, and that readers should conclude human oversight is spread far thinner than the first picture suggested.",
+          "zh": "他的論點是，真實規模要大上好幾個數量級，讀者應該得出結論：人類的監督力量比第一張圖暗示的還要稀釋得多。"
+        },
+        {
+          "en": "The scale is his own estimate, flagged with an asterisk on the chart and described in the post as roughly based on METR’s report.",
+          "zh": "這個規模是他自己的估算，圖上打了星號標註，貼文裡也寫明是大致根據 METR 報告推估的。"
+        },
+        {
+          "heading": "Why it is spreading",
+          "en": "METR published two assessments of Anthropic’s internal agents on December 22, and the story sits in X’s Today’s News list with about 48,000 posts.",
+          "zh": "METR 在 12 月 22 日發表了兩份對 Anthropic 內部代理人的評估報告，這則消息登上 X「今日新聞」榜單，累積約 48,000 則貼文。"
+        },
+        {
+          "en": "The picture compresses a long technical report into one image that makes the ratio of machines to people visible at a glance.",
+          "zh": "這張圖把一份冗長的技術報告濃縮成一張圖像，讓機器與人類的比例一目了然。"
+        },
+        {
+          "en": "It also lands on a live market question: how much work at an AI lab is already done without humans.",
+          "zh": "它也正好切中市場當下最關心的問題：AI 實驗室裡已經有多少工作是在沒有人類介入下完成的。"
+        },
+        {
+          "heading": "The pushback",
+          "en": "The most-liked objection in the replies is that a cumulative weekly picture will look chaotic for almost any organisation, and that a snapshot of one moment would be fairer.",
+          "zh": "回覆裡按讚數最高的質疑指出，一週累計的畫面對幾乎任何組織來說都會顯得混亂，單一時間點的快照會更公平。"
+        },
+        {
+          "en": "That reply points to a correction from another account saying the number of agents running at any one time is in the tens of thousands, even if millions are active over a week.",
+          "zh": "那則回覆引述另一個帳號的更正：雖然一週累計有數百萬個代理人活躍，但同一時間真正在運行的數量是數萬個。"
+        },
+        {
+          "en": "Geiping agreed that showing the dynamics over time is the harder and more interesting problem.",
+          "zh": "Geiping 同意，呈現隨時間演變的動態才是更困難也更有趣的問題。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "orders of magnitude",
+          "pos": "n. phr.",
+          "ipa": "/ˈɔrdɚz əv ˈmæɡnəˌtud/",
+          "zh": "好幾個數量級、天壤之別的倍數差距",
+          "note": "科技業、總經與投資分析超常用，原指十倍以上的數量級差距，口語上形容兩者規模相差極大（不只多一點，而是十倍、百倍以上）。",
+          "ex": "Cloud computing demand today is orders of magnitude higher than it was a decade ago.",
+          "ex_zh": "如今的雲端運算需求，比十年前高出好幾個數量級。"
+        },
+        {
+          "w": "oversight",
+          "pos": "n.",
+          "ipa": "/ˈovɚˌsaɪt/",
+          "zh": "監督、監管、把關",
+          "note": "在金融監理、公司治理與 AI 風險管理裡常指「監督把關」（如 regulatory oversight、human oversight）；注意它另一個意思是「疏忽、漏看」，要看上下文區分。",
+          "ex": "Investors want stronger board oversight before approving a large acquisition.",
+          "ex_zh": "投資人在同意大型併購前，希望看到更嚴格的董事會監督。"
+        },
+        {
+          "w": "compress",
+          "form": "compresses",
+          "pos": "v.",
+          "ipa": "/kəmˈprɛs/",
+          "zh": "壓縮、濃縮",
+          "note": "這裡指把冗長報告濃縮成一張圖；在股市分析裡也常見於 margin compression（毛利率被壓縮）或 multiple compression（估值倍數下修）。",
+          "ex": "Rising input costs can compress operating margins if companies cannot raise prices.",
+          "ex_zh": "如果企業無法漲價，原物料成本上升就會壓縮營業利益率。"
+        },
+        {
+          "w": "pushback",
+          "pos": "n.",
+          "ipa": "/ˈpʊʃˌbæk/",
+          "zh": "反彈、反駁、異議",
+          "note": "財經與市場評論高頻詞，指市場、客戶或監管機構對某項論點、漲價或政策提出的反對意見與阻力。",
+          "ex": "The software maker faced customer pushback after announcing a steep subscription hike.",
+          "ex_zh": "這家軟體商宣布大幅調漲訂閱費後，遭到客戶反彈。"
+        },
+        {
+          "w": "cumulative",
+          "pos": "adj.",
+          "ipa": "/ˈkjumjəˌletɪv/",
+          "zh": "累計的、累積加總的",
+          "note": "看財報、報酬率或總經數據必懂字，如 cumulative return（累計報酬率）、cumulative inflation（累計通膨），常和單期數據或即時快照對比。",
+          "ex": "Cumulative inflation over three years can erode purchasing power even when monthly readings cool.",
+          "ex_zh": "就算單月數據降溫，三年的累計通膨仍可能侵蝕購買力。"
+        },
+        {
+          "w": "snapshot",
+          "pos": "n.",
+          "ipa": "/ˈsnæpˌʃɑt/",
+          "zh": "（某一時間點的）快照、現況縮影",
+          "note": "財務與數據分析常用比喻：資產負債表（balance sheet）是某個時點的 snapshot，而損益表看的是一段期間的累計流量。",
+          "ex": "A balance sheet provides a financial snapshot of a company on a specific date.",
+          "ex_zh": "資產負債表呈現的是公司在特定日期的財務快照。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "spread far thinner than ...：「（人力／資源）被稀釋得比…還要薄得多」",
+          "quote": "readers should conclude human oversight is spread far thinner than the first picture suggested.",
+          "spoken": "大家應該看得出，人類的監督力道其實被稀釋得比第一張圖讓人以為的還要薄得多。",
+          "align": [
+            {
+              "zh": "人類的監督力道",
+              "en": "human oversight"
+            },
+            {
+              "zh": "被稀釋得薄得多",
+              "en": "is spread far thinner"
+            },
+            {
+              "zh": "比第一張圖所暗示的",
+              "en": "than the first picture suggested"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【資源或人力】 is spread far thinner than 【原本以為的基準】.",
+              "examples": [
+                {
+                  "en": "Management attention is spread far thinner than investors realized.",
+                  "zh": "管理層的注意力被分散得比投資人意識到的還要薄得多。",
+                  "fills": [
+                    "Management attention",
+                    "investors realized"
+                  ]
+                },
+                {
+                  "en": "Compliance staffing is spread far thinner than the headline headcount suggests.",
+                  "zh": "法遵人手其實比帳面總人數看起來稀釋得多。",
+                  "fills": [
+                    "Compliance staffing",
+                    "the headline headcount suggests"
+                  ]
+                },
+                {
+                  "en": "Capital is spread far thinner than during the previous expansion.",
+                  "zh": "資金被分散得比上一輪擴張時期薄得多。",
+                  "fills": [
+                    "Capital",
+                    "during the previous expansion"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "第一印象",
+              "text": "the first picture suggested（原圖暗示的監督密度）"
+            },
+            "arrow": "vs.",
+            "to": {
+              "label": "實際推論",
+              "text": "spread far thinner（人力監督其實被稀釋得薄得多）"
+            }
+          },
+          "note": "spread thin 原指奶油抹得太薄，在商業與投資英文裡常用來形容團隊人力、資金或管理精力分散到太多地方而顧不過來；加上 far 強化差距感。"
+        },
+        {
+          "title": "compress A into B that makes C visible at a glance：「把 A 濃縮成 B，讓 C 一目了然」",
+          "quote": "The picture compresses a long technical report into one image that makes the ratio of machines to people visible at a glance.",
+          "spoken": "這張圖把一大份技術報告濃縮成一張畫面，讓人一眼就看懂機器跟人力的比例。",
+          "align": [
+            {
+              "zh": "這張圖把冗長的技術報告濃縮成",
+              "en": "The picture compresses a long technical report into"
+            },
+            {
+              "zh": "一張圖像",
+              "en": "one image"
+            },
+            {
+              "zh": "讓機器與人類的比例一目了然",
+              "en": "that makes the ratio of machines to people visible at a glance"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "The chart compresses 【複雜資料】 into one view that makes 【關鍵對比】 visible at a glance.",
+              "examples": [
+                {
+                  "en": "The chart compresses ten years of filings into one view that makes margin trends visible at a glance.",
+                  "zh": "這張圖把十年的財報申報資料濃縮成一個畫面，讓毛利率趨勢一目了然。",
+                  "fills": [
+                    "ten years of filings",
+                    "margin trends"
+                  ]
+                },
+                {
+                  "en": "The chart compresses regional sales data into one view that makes growth gaps visible at a glance.",
+                  "zh": "這張圖把各地區銷售數據濃縮成一個畫面，讓成長落差一目了然。",
+                  "fills": [
+                    "regional sales data",
+                    "growth gaps"
+                  ]
+                },
+                {
+                  "en": "The chart compresses quarterly debt schedules into one view that makes maturity walls visible at a glance.",
+                  "zh": "這張圖把每季債務到期表濃縮成一個畫面，讓集中到期高峰一目了然。",
+                  "fills": [
+                    "quarterly debt schedules",
+                    "maturity walls"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "視覺壓縮",
+              "text": "compresses a long report into one image"
+            },
+            "arrow": "→",
+            "to": {
+              "label": "溝通效果",
+              "text": "makes the ratio visible at a glance"
+            }
+          },
+          "note": "「make + 受詞 + 形容詞（visible / clear）」配上 at a glance（一眼就看懂），是很實用的簡報與研究摘要句型。"
+        },
+        {
+          "title": "A, even if B：「實際核心數字是 A，就算在更長區間累計是 B」",
+          "quote": "the number of agents running at any one time is in the tens of thousands, even if millions are active over a week.",
+          "spoken": "同一時間真正在跑的代理人是數萬個，就算一整週累計活躍的數字有好幾百萬。",
+          "align": [
+            {
+              "zh": "同一時間正在運行的代理人數量",
+              "en": "the number of agents running at any one time"
+            },
+            {
+              "zh": "落在數萬個的區間",
+              "en": "is in the tens of thousands"
+            },
+            {
+              "zh": "即使一整週累計有數百萬個活躍",
+              "en": "even if millions are active over a week"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "【核心或即時指標】 is 【實際規模】, even if 【較長期間或累計數字】.",
+              "examples": [
+                {
+                  "en": "Daily trading volume is modest, even if monthly totals look large.",
+                  "zh": "單日成交量其實不大，就算整月累計數字看起來很可觀。",
+                  "fills": [
+                    "Daily trading volume",
+                    "modest",
+                    "monthly totals look large"
+                  ]
+                },
+                {
+                  "en": "Concurrent server load is manageable, even if weekly requests reach millions.",
+                  "zh": "同時上線的伺服器負載仍在可控範圍內，就算每週請求量達數百萬次。",
+                  "fills": [
+                    "Concurrent server load",
+                    "manageable",
+                    "weekly requests reach millions"
+                  ]
+                },
+                {
+                  "en": "Net new hiring is flat, even if gross job postings remain elevated.",
+                  "zh": "淨新增聘僱其實持平，就算總職缺刊登數仍維持高檔。",
+                  "fills": [
+                    "Net new hiring",
+                    "flat",
+                    "gross job postings remain elevated"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "週累計數字",
+              "text": "millions are active over a week"
+            },
+            "arrow": "但即時運行",
+            "to": {
+              "label": "單一時點快照",
+              "text": "in the tens of thousands at any one time"
+            }
+          },
+          "note": "even if 先承認一個搶眼的大數字，再把重點拉回更能反映現況的核心指標；in the tens of thousands 則是英文說「數萬」的自然用法。"
+        }
+      ],
+      "notes": {
+        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）於 2026-12-24 18:41–18:43 UTC（台北 2026-12-25 02:41–02:43）連發 4 則貼文，將 @jonasgeiping（Jonas Geiping）的圖表列為當日 X 精選圖表。貼文列出以下出處與數字：METR 於 12 月 22 日發表兩份 Anthropic 內部 AI 代理人評估報告；話題在 X「今日新聞」累積約 48,000 則貼文；Geiping 依 METR 報告粗估並打星號標註的對比為 Anthropic 約 5,300 名員工底下每週約 200 萬個 AI 代理人，對照 METR 4 人團隊每週約 1,000 個代理人；留言區另引述其他帳號更正，指同一時間運行的代理人為數萬個，而一週累計活躍數達數百萬個。",
+        "opinion": "Geiping 主張真實規模比週一爆紅的 METR 群集圖大上好幾個數量級，顯示人類監督被稀釋得比原圖暗示的更薄；Anna Wong 認為該圖因把長報告濃縮成一目了然的人機比例、並切中「AI 實驗室有多少工作已不需人類完成」的市場焦點而爆紅；留言區最高讚反駁則認為，一週累計圖對幾乎任何組織都會顯得混亂，單一時間點快照才較公平。",
+        "risk": "圖中每週 200 萬個代理人屬於外部研究者加註星號的估算值，並非企業經稽核的營運揭露；「一週累計活躍數」與「同時運行數」口徑差異極大，解讀 AI 自動化與生產力題材時容易產生誤判。AI 實驗室內部代理人的使用規模，也不等同於任何 AI 企業或供應鏈的獲利保證。本頁僅供學習投資與財經英文，不構成任何投資建議，投資有風險，亦不保證獲利。"
+      },
+      "audio": "annawong-audio/en_2075361811bb125c.mp3"
+    },
+    {
       "id": "2135995753973629029",
       "url": "https://x.com/AnnaEconomist/status/2135995753973629029",
       "created_at": "2026-12-24T07:07:27Z",
@@ -629,270 +982,6 @@
         "risk": "供應鏈附加價值估算仰賴投入產出模型與貿易分類口徑，不同機構的估算結果可能有所差異；地緣政治與出口管制政策的走向也具高度不確定性，供應商亦可能透過替代來源與庫存調整降低衝擊。本頁只供學習總經與供應鏈英文，不構成任何對半導體、AI 或資料中心類股的投資建議，投資有風險，亦不保證獲利。"
       },
       "audio": "annawong-audio/en_46e0f876f84c1f4e.mp3"
-    },
-    {
-      "id": "2135247692208976210",
-      "url": "https://x.com/AnnaEconomist/status/2135247692208976210",
-      "created_at": "2026-12-22T05:34:55Z",
-      "title": "讓孩子從兩股 SPCX 開始對投資感興趣：比起稅率與提前提領罰金，更重要的是培養關注世界的習慣",
-      "kind": "original post（原創貼文）",
-      "text": "I showed my son the two SPCX shares today from his Trump account and he got very excited.\n\nI did not have the heart to tell him about the ordinary income tax rate and early withdrawal penalty, but I think the main point here (aside from the fact it is free money) is that it gets a kid excited about investing, and makes him pay attention to the world outside of his immediate day to day. He will from now on follow the development of SPCX for sure.",
-      "zh": "我今天給兒子看了他川普帳戶裡的兩股 SPCX 股票，他興奮極了。\n\n我不忍心跟他講一般所得稅率和提前提領罰金這些事，但我覺得這裡的重點（撇開這是免費拿到的錢不說）在於它能讓孩子對投資產生熱情，並促使他去關注自己日常生活圈以外的世界。從今以後，他肯定會持續追蹤 SPCX 的發展。",
-      "paras": [
-        {
-          "en": "I showed my son the two SPCX shares today from his Trump account and he got very excited.",
-          "zh": "我今天給兒子看了他川普帳戶裡的兩股 SPCX 股票，他興奮極了。"
-        },
-        {
-          "en": "I did not have the heart to tell him about the ordinary income tax rate and early withdrawal penalty, but I think the main point here (aside from the fact it is free money) is that it gets a kid excited about investing, and makes him pay attention to the world outside of his immediate day to day. He will from now on follow the development of SPCX for sure.",
-          "zh": "我不忍心跟他講一般所得稅率和提前提領罰金這些事，但我覺得這裡的重點（撇開這是免費拿到的錢不說）在於它能讓孩子對投資產生熱情，並促使他去關注自己日常生活圈以外的世界。從今以後，他肯定會持續追蹤 SPCX 的發展。"
-        }
-      ],
-      "units": [
-        {
-          "en": "I showed my son the two SPCX shares today from his Trump account and he got very excited.",
-          "zh": "我今天給兒子看了他川普帳戶裡的兩股 SPCX 股票，他興奮極了。"
-        },
-        {
-          "en": "I did not have the heart to tell him about the ordinary income tax rate and early withdrawal penalty, but I think the main point here (aside from the fact it is free money) is that it gets a kid excited about investing, and makes him pay attention to the world outside of his immediate day to day.",
-          "zh": "我不忍心跟他講一般所得稅率和提前提領罰金這些事，但我覺得這裡的重點（撇開這是免費拿到的錢不說）在於它能讓孩子對投資產生熱情，並促使他去關注自己日常生活圈以外的世界。"
-        },
-        {
-          "en": "He will from now on follow the development of SPCX for sure.",
-          "zh": "從今以後，他肯定會持續追蹤 SPCX 的發展。"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "shares",
-          "pos": "n.",
-          "ipa": "/ʃɛrz/",
-          "zh": "股份、股票（複數形）",
-          "note": "美股裡說持有某公司的幾股股票常用 shares（單數 share），例如 two SPCX shares。",
-          "ex": "She bought ten shares of the index fund for her retirement account.",
-          "ex_zh": "她為自己的退休帳戶買了十股指數基金。"
-        },
-        {
-          "w": "have the heart to",
-          "pos": "phr.",
-          "ipa": "/hæv ðə hɑrt tu/",
-          "zh": "忍心（做某事）；常用否定 not have the heart to（不忍心）",
-          "note": "口語與財經評論都很常見的片語，表達「實在不忍心潑冷水或說出掃興的現實」。",
-          "ex": "I did not have the heart to tell him that the dividend was taxed.",
-          "ex_zh": "我不忍心告訴他那筆股息是要課稅的。"
-        },
-        {
-          "w": "ordinary income",
-          "pos": "n. phr.",
-          "ipa": "/ˈɔrdnˌɛri ˈɪnkʌm/",
-          "zh": "一般所得（相對於資本利得）",
-          "note": "美國稅法裡，薪資、利息與某些帳戶提領會按一般所得稅率（ordinary income tax rate）課稅，通常高於長期資本利得稅率。",
-          "ex": "Short-term trading gains are usually taxed as ordinary income.",
-          "ex_zh": "短期交易獲利通常會被視為一般所得來課稅。"
-        },
-        {
-          "w": "early withdrawal penalty",
-          "pos": "n. phr.",
-          "ipa": "/ˈɝli wɪðˈdrɔəl ˈpɛnlti/",
-          "zh": "提前提領罰金",
-          "note": "美國退休或稅務優惠帳戶（如 401(k)、IRA 等）若在規定年齡或條件前把錢領出來，除補稅外還可能面臨罰金。",
-          "ex": "Taking money out before the required age can trigger an early withdrawal penalty.",
-          "ex_zh": "在規定年齡前把錢領出來，可能會觸發提前提領罰金。"
-        },
-        {
-          "w": "aside from",
-          "pos": "prep. phr.",
-          "ipa": "/əˈsaɪd frʌm/",
-          "zh": "撇開……不談、除了……之外",
-          "note": "用來先把一個明顯或次要的因素放一邊，把焦點拉到真正想強調的重點（aside from the fact...）。",
-          "ex": "Aside from the low fees, the ETF is easy for beginners to track.",
-          "ex_zh": "撇開低手續費不談，這檔 ETF 對新手來說也很容易追蹤。"
-        },
-        {
-          "w": "immediate",
-          "pos": "adj.",
-          "ipa": "/ɪˈmidiət/",
-          "zh": "眼前的、切身的、直接周遭的",
-          "note": "這裡的 immediate day to day 指「眼前切身的日常生活」；在市場分析裡也常用來指「立即的、短期的」（如 immediate impact）。",
-          "ex": "Good investors look beyond their immediate surroundings to spot long-term trends.",
-          "ex_zh": "優秀的投資人會把眼光放遠，不只看眼前周遭，去發掘長期趨勢。"
-        }
-      ],
-      "grammar": [
-        {
-          "quote": "I did not have the heart to tell him about the ordinary income tax rate and early withdrawal penalty",
-          "spoken": "我實在不忍心跟他說那些掃興的稅率和罰金。",
-          "align": [
-            {
-              "zh": "我實在不忍心",
-              "en": "I did not have the heart"
-            },
-            {
-              "zh": "去告訴他",
-              "en": "to tell him"
-            },
-            {
-              "zh": "關於稅率與罰金的事",
-              "en": "about the ordinary income tax rate and early withdrawal penalty"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "I did not have the heart to 【原形動詞片語】.",
-              "examples": [
-                {
-                  "en": "I did not have the heart to remind him about the fees.",
-                  "zh": "我實在不忍心提醒他手續費的事。",
-                  "fills": [
-                    "remind him about the fees"
-                  ]
-                },
-                {
-                  "en": "I did not have the heart to point out the risk right away.",
-                  "zh": "我實在不忍心馬上點出那個風險。",
-                  "fills": [
-                    "point out the risk right away"
-                  ]
-                },
-                {
-                  "en": "I did not have the heart to turn down his request.",
-                  "zh": "我實在不忍心拒絕他的請求。",
-                  "fills": [
-                    "turn down his request"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "have the heart to + 原形動詞幾乎都用否定形（didn't / don't have the heart to），語氣溫暖帶點幽默，意思是「不想潑人冷水」。"
-        },
-        {
-          "quote": "I think the main point here (aside from the fact it is free money) is that it gets a kid excited about investing",
-          "spoken": "撇開這是免費的錢不說，這裡的重點是它能讓孩子對投資有興趣。",
-          "align": [
-            {
-              "zh": "撇開這是免費的錢不說",
-              "en": "aside from the fact it is free money"
-            },
-            {
-              "zh": "我覺得這裡的重點是",
-              "en": "I think the main point here is that"
-            },
-            {
-              "zh": "它讓孩子對投資感到興奮",
-              "en": "it gets a kid excited about investing"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "Aside from 【先放一邊的因素】, the main point is that 【真正想強調的結論】.",
-              "examples": [
-                {
-                  "en": "Aside from the tax benefit, the main point is that you start saving early.",
-                  "zh": "撇開稅務優惠不談，重點是你提早開始儲蓄。",
-                  "fills": [
-                    "the tax benefit",
-                    "you start saving early"
-                  ]
-                },
-                {
-                  "en": "Aside from short-term volatility, the main point is that the business keeps growing.",
-                  "zh": "撇開短期波動不談，重點是這家公司持續成長。",
-                  "fills": [
-                    "short-term volatility",
-                    "the business keeps growing"
-                  ]
-                },
-                {
-                  "en": "Aside from the headline number, the main point is that demand remains strong.",
-                  "zh": "撇開標題數字不談，重點是需求依然強勁。",
-                  "fills": [
-                    "the headline number",
-                    "demand remains strong"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "先放一邊",
-              "text": "免費的錢／表面好處"
-            },
-            "arrow": "→ 聚焦核心",
-            "to": {
-              "label": "真正重點",
-              "text": "激發孩子對投資的興趣"
-            }
-          },
-          "note": "評論政策或投資標的時，先用 aside from 把次要或顯而易見的點帶過，再用 the main point is that 拉出核心論點，邏輯會非常清楚。"
-        },
-        {
-          "quote": "it gets a kid excited about investing, and makes him pay attention to the world outside of his immediate day to day",
-          "spoken": "它讓孩子對投資感到興奮，也促使他去關注日常生活以外的世界。",
-          "align": [
-            {
-              "zh": "它讓孩子對投資感到興奮",
-              "en": "it gets a kid excited about investing"
-            },
-            {
-              "zh": "並且促使他去關注",
-              "en": "and makes him pay attention to"
-            },
-            {
-              "zh": "切身日常以外的世界",
-              "en": "the world outside of his immediate day to day"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "It gets 【對象】 【狀態／形容詞】, and makes 【代名詞】 【原形動詞片語】.",
-              "examples": [
-                {
-                  "en": "It gets beginners interested in markets, and makes them read financial news.",
-                  "zh": "這讓新手對市場產生興趣，並促使他們閱讀財經新聞。",
-                  "fills": [
-                    "beginners",
-                    "interested in markets",
-                    "them",
-                    "read financial news"
-                  ]
-                },
-                {
-                  "en": "It gets investors focused on cash flow, and makes them avoid hype.",
-                  "zh": "這讓投資人專注在現金流，並促使他們避開炒作。",
-                  "fills": [
-                    "investors",
-                    "focused on cash flow",
-                    "them",
-                    "avoid hype"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "cause",
-            "from": {
-              "label": "起點",
-              "text": "持有兩股 SPCX 股票"
-            },
-            "arrow": "→ 帶動行為",
-            "to": {
-              "label": "結果",
-              "text": "主動關注投資與外部世界"
-            }
-          },
-          "note": "get + 人 + 形容詞（如 excited）強調「讓對方進入某種狀態」；make + 人 + 原形動詞（如 pay attention）強調「促使對方做出某個動作」，兩者並用非常有說服力。"
-        }
-      ],
-      "notes": {
-        "fact": "Anna Wong（@AnnaEconomist，Bloomberg 美國首席經濟學家）於 2026-12-22 05:34 UTC（台北 2026-12-22 13:34）發文分享，她當天讓兒子看了他川普帳戶裡的兩股 SPCX 股票，兒子非常興奮。貼文也提到一般所得稅率（ordinary income tax rate）與提前提領罰金（early withdrawal penalty）等稅務規則概念。本則未引用額外市場價格或報酬數字。",
-        "opinion": "她認為這類帳戶最大的價值（撇開免費資金不談）在於能讓孩子對投資產生興趣、促使他關注日常生活圈以外的世界，並推測兒子從今以後肯定會持續追蹤 SPCX 的發展；這些都屬於她的個人育兒與投資教育觀察。",
-        "risk": "稅務優惠帳戶的課稅規則（如一般所得稅率、提前提領罰金）與單一個股／標的波動風險因法規與市場而異，實際開戶或投資前應查證最新官方規定與自身風險承受度。本頁只供學習投資英文，不構成任何投資、開戶或稅務建議，投資有風險，亦不保證獲利。"
-      },
-      "audio": "annawong-audio/en_5a8c9899a1e3167b.mp3"
     }
   ]
 }

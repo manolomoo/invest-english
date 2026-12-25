@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-25 — v80：X 投資名人新增 Anna Wong（@AnnaEconomist）引用貼文串（Anthropic 每週 200 萬 AI 代理人 vs. METR 對比圖與「週累計 vs. 即時快照」反駁）；每人只留最新 3 則
+- 原因：例行巡檢抓到 Anna Wong（@AnnaEconomist）2026-12-24 18:41–18:43 UTC（台北 2026-12-25 02:41–02:43）4 則連發引用貼文串（主文 id 2136170331698331862，續文 2136170784745980095、2136170876944994737、2136170942552227845），引用 @jonasgeiping（Jonas Geiping）將 Anthropic 內部 AI 代理人規模與 METR 比較的一週尺度圖表，並從圖表內容、爆紅原因與留言區「週累計 vs. 即時快照」反駁三面向拆解 AI 實驗室自動化對市場的意義，收錄為新課。同輪另 1 則簡短 Trump-bot 跟進貼文（id 2136158355236249768）略過不收。Minervini 與 Ackman 本輪無新貼文。
+- 內容：課文分 7 小段、中譯緊接各段下；精選 6 個單字（orders of magnitude、oversight、compress、pushback、cumulative、snapshot，皆含 KK 音標）；3 個 B+C+E 文法點（spread far thinner than ...、compress A into B that makes C visible at a glance、A, even if B）；事實／觀點／風險分開並標明資料來源。
+- 語音：以 edge-tts en-US-AndrewNeural 產生新課全文、各小段、units、單字與文法例句音檔，並自動清除不再被引用的舊音檔。
+- 每人只留最新 3 則：Anna Wong 移除最舊一則（2135247692208976210）與其專用音檔，保留 2136170331698331862、2135995753973629029、2135599260632600927。Minervini、Ackman 各 3 則未變動。
+- 全站 ?v= 與 PAGEVER 統一改 80。version.txt 79 → 80.
+
 ## 2026-12-24 — v79：X 投資名人新增 Anna Wong（@AnnaEconomist）原創短評（記憶體價格似乎正在回落：DRAM／NAND 現貨走跌與三星七年長約並存）；每人只留最新 3 則
 - 原因：例行巡檢抓到 Anna Wong（@AnnaEconomist）2026-12-24 07:07 UTC（台北 15:07）原創貼文（id 2135995753973629029），短評「Memory prices appear to be easing.」並引述每日摘要中標註來源為 TrendForce 與 456X Research 的記憶體市場整理，收錄為新課。同輪另 1 則政治／Trump-bot 預告貼文（id 2135984517085008316）略過不收。Minervini 與 Ackman 本輪無新貼文。
 - 內容：課文分 4 小段、中譯緊接各段下；精選 6 個單字（ease、consecutive、spot price、momentum、relay、commodity，皆含 KK 音標）；3 個 B+C+E 文法點（appear to be + V-ing、A while B、Against that, ...）；事實／觀點／風險分開並標明資料來源。
