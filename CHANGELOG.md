@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29 — v81：X 投資名人新增 Mark Minervini（@markminervini）原創心法貼文（逆境中的美要事後才看得懂）；每人只留最新 3 則
+- 原因：例行巡檢抓到 Mark Minervini（@markminervini）2026-12-28 16:17 UTC（台北 2026-12-29 00:17）原創貼文（id 2137583808694431908），分享逆境要累積經驗、事後回想才能體會的心得，與先前「為自己的結果負 100% 責任」同屬投資人心法類，收錄為新課。同輪略過 Minervini 宣傳引用文（2137611960975814936）、會員 Q&A 宣傳（2137585608034058575）及 Ackman 政治貼文（2137700571809559009）。Anna Wong 本輪無新貼文。
+- 內容：依原文分 2 小段、中譯緊接各段下；精選 5 個單字（adversity、appreciated、in retrospect、through the eyes of experience、reveal themselves，皆含 KK 音標）；3 個 B+C+E 文法點（There is A ... that can only be + p.p.、the very + 名詞、reveal themselves to be）；事實／觀點／風險分開，標明貼文沒有數字。
+- 語音：以 edge-tts en-US-AndrewNeural 產生新課全文、各小段、units、單字、單字例句與文法例句音檔，並自動清除不再被引用的舊音檔。
+- 每人只留最新 3 則：Minervini 移除最舊一則（2132942224669433983）與其專用音檔，保留 2137583808694431908、2133931391763046578、2133250612372689111。Ackman、Anna Wong 各 3 則未變動。
+- 全站 ?v= 與 PAGEVER 統一改 81。version.txt 80 → 81.
+
 ## 2026-12-25 — v80：X 投資名人新增 Anna Wong（@AnnaEconomist）引用貼文串（Anthropic 每週 200 萬 AI 代理人 vs. METR 對比圖與「週累計 vs. 即時快照」反駁）；每人只留最新 3 則
 - 原因：例行巡檢抓到 Anna Wong（@AnnaEconomist）2026-12-24 18:41–18:43 UTC（台北 2026-12-25 02:41–02:43）4 則連發引用貼文串（主文 id 2136170331698331862，續文 2136170784745980095、2136170876944994737、2136170942552227845），引用 @jonasgeiping（Jonas Geiping）將 Anthropic 內部 AI 代理人規模與 METR 比較的一週尺度圖表，並從圖表內容、爆紅原因與留言區「週累計 vs. 即時快照」反駁三面向拆解 AI 實驗室自動化對市場的意義，收錄為新課。同輪另 1 則簡短 Trump-bot 跟進貼文（id 2136158355236249768）略過不收。Minervini 與 Ackman 本輪無新貼文。
 - 內容：課文分 7 小段、中譯緊接各段下；精選 6 個單字（orders of magnitude、oversight、compress、pushback、cumulative、snapshot，皆含 KK 音標）；3 個 B+C+E 文法點（spread far thinner than ...、compress A into B that makes C visible at a glance、A, even if B）；事實／觀點／風險分開並標明資料來源。
