@@ -6,6 +6,401 @@
   },
   "posts": [
     {
+      "id": "2139108794885914955",
+      "url": "https://x.com/markminervini/status/2139108794885914955",
+      "created_at": "2027-01-01T21:17:34Z",
+      "title": "從別人的錯誤學到教訓：Minervini 舉出五大風險管理失誤，呼籲 2027 年嚴守紀律",
+      "kind": "original post（原創貼文）",
+      "text": "Smart people learn from their mistakes. Really smart people learn from other people's mistakes. Make 2027 a year of lessons and discipline. \n\nLast year, the hedge fund Situational Awarenes lost 67% in a single month to the tune of a $30 billion. They did it the same way every trader blows up doing the following:\n\n1. Failed to reduce exposure sufficiently as stocks became extended.\n2. Lost money on both sides of the market due to ineffective hedging.\n3. Tolerated excessively large drawdowns.\n4. Confused fundamental conviction with risk management.\n5. Failed to exit positions and cut losses. \n\nIf you follow the same path, eventually you will have the same result.",
+      "zh": "聰明人會從自己的錯誤中學習。真正聰明的人會從別人的錯誤中學習。讓 2027 年成為吸取教訓、嚴守紀律的一年。\n\n去年，避險基金 Situational Awarenes 單月虧損 67%，虧損金額高達 300 億美元。他們之所以虧成這樣，做法和每個爆倉的交易員一樣，就是下面這些：\n\n1. 股價已經漲得過遠時，沒有充分降低市場曝險。\n2. 因為避險無效，在市場多空兩邊都虧了錢。\n3. 容忍了過大的回撤。\n4. 把對基本面的信心和風險管理混為一談。\n5. 沒有出場，也沒有停損。\n\n如果你走同一條路，最後也會得到同樣的結果。",
+      "paras": [
+        {
+          "en": "Smart people learn from their mistakes. Really smart people learn from other people's mistakes.",
+          "zh": "聰明人會從自己的錯誤中學習。真正聰明的人會從別人的錯誤中學習。"
+        },
+        {
+          "en": "Make 2027 a year of lessons and discipline.",
+          "zh": "讓 2027 年成為吸取教訓、嚴守紀律的一年。"
+        },
+        {
+          "en": "Last year, the hedge fund Situational Awarenes lost 67% in a single month to the tune of a $30 billion. They did it the same way every trader blows up doing the following:",
+          "zh": "去年，避險基金 Situational Awarenes 單月虧損 67%，虧損金額高達 300 億美元。他們之所以虧成這樣，做法和每個爆倉的交易員一樣，就是下面這些："
+        },
+        {
+          "en": "1. Failed to reduce exposure sufficiently as stocks became extended.",
+          "zh": "1. 股價已經漲得過遠時，沒有充分降低市場曝險。"
+        },
+        {
+          "en": "2. Lost money on both sides of the market due to ineffective hedging.",
+          "zh": "2. 因為避險無效，在市場多空兩邊都虧了錢。"
+        },
+        {
+          "en": "3. Tolerated excessively large drawdowns.",
+          "zh": "3. 容忍了過大的回撤。"
+        },
+        {
+          "en": "4. Confused fundamental conviction with risk management.",
+          "zh": "4. 把對基本面的信心和風險管理混為一談。"
+        },
+        {
+          "en": "5. Failed to exit positions and cut losses.",
+          "zh": "5. 沒有出場，也沒有停損。"
+        },
+        {
+          "en": "If you follow the same path, eventually you will have the same result.",
+          "zh": "如果你走同一條路，最後也會得到同樣的結果。"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "exposure",
+          "pos": "n.",
+          "ipa": "/ɪkˈspoʒɚ/",
+          "zh": "曝險；承擔市場風險的程度",
+          "note": "在投資裡指資金暴露在市場波動下的程度。reduce exposure 通常就是減少部位、降低受市場影響的程度。",
+          "ex": "Failed to reduce exposure sufficiently",
+          "ex_zh": "沒有充分降低市場曝險"
+        },
+        {
+          "w": "extended",
+          "pos": "adj.",
+          "ipa": "/ɪkˈstɛndɪd/",
+          "zh": "（股價）漲得過遠的；延伸過度的",
+          "note": "原本是 extend（延伸）的過去分詞。技術分析用來形容股價已大幅上漲、離近期支撐或均線較遠的狀態。",
+          "ex": "as stocks became extended",
+          "ex_zh": "隨著股價漲得過遠"
+        },
+        {
+          "w": "hedging",
+          "pos": "n.",
+          "ipa": "/ˈhɛdʒɪŋ/",
+          "zh": "避險；對沖",
+          "note": "指建立另一個部位來抵銷原有投資的風險。避險可以降低風險，但不保證完全不受損失。",
+          "ex": "due to ineffective hedging",
+          "ex_zh": "因為避險無效"
+        },
+        {
+          "w": "drawdown",
+          "pos": "n.",
+          "ipa": "/ˈdrɔˌdaʊn/",
+          "zh": "回撤；從高點下跌的幅度",
+          "note": "指資產或帳戶價值從先前高點往下跌的幅度。原文用的是複數 drawdowns。",
+          "ex": "3. Tolerated excessively large drawdowns.",
+          "ex_zh": "3. 容忍了過大的回撤。",
+          "form": "drawdowns"
+        },
+        {
+          "w": "conviction",
+          "pos": "n.",
+          "ipa": "/kənˈvɪkʃən/",
+          "zh": "堅定的信念；確信",
+          "note": "指非常相信某個看法。fundamental conviction 是因為公司基本面而對投資很有信心，但這不等於已經做好風險控管。",
+          "ex": "4. Confused fundamental conviction with risk management.",
+          "ex_zh": "4. 把對基本面的信心和風險管理混為一談。"
+        },
+        {
+          "w": "cut losses",
+          "pos": "v. phr.",
+          "ipa": "/ˈlɔsɪz/",
+          "zh": "停損；及時認賠",
+          "note": "交易用語，指趁虧損還沒擴大時結束虧損部位。這裡標 losses 的發音。",
+          "ex": "5. Failed to exit positions and cut losses.",
+          "ex_zh": "5. 沒有出場，也沒有停損。"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "due to + 名詞：「因為……」",
+          "quote": "Lost money on both sides of the market due to ineffective hedging.",
+          "spoken": "避險沒做好啦，結果多單空單兩邊都賠錢。",
+          "align": [
+            {
+              "en": "Lost money",
+              "zh": "賠了錢"
+            },
+            {
+              "en": "on both sides of the market",
+              "zh": "在市場的多空兩邊"
+            },
+            {
+              "en": "due to ineffective hedging.",
+              "zh": "原因是避險沒有效果。"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "They lost money due to 【原因】.",
+              "examples": [
+                {
+                  "en": "They lost money due to ineffective hedging.",
+                  "zh": "他們因為避險無效而虧損。",
+                  "fills": [
+                    "ineffective hedging"
+                  ]
+                },
+                {
+                  "en": "They lost money due to poor planning.",
+                  "zh": "他們因為計畫不周而虧損。",
+                  "fills": [
+                    "poor planning"
+                  ]
+                },
+                {
+                  "en": "They lost money due to a sudden drop in demand.",
+                  "zh": "他們因為需求突然下降而虧損。",
+                  "fills": [
+                    "a sudden drop in demand"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "cause",
+            "from": {
+              "label": "原因",
+              "text": "ineffective hedging（避險無效）"
+            },
+            "arrow": "→ 導致",
+            "to": {
+              "label": "結果",
+              "text": "Lost money on both sides of the market（多空兩邊都虧損）"
+            }
+          },
+          "note": "due to 後面接名詞或名詞片語來說明原因；如果要用完整句子，通常改用 because。原文的編號清單省略了主詞，補回主詞就是 They。"
+        },
+        {
+          "title": "confuse A with B：「把 A 和 B 搞混」",
+          "quote": "Confused fundamental conviction with risk management.",
+          "spoken": "他們以為對公司很有信心，就等於有在管風險，其實是兩回事。",
+          "align": [
+            {
+              "en": "Confused",
+              "zh": "搞混了"
+            },
+            {
+              "en": "fundamental conviction",
+              "zh": "對基本面的信心"
+            },
+            {
+              "en": "with risk management.",
+              "zh": "和風險管理。"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "Don't confuse 【事物 A】 with 【事物 B】.",
+              "examples": [
+                {
+                  "en": "Don't confuse conviction with risk management.",
+                  "zh": "不要把信心和風險管理搞混。",
+                  "fills": [
+                    "conviction",
+                    "risk management"
+                  ]
+                },
+                {
+                  "en": "Don't confuse luck with skill.",
+                  "zh": "不要把運氣和實力搞混。",
+                  "fills": [
+                    "luck",
+                    "skill"
+                  ]
+                },
+                {
+                  "en": "Don't confuse being busy with making progress.",
+                  "zh": "不要把忙碌和有進展搞混。",
+                  "fills": [
+                    "being busy",
+                    "making progress"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "contrast",
+            "from": {
+              "label": "對投資的看法",
+              "text": "fundamental conviction（對基本面的信心）"
+            },
+            "arrow": "≠ 兩者不同",
+            "to": {
+              "label": "控制損失的做法",
+              "text": "risk management（風險管理）"
+            }
+          },
+          "note": "confuse A with B 表示把 A 誤當成 B。with 是介系詞，後面要接名詞或動名詞，不能直接接原形動詞。"
+        },
+        {
+          "title": "fail to + 原形動詞：「沒有做到……」",
+          "quote": "Failed to exit positions and cut losses.",
+          "spoken": "該出場的時候沒出場，該停損也沒停損。",
+          "align": [
+            {
+              "en": "Failed to",
+              "zh": "沒有做到"
+            },
+            {
+              "en": "exit positions",
+              "zh": "結束部位"
+            },
+            {
+              "en": "and cut losses.",
+              "zh": "並且停損。"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "They failed to 【動作】 and 【另一個動作】.",
+              "examples": [
+                {
+                  "en": "They failed to exit positions and cut losses.",
+                  "zh": "他們沒有出場，也沒有停損。",
+                  "fills": [
+                    "exit positions",
+                    "cut losses"
+                  ]
+                },
+                {
+                  "en": "They failed to check the report and correct the errors.",
+                  "zh": "他們沒有檢查報告，也沒有修正錯誤。",
+                  "fills": [
+                    "check the report",
+                    "correct the errors"
+                  ]
+                },
+                {
+                  "en": "They failed to save the file and back up the data.",
+                  "zh": "他們沒有儲存檔案，也沒有備份資料。",
+                  "fills": [
+                    "save the file",
+                    "back up the data"
+                  ]
+                }
+              ]
+            }
+          ],
+          "note": "fail to 後面接原形動詞，表示該做或預期會做的事沒有發生。用 and 連接平行動作時，後面的動詞也用原形。"
+        },
+        {
+          "title": "If + 現在式, ... will + 原形動詞：「如果……，就會……」",
+          "quote": "If you follow the same path, eventually you will have the same result.",
+          "spoken": "你要是還走同一條路，最後還是會落到一樣的下場。",
+          "align": [
+            {
+              "en": "If you follow the same path,",
+              "zh": "如果你走同一條路，"
+            },
+            {
+              "en": "eventually",
+              "zh": "最後"
+            },
+            {
+              "en": "you will have the same result.",
+              "zh": "你會得到同樣的結果。"
+            }
+          ],
+          "drills": [
+            {
+              "pattern": "If you 【條件】, eventually you will 【未來結果】.",
+              "examples": [
+                {
+                  "en": "If you ignore your own rules, eventually you will face bigger losses.",
+                  "zh": "如果你不遵守自己的規則，最後會面臨更大的損失。",
+                  "fills": [
+                    "ignore your own rules",
+                    "face bigger losses"
+                  ]
+                },
+                {
+                  "en": "If you practice every day, eventually you will speak more confidently.",
+                  "zh": "如果你每天練習，最後會說得更有自信。",
+                  "fills": [
+                    "practice every day",
+                    "speak more confidently"
+                  ]
+                },
+                {
+                  "en": "If you keep skipping sleep, eventually you will feel exhausted.",
+                  "zh": "如果你一再睡眠不足，最後會感到精疲力竭。",
+                  "fills": [
+                    "keep skipping sleep",
+                    "feel exhausted"
+                  ]
+                }
+              ]
+            }
+          ],
+          "flow": {
+            "kind": "condition",
+            "from": {
+              "label": "條件",
+              "text": "If you follow the same path（如果你走同一條路）"
+            },
+            "arrow": "→ eventually（最後）",
+            "to": {
+              "label": "結果",
+              "text": "you will have the same result（你會得到同樣的結果）"
+            }
+          },
+          "note": "這是第一類條件句，用來談可能發生的情況。if 引導的條件子句用現在式，主要子句用 will + 原形動詞。"
+        }
+      ],
+      "notes": {
+        "fact": "Mark Minervini（@markminervini）於 2027-01-01 21:17 UTC（台北 2027-01-02 05:17）發表這則原創貼文。文中說，去年避險基金 Situational Awareness 一個月虧損 67%，虧損約 300 億美元；這是 Minervini 本人的說法，本站沒有獨立查證。原文將基金名稱拼成「Situational Awarenes」，課文照原文保留。",
+        "opinion": "Minervini 認為，真正聰明的人會從別人的錯誤中學習，並呼籲大家在 2027 年吸取教訓、嚴守紀律。他把上述虧損歸因於五項風險管理失誤：股價漲得過遠時沒有充分降低曝險、避險無效、容忍過大的回撤、把對基本面的信心和風險管理混為一談，以及沒有出場停損。這些原因是他的解讀，本站同樣沒有獨立查證；他還表示，走同一條路的人最後會得到同樣的結果。",
+        "risk": "本頁只供學英文，不構成投資建議，也不保證獲利。避險不能保證避免損失，減少曝險或停損也不保證獲利；實際成交價格可能不如預期。投資可能損失本金，請依自己的風險承受能力做決定。"
+      },
+      "units": [
+        {
+          "en": "Smart people learn from their mistakes.",
+          "zh": "聰明人會從自己的錯誤中學習。"
+        },
+        {
+          "en": "Really smart people learn from other people's mistakes.",
+          "zh": "真正聰明的人會從別人的錯誤中學習。"
+        },
+        {
+          "en": "Make 2027 a year of lessons and discipline.",
+          "zh": "讓 2027 年成為吸取教訓、嚴守紀律的一年。"
+        },
+        {
+          "en": "Last year, the hedge fund Situational Awarenes lost 67% in a single month to the tune of a $30 billion.",
+          "zh": "去年，避險基金 Situational Awarenes 單月虧損 67%，虧損金額高達 300 億美元。"
+        },
+        {
+          "en": "They did it the same way every trader blows up doing the following:",
+          "zh": "他們之所以虧成這樣，做法和每個爆倉的交易員一樣，就是下面這些："
+        },
+        {
+          "en": "1. Failed to reduce exposure sufficiently as stocks became extended.",
+          "zh": "1. 股價已經漲得過遠時，沒有充分降低市場曝險。"
+        },
+        {
+          "en": "2. Lost money on both sides of the market due to ineffective hedging.",
+          "zh": "2. 因為避險無效，在市場多空兩邊都虧了錢。"
+        },
+        {
+          "en": "3. Tolerated excessively large drawdowns.",
+          "zh": "3. 容忍了過大的回撤。"
+        },
+        {
+          "en": "4. Confused fundamental conviction with risk management.",
+          "zh": "4. 把對基本面的信心和風險管理混為一談。"
+        },
+        {
+          "en": "5. Failed to exit positions and cut losses.",
+          "zh": "5. 沒有出場，也沒有停損。"
+        },
+        {
+          "en": "If you follow the same path, eventually you will have the same result.",
+          "zh": "如果你走同一條路，最後也會得到同樣的結果。"
+        }
+      ],
+      "audio": "minervini-audio/en_7ccb1d9f1ffb826c.mp3"
+    },
+    {
       "id": "2137583808694431908",
       "url": "https://x.com/markminervini/status/2137583808694431908",
       "created_at": "2026-12-28T16:17:49Z",
@@ -716,404 +1111,6 @@
         }
       ],
       "audio": "minervini-audio/en_be3e8c3b46ccd7a8.mp3"
-    },
-    {
-      "id": "2133250612372689111",
-      "url": "https://x.com/markminervini/status/2133250612372689111",
-      "created_at": "2026-12-16T17:19:14Z",
-      "title": "從「賺錢」變成「花錢」：他把現在的 AI 基礎建設支出，比成 1990 年代末只看營收、不看獲利的時期",
-      "kind": "original post（原創長文）",
-      "text": "The current environment—where the focus has shifted from making money to spending money—reminds me of the late 1990s, when Wall Street started valuing companies based on sales rather than earnings.\n\nWhen profitability became difficult to justify, the justification changed. Suddenly, it wasn’t about what a company earned; it was about revenue growth, eyeballs, clicks, market share and how much money it could spend to capture the opportunity.\n\nToday, we're seeing some similarities. Massive amounts of capital are being spent on AI infrastructure, data centers and computing capacity, while investors increasingly focus on the size of the opportunity and the magnitude of the investment rather than the earnings being generated from it.\n\nSpending money is easy. Making money is what ultimately matters. At some point, the market demands a return on all that investment. That's when where the rubber meets the road - expectations collide with economics - and when you find out which companies actually have a business and which ones merely had a great story to raise money on.",
-      "zh": "現在的環境——焦點已經從「賺錢」轉成「花錢」——讓我想起 1990 年代末，那時華爾街開始用營收、而不是獲利來評價公司。\n\n當獲利能力變得很難說得通時，拿來說服人的理由就換了。突然之間，重點不再是一家公司賺了多少，而是營收成長、眼球數、點擊數、市占率，以及它能花多少錢去抓住這個機會。\n\n今天，我們看到一些相似之處。大量資金正投入 AI 基礎建設、資料中心和運算能力，而投資人越來越關注機會有多大、投資規模有多大，而不是這些投資產生了多少獲利。\n\n花錢很容易。真正重要的是賺錢。 到了某個時候，市場會要求這些投資都要有回報。那就是見真章的時刻——預期和經濟現實正面碰撞——也是你會發現哪些公司真的有生意、哪些只是有個很棒的故事可以拿來募資的時候。",
-      "paras": [
-        {
-          "en": "The current environment—where the focus has shifted from making money to spending money—reminds me of the late 1990s, when Wall Street started valuing companies based on sales rather than earnings.",
-          "zh": "現在的環境——焦點已經從「賺錢」轉成「花錢」——讓我想起 1990 年代末，那時華爾街開始用營收、而不是獲利來評價公司。"
-        },
-        {
-          "en": "When profitability became difficult to justify, the justification changed. Suddenly, it wasn’t about what a company earned; it was about revenue growth, eyeballs, clicks, market share and how much money it could spend to capture the opportunity.",
-          "zh": "當獲利能力變得很難說得通時，拿來說服人的理由就換了。突然之間，重點不再是一家公司賺了多少，而是營收成長、眼球數、點擊數、市占率，以及它能花多少錢去抓住這個機會。"
-        },
-        {
-          "en": "Today, we're seeing some similarities. Massive amounts of capital are being spent on AI infrastructure, data centers and computing capacity, while investors increasingly focus on the size of the opportunity and the magnitude of the investment rather than the earnings being generated from it.",
-          "zh": "今天，我們看到一些相似之處。大量資金正投入 AI 基礎建設、資料中心和運算能力，而投資人越來越關注機會有多大、投資規模有多大，而不是這些投資產生了多少獲利。"
-        },
-        {
-          "en": "Spending money is easy. Making money is what ultimately matters.",
-          "zh": "花錢很容易。真正重要的是賺錢。"
-        },
-        {
-          "en": "At some point, the market demands a return on all that investment. That's when where the rubber meets the road - expectations collide with economics - and when you find out which companies actually have a business and which ones merely had a great story to raise money on.",
-          "zh": "到了某個時候，市場會要求這些投資都要有回報。那就是見真章的時刻——預期和經濟現實正面碰撞——也是你會發現哪些公司真的有生意、哪些只是有個很棒的故事可以拿來募資的時候。"
-        }
-      ],
-      "vocab": [
-        {
-          "w": "justification",
-          "pos": "n.",
-          "ipa": "/ˌdʒʌstəfəˈkeʃən/",
-          "zh": "理由、正當化的說法",
-          "note": "動詞 justify 是「替…找理由、證明合理」。原文 the justification changed = 拿來說服人的理由換了：獲利說不通，就改講營收和流量。",
-          "ex": "When profitability became difficult to justify, the justification changed.",
-          "ex_zh": "當獲利能力變得很難說得通時，拿來說服人的理由就換了。"
-        },
-        {
-          "w": "eyeballs",
-          "pos": "n. (pl.)",
-          "ipa": "/ˈaɪˌbɔlz/",
-          "zh": "眼球；行銷用語指「看到的人數、流量、觀眾」",
-          "note": "網路泡沫時期常用 eyeballs 衡量網站價值：不看賺多少錢，只看有多少人來。attract more eyeballs = 吸引更多流量。",
-          "ex": "it was about revenue growth, eyeballs, clicks, market share",
-          "ex_zh": "重點是營收成長、眼球數、點擊數、市占率"
-        },
-        {
-          "w": "infrastructure",
-          "pos": "n.",
-          "ipa": "/ˈɪnfrəˌstrʌktʃɚ/",
-          "zh": "基礎建設、基礎設施",
-          "note": "AI infrastructure 指支撐 AI 運作的資料中心、晶片、電力、網路等。不可數名詞。",
-          "ex": "Massive amounts of capital are being spent on AI infrastructure, data centers and computing capacity",
-          "ex_zh": "大量資金正投入 AI 基礎建設、資料中心和運算能力"
-        },
-        {
-          "w": "magnitude",
-          "pos": "n.",
-          "ipa": "/ˈmæɡnəˌtud/",
-          "zh": "大小、規模、程度",
-          "note": "the magnitude of the investment = 投資的規模。也用在地震規模（magnitude 7）或問題的嚴重程度。",
-          "ex": "the size of the opportunity and the magnitude of the investment",
-          "ex_zh": "機會有多大、投資規模有多大"
-        },
-        {
-          "w": "rubber meets the road",
-          "pos": "idiom",
-          "ipa": "/ˈrʌbɚ/",
-          "form": "the rubber meets the road",
-          "zh": "見真章的時刻、理論要接受現實檢驗的時候",
-          "note": "字面是輪胎橡膠碰到路面的地方，比喻計畫或說法真正要交出成果的時刻。常和 where／when 一起用。",
-          "ex": "That's when where the rubber meets the road - expectations collide with economics",
-          "ex_zh": "那就是見真章的時刻——預期和經濟現實正面碰撞"
-        },
-        {
-          "w": "collide",
-          "pos": "v.",
-          "ipa": "/kəˈlaɪd/",
-          "zh": "相撞、碰撞；（意見、利益）衝突",
-          "note": "collide with = 和…相撞。expectations collide with economics = 市場的期待碰上經濟現實，也就是期待落空、要面對實際獲利。",
-          "ex": "expectations collide with economics",
-          "ex_zh": "預期和經濟現實正面碰撞"
-        }
-      ],
-      "grammar": [
-        {
-          "title": "A rather than B：「是 A，而不是 B」",
-          "quote": "when Wall Street started valuing companies based on sales rather than earnings.",
-          "spoken": "重點放在 A，不是 B。",
-          "align": [
-            {
-              "zh": "華爾街開始",
-              "en": "Wall Street started"
-            },
-            {
-              "zh": "評價公司",
-              "en": "valuing companies"
-            },
-            {
-              "zh": "根據營收",
-              "en": "based on sales"
-            },
-            {
-              "zh": "而不是獲利",
-              "en": "rather than earnings"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【看重的】 rather than 【被忽略的】",
-              "examples": [
-                {
-                  "en": "They valued companies based on sales rather than earnings.",
-                  "zh": "他們根據營收、而不是獲利來評價公司。",
-                  "fills": [
-                    "sales",
-                    "earnings"
-                  ]
-                },
-                {
-                  "en": "Investors focused on growth rather than profits.",
-                  "zh": "投資人關注成長，而不是利潤。",
-                  "fills": [
-                    "growth",
-                    "profits"
-                  ]
-                },
-                {
-                  "en": "I look at the chart rather than the headlines.",
-                  "zh": "我看圖表，而不是新聞標題。",
-                  "fills": [
-                    "the chart",
-                    "the headlines"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "看重的",
-              "text": "sales（營收）"
-            },
-            "arrow": "rather than（而不是）",
-            "to": {
-              "label": "被忽略的",
-              "text": "earnings（獲利）"
-            }
-          },
-          "note": "rather than 前後通常放同一種詞性：sales／earnings 都是名詞。文末他也用了同樣結構：the magnitude of the investment rather than the earnings。"
-        },
-        {
-          "title": "it wasn’t about A; it was about B：「重點不是 A，而是 B」",
-          "quote": "Suddenly, it wasn’t about what a company earned; it was about revenue growth, eyeballs, clicks, market share …",
-          "spoken": "以前看賺多少，一下子變成看營收和流量。",
-          "align": [
-            {
-              "zh": "重點不是",
-              "en": "it wasn’t about"
-            },
-            {
-              "zh": "一家公司賺了多少",
-              "en": "what a company earned"
-            },
-            {
-              "zh": "而是",
-              "en": "it was about"
-            },
-            {
-              "zh": "營收成長、眼球數、點擊數、市占率",
-              "en": "revenue growth, eyeballs, clicks, market share"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "It wasn’t about 【舊重點】; it was about 【新重點】.",
-              "examples": [
-                {
-                  "en": "It wasn’t about what a company earned; it was about revenue growth.",
-                  "zh": "重點不是一家公司賺了多少，而是營收成長。",
-                  "fills": [
-                    "what a company earned",
-                    "revenue growth"
-                  ]
-                },
-                {
-                  "en": "It wasn’t about profits; it was about market share.",
-                  "zh": "重點不是利潤，而是市占率。",
-                  "fills": [
-                    "profits",
-                    "market share"
-                  ]
-                },
-                {
-                  "en": "It wasn’t about the price; it was about the trend.",
-                  "zh": "重點不是價格，而是趨勢。",
-                  "fills": [
-                    "the price",
-                    "the trend"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "contrast",
-            "from": {
-              "label": "原本的重點",
-              "text": "what a company earned（公司賺了多少）"
-            },
-            "arrow": "→ 換成",
-            "to": {
-              "label": "新的重點",
-              "text": "revenue growth, eyeballs, clicks, market share"
-            }
-          },
-          "note": "be about + 名詞／子句 = 「重點在於…」。這裡用分號把兩個對比的句子接在一起。what a company earned 是名詞子句，當 about 的受詞。"
-        },
-        {
-          "title": "while 連接兩個同時發生、互相對照的情況：「而…、同時…」",
-          "quote": "Massive amounts of capital are being spent on AI infrastructure …, while investors increasingly focus on the size of the opportunity …",
-          "spoken": "一邊大把花錢蓋 AI，一邊大家只看機會多大。",
-          "align": [
-            {
-              "zh": "大量資金正被投入",
-              "en": "Massive amounts of capital are being spent"
-            },
-            {
-              "zh": "在 AI 基礎建設上",
-              "en": "on AI infrastructure"
-            },
-            {
-              "zh": "而",
-              "en": "while"
-            },
-            {
-              "zh": "投資人越來越關注",
-              "en": "investors increasingly focus on"
-            },
-            {
-              "zh": "機會有多大",
-              "en": "the size of the opportunity"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【情況一】, while 【對照的情況二】.",
-              "examples": [
-                {
-                  "en": "Spending keeps rising, while profits stay flat.",
-                  "zh": "支出一直上升，而利潤持平。",
-                  "fills": [
-                    "Spending keeps rising",
-                    "profits stay flat"
-                  ]
-                },
-                {
-                  "en": "The index went up, while my stocks went down.",
-                  "zh": "指數上漲，而我的股票下跌。",
-                  "fills": [
-                    "The index went up",
-                    "my stocks went down"
-                  ]
-                },
-                {
-                  "en": "Some companies make money, while others only tell stories.",
-                  "zh": "有些公司賺錢，而其他公司只會說故事。",
-                  "fills": [
-                    "Some companies make money",
-                    "others only tell stories"
-                  ]
-                }
-              ]
-            }
-          ],
-          "note": "while 除了「當…的時候」，也常用來對比兩件事。這句前半是現在進行式的被動 are being spent（正在被投入）。focus on = 關注。"
-        },
-        {
-          "title": "That’s when …：「那就是…的時候」",
-          "quote": "At some point, the market demands a return on all that investment. That's when where the rubber meets the road … and when you find out which companies actually have a business …",
-          "spoken": "總有一天市場要看回報，到那時候就見真章了。",
-          "align": [
-            {
-              "zh": "那就是",
-              "en": "That's"
-            },
-            {
-              "zh": "…的時候",
-              "en": "when"
-            },
-            {
-              "zh": "見真章",
-              "en": "where the rubber meets the road"
-            },
-            {
-              "zh": "以及",
-              "en": "and when"
-            },
-            {
-              "zh": "你發現哪些公司真的有生意",
-              "en": "you find out which companies actually have a business"
-            }
-          ],
-          "drills": [
-            {
-              "pattern": "【前面的情況】. That’s when 【接下來發生的事】.",
-              "examples": [
-                {
-                  "en": "The market demands a return. That’s when you see who has a real business.",
-                  "zh": "市場要求回報。那就是你看出誰有真正生意的時候。",
-                  "fills": [
-                    "The market demands a return",
-                    "you see who has a real business"
-                  ]
-                },
-                {
-                  "en": "The stock broke its support. That’s when I sold.",
-                  "zh": "股票跌破支撐。那時我就賣了。",
-                  "fills": [
-                    "The stock broke its support",
-                    "I sold"
-                  ]
-                },
-                {
-                  "en": "Earnings come out. That’s when the story gets tested.",
-                  "zh": "財報公布。那就是故事接受檢驗的時候。",
-                  "fills": [
-                    "Earnings come out",
-                    "the story gets tested"
-                  ]
-                }
-              ]
-            }
-          ],
-          "flow": {
-            "kind": "sequence",
-            "from": {
-              "label": "先",
-              "text": "At some point, the market demands a return（市場開始要求回報）"
-            },
-            "arrow": "→ 接著",
-            "to": {
-              "label": "後",
-              "text": "expectations collide with economics（預期碰上經濟現實）"
-            }
-          },
-          "note": "前一句先講發生什麼事，下一句用 That’s when 指出「到那個時候」會怎樣。原文 That’s when where the rubber meets the road 把 when 和 where 疊在一起，意思是「那就是見真章的時候」。後面 and when you find out 再接一個 when，列出同時會發生的另一件事。"
-        }
-      ],
-      "notes": {
-        "fact": "Mark Minervini（@markminervini）這則原創長文發在 2026-12-16 17:19 UTC（台北 12/17 01:19）。他提到 1990 年代末，華爾街開始用營收（sales）而不是獲利（earnings）來評價公司，當時看的是營收成長、眼球數、點擊數、市占率，以及公司能花多少錢去抓住機會；也提到今天大量資金正投入 AI 基礎建設、資料中心和運算能力。這些是他貼文中的描述，本頁沒有另外查證當時或現在的市場數字。",
-        "opinion": "以下是他的看法：現在的環境焦點已經從「賺錢」轉成「花錢」，讓他想起 1990 年代末。他認為今天和那時有些相似：投資人越來越關注機會的大小和投資的規模，而不是這些投資產生的獲利。他說花錢很容易，真正重要的是賺錢；到了某個時候，市場會要求這些投資都要有回報，那時預期會和經濟現實碰撞，也會看出哪些公司真的有生意、哪些只是有個很棒的故事可以拿來募資。",
-        "risk": "這是他對市場氛圍的個人觀察與類比，不是對特定股票或時間點的預測；和 1990 年代末相似，不代表之後一定會出現同樣的結果。AI 相關投資的報酬何時、能否實現並不確定，題材熱門時股價波動也可能很大。本頁只供學英文，不構成投資建議，投資有風險，也不保證獲利。"
-      },
-      "units": [
-        {
-          "en": "The current environment—where the focus has shifted from making money to spending money—reminds me of the late 1990s, when Wall Street started valuing companies based on sales rather than earnings.",
-          "zh": "現在的環境——焦點已經從「賺錢」轉成「花錢」——讓我想起 1990 年代末，那時華爾街開始用營收、而不是獲利來評價公司。"
-        },
-        {
-          "en": "When profitability became difficult to justify, the justification changed.",
-          "zh": "當獲利能力變得很難說得通時，拿來說服人的理由就換了。"
-        },
-        {
-          "en": "Suddenly, it wasn’t about what a company earned; it was about revenue growth, eyeballs, clicks, market share and how much money it could spend to capture the opportunity.",
-          "zh": "突然之間，重點不再是一家公司賺了多少，而是營收成長、眼球數、點擊數、市占率，以及它能花多少錢去抓住這個機會。"
-        },
-        {
-          "en": "Today, we're seeing some similarities.",
-          "zh": "今天，我們看到一些相似之處。"
-        },
-        {
-          "en": "Massive amounts of capital are being spent on AI infrastructure, data centers and computing capacity, while investors increasingly focus on the size of the opportunity and the magnitude of the investment rather than the earnings being generated from it.",
-          "zh": "大量資金正投入 AI 基礎建設、資料中心和運算能力，而投資人越來越關注機會有多大、投資規模有多大，而不是這些投資產生了多少獲利。"
-        },
-        {
-          "en": "Spending money is easy.",
-          "zh": "花錢很容易。"
-        },
-        {
-          "en": "Making money is what ultimately matters.",
-          "zh": "真正重要的是賺錢。"
-        },
-        {
-          "en": "At some point, the market demands a return on all that investment.",
-          "zh": "到了某個時候，市場會要求這些投資都要有回報。"
-        },
-        {
-          "en": "That's when where the rubber meets the road - expectations collide with economics - and when you find out which companies actually have a business and which ones merely had a great story to raise money on.",
-          "zh": "那就是見真章的時刻——預期和經濟現實正面碰撞——也是你會發現哪些公司真的有生意、哪些只是有個很棒的故事可以拿來募資的時候。"
-        }
-      ],
-      "audio": "minervini-audio/en_caae26790be1d072.mp3"
     }
   ]
 }
