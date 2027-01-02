@@ -1,5 +1,12 @@
 # Changelog
 
+## 2027-01-02 — v82：X 投資名人新增 Mark Minervini（@markminervini）原創貼文（從別人的錯誤學習風險管理）；每人只留最新 3 則
+- 原因：例行巡檢抓到 Mark Minervini（@markminervini）2027-01-01 21:17 UTC（台北 2027-01-02 05:17）原創貼文（id 2139108794885914955），談風險管理失誤與 2027 年的紀律，收錄為新課。同輪略過 Bill Ackman 談學術科學誘因的非投資貼文（2139065401199997227）。Anna Wong 本輪無新貼文。
+- 內容：依原文分 9 小段、中譯緊接各段下，保留原文拼字；精選 6 個單字（exposure、extended、hedging、drawdown、conviction、cut losses，皆含 KK 音標）；4 個 B+C+E 文法點；事實／觀點／風險分開，標明虧損數字是 Minervini 本人的說法，本站未獨立查證。
+- 語音：以 edge-tts en-US-AndrewNeural 產生新課全文、各小段、units、單字、單字例句與文法例句音檔，並自動清除不再被引用的舊音檔。
+- 每人只留最新 3 則：Minervini 移除最舊一則（2133250612372689111）與其專用音檔，保留 2139108794885914955、2137583808694431908、2133931391763046578。Ackman、Anna Wong 各 3 則未變動。
+- 使用 v=81 的頁面與 PAGEVER 統一改 82。version.txt 81 → 82.
+
 ## 2026-12-29 — v81：X 投資名人新增 Mark Minervini（@markminervini）原創心法貼文（逆境中的美要事後才看得懂）；每人只留最新 3 則
 - 原因：例行巡檢抓到 Mark Minervini（@markminervini）2026-12-28 16:17 UTC（台北 2026-12-29 00:17）原創貼文（id 2137583808694431908），分享逆境要累積經驗、事後回想才能體會的心得，與先前「為自己的結果負 100% 責任」同屬投資人心法類，收錄為新課。同輪略過 Minervini 宣傳引用文（2137611960975814936）、會員 Q&A 宣傳（2137585608034058575）及 Ackman 政治貼文（2137700571809559009）。Anna Wong 本輪無新貼文。
 - 內容：依原文分 2 小段、中譯緊接各段下；精選 5 個單字（adversity、appreciated、in retrospect、through the eyes of experience、reveal themselves，皆含 KK 音標）；3 個 B+C+E 文法點（There is A ... that can only be + p.p.、the very + 名詞、reveal themselves to be）；事實／觀點／風險分開，標明貼文沒有數字。
